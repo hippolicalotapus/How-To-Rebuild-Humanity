@@ -11,3 +11,11 @@ Preserve original manuscripts unchanged. Track corrections and sources. Distingu
 
 ## Status
 Repository initialized. Manuscript archive import, editorial integration, regional expansion, illustrations and independent technical review remain outstanding.
+
+## Approved preservation and emergency doctrine — 2026-12-02
+Zero information loss: retain every original volume, chapter, addendum, revision, illustration and source record. Never abridge as a substitute for full content. Preserve original bytes and checksums; maintain traceable mappings from originals to revised editions. Corrections must be explicit, with superseded text retained in the archive and linked from the correction register. Do not silently omit material. No arbitrary length limits. Regional and specialized supplements add knowledge rather than replace universal content. Verify completeness before each release.
+
+Distinguish four operating conditions: standard, resource-constrained, emergency, and last resort. Explain preferred methods, feasible alternatives, prerequisites, residual risks, consequences of inaction, and stop conditions. Where immediate survival requires accepting risk, evaluate proportionality, alternatives, consent where feasible, and consequences for the whole community. Do not equate emergency necessity with technical validation or present unverified hazardous procedures as reliable. Preserve essential personnel and avoid cascading casualties.
+
+## Release gates
+Require an inventory of source segments and revisions, integrity checks, explicit correction records, source and verification status, illustration requirements, and offline usability checks. Unverified material must remain clearly distinguished from publication-approved instructions. Begin technical review with Volume 1. Existing publication architecture remains unchanged pending explicit approval of any regional taxonomy revision.
