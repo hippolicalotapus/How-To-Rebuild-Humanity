@@ -1,0 +1,16 @@
+# Metallurgy 003 — source-grounded expansion
+2026-12-02. Additive draft; no original files modified. Source review of selected findings only, not operating approval.
+## TOOL-033 Charcoal resource planning
+FAO, Simple Technologies for Charcoal Making, chapter 6, https://www.fao.org/4/X5328e/x5328e07.htm describes earth-mound carbonization and reports air-dried wood to charcoal mass ratios of 4:1 for good practice and 6:1 more commonly. For 100 kg charcoal, illustrative input is 400–600 kg air-dried wood; for 1000 kg wood, output is approximately 167–250 kg. Ratios refer to that method and moisture basis, not guaranteed outcomes. Record feedstock mass, moisture basis, recovered cool charcoal mass, fines and uncarbonized wood separately. Actual kiln operation requires reviewed fire control, carbon monoxide precautions and cooling protocol. T41 mass flow and earth-mound conceptual section.
+## TOOL-034 Clay qualification
+Use TOOL-030 drying samples to compare candidate formulations; label and retain them. Record dry shrinkage separately from firing shrinkage, cracking and high-temperature performance. Do not substitute a drying test for refractory qualification. Firebrick and crucible formulations remain open pending ceramic references and tests. T42 sample traceability.
+## TOOL-035 Bloomery process distinction
+Blakelock et al. 2009, doi:10.1016/j.jas.2009.03.032, distinguishes direct reduction into a solid iron bloom from melting and casting. Slag incorporates contributions from ore, lining and fuel. Retain separate process diagrams for reduction, consolidation and casting. T43 conceptual materials flow.
+## TOOL-036 Ore and output assessment
+Assessing the Quality of Iron Ores for Bloomery Smelting, Minerals 2020, doi:10.3390/min10010033, compared 14 ore specimens under laboratory conditions; composition affects slag and consolidation. Do not generalize its laboratory results to unassayed Alberta ore. Record sample origin, assay, moisture basis and processing history. T44 specimen-to-product traceability.
+## TOOL-037 Smelt production records
+Stepanov et al. 2022, doi:10.1007/s12520-022-01516-3, reports four experimental smelts with yields of 17–26 percent under specific conditions and demonstrates operator influence. Preserve yield definition from full table before applying to planning calculations. Record ore and fuel inputs, recovered bloom, slag, unreduced material, losses and subsequent consolidation losses separately. Do not equate bloom mass with finished usable iron. T45 mass accounting.
+## TOOL-038 Slag and residue management
+Keep cooled residues separate by batch; identify slag, unreduced ore, charcoal and refractory debris as provisional classifications until examined. Do not use unidentified residues in drinking-water systems, gardens or occupied structures. Record any recovered metal separately to prevent double counting. T46 residue sorting.
+## Evidence status
+033 source checked and arithmetic checked; 035–037 selected qualitative findings source checked; 034 and 038 draft. No practical testing. Full charcoal kiln construction, firebrick and crucible specifications, non-electric temperature measurement and ore-specific furnace operating schedule remain open. References are bibliographic records, not offline archived copies. Original V4/V9 integration and finished drawings pending.
