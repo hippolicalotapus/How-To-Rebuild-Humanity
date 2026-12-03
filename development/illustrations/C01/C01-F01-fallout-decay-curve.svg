@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="sans-serif" font-size="12">
+<rect width="100%" height="100%" fill="white"/>
+<text x="320" y="20" text-anchor="middle" font-size="14" font-weight="bold">C01-F01 Fallout dose rate fall-off, R(t)/R1 = t^-1.2 (log-log, not to scale of any real event)</text>
+<line x1="70.0" y1="380" x2="70.0" y2="50" stroke="#999" stroke-dasharray="3,3"/><text x="70.0" y="396" text-anchor="middle">1</text>
+<line x1="246.7" y1="380" x2="246.7" y2="50" stroke="#999" stroke-dasharray="3,3"/><text x="246.7" y="396" text-anchor="middle">10</text>
+<line x1="423.3" y1="380" x2="423.3" y2="50" stroke="#999" stroke-dasharray="3,3"/><text x="423.3" y="396" text-anchor="middle">100</text>
+<line x1="600.0" y1="380" x2="600.0" y2="50" stroke="#999" stroke-dasharray="3,3"/><text x="600.0" y="396" text-anchor="middle">1000</text>
+<line x1="70" y1="380.0" x2="600" y2="380.0" stroke="#999" stroke-dasharray="3,3"/><text x="64" y="384.0" text-anchor="end">1e-4</text>
+<line x1="70" y1="297.5" x2="600" y2="297.5" stroke="#999" stroke-dasharray="3,3"/><text x="64" y="301.5" text-anchor="end">1e-3</text>
+<line x1="70" y1="215.0" x2="600" y2="215.0" stroke="#999" stroke-dasharray="3,3"/><text x="64" y="219.0" text-anchor="end">1e-2</text>
+<line x1="70" y1="132.5" x2="600" y2="132.5" stroke="#999" stroke-dasharray="3,3"/><text x="64" y="136.5" text-anchor="end">1e-1</text>
+<line x1="70" y1="50.0" x2="600" y2="50.0" stroke="#999" stroke-dasharray="3,3"/><text x="64" y="54.0" text-anchor="end">1e0</text>
+<rect x="70" y="50" width="530" height="330" fill="none" stroke="black"/>
+<polyline points="70.0,50.0 78.8,54.9 87.7,59.9 96.5,64.9 105.3,69.8 114.2,74.8 123.0,79.7 131.8,84.6 140.7,89.6 149.5,94.6 158.3,99.5 167.2,104.4 176.0,109.4 184.8,114.4 193.7,119.3 202.5,124.2 211.3,129.2 220.2,134.1 229.0,139.1 237.8,144.0 246.7,149.0 255.5,153.9 264.3,158.9 273.2,163.8 282.0,168.8 290.8,173.8 299.7,178.7 308.5,183.7 317.3,188.6 326.2,193.5 335.0,198.5 343.8,203.4 352.7,208.4 361.5,213.3 370.3,218.3 379.2,223.2 388.0,228.2 396.8,233.2 405.7,238.1 414.5,243.0 423.3,248.0 432.2,252.9 441.0,257.9 449.8,262.8 458.7,267.8 467.5,272.8 476.3,277.7 485.2,282.6 494.0,287.6 502.8,292.6 511.7,297.5 520.5,302.4 529.3,307.4 538.2,312.3 547.0,317.3 555.8,322.2 564.7,327.2 573.5,332.1 582.3,337.1 591.2,342.1 600.0,347.0" fill="none" stroke="black" stroke-width="2.5"/>
+<circle cx="70.0" cy="50.0" r="4" fill="white" stroke="black" stroke-width="2"/><text x="78.0" y="42.0">1 h: 1.0000</text>
+<circle cx="219.3" cy="133.7" r="4" fill="white" stroke="black" stroke-width="2"/><text x="227.3" y="125.7">7 h: 0.0968</text>
+<circle cx="368.6" cy="217.3" r="4" fill="white" stroke="black" stroke-width="2"/><text x="376.6" y="209.3">49 h (2 d): 0.0094</text>
+<circle cx="517.9" cy="301.0" r="4" fill="white" stroke="black" stroke-width="2"/><text x="525.9" y="293.0">343 h (14 d): 0.0009</text>
+<text x="335" y="415" text-anchor="middle">Hours after burst, t (log scale)</text>
+<text transform="translate(18,215) rotate(-90)" text-anchor="middle">Dose rate relative to 1-hour value R1 (log scale)</text>
+<text x="335" y="433" text-anchor="middle" font-size="11">Each x7 in time gives about /10.3 in rate (7^1.2). Valid roughly 1 h to a few months; single burst; not a measurement.</text>
+</svg>

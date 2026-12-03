@@ -1,0 +1,60 @@
+7^1.2 = 10.33
+--- Table 1 relative dose rate R(t)/R1 and 7-10 check
+t=   1 h  R/R1=1.00000  R(t)/R(1h) as fraction 100.000%  t/24=0.04 d
+t=   2 h  R/R1=0.43528  R(t)/R(1h) as fraction 43.528%  t/24=0.08 d
+t=   4 h  R/R1=0.18946  R(t)/R(1h) as fraction 18.946%  t/24=0.17 d
+t=   7 h  R/R1=0.09680  R(t)/R(1h) as fraction 9.680%  t/24=0.29 d
+t=  12 h  R/R1=0.05070  R(t)/R(1h) as fraction 5.070%  t/24=0.50 d
+t=  24 h  R/R1=0.02207  R(t)/R(1h) as fraction 2.207%  t/24=1.00 d
+t=  48 h  R/R1=0.00961  R(t)/R(1h) as fraction 0.961%  t/24=2.00 d
+t=  49 h  R/R1=0.00937  R(t)/R(1h) as fraction 0.937%  t/24=2.04 d
+t=  72 h  R/R1=0.00590  R(t)/R(1h) as fraction 0.590%  t/24=3.00 d
+t= 168 h  R/R1=0.00214  R(t)/R(1h) as fraction 0.214%  t/24=7.00 d
+t= 336 h  R/R1=0.00093  R(t)/R(1h) as fraction 0.093%  t/24=14.00 d
+t= 720 h  R/R1=0.00037  R(t)/R(1h) as fraction 0.037%  t/24=30.00 d
+check 7h->49h ratio 10.33  1h->7h 10.33
+--- Table 2 outside dose per unit R1 (R1 in Gy/h -> Gy; multiply), enter at t1 leave at t2 (hours)
+   1-  48 h: 2.6947 R1-hours
+   1- 168 h: 3.2056 R1-hours
+   1- 336 h: 3.4379 R1-hours
+   1- 720 h: 3.6588 R1-hours
+   2-  48 h: 2.0475 R1-hours
+   6-  48 h: 1.1889 R1-hours
+  12-  48 h: 0.7366 R1-hours
+  24-  48 h: 0.3428 R1-hours
+  24- 168 h: 0.8537 R1-hours
+  48- 168 h: 0.5109 R1-hours
+  48- 336 h: 0.7432 R1-hours
+ 168- 336 h: 0.2323 R1-hours
+ 168- 720 h: 0.4531 R1-hours
+limit to infinity from t1=1: 5.0
+--- Table 3 thickness for PF (slab, HVL set A) cm
+PF 2 HVLs 1.0 {'steel': 1.8, 'concrete': 5.6, 'earth': 8.4, 'water': 12.2, 'wood': 22.4}
+PF 10 HVLs 3.32 {'steel': 6.0, 'concrete': 18.6, 'earth': 27.9, 'water': 40.5, 'wood': 74.4}
+PF 100 HVLs 6.64 {'steel': 12.0, 'concrete': 37.2, 'earth': 55.8, 'water': 81.1, 'wood': 148.8}
+PF 1000 HVLs 9.97 {'steel': 17.9, 'concrete': 55.8, 'earth': 83.7, 'water': 121.6, 'wood': 223.2}
+OTA scale: cm per factor 10: {'steel': 9.4, 'concrete': 30.5, 'earth': 45.7, 'water': 66.0, 'wood': 127.0}  implied HVL cm: {'steel': 2.83, 'concrete': 9.18, 'earth': 13.76, 'water': 19.88, 'wood': 38.23}
+OTA/FM HVL ratio: {'steel': 1.57, 'concrete': 1.64, 'earth': 1.64, 'water': 1.63, 'wood': 1.71}
+thickness PF10,100,1000 using OTA (cm): {10: {'steel': 9.4, 'concrete': 30.5, 'earth': 45.7, 'water': 66.0, 'wood': 127.0}, 100: {'steel': 18.8, 'concrete': 61.0, 'earth': 91.4, 'water': 132.1, 'wood': 254.0}, 1000: {'steel': 28.2, 'concrete': 91.4, 'earth': 137.2, 'water': 198.1, 'wood': 381.0}}
+--- check FM 8-10-7 closed shelter 91 cm earth: slab PF 1825 TF 0.0005480771720260615 ; table residual TF 0.005 -> PF 200
+--- mixed layers: 28 cm concrete + 42 cm earth HVLs 10.0 PF 1024
+--- OTA worked-example check: basement PF10, outside total 4000 R in 7 d -> inside 400.0
+--- Worked example: R1 from reading 0.5 Gy/h at t=6 h: 4.292907243315766
+   R at 24h 0.0947 R at 48h 0.0412 R at 168h 0.00917
+   PF 10: inside dose 6..48h 0.5104 Gy ; 6..336h 0.8294 Gy ; outside 5.104, 8.294
+   PF 100: inside dose 6..48h 0.0510 Gy ; 6..336h 0.0829 Gy ; outside 5.104, 8.294
+   PF 1000: inside dose 6..48h 0.0051 Gy ; 6..336h 0.0083 Gy ; outside 5.104, 8.294
+--- Exit time: leave when R(t)*PF-limited... time for outside rate to fall to Rlim: t=(R1/Rlim)**(1/1.2)
+   Rlim 0.1 Gy/h -> t=22.9 h = 0.96 d
+   Rlim 0.01 Gy/h -> t=156.3 h = 6.51 d
+   Rlim 0.001 Gy/h -> t=1064.9 h = 44.37 d
+--- Short trip: 20 min outside at t=48h 0.013744874070550984 Gy; at 168h 0.003056744306813547
+--- Hand-calc check of 7-10: R1=1000 -> t=7: 96.8 t=49: 9.4 t=343: 0.91
+--- earth roof load: OTA 100 lb/ft3 -> 1602.0 kg/m3
+   cover 0.3 m: 481 kg/m2 = 4.7 kN/m2
+   cover 0.6 m: 961 kg/m2 = 9.4 kN/m2
+   cover 0.91 m: 1458 kg/m2 = 14.3 kN/m2
+   cover 1.2 m: 1922 kg/m2 = 18.9 kN/m2
+--- sandbag count wall 1 m long x 1 m high x 0.4 m thick, bag 0.015 m3 filled (ASSUMED): 27 bags; mass at 1602 kg/m3: 641 kg
+--- dig volume 1 person-day check not asserted (no source)
+--- worked: need PF100 with earth only OTA scale 91.4 cm; FM scale 55.8 cm
