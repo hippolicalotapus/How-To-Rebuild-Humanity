@@ -1,0 +1,41 @@
+== 1. Rate conversions (30-day month) ==
+50%/month  -> daily 1.361%  doubling 51.3 d
+322%/month -> daily 4.92%  doubling 14.4 d
+41%/day    -> monthly 2,996,118%  doubling 2.02 d
+19%/day    -> monthly 18,368%  doubling 3.98 d  (source: >19,000%/month; check 18,400% shown here)
+   NOTE: 41%/day (Oct 1923 peak) and 322%/month (Aug 1922-Nov 1923 average) are different periods; do not convert one into the other.
+
+== 2. Value of 1 unit of cash held t days at daily inflation d: 1/(1+d)^t ==
+d/day  t= 1  t= 3  t= 7  t=14
+   1%  0.990  0.971  0.933  0.870
+   5%  0.952  0.864  0.711  0.505
+  19%  0.840  0.593  0.296  0.088
+  41%  0.709  0.357  0.090  0.008
+Weekly wage at 5%/day spent evenly (1/7 per day, days 0..6): real value kept 0.868 of face; spent all on day 0: 1.000
+
+== 3. Food stock, days of supply, ration fraction ==
+need 61.76 kg/day; stock 12000 kg lasts 194.3 d
+Next harvest in 300 d -> ration fraction 0.648 (1360 kcal/person/day average)
+sum n*w = 89.05 (N=100)
+Available 40.00 kg/day
+    0-4: n=12 w=0.50 ration  224.6 g/person/day  group total   2.70 kg/day
+   5-14: n=20 w=0.85 ration  381.8 g/person/day  group total   7.64 kg/day
+  15-59: n=55 w=1.00 ration  449.2 g/person/day  group total  24.71 kg/day
+    60+: n=13 w=0.85 ration  381.8 g/person/day  group total   4.96 kg/day
+
+== 4. Mutual-credit ledger invariant ==
+  balances: {'A': -2, 'B': -15, 'C': 53, 'D': -11, 'E': 15, 'F': -40} sum = 0
+  min balance -40 limit -60
+
+== 5. Panic-buying multiplier ==
+  hoarding share h=0.1, extra days k=7: demand x1.7; a 14-day shelf stock lasts 8.2 d
+  hoarding share h=0.3, extra days k=7: demand x3.1; a 14-day shelf stock lasts 4.5 d
+  hoarding share h=0.5, extra days k=14: demand x8.0; a 14-day shelf stock lasts 1.8 d
+
+== 6. Basket price index (fixed quantities) ==
+cost0 54.00 cost1 71.00 ratio 1.3148 -> weekly 31.5%, daily 3.99%, 30-day 223%, doubling 17.7 d
+
+== 7. Ledger exposure ==
+sum of credits 68, sum of debts 68
+
+ALL ASSERTIONS PASSED
