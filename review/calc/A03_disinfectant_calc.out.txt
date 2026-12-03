@@ -1,0 +1,60 @@
+Parts water per 1 part bleach = S/D - 1 ; mL bleach per 1000 mL FINAL = 1000*D/S
+D%  | S=3.50% | S=5.00% | S=5.25% | S=6.00% | S=8.00% | S=10.00% | S=12.00%
+0.025 (wound irrigation (modified Dakin))
+   parts water: 139.0 | 199.0 | 209.0 | 239.0 | 319.0 | 399.0 | 479.0
+   mL bleach per L final: 7.1 | 5.0 | 4.8 | 4.2 | 3.1 | 2.5 | 2.1
+0.050 (routine surface)
+   parts water: 69.0 | 99.0 | 104.0 | 119.0 | 159.0 | 199.0 | 239.0
+   mL bleach per L final: 14.3 | 10.0 | 9.5 | 8.3 | 6.2 | 5.0 | 4.2
+0.100 (sick-room/laundry)
+   parts water: 34.0 | 49.0 | 51.5 | 59.0 | 79.0 | 99.0 | 119.0
+   mL bleach per L final: 28.6 | 20.0 | 19.0 | 16.7 | 12.5 | 10.0 | 8.3
+0.500 (body-fluid spill)
+   parts water: 6.0 | 9.0 | 9.5 | 11.0 | 15.0 | 19.0 | 23.0
+   mL bleach per L final: 142.9 | 100.0 | 95.2 | 83.3 | 62.5 | 50.0 | 41.7
+
+Check of ORIGINAL Vol03 4.2 recipes (mL bleach added to 1000 mL water, 5% stock, volumes additive):
+   5 mL/L water -> 0.0249% = 249 ppm
+  10 mL/L water -> 0.0495% = 495 ppm
+  20 mL/L water -> 0.0980% = 980 ppm
+ 100 mL/L water -> 0.4545% = 4545 ppm
+ Correct 0.5% by final-volume: 100 mL bleach + 900 mL water = 1000 mL -> 0.500%
+
+Ppm: ppm = % * 10000 : [(0.025, 250.0), (0.05, 500.0), (0.1, 1000.0), (0.5, 5000.0)]
+
+Scaling label strength: 8% stock needs 0.625 x the 5% volume; 6%: 0.833; 10%: 0.500
+
+Weak (aged) bleach: stock fraction f of label -> multiply bleach volume by 1/f
+ f=1.00 -> x1.00
+ f=0.80 -> x1.25
+ f=0.67 -> x1.49
+ f=0.50 -> x2.00
+ f=0.33 -> x3.03
+
+Calcium hypochlorite powder g per L water = D/S*1000 (S as % available chlorine, w/w)
+ S=35%: 0.025%:0.71 g, 0.050%:1.43 g, 0.100%:2.86 g, 0.500%:14.29 g
+ S=65%: 0.025%:0.38 g, 0.050%:0.77 g, 0.100%:1.54 g, 0.500%:7.69 g
+ S=70%: 0.025%:0.36 g, 0.050%:0.71 g, 0.100%:1.43 g, 0.500%:7.14 g
+
+Spoons: US tsp 4.93 mL, metric 5 mL; US tbsp 14.79 mL, metric 15; AU tbsp 20
+   5 mL = 1.01 US tsp = 0.34 US tbsp = 0.33 metric tbsp
+  10 mL = 2.03 US tsp = 0.68 US tbsp = 0.67 metric tbsp
+  20 mL = 4.06 US tsp = 1.35 US tbsp = 1.33 metric tbsp
+ 100 mL = 20.29 US tsp = 6.76 US tbsp = 6.67 metric tbsp
+
+Bucket mixes with 5% bleach, final volume V (L): mL bleach = V*1000*D/5
+ V=5 L: 0.025%: 25 mL, 0.050%: 50 mL, 0.100%: 100 mL, 0.500%: 500 mL
+ V=10 L: 0.025%: 50 mL, 0.050%: 100 mL, 0.100%: 200 mL, 0.500%: 1000 mL
+ V=20 L: 0.025%: 100 mL, 0.050%: 200 mL, 0.100%: 400 mL, 0.500%: 2000 mL
+
+Alcohol: mL stock per 1000 mL FINAL = 1000*Ct/Cs (top up with water in the flask)
+ stock 99.8%: 60%:601.2 mL, 70%:701.4 mL, 75%:751.5 mL, 80%:801.6 mL
+ stock 96.0%: 60%:625.0 mL, 70%:729.2 mL, 75%:781.2 mL, 80%:833.3 mL
+ stock 95.0%: 60%:631.6 mL, 70%:736.8 mL, 75%:789.5 mL, 80%:842.1 mL
+ stock 70.0%: 60%:857.1 mL, 70%:1000.0 mL, 75%: impossible, 80%: impossible
+ WHO form I check: 80/96*1000 = 833.3 (WHO 833.3); form II: 75/99.8*1000 = 751.5 (WHO 751.5)
+ WHO peroxide 3% -> 0.125%: 41.7 mL/L (WHO 41.7); glycerol 98% -> 1.45%: 14.8 mL/L (WHO 14.5)
+ Vodka 40%: max achievable is 40% (cannot reach 60%)
+ Original 2:1 mix of 95% ethanol: 63.3% nominal; 99% IPA: 66.0%
+
+Stock budget: 5% bleach per day for a sick-room: 10 L at 0.1% -> 200 mL; 2 L at 0.5% -> 200 mL; 5 L at 0.05% -> 50 mL; total 450 mL/day = 3.1 L/week
