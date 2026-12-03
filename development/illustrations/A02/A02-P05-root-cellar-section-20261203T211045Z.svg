@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" width="560" height="360" font-family="sans-serif" font-size="11">
+<rect width="100%" height="100%" fill="white"/>
+<text x="280" y="20" text-anchor="middle" font-size="13" font-weight="bold">A02-P05  Dug root cellar, section (not to scale; sizes are planning values)</text>
+<line x1="20" y1="110" x2="540" y2="110" stroke="black" stroke-width="1.5"/>
+<text x="300" y="104" font-size="10">Ground level</text>
+<rect x="150" y="110" width="260" height="30" fill="none" stroke="black" stroke-dasharray="4,3"/>
+<text x="280" y="129" text-anchor="middle">Soil + straw cover, 60 cm or more</text>
+<rect x="150" y="140" width="260" height="14" fill="none" stroke="black" stroke-width="2"/>
+<text x="280" y="151" text-anchor="middle" font-size="10">Pole or plank roof</text>
+<line x1="150" y1="154" x2="150" y2="300" stroke="black" stroke-width="2"/>
+<line x1="410" y1="154" x2="410" y2="300" stroke="black" stroke-width="2"/>
+<line x1="150" y1="300" x2="410" y2="300" stroke="black" stroke-width="2"/>
+<text x="280" y="320" text-anchor="middle">Gravel sump under slatted floor; floor slopes to sump</text>
+<rect x="175" y="250" width="70" height="30" fill="none" stroke="black"/><text x="210" y="269" text-anchor="middle">Bin 1</text>
+<rect x="255" y="250" width="70" height="30" fill="none" stroke="black"/><text x="290" y="269" text-anchor="middle">Bin 2</text>
+<rect x="335" y="250" width="60" height="30" fill="none" stroke="black"/><text x="365" y="269" text-anchor="middle">Bin 3</text>
+<line x1="180" y1="200" x2="320" y2="200" stroke="black"/><text x="250" y="195" text-anchor="middle" font-size="10">Shelf (slats)</text>
+<rect x="60" y="100" width="12" height="148" fill="none" stroke="black"/>
+<text x="90" y="125" font-size="10">Outlet (high)</text>
+<line x1="66" y1="248" x2="150" y2="248" stroke="black"/>
+<rect x="460" y="195" width="12" height="105" fill="none" stroke="black"/>
+<line x1="410" y1="290" x2="460" y2="290" stroke="black"/>
+<text x="420" y="188" font-size="10">Intake pipe, low</text>
+<text x="400" y="176" font-size="10">(mesh + damper on both pipes)</text>
+<line x1="500" y1="110" x2="500" y2="300" stroke="black"/><line x1="494" y1="110" x2="508" y2="110" stroke="black"/><line x1="494" y1="300" x2="508" y2="300" stroke="black"/>
+<text x="512" y="210" font-size="10">1.8 m</text>
+<line x1="150" y1="340" x2="410" y2="340" stroke="black"/><text x="280" y="354" text-anchor="middle">Inside width about 2.6 m (example)</text>
+<line x1="52" y1="100" x2="52" y2="290" stroke="black"/>
+<text x="40" y="200" transform="rotate(-90 40 200)" text-anchor="middle" font-size="10">vent height difference H about 2 m</text>
+<text x="280" y="82" text-anchor="middle" font-size="10">Air path: cold air enters low pipe, rises through produce, leaves by high pipe</text>
+<text x="280" y="68" text-anchor="middle" font-size="10">Double door and thermometer on the north wall (not shown)</text>
+</svg>

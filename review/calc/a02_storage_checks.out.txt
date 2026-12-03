@@ -1,0 +1,92 @@
+== T1 water to remove, wet basis ==
+1000 kg from 16% to 14.0%: final 976.7 kg, water 23.3 kg
+1000 kg from 18% to 14.0%: final 953.5 kg, water 46.5 kg
+1000 kg from 20% to 14.0%: final 930.2 kg, water 69.8 kg
+1000 kg from 22% to 14.0%: final 907.0 kg, water 93.0 kg
+PASS 1000 kg 18->14: got 46.5116 want 46.5116 tol 0.001
+PASS dry matter conserved: got 820.0000 want 820.0000 tol 1e-09
+fuel wood (kg) to dry 1000 kg 18->14 by heat alone, by dryer efficiency (ASSUMED):
+  eff 0.20: 35.0 kg wood
+  eff 0.35: 20.0 kg wood
+  eff 0.50: 14.0 kg wood
+PASS wood at eff .35: got 20.0221 want 20.0200 tol 0.05
+== T2 blend ==
+200 kg at 18% + 800 kg at 12% -> 13.20%
+PASS blend: got 0.1320 want 0.1320 tol 1e-09
+dry (11%) per kg of wet (18%) to reach 14.0%: 1.333 kg
+PASS dry per wet: got 1.3333 want 1.3333 tol 1e-09
+WARNING printed in chapter: a blend of 18% and 11% grain is NOT safe at once; moist kernels still re-wet neighbours, so blend, then dry/aerate, and watch it.
+== T3 oven moisture, scale step ==
+PASS moisture example: got 0.1300 want 0.1300 tol 1e-09
+step 1.0 g, sample 100 g: worst-case error +-1.00 percentage points
+step 1.0 g, sample 250 g: worst-case error +-0.40 percentage points
+step 1.0 g, sample 500 g: worst-case error +-0.20 percentage points
+step 0.1 g, sample 100 g: worst-case error +-0.10 percentage points
+step 0.1 g, sample 250 g: worst-case error +-0.04 percentage points
+step 0.1 g, sample 500 g: worst-case error +-0.02 percentage points
+PASS 100 g, 1 g step: got 1.0000 want 1.0000 tol 1e-09
+sample for +-0.25 pt with 1 g step: 400 g; with 0.1 g step: 40 g
+PASS 400 g: got 400.0000 want 400.0000 tol 1e-09
+== T4 bin and ration ==
+cylindrical bin d=2.0 m, filled depth 2.0 m: 6.28 m3 -> 4901 kg at 780 kg/m3
+PASS volume: got 6.2832 want 6.2832 tol 0.001
+PASS mass: got 4900.8845 want 4900.9000 tol 0.5
+grain for 70% of 2500 kcal/day: 188 kg/person-year (assumed 3400 kcal/kg)
+PASS per person-year: got 187.8676 want 187.9000 tol 0.1
+persons fed for a year by the 2x2 m bin: 26.1
+bin d=2.0 m for 5 people x1.25 reserve: fill depth 0.48 m
+PASS height (hand: 5*188*1.25/780/pi = 0.479): got 0.4792 want 0.4790 tol 0.002
+== T5 respiration heat ==
+heat per kg dry matter respired (as glucose): 15.56 MJ/kg
+PASS MJ/kg: got 15.5584 want 15.5600 tol 0.02
+moisture 14%, dry-matter loss 0.5%: adiabatic rise 42 K
+moisture 14%, dry-matter loss 1.0%: adiabatic rise 84 K
+moisture 14%, dry-matter loss 2.0%: adiabatic rise 167 K
+moisture 18%, dry-matter loss 0.5%: adiabatic rise 40 K
+moisture 18%, dry-matter loss 1.0%: adiabatic rise 80 K
+moisture 18%, dry-matter loss 2.0%: adiabatic rise 159 K
+PASS 1% DM loss, 14% moisture: got 83.6264 want 83.6000 tol 0.5
+== T6 cooling time constant (infinite cylinder first mode) ==
+k 0.12 R 1.0 m: alpha 9.62e-08 m2/s, tau 20.8 d
+k 0.12 R 1.5 m: alpha 9.62e-08 m2/s, tau 46.8 d
+k 0.12 R 2.5 m: alpha 9.62e-08 m2/s, tau 130.1 d
+k 0.15 R 1.0 m: alpha 1.20e-07 m2/s, tau 16.7 d
+k 0.15 R 1.5 m: alpha 1.20e-07 m2/s, tau 37.5 d
+k 0.15 R 2.5 m: alpha 1.20e-07 m2/s, tau 104.1 d
+k 0.20 R 1.0 m: alpha 1.60e-07 m2/s, tau 12.5 d
+k 0.20 R 1.5 m: alpha 1.60e-07 m2/s, tau 28.1 d
+k 0.20 R 2.5 m: alpha 1.60e-07 m2/s, tau 78.1 d
+PASS tau R1.5 k.15: got 37.4661 want 37.4000 tol 0.5
+to remove 99% of an initial centre excess: 173 d for R=1.5 m, k=0.15 (first mode only; valid late in cooling)
+PASS t99: got 172.5379 want 172.5000 tol 3
+PASS tau scales R^2: got 2.7778 want 2.7778 tol 1e-09
+== T7 stack ventilation ==
+NOTE: when outside air is warmer than the cellar the flow direction reverses and the row below is not useful ventilation
+two 100 mm pipes, height difference 2.0 m, cellar 4C outside -30C: 21.9 m3/h
+two 100 mm pipes, height difference 2.0 m, cellar 4C outside -10C: 14.1 m3/h
+two 100 mm pipes, height difference 2.0 m, cellar 4C outside 0C: 7.5 m3/h
+two 100 mm pipes, height difference 2.0 m, cellar 4C outside 10C: 9.1 m3/h
+PASS flow at -10C (hand: 0.5*0.005554*sqrt(2*0.991)=3.91e-3 m3/s): got 14.0740 want 14.0700 tol 0.05
+heat 12 W; flow to hold 2 K above intake: 17.2 m3/h
+PASS needed flow: got 17.1940 want 17.2000 tol 0.3
+sensible heat carried out at 14.1 m3/h and outside -10C: 69 W (vs produce heat 12 W)
+PASS vent loss W (hand: 14.07/3600*1.25*1005*14): got 68.7575 want 68.8000 tol 0.5
+== T8 freeze buffer ==
+sensible heat from +4C to -1C for 800 kg: 13.6 MJ
+PASS sensible: got 13.6000 want 13.6000 tol 0.05
+net loss 25 W -> 6.3 days to reach -1C from +4C (sensible only; ignores latent heat)
+net loss 50 W -> 3.1 days to reach -1C from +4C (sensible only; ignores latent heat)
+net loss 100 W -> 1.6 days to reach -1C from +4C (sensible only; ignores latent heat)
+net loss 200 W -> 0.8 days to reach -1C from +4C (sensible only; ignores latent heat)
+PASS 100 W: got 1.5741 want 1.5740 tol 0.01
+latent heat of freezing the water in it (78% water ASSUMED, 334 kJ/kg): 208 MJ - but frozen potatoes are spoiled; do not count it as protection
+== T9 storage loss compounding ==
+monthly loss 1%: keep 106.2 kg in store per 100 kg wanted after 6 months; remaining of 100 after 6 mo 94.1
+monthly loss 2%: keep 112.9 kg in store per 100 kg wanted after 6 months; remaining of 100 after 6 mo 88.6
+monthly loss 4%: keep 127.8 kg in store per 100 kg wanted after 6 months; remaining of 100 after 6 mo 78.3
+PASS 2%/6 mo (hand: 100/0.98^6 = 112.89): got 112.8869 want 112.8900 tol 0.01
+50 mice x 3.0 g/day x 180 d = 27 kg
+PASS mouse loss: got 27.0000 want 27.0000 tol 1e-09
+engulfment (UMN): knee-deep in 4 s, buried in 20 s -> a rescuer cannot reach from outside in time; prevention only.
+
+FAILS: none

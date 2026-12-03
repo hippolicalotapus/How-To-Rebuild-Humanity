@@ -111,3 +111,11 @@ Approval meaning changed: "Owner-approved" (write as additive note, banner "Not 
 |---|---|---|---|---|---|---|
 | C-X1-A01-1 | A01 stage01 whole-house comparison | development/A01/A01-stage01-20261203T190403Z-cold-refuge-heat-budget.md §7 sensitivity table, last row and following paragraph | 'Whole 90 m² house, same 4 people, same assumptions' = 2.4 K; 'multiplies the rise by about 4.8 times' | Say 'about 4.4 to 4.8 times' or rerun the house with ceiling f = 0.5 as in the room (house rise 2.6 K, ratio 4.4); and replace 'same assumptions' by 'shell assumptions in the script' (house has 10 m² film window, no partitions) | review/calc/X1_a01_stage01_independent.py | Proposed (Tier 1 style wording fix); lesson unchanged |
 | C-X1-A01-2 | A01-F01 window label | development/illustrations/A01/A01-F01-refuge-heat-budget.svg | 'Window 1.2 m2 (film + blanket)' beside 'Total UA 34.7 W/K' | Label 'film over glass, R 1.7 assumed'; note blanket R 2.7 gives UA 31.3 W/K (tight case) | Chapter §7 table; script case 'tight' | Proposed |
+
+## A02 storage chapter (added 2026-12-03, development/A02/A02-ch-grain-and-root-storage-arithmetic-20261203T211045Z.md)
+
+| ID | Type | Location | Original says | Proposed note | Evidence | Status |
+|---|---|---|---|---|---|---|
+| C-A02-5 | Source difference | Vol02 Ch3 s3.4.5 | Safe moisture: wheat, rye, barley 14 %; oats 13.5 % ("rounded") | Keep original; note Alberta Agriculture max for straight-grade seed: wheat 14.5, barley 14.8 feed / 13.5 malt, oats 14; use the lower figure for planning | Alberta Agriculture grain-storage FAQ, read 2026-12-03 via summariser | Proposed; confirm primary page; Tier 2 style (source check) |
+| C-A02-6 | Unchecked claim | Vol02 Ch3 s3.4.5 | Weevils dormant below ~10 C, die after days at about -15 C | Flag unverified; Canadian Grain Commission PDF was unreachable (robots.txt) | none read | Open for X4 |
+| C-A02-7 | Consistency check | Vol02 Ch3 s3.9.2 | 650 kg/m3, ~400 kg per 1 x 1 x 0.6 m bin | No change (650 x 0.6 = 390) | review/calc/a02_storage_checks.py | Noted |
