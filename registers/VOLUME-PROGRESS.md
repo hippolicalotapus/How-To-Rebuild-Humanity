@@ -50,3 +50,64 @@
 
 Runs replace the group rows with one row per volume on first touch.
 | D04 | In progress (working title Electrical engineering and electronics; Collection D scope unreconciled): Ch1 conductors (AWG formula and table, wire size and length from coil span and mass, loop resistance, voltage drop and I2R loss, voltage-versus-loss table, temperature effect, meter-free divider method, fusing and fault current, batch sheet, hazards) drafted (development/D04/). No approved chapter list; proposed chapters (section 18 of Ch1): batteries, dynamos/generators, solar panels and charge control, motors, lighting, magnets and transformers, insulation, basic electronics, instruments, earthing/lightning, appliance salvage | 1 / ~11 proposed chapters (about 9%, proposal not approved) | Copper resistivity and temp coefficient from weak sources (1.68 vs 1.724e-8 convention explains 2.6% gap vs HyperPhysics); copper density from memory; ampacity table not opened (no safe-current table given); shock threshold, 3%/5% drop targets, fuse behaviour, enamel thickness unverified; no electrician review, bench test, second-person calc re-run or print proof; 1 figure | 2026-12-04T07:00Z |
+
+## X3 drift corrections, 2026-12-03 (appended; nothing above was deleted or edited)
+Method: registers/VOLUME-PROGRESS.md rows compared with the files in development/, with the real clock (`date -u` at the start of the run: 2026-12-03T23:10Z; repository commit times run to 2026-12-03T22:59Z) and with the git log.
+
+### 1. Progress-row timestamps later than the real current time
+The real time when this correction was written was 2026-12-03T23:18:07Z. Each row below carries a timestamp after it. The commits that added these rows were made before 2026-12-03T23:00Z, so these are **claimed** run times, not clock times; the work may exist but the time stamp cannot be right. They are flagged, not corrected, because the true times are not recoverable. Filenames in development/ with stamps after the real time are listed under item 2.
+
+| Row | Timestamp later than real time (or invalid) |
+|---|---|
+| A03 | 2026-12-03T23:40Z in "Last run" and "run 23:30Z" in the row text |
+| A04 | 2026-12-03T23:30Z |
+| A10 | 2026-12-06T10:00Z in "Last run"; row text also dated 2026-12-04, 2026-12-05, 2026-12-06 |
+| A09 | 2026-12-05 in "Last run" (row text) |
+| B03 | 2026-12-04T00:10Z |
+| B05 | 2026-12-03T25:00Z (hour 25 does not exist) |
+| B06 | 2026-12-04T01:00Z |
+| B07 | 2026-12-04T02:00Z |
+| B10 | 2026-12-04T12:00Z |
+| B11 | 2026-12-04T04:00Z |
+| C01 | 2026-12-04T04:00Z |
+| C02 | 2026-12-04T06:00Z |
+| C03 | 2026-12-04T04:00Z |
+| C04 | 2026-12-04T12:00Z |
+| C05 | 2026-12-04T14:00Z |
+| C08 | 2026-12-04T08:00Z |
+| C11 | 2026-12-04T05:00Z |
+| C12 | 2026-12-04T05:00Z |
+| C13 | 2026-12-04 |
+| D01 | 2026-12-04 |
+| D02 | 2026-12-04T06:00Z |
+| D04 | 2026-12-04T07:00Z |
+| D05 | 2026-12-04T07:00Z |
+| D06 | 2026-12-04 (in text) |
+| D07 | 2026-12-04T08:00Z |
+| D08 | 2026-12-04T09:00Z |
+| D09 | 2026-12-04T09:00Z |
+| D10 | 2026-12-04T09:00Z |
+
+### 2. File names with timestamps later than the real time (files are real; stamps are not)
+Counted by scripted find on development/, handoffs/pipeline/ (not renamed; renaming would break cross-references):
+- development/A08: Ch2A (20261204T120000Z), Ch4A (20261204T100000Z). development/A09: shallow mine (20261204T160000Z), coal (20261205T120000Z). development/A10: Ch1 (20261204T080000Z), Ch2 supplement C (20261205T140000Z), Ch3 (20261206T100000Z), Ch4 (20261204T100000Z).
+- Every B, C and D chapter file stamped 20261204T0xxxxZ to 20261204T14xxxxZ (34 files); B05 and B06 files stamped T240000Z and T250000Z (hours 24 and 25 do not exist).
+- Figures with stamps 20261204 to 20261206 under development/illustrations/A09, A10, B03, B10.
+- About 50 handoffs in handoffs/pipeline/ stamped 20261204T000000Z to 20261206T100000Z, and A03/A04 files stamped 20261203T233000Z (after the 23:10Z start of this run).
+- Consequence for readers: sorting by file-name stamp does not give the order of work. Use git log for order.
+
+### 3. Row content that disagrees with the files on disk
+| Row | Drift | Correction (as at this date) |
+|---|---|---|
+| "A07, A10" (second row of the table) | says originals not integrated, "not yet counted", last run "-" | Superseded by the separate A07 row (5 files, Ch1A to Ch1E) and A10 row (6 files in development/A10 plus the reference cards). Stale; kept for history |
+| "A09 (and any volume without its own row)" | says originals not integrated, "not yet counted" | Superseded by the A09 row (5 files, Ch1A to Ch1E). Stale; kept for history |
+| A10 | appears in two rows (the stale group row above and its own row); own row's "Last run" is 2026-12-06T10:00Z | Own row stands; timestamp flagged in item 1. Disk has 6 files: Ch1 (1), Ch2 (3: A, B, C), Ch3 (1), Ch4 (1) |
+| A03 | says "Four supplements", then describes a fifth (Ch4 childbirth) | Disk has 5 files in development/A03: Ch1 rehydration; Ch1 disinfectant arithmetic; Ch1 wound care; Ch1 wound irrigation and steam sterilising; Ch4 childbirth. Five supplements |
+| A02 | row describes the chapters; disk has 5 files | Agrees with disk (draft power, seed rate, grain and root storage, livestock winter feed, salt drying and pemmican). Row timestamp 2026-12-03T22:30Z is before the livestock file (230500Z) and the salt file (221104Z is within range); treat last run as 23:05Z at the earliest |
+| A01, A05, A06, A07, A08, A09 | file counts 5 each | Agree with disk. A09 Ch1 is five parts all in files named A09-ch1-; see label map in registers/MASTER-DEVELOPMENT-REGISTER.md |
+| B and C rows (B01 to B11, C01 to C13) | each reports 1 or 2 chapters | Agree with disk (2 chapters for most, 1 for C10, C11, C12, C13 and C04 has 2). Stamps flagged in item 1 |
+| D rows | each reports Ch1 drafted | Agree with disk (1 file each) |
+| D rows (text) | "Collection D scope unreconciled" still appears in D rows | DECISION-001 settled D scope (ten volumes, D01 to D10) on 2026-12-03. The phrase is stale; the working titles stand |
+
+### 4. Checks that found no drift
+Every file path cited in the rows resolves, except one shorthand ("development/C05/Ch2" in the C05 row, which means the C05 Ch2 file that exists); no row claims a file that is not on disk; no chapter file on disk lacks a row (A01-A10 and B01-B11, C01-C13, D01-D10 all have a row).
