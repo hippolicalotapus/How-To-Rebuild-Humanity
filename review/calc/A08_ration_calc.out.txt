@@ -1,0 +1,87 @@
+== 1. person-days per kg (kcal/kg / 2400)
+dry staple 3500    1.458 pd/kg
+wheat 3400         1.417 pd/kg
+oil 8840           3.683 pd/kg
+sugar 3870         1.613 pd/kg
+canned 700         0.292 pd/kg
+canned 400         0.167 pd/kg
+canned 1000        0.417 pd/kg
+
+== 2. salvage example, 100 people
+dry staples  6000 kg x 3500 = 21.000 M kcal
+canned       4000 kg x 700 = 2.800 M kcal
+oil          400 kg x 8840 = 3.536 M kcal
+sugar        500 kg x 3870 = 1.935 M kcal
+total 29.271 M kcal; person-days 12196
+ration 1.00: lasts 122.0 days
+ration 0.85: lasts 143.5 days
+ration 0.75: lasts 162.6 days
+ration 0.70: lasts 174.2 days
+ration 0.60: lasts 203.3 days
+ration 0.55: lasts 221.7 days
+days 1 Oct -> 1 Sep: 335 ; ration fraction affordable = 0.3641
+
+== 3. ration fraction lookup: days-of-food (rows) / days to harvest (cols)
+days_food    335    300    270    240    210
+      100    30%    33%    37%    42%    48%
+      120    36%    40%    44%    50%    57%
+      150    45%    50%    56%    62%    71%
+      180    54%    60%    67%    75%    86%
+      200    60%    67%    74%    83%    95%
+      220    66%    73%    81%    92%   105%
+      240    72%    80%    89%   100%   114%
+      270    81%    90%   100%   112%   129%
+      300    90%   100%   111%   125%   143%
+      335   100%   112%   124%   140%   160%
+
+== 4. days from first of month to next 1 Sep (non-leap)
+Oct 335
+Nov 304
+Dec 274
+Jan 243
+Feb 212
+Mar 184
+Apr 153
+May 123
+Jun 92
+Jul 62
+Aug 31
+
+== 5. s25.1 reserve re-run (Vol08 Ch4 pass 3)
+25% weighed foods 15.912 M; potato reserve 3.264 M; total 19.176 M; days @240000 79.9
+quarter-year target days 91.25  kcal  21.9
+
+== 6. s26 crop-loss model re-run
+L    stable1Oct pot+other  bal100  bal85  bal70  bal55   breakeven_r
+0.00     34085     10197    7782   13257   18732   24207   1.213
+0.10     31152      9318    3970    9445   14920   20395   1.109
+0.20     28219      8440     159    5634   11109   16584   1.004
+0.25     26753      8001   -1746    3729    9204   14679   0.952
+0.30     25287      7561   -3652    1823    7298   12773   0.900
+0.40     22354      6683   -7463   -1988    3487    8962   0.796
+0.50     19421      5804  -11274   -5799    -324    5151   0.691
+0.60     16488      4926  -15086   -9611   -4136    1339   0.587
+0.70     13556      4047  -18897  -13422   -7947   -2472   0.482
+0.75     12089      3608  -20803  -15328   -9853   -4378   0.430
+check vs original: 25% -> stable 26755, bal100 -1744, bal85 +3731; 50% -> 19425, -11271, -5796, -321, +5154
+kg wheat-eq of 25% @100%: -1233
+max loss survivable at each ration (solve balance=0, bisect):
+ration 1.00: break-even loss 20.4%
+ration 0.85: break-even loss 34.8%
+ration 0.70: break-even loss 49.1%
+ration 0.55: break-even loss 63.5%
+
+== 7. scaling: balances are linear in population (model assumption)
+30 people: 25% loss, 100% ration balance pd = -524
+100 people: 25% loss, 100% ration balance pd = -1746
+300 people: 25% loss, 100% ration balance pd = -5239
+
+== 8. burn-down line, salvage example
+r=1.0: stock at day 0,60,120,180,240,335 (pd) = [12196, 6196, 196, -5804, -11804, -21304]
+r=0.85: stock at day 0,60,120,180,240,335 (pd) = [12196, 7096, 1996, -3104, -8204, -16279]
+r=0.7: stock at day 0,60,120,180,240,335 (pd) = [12196, 7996, 3796, -404, -4604, -11254]
+r=0.55: stock at day 0,60,120,180,240,335 (pd) = [12196, 8896, 5596, 2296, -1004, -6229]
+r needed to reach day 335: 0.3641
+
+== 9. wild food bonus (s28.3)
+deer kcal 66000 deer per village-day 3.6363636363636362 50 deer days 13.75
