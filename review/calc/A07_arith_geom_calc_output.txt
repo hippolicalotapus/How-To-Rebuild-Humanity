@@ -1,0 +1,216 @@
+== T1 original worked examples and exercise answers (Parts 1-3)
+PASS 1.2 long multiplication 47x36=1692 and division back
+PASS 1.2 times-11 rule examples (23x11=253)
+PASS 1.2 digits of 9x n (n=1..10) sum to 9 (9x10=90)
+PASS 1.4 1/4+1/6=5/12
+PASS 1.4 gcd(18,48)=6, 18/48=3/8
+PASS 1.4 2/3x3/5=2/5; 1/2 / 1/4 = 2
+PASS 1.4 memorised decimals
+PASS 1.4 mortar 1:3 in 20 buckets = 5+15; 15% of 80 = 12
+PASS 1.4 rule of three 3 kg/5 loaves x 8 = 4.8 kg
+   mismatches in original 20-row table: []
+PASS 1.6 all 60 entries of the original table of squares, roots, reciprocals reproduce
+PASS 1.6 squares by adding odd numbers
+PASS 1.6 quarter-square 17x13=221
+PASS Exercises 1 answers
+PASS Exercises 2.1, 2.2
+PASS 2.1 beam 2x+3=11, x=4
+PASS 2.2 wheat 2, barley 3
+PASS 2.3 garden 6 x 10 = 60 m2
+PASS 2.4 false position 16+4=20
+PASS Exercises 2.3 roots 2 and 3
+PASS Exercises 2.4 answer 18
+PASS Exercises 3.1 trapezoid 800 m2
+   barrel with pi=3.14: 0.2543 m3 = 254.3 L; with true pi: 254.5 L
+PASS Exercises 3.2 barrel 254 L
+PASS Exercises 3.3 ladder 4.8 m
+PASS Exercises 3.4 pole 6.0 m
+PASS 3.3 rafter sqrt180=13.4164; brace 3.0 m
+   rafter 13 ft + 5.00 in
+PASS 3.3 slope 6 in 12 = 26.6 deg
+PASS 3.4 tower 48 m
+PASS 3.2 pi approximations: 22/7 error 0.0402%, 355/113 error 0.0000085%
+
+== T2 casting out nines: how much does it catch? (exhaustive)
+   fraction of random additive errors that pass the nines check: 0.1111 (1/9 = 0.1111)
+PASS nines misses 1 in 9 random errors
+   adjacent-digit swaps tested: 348300; pass nines: 348300; pass elevens: 0
+PASS every adjacent swap passes nines; none passes elevens
+PASS alternating digit sum equals n mod 11
+   47x36 check mod 11: 47->3 36->3 product 9 ; 1692->9 ; 1962->4
+PASS elevens passes 1692 and rejects 1962
+   random-error miss rates over 200000 trials: nines 0.1115, elevens 0.0916, both 0.0099 (theory 1/9=0.1111, 1/11=0.0909, 1/99=0.0101)
+PASS combined check misses about 1 in 99
+   answer 10x too large: nines sees 0 of 4999, elevens sees 4545 of 4999
+PASS decimal shift: invisible to nines, caught by elevens unless n is a multiple of 11
+
+== T3 quarter-square table (integer form) and its builder
+PASS q(n+1)=q(n)+floor((n+1)/2): table built by adding 0,1,1,2,2,3,3...
+PASS a x b = q(a+b) - q(a-b) exact for all a,b <= 200
+   q(30)-q(4) = 225 - 4 = 221 ; 47x36: q(83)-q(11) = 1722 - 30 = 1692
+PASS 47x36 by quarter-squares
+   q(n) for n=0..24: [0, 0, 1, 2, 4, 6, 9, 12, 16, 20, 25, 30, 36, 42, 49, 56, 64, 72, 81, 90, 100, 110, 121, 132, 144]
+   building q to n=400 needs 400 additions; table lets any a,b<=200 multiply with 1 add-up, 2 lookups, 1 subtraction
+PASS q(200)=10000, q(400)=40000
+
+== T4 Euclid's algorithm and fractions
+   euclid(48,18): [(48, 18, 2, 12), (18, 12, 1, 6), (12, 6, 2, 0)] gcd 6
+PASS gcd 48,18
+PASS gcd(1692,36)=36
+   euclid(1071,462): [(1071, 462, 2, 147), (462, 147, 3, 21), (147, 21, 7, 0)] gcd 21
+PASS gcd(1071,462)=21
+   1/3 = 0.3333333
+   1/6 = 0.1666667
+   1/7 = 0.1428571
+   1/9 = 0.1111111
+   1/11 = 0.0909091
+   1/12 = 0.0833333
+PASS 1/7 = 0.142857 repeating
+   continued fraction of pi (first 6): [3, 7, 15, 1, 292, 1]
+   convergents: [(3, 1), (22, 7), (333, 106), (355, 113), (103993, 33102), (104348, 33215)]
+PASS pi convergents 3, 22/7, 333/106, 355/113
+
+== T5 estimation and units/precision
+   field 30.0 x 50.0 m +-0.1 m: area 1500 +- 8 m2 (0.53%)
+PASS relative errors add: 0.33%+0.20%=0.53%
+PASS percentage rounding trap 15% -> 10% gives 8 not 12
+
+== T6 square root by Babylonian averaging
+   sqrt(2) from 1.5: 1.50000 -> 1.41667 -> 1.41422 -> 1.41421 -> 1.41421 ; true 1.414214
+   sqrt(180) from 13.0: 13.00000 -> 13.42308 -> 13.41641 -> 13.41641 -> 13.41641 ; true 13.416408
+   sqrt(50) from 7.0: 7.00000 -> 7.07143 -> 7.07107 -> 7.07107 -> 7.07107 ; true 7.071068
+PASS original sqrt examples (1.41422, 13.4165, 7.0714)
+   iterations to 5 sig. digits, guess = nearest integer root (table of squares), N=1..10000: {0: 100, 1: 4122, 2: 5766, 3: 12}
+   N needing 3 iterations: [2, 3, 5, 6, 7, 11, 12, 13, 19, 20, 21, 30]
+PASS at most 3 iterations; 3 only for N<=30 (12 values), 2 or fewer for every N from 31 to 10000
+   bad guess g=1 for sqrt(10000): 10 iterations
+   sqrt(2) abs errors after 1..4 steps: ['2.45e-03', '2.12e-06', '1.59e-12', '2.22e-16']
+PASS error squares each step (digits roughly double)
+   scaling: sqrt(0.0018) = sqrt(18)/sqrt(10000)*... use sqrt(18)/100 = 0.042426 ; true 0.042426
+PASS move decimal point in pairs of places
+   cube root of 100 from 4: 4.641590 ; true 4.641589
+PASS cube-root average (2g + N/g^2)/3 converges
+
+== T7 3-4-5 rope square: sensitivity to measuring error, and the diagonal test
+   scale k (m)  sides      worst angle error with +-5 mm on every length
+     0.5      1.5-2-2.5   0.576 deg
+     1.0      3-4-5   0.287 deg
+     2.0      6-8-10   0.143 deg
+     5.0      15-20-25   0.057 deg
+    10.0      30-40-50   0.029 deg
+PASS 20x bigger triangle gives about 20x smaller angle error
+   k=0.5: sideways error at the far end of a 4k line: 20.1 mm
+   k=1.0: sideways error at the far end of a 4k line: 20.1 mm
+   k=2.0: sideways error at the far end of a 4k line: 20.0 mm
+   k=5.0: sideways error at the far end of a 4k line: 20.0 mm
+   k=10.0: sideways error at the far end of a 4k line: 20.0 mm
+   rectangle 6 x 8 m, corner off by 0.25 deg: diagonals differ 41.9 mm (approx formula 41.9 mm)
+PASS   approx 2ab*eps/d within 1%
+   rectangle 6 x 8 m, corner off by 0.50 deg: diagonals differ 83.8 mm (approx formula 83.8 mm)
+PASS   approx 2ab*eps/d within 1%
+   rectangle 6 x 8 m, corner off by 1.00 deg: diagonals differ 167.5 mm (approx formula 167.6 mm)
+PASS   approx 2ab*eps/d within 1%
+   rectangle 3 x 4 m, corner off by 0.25 deg: diagonals differ 20.9 mm (approx formula 20.9 mm)
+PASS   approx 2ab*eps/d within 1%
+   rectangle 3 x 4 m, corner off by 0.50 deg: diagonals differ 41.9 mm (approx formula 41.9 mm)
+PASS   approx 2ab*eps/d within 1%
+   rectangle 3 x 4 m, corner off by 1.00 deg: diagonals differ 83.8 mm (approx formula 83.8 mm)
+PASS   approx 2ab*eps/d within 1%
+   rectangle 12 x 16 m, corner off by 0.25 deg: diagonals differ 83.8 mm (approx formula 83.8 mm)
+PASS   approx 2ab*eps/d within 1%
+   rectangle 12 x 16 m, corner off by 0.50 deg: diagonals differ 167.6 mm (approx formula 167.6 mm)
+PASS   approx 2ab*eps/d within 1%
+   rectangle 12 x 16 m, corner off by 1.00 deg: diagonals differ 335.1 mm (approx formula 335.1 mm)
+PASS   approx 2ab*eps/d within 1%
+   rectangle 10 x 20 m, corner off by 0.25 deg: diagonals differ 78.1 mm (approx formula 78.1 mm)
+PASS   approx 2ab*eps/d within 1%
+   rectangle 10 x 20 m, corner off by 0.50 deg: diagonals differ 156.1 mm (approx formula 156.1 mm)
+PASS   approx 2ab*eps/d within 1%
+   rectangle 10 x 20 m, corner off by 1.00 deg: diagonals differ 312.2 mm (approx formula 312.2 mm)
+PASS   approx 2ab*eps/d within 1%
+   12x16 m, 1 mm per metre (0.001 rad) squareness error: diagonals differ 19.2 mm
+   primitive Pythagorean triples (perimeter = rope length): [((3, 4, 5), 12), ((5, 12, 13), 30), ((8, 15, 17), 40), ((7, 24, 25), 56), ((20, 21, 29), 70), ((12, 35, 37), 84), ((9, 40, 41), 90), ((28, 45, 53), 126), ((11, 60, 61), 132), ((33, 56, 65), 154), ((13, 84, 85), 182)]
+PASS all triples satisfy a^2+b^2=c^2
+PASS 3-4-5, 5-12-13, 8-15-17 found
+PASS algebraic identity behind the area proof
+PASS   (a+b)^2 = c^2 + 4(ab/2) for 3,4
+PASS   (a+b)^2 = c^2 + 4(ab/2) for 5,12
+PASS   (a+b)^2 = c^2 + 4(ab/2) for 8,15
+   5-12-13 rope length = 30 spaces; 8-15-17 = 40 spaces; 3-4-5 = 12 spaces; 20-21-29 = 70 spaces
+
+== T8 geometry formulas, worked examples
+PASS Heron 13-14-15 = 84; 3-4-5 = 6
+   field with sides 52,60,56 paces: area 1344.0; sides 130,140,150 m: area 8400 m2 (0.84 ha)
+PASS Heron scale: 8400 m2
+   triangle b=140 h=? from area 8400 -> h = 2A/b = 120.0 m
+   barrel d=0.600 m, errors +-1 mm on C and d: pi between 3.1347 and 3.1485 (spread 0.44%)
+   barrel d=0.600 m, errors +-3 mm on C and d: pi between 3.1210 and 3.1624 (spread 1.32%)
+   barrel d=0.600 m, errors +-5 mm on C and d: pi between 3.1074 and 3.1764 (spread 2.20%)
+   n=  6  inscribed 3.00000 < pi < circumscribed 3.46410
+   n= 12  inscribed 3.10583 < pi < circumscribed 3.21539
+   n= 24  inscribed 3.13263 < pi < circumscribed 3.15966
+   n= 48  inscribed 3.13935 < pi < circumscribed 3.14609
+   n= 96  inscribed 3.14103 < pi < circumscribed 3.14271
+PASS 96-gon bounds 3.1410 < pi < 3.1427
+   22/7 = 3.14286 is above the 96-gon upper bound 3.14271 by 0.00014
+PASS 3 10/71 = 3.14085 < pi < 22/7 = 3.14286
+   cylinder r=0.3 h=0.9: 0.25447 m3 = 254.5 L
+   cone r=0.5 h=1.2: 0.3142 m3; sphere r=0.25: 0.0654 m3 = 65.4 L
+   conical grain heap base radius 2.0 m, height 1.2 m: 5.03 m3
+   offsets [0, 6, 9, 11, 8, 7, 4, 0] every 10 m: trapezoid area 450 m2
+   Simpson on first 6 intervals: 447 m2 ; trapezoid on same: 430 m2
+   half-disc r=30, 12 strips: trapezoid 1377.9 (err -2.53%), Simpson 1399.6 (err -1.00%), true 1413.7
+PASS half-disc (worst case: vertical edges): trapezoid -2.5%, Simpson -1.0%, both under true area
+
+== T9 quadratics and algebra beyond the original
+   x^2-5x+6: (1, (3.0, 2.0))   x^2+4x-60: (256, (6.0, -10.0))
+PASS original quadratic examples
+PASS negative discriminant: no real root (x^2+2x+5)
+   5-significant-digit arithmetic, x^2-1000x+1=0: small root naive 0, stable (c/large root) 0.001, true 0.00100000
+PASS naive small root loses all digits; c/x1 keeps them
+PASS completing the square for the garden
+   solve 2w+3b=13, 4w+b=11: (2.0, 3.0)
+PASS Cramer agrees with substitution
+PASS 2w+3b=13 and 4w+6b=26 are the same line: no unique answer
+   nearly-parallel pair: solution (4.999999999999889, 5.000000000000067); with 1% error in one constant (-5.050000000000128, 15.050000000000082)
+   3x3 example solution: [1. 0. 2.]
+   double false position for x^3+2x=100: ['4.44444', '4.49257', '4.49746', '4.49795', '4.49800', '4.49801']
+PASS regula falsi converges to 4.498007
+   single false position on x+3=11 guess 4 -> 7 ; scaled 4x11/7 = 6.286 (WRONG, true 8) -> only valid for proportional problems
+PASS single false position fails when there is a constant term
+
+== T10 similar triangles uncertainty
+   tower base 48.00 ; stake shadow +1 cm: 47.68 ; tower shadow +10 cm: 48.13 ; stake height +1 cm: 48.24
+   relative sensitivity: 1 cm in 1.5 m shadow = 0.66% of height
+PASS tower 48 m
+   altitude 20 deg,  1 min between the two shadow readings (0.25 deg/min assumed): ratio error 1.3%
+   altitude 20 deg,  5 min between the two shadow readings (0.25 deg/min assumed): ratio error 6.4%
+   altitude 20 deg, 10 min between the two shadow readings (0.25 deg/min assumed): ratio error 12.1%
+   altitude 45 deg,  1 min between the two shadow readings (0.25 deg/min assumed): ratio error 0.9%
+   altitude 45 deg,  5 min between the two shadow readings (0.25 deg/min assumed): ratio error 4.3%
+   altitude 45 deg, 10 min between the two shadow readings (0.25 deg/min assumed): ratio error 8.4%
+   altitude 60 deg,  1 min between the two shadow readings (0.25 deg/min assumed): ratio error 1.0%
+   altitude 60 deg,  5 min between the two shadow readings (0.25 deg/min assumed): ratio error 5.0%
+   altitude 60 deg, 10 min between the two shadow readings (0.25 deg/min assumed): ratio error 9.8%
+
+== T12 new exercises for Ch1C (answers used in the chapter)
+PASS X2: 135x87 by quarter-squares: q(222)-q(48)=12321-576=11745
+PASS X4: Heron 9,10,17 -> s=18, area 36
+PASS X6: sqrt7 from 3: ['3.00000', '2.66667', '2.64583'] true 2.645751
+PASS X7: perimeter 34, area 60 -> 12 x 5
+PASS X8: false position 16 + 8 + 4 = 28
+   X9 rafter run 10 ft rise 7 ft: 12.207 ft
+PASS X9 rafter 12.207 ft
+   X10 9x12 m, diagonals 15.040 and 14.960: corner error ~ 0.0056 rad = 0.318 deg (exact solve below)
+   exact solve: 0.3183 deg
+PASS X10 approximation agrees with exact solve
+PASS X3: 5-12-13 with 0.5 m spaces -> 2.5, 6, 6.5 m legs, rope 15 m
+
+== T11 rafter and slope (cross-check original)
+   rise  3 in 12: rafter factor 1.0308, angle 14.04 deg, 12 ft run -> 12.369 ft
+   rise  4 in 12: rafter factor 1.0541, angle 18.43 deg, 12 ft run -> 12.649 ft
+   rise  6 in 12: rafter factor 1.1180, angle 26.57 deg, 12 ft run -> 13.416 ft
+   rise  8 in 12: rafter factor 1.2019, angle 33.69 deg, 12 ft run -> 14.422 ft
+   rise 12 in 12: rafter factor 1.4142, angle 45.00 deg, 12 ft run -> 16.971 ft
+
+ALL CHECKS PASSED
