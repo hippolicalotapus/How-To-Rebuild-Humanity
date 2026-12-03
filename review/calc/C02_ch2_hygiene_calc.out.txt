@@ -1,0 +1,51 @@
+== A. Required barrier coverage x effectiveness (R_eff = R(1 - c*e)); need c*e > 1-1/R
+ R=1.2: need c*e > 0.167
+ R=1.5: need c*e > 0.333
+ R=2: need c*e > 0.500
+ R=3: need c*e > 0.667
+ R=1.5: c=0.9,e=0.3->R_eff 1.09; c=0.9,e=0.5->R_eff 0.83; c=0.7,e=0.3->R_eff 1.19; c=0.5,e=0.3->R_eff 1.27; 
+ R=2.0: c=0.9,e=0.3->R_eff 1.46; c=0.9,e=0.5->R_eff 1.10; c=0.7,e=0.3->R_eff 1.58; c=0.5,e=0.3->R_eff 1.70; 
+ R=3.0: c=0.9,e=0.3->R_eff 2.19; c=0.9,e=0.5->R_eff 1.65; c=0.7,e=0.3->R_eff 2.37; c=0.5,e=0.3->R_eff 2.55; 
+
+== B. Station count: N people, fraction f in window W min, occupancy s sec
+ N=100: util 1.0: 3.0 -> 3; util 0.7: 4.3 -> 5; 
+ N=300: util 1.0: 9.0 -> 9; util 0.7: 12.9 -> 13; 
+ N=1000: util 1.0: 30.0 -> 30; util 0.7: 42.9 -> 43; 
+
+== C. Orifice flow Q=Cd*A*sqrt(2 g h), Cd=0.6 (ASSUMED sharp-edged hole)
+ d=2 mm: h=10cm: 2.64 mL/s; h=15cm: 3.23 mL/s; h=20cm: 3.73 mL/s
+ d=3 mm: h=10cm: 5.94 mL/s; h=15cm: 7.28 mL/s; h=20cm: 8.40 mL/s
+ d=4 mm: h=10cm: 10.56 mL/s; h=15cm: 12.93 mL/s; h=20cm: 14.94 mL/s
+ bucket D=0.26 m area 530.9 cm2; volume above hole for 0.27 m head: 14.34 L
+ d=3 mm: initial flow 9.8 mL/s, empty to hole level 49.0 min, to 5 cm head 27.9 min
+ d=4 mm: initial flow 17.4 mL/s, empty to hole level 27.5 min, to 5 cm head 15.7 min
+ water per wash, 3 mm hole, 15 cm head, 10 s running: 73 mL; 15 s: 109 mL
+
+== D. Boiling point vs elevation (barometric std atmosphere; Antoine water 1-100 C, mmHg)
+     0 m: p=101.3 kPa, bp=100.0 C
+   500 m: p=95.5 kPa, bp=98.3 C
+   800 m: p=92.1 kPa, bp=97.3 C
+  1000 m: p=89.9 kPa, bp=96.7 C
+  1500 m: p=84.6 kPa, bp=95.0 C
+  2000 m: p=79.5 kPa, bp=93.4 C
+  3000 m: p=70.1 kPa, bp=90.0 C
+ check Antoine at 101.325 kPa: 100.0
+
+== E. Fuel per litre boiled. E = m*c*(Tb-T0) + evap*L ; c=4.186 kJ/kg/K, L=2257 kJ/kg (at 100C)
+ T0=5 C, Tb=97.3 at 800 m: heating 387 kJ/L; +5% evaporation 499 kJ/L
+   eff 0.05, wood 15.0 MJ/kg: 666 g wood/L ; per 900 L/day: 599 kg/day
+   eff 0.10, wood 15.0 MJ/kg: 333 g wood/L ; per 900 L/day: 300 kg/day
+   eff 0.25, wood 15.0 MJ/kg: 133 g wood/L ; per 900 L/day: 120 kg/day
+ T0=15 C, Tb=97.3 at 800 m: heating 345 kJ/L; +5% evaporation 458 kJ/L
+   eff 0.05, wood 15.0 MJ/kg: 610 g wood/L ; per 900 L/day: 549 kg/day
+   eff 0.10, wood 15.0 MJ/kg: 305 g wood/L ; per 900 L/day: 275 kg/day
+   eff 0.25, wood 15.0 MJ/kg: 122 g wood/L ; per 900 L/day: 110 kg/day
+
+== F. Soap and water budgets, N=300
+ 4 washes/day, 0.5 g soap, 0.1 L water: soap 0.60 kg/d (18.0 kg/30d); water 120 L/d
+ 6 washes/day, 1.0 g soap, 0.15 L water: soap 1.80 kg/d (54.0 kg/30d); water 270 L/d
+ 8 washes/day, 1.0 g soap, 0.15 L water: soap 2.40 kg/d (72.0 kg/30d); water 360 L/d
+ Sphere 2004 bathing soap 250 g/person/month x 300 = 75 kg/month; laundry 200 g -> 60 kg/month
+
+== G. Sick-room water: carers N_c=6, 12 hand-cleans per shift-day each, 0.15 L
+ 10.8 L/day
