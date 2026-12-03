@@ -1,0 +1,48 @@
+== 1. Moisture content, wet basis: MC=(W-D)/W ==
+sample 100 g fresh, 88 g oven-dry -> MC = 12.0 %
+== 2. Water to remove: m kg at MC1 -> MC2 (wet basis) ==
+1.0 kg 12%->6%: remove 63.8 g, final mass 0.9362 kg
+1.0 kg 14%->7%: remove 75.3 g, final mass 0.9247 kg
+10.0 kg 10%->5%: remove 526.3 g, final mass 9.4737 kg
+== 3. Harrington rules: life multiplier = 2^(dMC[pts]) * 2^(dT/5.6) ==
+MC drop 1 pts, temp drop 0 C -> x2.00
+MC drop 4 pts, temp drop 0 C -> x16.00
+MC drop 0 pts, temp drop 5.6 C -> x2.00
+MC drop 0 pts, temp drop 10 C -> x3.45
+MC drop 3 pts, temp drop 11.2 C -> x32.00
+MC drop 5 pts, temp drop 20 C -> x380.41
+   (valid only MC 5-14 %, 0-50 C, orthodox seed; rule of thumb)
+== 4. Germination test 95% CI (normal approx), n seeds ==
+p=0.95 n=100: SE=2.18 pts, 95% +/-4.3 pts
+p=0.95 n=200: SE=1.54 pts, 95% +/-3.0 pts
+p=0.95 n=400: SE=1.09 pts, 95% +/-2.1 pts
+p=0.90 n=100: SE=3.00 pts, 95% +/-5.9 pts
+p=0.90 n=200: SE=2.12 pts, 95% +/-4.2 pts
+p=0.90 n=400: SE=1.50 pts, 95% +/-2.9 pts
+p=0.80 n=100: SE=4.00 pts, 95% +/-7.8 pts
+p=0.80 n=200: SE=2.83 pts, 95% +/-5.5 pts
+p=0.80 n=400: SE=2.00 pts, 95% +/-3.9 pts
+p=0.50 n=100: SE=5.00 pts, 95% +/-9.8 pts
+p=0.50 n=200: SE=3.54 pts, 95% +/-6.9 pts
+p=0.50 n=400: SE=2.50 pts, 95% +/-4.9 pts
+== 5. Gametes/plants to capture an allele of freq q with prob P ==
+q=0.05 P=0.95: gametes >= 58.40 -> 59; outcrossing plants (2 gametes each) 30; full selfer plants (1 effective) 59
+q=0.05 P=0.99: gametes >= 89.78 -> 90; outcrossing plants (2 gametes each) 45; full selfer plants (1 effective) 90
+q=0.1 P=0.95: gametes >= 28.43 -> 29; outcrossing plants (2 gametes each) 15; full selfer plants (1 effective) 29
+q=0.02 P=0.95: gametes >= 148.28 -> 149; outcrossing plants (2 gametes each) 75; full selfer plants (1 effective) 149
+== 6. Inbreeding per generation dF=1/(2Ne); Ne=4NmNf/(Nm+Nf); F_t=1-(1-dF)^t ==
+Nm=25 Nf=25: Ne=50.0, dF=1.00 %/gen, F after 10 gen=9.6 %
+Nm=10 Nf=40: Ne=32.0, dF=1.56 %/gen, F after 10 gen=14.6 %
+Nm=5 Nf=5: Ne=10.0, dF=5.00 %/gen, F after 10 gen=40.1 %
+Nm=1 Nf=49: Ne=3.9, dF=12.76 %/gen, F after 10 gen=74.4 %
+Nm=50 Nf=50: Ne=100.0, dF=0.50 %/gen, F after 10 gen=4.9 %
+== 7. Sowing plan: seeds = plants_wanted/(germ*field_emergence_fraction) ==
+want 60 plants, germ 85%, emergence 80%: sow 89 seeds
+want 60 plants, germ 60%, emergence 80%: sow 125 seeds
+want 60 plants, germ 30%, emergence 70%: sow 286 seeds
+== 8. Seed mass from thousand-seed weight (TSW) ==
+TSW 40 g, 50000 seeds -> 2000.0 g
+TSW 3 g, 20000 seeds -> 60.0 g
+TSW 250 g, 1000 seeds -> 250.0 g
+== 9. Packet size to keep germination test + reserve ==
+test 400 + 500 reserve = 900 seeds
