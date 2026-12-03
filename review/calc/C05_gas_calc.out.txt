@@ -1,0 +1,41 @@
+G1 relative density M/M_air and density kg/m3 at 15C,101.325kPa (ideal gas)
+air rel 1.000 rho 1.225 kg/m3
+CO2 rel 1.520 rho 1.861 kg/m3
+SO2 rel 2.212 rho 2.710 kg/m3
+H2S rel 1.177 rho 1.441 kg/m3
+
+G2 ppm <-> % : 1% = 10000 ppm
+100 ppm = 0.01 %
+5000 ppm = 0.5 %
+30000 ppm = 3.0 %
+40000 ppm = 4.0 %
+70000 ppm = 7.0 %
+300000 ppm = 30.0 %
+
+G3 mixture density of CO2 in air at fraction f: rho=f*rhoCO2+(1-f)*rhoair
+0.04 1.250 kg/m3 (x air 1.021)
+0.1 1.288 kg/m3 (x air 1.052)
+0.3 1.416 kg/m3 (x air 1.156)
+0.5 1.543 kg/m3 (x air 1.260)
+1.0 1.861 kg/m3 (x air 1.520)
+
+G4 sealed pit/room, CO2 inflow q m3/h into volume V, time to reach fraction C: t=C*V/q (ideal mixing, no ventilation)
+V 30 q 0.5 {0.04: 2.4, 0.1: 6.0} h
+V 30 q 2 {0.04: 0.6, 0.1: 1.5} h
+V 10 q 0.5 {0.04: 0.8, 0.1: 2.0} h
+V 60 q 5 {0.04: 0.48, 0.1: 1.2} h
+
+G5 ventilated well-mixed steady state: C=q/(q+Qv). Required Qv for C=0.5% (5000 ppm, ASSUMED comfort target) and C=4% (IDLH 40000 ppm)
+q 0.5 Qv for 0.005: 99.5 m3/h ; for 0.04: 12.0 m3/h
+q 2 Qv for 0.005: 398.0 m3/h ; for 0.04: 48.0 m3/h
+q 5 Qv for 0.005: 995.0 m3/h ; for 0.04: 120.0 m3/h
+
+G6 air changes per hour = Qv/V needed, V=30: [3.3, 13.3, 33.2]
+
+G7 ppm->mg/m3 at 25C: mg/m3=ppm*M/24.45
+SO2 100 ppm = 262.0 mg/m3
+H2S 100 ppm = 139.4 mg/m3
+CO2 40000 ppm = 72000.0 mg/m3
+
+G8 depth of pooled layer: volume of depression V_d (m3) filled by gas at rate q: depth = V/area; e.g. pit 3x3 m, 1.2 m deep = 10.799999999999999 m3; child head height 0.6 m, standing adult 1.7 m
+pit 9 m2 gas inflow 1 m3/h fills to 0.6 m (5.4 m3) in 5.4 h
