@@ -1,0 +1,47 @@
+TABLE 1: I (kW/m) and L (m) for c=0.9
+w kg/m2 | r m/s | I | L
+0.2 | 0.1 | 335 | 1.1
+0.2 | 0.5 | 1674 | 2.4
+0.2 | 1.0 | 3348 | 3.2
+0.2 | 2.0 | 6696 | 4.5
+0.4 | 0.1 | 670 | 1.5
+0.4 | 0.5 | 3348 | 3.2
+0.4 | 1.0 | 6696 | 4.5
+0.4 | 2.0 | 13392 | 6.1
+0.8 | 0.1 | 1339 | 2.1
+0.8 | 0.5 | 6696 | 4.5
+0.8 | 1.0 | 13392 | 6.1
+0.8 | 2.0 | 26784 | 8.4
+
+Worked example 1: w=0.4 r=0.5 -> 3348.0 kW/m, L= 3.24 m
+Check: 3348**0.46 = 41.822
+
+TABLE 2: slope doubling r=0.5 flat
+0 deg -> 0.5 m/s
+5 deg -> 0.71 m/s
+10 deg -> 1.0 m/s
+15 deg -> 1.41 m/s
+20 deg -> 2.0 m/s
+
+TABLE 3: arrival time t=D/r, D=100 m
+0.1 m/s -> 1000 s;  walker 1.5 m/s covers 1500 m in that time
+0.5 m/s -> 200 s;  walker 1.5 m/s covers 300 m in that time
+1.0 m/s -> 100 s;  walker 1.5 m/s covers 150 m in that time
+2.0 m/s -> 50 s;  walker 1.5 m/s covers 75 m in that time
+4.0 m/s -> 25 s;  walker 1.5 m/s covers 38 m in that time
+
+TABLE 4: firebreak width = k*L for k=2,3,5 (ASSUMED k)
+0.2 0.1 1.1 [2.2, 3.4, 5.6]
+0.4 0.5 3.2 [6.5, 9.7, 16.2]
+0.8 1.0 6.1 [12.3, 18.4, 30.7]
+0.8 2.0 8.4 [16.9, 25.3, 42.2]
+
+Worked example timing: stakes 20 m apart, 40 s -> 0.5 m/s
+
+Work: perimeter 300x300 m square = 1200 m; break 4 m wide -> 4800 m2; at 15 m2/person-h -> 320 person-h = 40.0 person-days of 8 h
+same, 2 m wide -> 20.0 person-days
+
+Backburn strip, 10 m wide, flat, r_back=0.02 m/s assumed -> 500.0 s = 8.3 min
+L= 1 m needs I= 260 kW/m
+L= 2 m needs I= 1172 kW/m
+L= 4 m needs I= 5289 kW/m
