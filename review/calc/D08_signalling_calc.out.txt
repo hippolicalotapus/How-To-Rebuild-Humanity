@@ -1,0 +1,53 @@
+== Horizon distance (geometric) d=sqrt(2Rh+h^2), and optical with refraction R_eff=R/(1-k), k=0.13 (assumed)
+coef 3.57*sqrt(h): sqrt(2R)= 3.57 km per sqrt(m); refracted: 3.827
+h=   2 m  geometric   5.05 km   refracted   5.41 km
+h=   5 m  geometric   7.98 km   refracted   8.56 km
+h=  10 m  geometric  11.29 km   refracted  12.10 km
+h=  20 m  geometric  15.96 km   refracted  17.11 km
+h=  50 m  geometric  25.24 km   refracted  27.06 km
+h= 100 m  geometric  35.70 km   refracted  38.27 km
+h= 300 m  geometric  61.83 km   refracted  66.29 km
+== Eye 2 m to a tower of 10 m (geometric):  16.34 km
+== Two equal towers spacing S: height to clear a flat sea-level-smooth earth (grazing) h=(S/2)^2/(2R)
+S=  10 km  h=  1.96 m geometric     1.71 m refracted
+S=  12 km  h=  2.83 m geometric     2.46 m refracted
+S=  15 km  h=  4.41 m geometric     3.84 m refracted
+S=  30 km  h= 17.66 m geometric    15.36 m refracted
+== Midpoint bulge of earth between two points S apart: S^2/(8R)
+S=10 km bulge 1.96 m
+S=12 km bulge 2.83 m
+S=15 km bulge 4.41 m
+S=30 km bulge 17.66 m
+== Heliograph: sun angular diameter 0.533 deg (assumed 0.53)
+beam width per km = 9.303 m/km (flat mirror, plus mirror width)
+D=  5 km beam diameter    46.6 m   reflected power upper bound 10.8 W   mean irradiance 6.302 mW/m2
+D= 10 km beam diameter    93.2 m   reflected power upper bound 10.8 W   mean irradiance 1.580 mW/m2
+D= 25 km beam diameter   232.7 m   reflected power upper bound 10.8 W   mean irradiance 0.253 mW/m2
+D= 50 km beam diameter   465.3 m   reflected power upper bound 10.8 W   mean irradiance 0.063 mW/m2
+mirror turn theta moves beam 2*theta: 0.1 deg mirror -> beam 0.2 deg -> 34.9 m at 10 km
+sight rod: target 2 mm wide at 0.5 m -> angle 0.229 deg;  sun half-width 0.267
+== Morse timing
+PARIS units (no trailing gap): 43  with trailing word gap: 50
+5 WPM dit=240 ms dash=720 ms
+10 WPM dit=120 ms dash=360 ms
+15 WPM dit=80 ms dash=240 ms
+20 WPM dit=60 ms dash=180 ms
+msg SEND WATER PUMP PARTS TO NORTH CAMP units 299 chars 35
+  5 WPM: 71.8 s
+  10 WPM: 35.9 s
+  15 WPM: 23.9 s
+units per character for this message: 8.54
+== Optical relay line
+stations 30 length 360 km; latency for first sign at 30 s/hop (assumed): 900.0 s; 100 signs pipelined add 1980.0 s -> total 2880.0 s
+signs 2 bits/sign 1.0 rate at 20 s/sign 0.05 bit/s
+signs 8 bits/sign 3.0 rate at 20 s/sign 0.15 bit/s
+signs 16 bits/sign 4.0 rate at 20 s/sign 0.2 bit/s
+signs 64 bits/sign 6.0 rate at 20 s/sign 0.3 bit/s
+== Weighted mod-11 check digit, detection test
+example [4, 7, 1, 9, 3] check 6 (weights 1..5: 4+14+3+36+15= 72 ) mod 11 = 6
+4-digit messages: check=10 in 909 of 10000; single-digit errors tested 360000 missed 0 ; adjacent swaps tested 27000 missed 0
+plain sum mod 10 misses adjacent swaps: 27000 of 27000
+== 2D parity grid single-error correction test (5x5 data bits + row and column parity)
+single flips located exactly: 5000 of 5000
+two-bit errors undetected: 0 of 300
+overhead: 10 check bits per 25 data bits = 40.0 %
