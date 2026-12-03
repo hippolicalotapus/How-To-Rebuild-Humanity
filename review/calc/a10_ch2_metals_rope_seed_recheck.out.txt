@@ -1,0 +1,135 @@
+== 1. Pattern allowance and casting mass ==
+Aluminium: 200 mm part -> pattern 202.60 mm; 100 mm -> 101.30
+Brass/bronze: 200 mm part -> pattern 203.00 mm; 100 mm -> 101.50
+Grey iron: 200 mm part -> pattern 202.00 mm; 100 mm -> 101.00
+Cast steel: 200 mm part -> pattern 204.00 mm; 100 mm -> 102.00
+Cylinder 60x100 mm volume 282.7 cm3
+  Tin: mass 2.064 kg; melt incl 30% gating allowance (ASSUMPTION) 2.683 kg
+  Lead: mass 3.206 kg; melt incl 30% gating allowance (ASSUMPTION) 4.168 kg
+  Aluminium: mass 0.763 kg; melt incl 30% gating allowance (ASSUMPTION) 0.992 kg
+  Brass: mass 2.403 kg; melt incl 30% gating allowance (ASSUMPTION) 3.124 kg
+  Bronze: mass 2.488 kg; melt incl 30% gating allowance (ASSUMPTION) 3.235 kg
+  Copper: mass 2.533 kg; melt incl 30% gating allowance (ASSUMPTION) 3.293 kg
+  Grey iron: mass 2.036 kg; melt incl 30% gating allowance (ASSUMPTION) 2.646 kg
+  Steel: mass 2.220 kg; melt incl 30% gating allowance (ASSUMPTION) 2.885 kg
+Thermal expansion dL = a*L*dT, L=10 m, dT=50 K
+  iron: 6.00 mm
+  copper: 8.50 mm
+  brass: 9.50 mm
+  glass: 4.25 mm
+Heat to warm 1 kg from 20 to 100 C (kJ):
+  water: 334.9 kJ
+  wood: 136.0 kJ
+  stone: 68.0 kJ
+  iron: 36.0 kJ
+  copper: 30.8 kJ
+Wall loss, 1 m2, dT 20 K, W = k*A*dT/d, d=0.3 m
+  straw bale: 4.0 W
+  dry wood: 9.0 W
+  brick: 53.3 W
+  stone: 166.7 W
+
+== 2. Brick and mortar ==
+  length: mould 245 finished 220 total linear shrink 10.2 %
+  width: mould 120 finished 110 total linear shrink 8.3 %
+  height: mould 80 finished 70 total linear shrink 12.5 %
+  BIA sources: drying 2-4 %, firing 2.5-4 % -> total 4.5-8 % (sum is arithmetic). Mould for finished 220 at 8 %: 239.1
+  Bricks per m3 wall (10 mm joints): 453; mortar per m3 wall 0.233 m3
+  1:2: sand 0.233 m3, putty 0.116 m3 per m3 wall (+25 % waste: sand 0.291, putty 0.145)
+  1:3: sand 0.233 m3, putty 0.078 m3 per m3 wall (+25 % waste: sand 0.291, putty 0.097)
+
+== 3. Wood density vs weight ==
+  ash: 650 kg/m3 -> 1 m3 stack-free solid; 0.1x0.1x1 m post 6.5 kg
+  birch: 600 kg/m3 -> 1 m3 stack-free solid; 0.1x0.1x1 m post 6.0 kg
+  tamarack: 550 kg/m3 -> 1 m3 stack-free solid; 0.1x0.1x1 m post 5.5 kg
+  spruce: 400 kg/m3 -> 1 m3 stack-free solid; 0.1x0.1x1 m post 4.0 kg
+  aspen: 430 kg/m3 -> 1 m3 stack-free solid; 0.1x0.1x1 m post 4.3 kg
+
+== 4. Rope ==
+  Required breaking strength B = load*SF/eff. eff: bowline 0.60-0.66, clove 0.60, sheet bend 0.50, eye splice 0.95 (IGKT chart rough; Strathclyde bowline 0.62-0.66)
+  load 100 kgf bowline SF 5: need rope B >= 833 kgf
+  load 100 kgf bowline SF 10: need rope B >= 1667 kgf
+  load 100 kgf clove SF 5: need rope B >= 833 kgf
+  load 100 kgf clove SF 10: need rope B >= 1667 kgf
+  load 100 kgf sheet bend SF 5: need rope B >= 1000 kgf
+  load 100 kgf sheet bend SF 10: need rope B >= 2000 kgf
+  load 100 kgf eye splice SF 5: need rope B >= 526 kgf
+  load 100 kgf eye splice SF 10: need rope B >= 1053 kgf
+  Double count: rule 'working load 1/5 of breaking' already includes knot loss only if SF>=5 and eff>=0.6 gives 3.0 net margin: 3.0  and with eff 0.5: 2.5
+  Lifting SF10 with bowline 0.6: net margin on rope itself 6.0
+  Trucker's hitch ideal MA 3:1; with 2 sheave-less turns real MA ~2:1 (ASSUMED, test with spring balance)
+  Capstan T_hold/T_load = exp(mu*theta). Values for mu 0.1-0.7 (Wikipedia table; materials NOT sourced)
+   mu 0.1: round turn (2pi) 1.9; +2 half hitches (~4pi total) 3.5
+   mu 0.2: round turn (2pi) 3.5; +2 half hitches (~4pi total) 12.3
+   mu 0.3: round turn (2pi) 6.6; +2 half hitches (~4pi total) 43.4
+   mu 0.5: round turn (2pi) 23.1; +2 half hitches (~4pi total) 535.5
+  Whipping length = rope diameter. 12 mm rope: 12 mm.
+
+== 5. Joints ==
+  timber 50 mm thick: tenon 16.7 mm; remaining each cheek 16.7 mm
+  timber 75 mm thick: tenon 25.0 mm; remaining each cheek 25.0 mm
+  timber 100 mm thick: tenon 33.3 mm; remaining each cheek 33.3 mm
+  timber 150 mm thick: tenon 50.0 mm; remaining each cheek 50.0 mm
+  Mortise depth: through = timber width w; blind = 2w/3: w=100 -> 100 / 66.7 mm
+  Draw-bore offset 2-3 mm; 1 mm oversize tenon splits mortise (rule)
+
+== 6. Seed rates ==
+  Alberta: kg/ha = plants/m2 * TKW(g) / survival / 100; survival 0.85 cereals; peas/flax 0.85 ASSUMED
+  Hard red wheat: 91-112 kg/ha = 9.1-11.2 g/m2 -> 1 kg sows 110-89 m2
+  Barley: 99-124 kg/ha = 9.9-12.4 g/m2 -> 1 kg sows 101-81 m2
+  Oats: 88-132 kg/ha = 8.8-13.2 g/m2 -> 1 kg sows 113-76 m2
+  Fall rye: 88-103 kg/ha = 8.8-10.3 g/m2 -> 1 kg sows 113-97 m2
+  Field peas: 110-265 kg/ha = 11.0-26.5 g/m2 -> 1 kg sows 91-38 m2
+  Flax: 21-27 kg/ha = 2.1-2.7 g/m2 -> 1 kg sows 486-374 m2
+  Vol10 table g/m2: wheat 15-20, barley 15-25, oats 12-20, rye 12-18, peas 25-35, flax 4-6; 1 kg sows 1000/g
+   wheat: 1 kg sows 50-67 m2; = 150-200 kg/ha
+   barley: 1 kg sows 40-67 m2; = 150-250 kg/ha
+   oats: 1 kg sows 50-83 m2; = 120-200 kg/ha
+   rye: 1 kg sows 56-83 m2; = 120-180 kg/ha
+   peas: 1 kg sows 29-40 m2; = 250-350 kg/ha
+   flax: 1 kg sows 167-250 m2; = 40-60 kg/ha
+  Vol10 'kg seeds this many m2' wheat 50-65: exact 50-66.7; barley 40-65: 40-66.7; oats 50-80: 50-83; rye 55-80: 55.6-83; peas 30-40: 28.6-40; flax 160-250: 166.7-250
+  Alberta fall rye page: 55-60 lb/ac = 61.6 - 67.3 kg/ha
+  Manitoba example 28/ft2 x 39 g: 130 lb/ac = 146 kg/ha; metric equiv 28*10.764=301 pl/m2
+  Germination correction: rate x (1/germ). Vol10 'plus one third' = 75 % germ exactly:
+   germination 80%: multiply by 1.25 (+25 %)
+   germination 75%: multiply by 1.33 (+33 %)
+   germination 70%: multiply by 1.43 (+43 %)
+   germination 60%: multiply by 1.67 (+67 %)
+   germination 50%: multiply by 2.00 (+100 %)
+  Test: 100 seeds germination count; 100 x germinated/100.
+
+== 7. Spacing and plant counts per ha ==
+  potato garden: 44444 plants/ha, 0.225 m2 each
+  potato field low: 44444 plants/ha, 0.225 m2 each
+  potato field wide: 27778 plants/ha, 0.360 m2 each
+  carrot 4cm,rows 30cm: 833333 plants/ha, 0.012 m2 each
+  onion 10cm rows 30: 333333 plants/ha, 0.030 m2 each
+  cabbage 45cm sq: 49383 plants/ha, 0.203 m2 each
+  squash 1 m sq: 10000 plants/ha, 1.000 m2 each
+  seed piece 43 g, 30x75 cm: 44444/ha -> 1911 kg/ha
+  seed piece 43 g, 40x90 cm: 27778/ha -> 1194 kg/ha
+  seed piece 43 g, 25x91 cm: 43956/ha -> 1890 kg/ha
+  seed piece 57 g, 30x75 cm: 44444/ha -> 2533 kg/ha
+  seed piece 57 g, 40x90 cm: 27778/ha -> 1583 kg/ha
+  seed piece 57 g, 25x91 cm: 43956/ha -> 2505 kg/ha
+  USU: 1.5 oz 36in rows 10in in-row 1630 lb/ac = 1827 kg/ha; check: 1831
+  Vol10 potato seed 1500 kg/ha implies plants/ha at 43 g: 34884 = spacing area 0.287 m2
+  Vol10 potato yield 15000 kg/ha = 1.5 kg/m2 (hand scale 1.5-3 kg/m2 consistent, low end). yield:seed = 10.0
+  Grain seed use 110 kg/ha vs yield 1500: ratio 13.6 :1; vs 15-20 g/m2 broadcast =150-200 kg/ha
+  Net yield after seed: 1500-110 = 1390 kg/ha; wheat 1000-1350 net 890 1240
+  Cereal hand yield 0.10-0.20 kg/m2 = 1000 - 2000 kg/ha; village grain 1500 within
+  Potato 1.5-3 kg/m2 =15000-30000 kg/ha; village 15000 at low end
+  Peas 0.08-0.15 =800-1500 kg/ha; village 1000 within
+  Clover seed: 300-400 kg/ha seed crop, sown 10-12 kg/ha: area sown 25 - 40 ha; Vol10 ~30 ha
+  1 ha seed field red clover 8-10 kg/ha: 30.0 - 50.0
+  Rain: 25 mm = 25 L/m2; per ha 250.0 m3; garden 100 m2: 2500 L
+  Hay 2-4 t/ha per cut = 0.2-0.4 kg/m2; hay dry per animal needs not here
+
+== 8. Cropland A = E*365*L/(Y*d) cross-check with seed removed ==
+  Y 1000 seed 0: net 1000; A 0.354 ha per person (all-wheat)
+  Y 1000 seed 110: net 890; A 0.398 ha per person (all-wheat)
+  Y 1350 seed 0: net 1350; A 0.262 ha per person (all-wheat)
+  Y 1350 seed 110: net 1240; A 0.286 ha per person (all-wheat)
+  Y 1500 seed 0: net 1500; A 0.236 ha per person (all-wheat)
+  Y 1500 seed 110: net 1390; A 0.255 ha per person (all-wheat)
