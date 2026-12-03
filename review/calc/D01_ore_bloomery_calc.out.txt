@@ -1,0 +1,28 @@
+T1 molar mass g/mol and Fe mass fraction
+  Fe2O3 hematite     M= 159.687  Fe= 69.94 %
+  Fe3O4 magnetite    M= 231.531  Fe= 72.36 %
+  FeOOH goethite     M=  88.851  Fe= 62.85 %
+  FeCO3 siderite     M= 115.853  Fe= 48.20 %
+  FeO wustite        M=  71.844  Fe= 77.73 %
+  Fe2SiO4 fayalite   M= 203.771  Fe= 54.81 %
+T2 ideal mass loss on heating
+  2FeOOH->Fe2O3+H2O: 10.14 %
+  FeCO3->FeO+CO2:    37.99 %
+  limonite FeOOH.H2O (n=1) total water loss: 33.72 % ; Fe in it 52.26 %
+T3 SG = ma/(ma-mw): ma=120.0 g, mw=92.0 g -> 4.286
+T4 Fe locked per kg SiO2 as fayalite = 1.8589 kg/kg
+  ore Fe 40%: free Fe per 100 kg ore at SiO2 0,5,10,15,20,25 %: [' 40.0', ' 30.7', ' 21.4', ' 12.1', '  2.8', '  0.0']
+  ore Fe 50%: free Fe per 100 kg ore at SiO2 0,5,10,15,20,25 %: [' 50.0', ' 40.7', ' 31.4', ' 22.1', ' 12.8', '  3.5']
+  ore Fe 60%: free Fe per 100 kg ore at SiO2 0,5,10,15,20,25 %: [' 60.0', ' 50.7', ' 41.4', ' 32.1', ' 22.8', ' 13.5']
+Ex: 24 kg ore, Fe 50 %, SiO2 20 %: total Fe 12.00 kg, locked 8.92 kg, max free 3.08 kg = 25.6 % of Fe, 12.8 % of ore mass
+T5 carbon per kg Fe: to CO 0.3226, to CO2 0.1613 kg C/kg Fe
+T6 run ratios: charcoal/ore, bloom/ore (computed) vs stated yield, wood per kg bloom at 4:1 and 6:1
+  47   ch/ore 1.31  bloom/ore   7.6 % (stated 8)  wood/bloom  69.1-103.6 kg/kg
+  D24  ch/ore 2.00  bloom/ore  11.2 % (stated 11)  wood/bloom  71.1-106.7 kg/kg
+  D25  ch/ore 1.96  bloom/ore  20.8 % (stated 19)  wood/bloom  37.6- 56.4 kg/kg
+  49   ch/ore 2.00  bloom/ore  26.7 % (stated 33)  wood/bloom  30.0- 45.0 kg/kg
+T7 run 49: Fe in ore 15.6 kg; bloom 6.4 kg = 41 % of Fe (bloom taken as pure Fe); C needed to reduce all Fe to CO 5.0 kg; fixed C in charcoal (assumed 80 %) 38.4 kg -> need is 13 % of fuel carbon
+T8 batch plan: target 5 kg bloom
+  yield 10%: ore 50.0 kg, charcoal 100.0 kg, wood at 5:1 500 kg
+  yield 20%: ore 25.0 kg, charcoal 50.0 kg, wood at 5:1 250 kg
+  yield 30%: ore 16.7 kg, charcoal 33.3 kg, wood at 5:1 167 kg
