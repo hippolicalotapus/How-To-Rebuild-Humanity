@@ -1,0 +1,207 @@
+== 1. Copying: errors per page and per-copy clean-page chance (ASSUMED e = 1 per 1,000 characters) ==
+e=0.0005 expected errors/page= 0.75 P(page copied with no error)= 0.472
+e=0.0010 expected errors/page= 1.50 P(page copied with no error)= 0.223
+e=0.0020 expected errors/page= 3.00 P(page copied with no error)= 0.050
+e=0.0050 expected errors/page= 7.50 P(page copied with no error)= 0.001
+PASS e=1/1000: 1.5 errors per page
+PASS e=1/1000: clean page 22.3%
+
+== 2. Errors passed down a chain of k copies, each copy proof-read against its source ==
+A proof-read catches a fraction c of the new errors of that copy. Residual new-error rate per copy = e(1-c).
+Fraction of characters still right after k generations = (1 - e(1-c))^k  (errors independent, never self-reverting; a copy of a copy keeps earlier errors)
+k,  c=0, c=0.5, c=0.8, c=0.95   (chars wrong per 1,000 characters)
+1    1.00    0.50    0.20    0.05
+3    3.00    1.50    0.60    0.15
+5    4.99    2.50    1.00    0.25
+10    9.96    4.99    2.00    0.50
+20   19.81    9.95    3.99    1.00
+40   39.23   19.81    7.97    2.00
+PASS k=10 c=0: 9.96 wrong per 1000
+PASS k=10 c=0.8: 1.998 wrong per 1000
+PASS k=40 c=0.95: 1.998 per 1000
+Wrong characters on one page after 10 unchecked generations: 14.93
+MC check e=0.01 c=0.8 k=10: MC 0.0194 formula 0.0198
+PASS MC agrees within 0.006
+
+== 3. Dangerous numbers: one copy vs two independent copyists who compare ==
+p = chance one copyist miscopies one number (ASSUMED). d = chance the comparison notices a mismatch. same wrong digit by both = p^2/9 (ASSUMED all 9 wrong digits equally likely)
+p=0.020 d=0.90 single-copy error=0.0200 double-check undetected= 0.004000 improvement x   5.0
+p=0.020 d=0.95 single-copy error=0.0200 double-check undetected= 0.002022 improvement x   9.9
+p=0.020 d=0.99 single-copy error=0.0200 double-check undetected= 0.000440 improvement x  45.5
+p=0.010 d=0.90 single-copy error=0.0100 double-check undetected= 0.002000 improvement x   5.0
+p=0.010 d=0.95 single-copy error=0.0100 double-check undetected= 0.001006 improvement x   9.9
+p=0.010 d=0.99 single-copy error=0.0100 double-check undetected= 0.000210 improvement x  47.6
+p=0.005 d=0.90 single-copy error=0.0050 double-check undetected= 0.001000 improvement x   5.0
+p=0.005 d=0.95 single-copy error=0.0050 double-check undetected= 0.000501 improvement x  10.0
+p=0.005 d=0.99 single-copy error=0.0050 double-check undetected= 0.000103 improvement x  48.8
+PASS p=.01,d=.95 undetected ~0.0010
+20-number page: P(at least one wrong) single 0.182, double-checked 0.0199
+PASS single page ~18.2%
+PASS double page ~2.0%
+MC undetected p=.05,d=.9: 0.00997 formula 0.01
+PASS MC double within 10% rel
+
+== 4. What the cheap structural checks catch ==
+Line count at page foot: catches any dropped or added line (100%), catches NO within-line change (substituted digit).
+Catchword (first word of next page at foot): catches a missing or misordered page (100% if the check is made); no within-page error.
+Read-aloud comparison: detection fraction c is ASSUMED 0.8 for plain text, lower for tables of numbers (use section 3).
+Book of 300 pages, ASSUMED line-drop chance 1% per page: expected dropped lines = 3.0 ; P(none) = 0.049
+PASS P(no dropped line in 300 pages) = 4.9%
+
+== 5. Copies and sites: chance every copy is lost ==
+Per period (ASSUMED 10 years) each SITE is lost with chance q (fire, flood, neglect, loss). Copies in different sites fail independently.
+Library survives a period if at least one site survives, and then is re-copied back to n sites at the next copy day.
+T = 10 periods (100 years). Table: P(library survives 100 years), common-cause floor r=0
+q\n   1      2      3      4      5
+0.05 0.5987 0.9753 0.9988 0.9999 1.0000
+0.1 0.3487 0.9044 0.9900 0.9990 0.9999
+0.15 0.1969 0.7965 0.9668 0.9949 0.9992
+0.25 0.0563 0.5245 0.8543 0.9616 0.9903
+PASS q=.15 n=1 T=10 survive 19.7%
+PASS q=.15 n=3 T=10 survive 96.7%
+
+Minimum sites n for 99% survival over 100 years (r=0):
+q=0.05: n=3
+q=0.1: n=3
+q=0.15: n=4
+q=0.25: n=5
+q=0.4: n=8
+PASS q=.15 needs 4 sites for 99%
+PASS q=.25 needs 5 sites
+
+Common-cause floor r per period (one event hits all sites: war, region-wide fire, one keeper's policy). q=0.15, n=5:
+r=0: P(survive 100y)=0.9992
+r=0.005: P(survive 100y)=0.9504
+r=0.01: P(survive 100y)=0.9037
+r=0.02: P(survive 100y)=0.8165
+r=0.05: P(survive 100y)=0.5983
+PASS floor r=.02 caps survival below 82%
+(the r floor is why the cornerstone copy is a different medium in a different, unrelated place)
+MC q=.25 n=3 T=10: 0.8562 formula 0.8543
+PASS MC survive agrees within .01
+
+== 6. Copy-day labour ==
+ASSUMED: one careful copyist writes 4 pages a day; checking costs half again as much time (read-aloud with a second person counts both).
+300 pages x 1 copies = 300 pages -> 112.5 copyist-days (with checking)
+300 pages x 3 copies = 900 pages -> 337.5 copyist-days (with checking)
+1500 pages x 3 copies = 4500 pages -> 1687.5 copyist-days (with checking)
+1500 pages x 2 copies = 3000 pages -> 1125.0 copyist-days (with checking)
+PASS 300 pages x 3 -> 337.5 days
+Share of a year's labour of 60 adults (16800 working days) = 2.01%
+PASS share 2.01%
+Library 1500 pages x 3 copies re-copied every 30 years = 56.2 copyist-days per year (0.33% of labour of 60 adults)
+PASS recopy 56.25 days/yr
+Paper for 300 pages (150 leaves of 15x20 cm, ASSUMED 80 g/m2): area 4.50 m2, mass 360 g; three copies 1.08 kg
+PASS leaf mass 2.4 g, 150 leaves 360 g
+
+== 7. Cornerstone clay tablets: capacity, count, mass ==
+ASSUMED fired tablet face 10 cm x 10 cm usable 9 cm x 9 cm, thickness 1.5 cm, fired density 1.8 g/cm3, wet-to-fired shrinkage 10%.
+letter width 5 mm, line pitch 8 mm: 11 lines x 18 letters x 2 faces = 396 characters per tablet
+letter width 4 mm, line pitch 6.5 mm: 13 lines x 22 letters x 2 faces = 572 characters per tablet
+letter width 3 mm, line pitch 5 mm: 18 lines x 30 letters x 2 faces = 1080 characters per tablet
+PASS 5 mm: 11 lines x 18 x 2 = 396
+10000 words (60000 chars): 5 mm letters -> 152 tablets, 41.0 kg fired, wet size before 10% shrink = 11.1 cm
+10000 words (60000 chars): 4 mm letters -> 105 tablets, 28.4 kg fired, wet size before 10% shrink = 11.1 cm
+10000 words (60000 chars): 3 mm letters -> 56 tablets, 15.1 kg fired, wet size before 10% shrink = 11.1 cm
+PASS 5 mm core text needs 152 tablets
+PASS tablet mass 270 g
+Per-tablet incision time ASSUMED 1.5 h (writing) + 0.5 h (making) -> 304 person-hours for 152 tablets, plus a key page
+A 5% breakage rate in firing (ASSUMED) means making 160 to end with 152
+PASS make 160
+36 tablets ('a few dozen'): 14256 chars = 2376.0 words at 5 mm; 38880 chars = 6480.0 words at 3 mm
+PASS 36 tablets 5 mm = 2,376 words
+PASS 36 tablets 3 mm = 6,480 words
+
+== 8. Oral tradition: transmissions without and with checks ==
+A recitation of L lines. At each hand-over each line is distorted with chance d (ASSUMED 0.02).
+Without checks, expected lines still right after k hand-overs = L(1-d)^k.
+k=  1 lines right of 100:   98.0
+k=  5 lines right of 100:   90.4
+k= 10 lines right of 100:   81.7
+k= 20 lines right of 100:   66.8
+k= 40 lines right of 100:   44.6
+PASS k=10: 81.7 lines right
+PASS k=40: 44.6 lines right
+
+Two-teller rule: learner hears two independent tellers. Lines on which they differ are flagged and settled by an elder who is right with chance rr (ASSUMED 0.9).
+A line distorted the same way by both tellers, ASSUMED chance s = 0.3 of the same wrong version given both distorted, passes undetected.
+d=0.05: single-teller 0.0500 two-teller+elder 0.01042  improvement x4.8
+d=0.02: single-teller 0.0200 two-teller+elder 0.00407  improvement x4.9
+d=0.01: single-teller 0.0100 two-teller+elder 0.00202  improvement x5.0
+PASS d=.02 two-teller 0.004068
+k=10: lines right, single  81.7  two-teller  96.0
+k=20: lines right, single  66.8  two-teller  92.2
+k=40: lines right, single  44.6  two-teller  85.0
+PASS k=40 two-teller about 84.96 lines right
+
+Public-recitation check: m listeners present each independently catch a given wrong line with chance q (ASSUMED 0.25). Chance a wrong line is caught = m=1: 0.250; m=3: 0.578; m=5: 0.763; m=8: 0.900; 
+PASS m=5 -> 76.3%
+
+== 9. Culture hours across a year: the 4 h/week check ==
+low: average 2.667 h/week over 12 months; headroom to 4 h = 1.33 h
+mid: average 2.750 h/week over 12 months; headroom to 4 h = 1.25 h
+high: average 2.833 h/week over 12 months; headroom to 4 h = 1.17 h
+PASS 12 months
+PASS mid average 2.75
+N=30: 4290 person-hours per year at 2.75 h/wk each = 536 eight-hour person-days = 6.38% of 8400 working days (ASSUMED 280)
+N=60: 8580 person-hours per year at 2.75 h/wk each = 1072 eight-hour person-days = 6.38% of 16800 working days (ASSUMED 280)
+N=120: 17160 person-hours per year at 2.75 h/wk each = 2145 eight-hour person-days = 6.38% of 33600 working days (ASSUMED 280)
+PASS N=60 mid person-hours 8580
+4 h/wk as share of waking time (16 h x 7 = 112 h): 3.57%; 2.75 h: 2.46%
+PASS 4/112 = 3.57%
+
+== 10. Noticing a person who is withdrawing: ad hoc vs scheduled check-in ==
+Each week each of k regular contacts independently notices and acts with chance q. Chance noticed within w weeks = 1-(1-q)^(k w).  (all ASSUMED; not measured)
+w (weeks)  ad hoc (k=3,q=0.10)  buddy pair + weekly check (k=2,q=0.40)  weekly check by a named visitor (k=1,q=0.60)
+    1      0.271                 0.640                                    0.600
+    2      0.469                 0.870                                    0.840
+    4      0.718                 0.983                                    0.974
+    8      0.920                 1.000                                    0.999
+   12      0.977                 1.000                                    1.000
+PASS ad hoc 4 wks 0.718
+PASS buddy 2 wks 0.870
+PASS visitor 2 wks 0.840
+Weeks to reach 90%: 8 3 3
+PASS ad hoc needs 8 weeks
+MC ad hoc 4 weeks: 0.71625
+PASS MC noticing within .01
+
+== 11. Care capacity: helpers needed for a community ==
+N people. A fraction f need extra structured support in a bad stretch (planning scenarios, NOT prevalence figures). Each needs s hours per week of one-to-one contact.
+A helper gives at most h hours per week of listening contact (ASSUMED cap 6 h) before rotation. Helpers need their own check-in: one supervisor per 5 helpers (ASSUMED).
+N,  f,  people-in-need, contact-hours/wk, helpers, supervisors, helpers as % of N
+  30 0.10    3    6.0   1  1   3.3%
+  30 0.20    6   12.0   2  1   6.7%
+  30 0.30    9   18.0   3  1  10.0%
+  60 0.10    6   12.0   2  1   3.3%
+  60 0.20   12   24.0   4  1   6.7%
+  60 0.30   18   36.0   6  2  10.0%
+ 100 0.10   10   20.0   4  1   4.0%
+ 100 0.20   20   40.0   7  2   7.0%
+ 100 0.30   30   60.0  10  2  10.0%
+ 150 0.10   15   30.0   5  1   3.3%
+ 150 0.20   30   60.0  10  2   6.7%
+ 150 0.30   45   90.0  15  3  10.0%
+PASS N=60,f=.2: 12 people, 24 h, 4 helpers, 1 sup
+PASS N=100,f=.3: 30 people, 60 h, 10 helpers, 2 sup
+PASS N=30,f=.1: 3 people, 6 h, 1 helper
+
+One person needing company around the clock (a crisis watch): 168 hours a week.
+shifts of 4 h, each watcher at most 12 h/week -> watchers needed 14; shifts per week 42
+shifts of 4 h, each watcher at most 16 h/week -> watchers needed 11; shifts per week 42
+shifts of 2 h, each watcher at most 8 h/week -> watchers needed 21; shifts per week 84
+PASS 168/12 = 14 watchers
+In a community of 30 adults, 14 watchers is almost half of everyone: a round-the-clock watch cannot be kept up beyond days. Plan the way out (outside help, a change of place, a shared house) in the first 48 hours.
+Share of 30 adults: 46.7 %; of 60: 23.3 %
+PASS watch share 46.7% of 30
+
+== 12. Name book (names of the dead) ==
+Entry = 2 lines (name, dates, place, one life note). 25 lines per page -> 12 entries per page (1 line spare).
+6 names -> 1 pages
+20 names -> 2 pages
+15 names -> 2 pages
+50 names -> 5 pages
+PASS 12 entries per page
+PASS 50 names -> 5 pages
+
+TOTAL FAILS: 0
