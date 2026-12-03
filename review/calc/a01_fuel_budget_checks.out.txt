@@ -1,0 +1,48 @@
+w_wb  Hu(MJ/kg)  MJ per kg dry wood
+0.00   18.50   18.50
+0.10   16.41   18.23
+0.15   15.36   18.07
+0.20   14.31   17.89
+0.25   13.27   17.69
+0.30   12.22   17.45
+0.40   10.12   16.87
+0.50    8.03   16.06
+PASS Hu(0.20): got 14.312 want 14.312 +/-0.001
+PASS Hu(0.50): got 8.03 want 8.03 +/-0.001
+PASS zero-point w: got 0.88348 want 0.8835 +/-0.0001
+PASS dry-basis u=0.25 -> wb: got 0.2 want 0.2 +/-1e-12
+PASS wb 0.20 -> u: got 0.25 want 0.25 +/-1e-12
+PASS cord m3: got 3.6246 want 3.6246 +/-0.0001
+PASS 1.2x1.2x2.4: got 3.456 want 3.456 +/-1e-09
+PASS metric cord shortfall %: got 4.6504 want 4.65 +/-0.01
+PASS solid m3: got 2.237 want 2.237 +/-0.0005
+PASS solid fraction: got 0.61719 want 0.6172 +/-0.0001
+aspen 783 979 14007 14.01 GJ 13.28 MMBtu
+birch 1074 1342 19210 19.21 GJ 18.21 MMBtu
+bspruce 917 1146 16408 16.41 GJ 15.55 MMBtu
+PASS aspen dry kg: got 782.96 want 783 +/-0.5
+PASS birch dry kg: got 1073.8 want 1073.8 +/-0.5
+PASS birch E MJ: got 19210 want 19211 +/-5
+PASS aspen E MJ: got 14007 want 14009 +/-5
+PASS aspen/birch: got 0.72917 want 0.7292 +/-0.0005
+PASS 2 kW MJ/day: got 172.8 want 172.8 +/-1e-09
+PASS wood kg/day Q=2kW eta0.6 w0.2: got 20.123 want 20.12 +/-0.02
+kg/day table (w=0.2, eta 0.6):
+500 5.0
+1000 10.1
+1500 15.1
+2000 20.1
+3000 30.2
+PASS season MJ: got 23328 want 23328 +/-0.1
+PASS season kg: got 2716.6 want 2716.6 +/-0.5
+birch cords 2.02
+aspen cords 2.78
+PASS birch cords: got 2.024 want 2.02 +/-0.01
+PASS aspen cords: got 2.7757 want 2.77 +/-0.01
+PASS kJ heat 1 L 5->100: got 397.67 want 397.67 +/-0.01
+PASS kg wood per L open fire: got 0.11114 want 0.1111 +/-0.0005
+PASS kJ per kg snow -20->100: got 794.6 want 794.6 +/-0.1
+PASS kg wood per L from -20 snow: got 0.22208 want 0.2221 +/-0.0005
+PASS 20 L/day snow wood kg: got 4.4416 want 4.44 +/-0.01
+PASS wb moisture sample: got 0.1966 want 0.1966 +/-0.0001
+PASS db moisture: got 0.24471 want 0.2447 +/-0.0001
