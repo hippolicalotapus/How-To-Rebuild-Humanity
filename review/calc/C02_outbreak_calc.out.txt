@@ -1,0 +1,53 @@
+== Table 1: doubling time <-> growth rate
+Td= 2 d  r=0.3466/d  daily growth=41.4%
+Td= 3 d  r=0.2310/d  daily growth=26.0%
+Td= 4 d  r=0.1733/d  daily growth=18.9%
+Td= 5 d  r=0.1386/d  daily growth=14.9%
+Td= 7 d  r=0.0990/d  daily growth=10.4%
+Td=10 d  r=0.0693/d  daily growth=7.2%
+Td=14 d  r=0.0495/d  daily growth=5.1%
+== Table 2: R from r, Tlat=3 d (mean latent), Tinf=4 d (mean infectious)  [ASSUMED example]
+  Tg(mean)=Tlat+Tinf=7 d
+Td= 3 r=0.2310 R_seir=3.26 R_point(upper)=5.04
+Td= 5 r=0.1386 R_seir=2.20 R_point(upper)=2.64
+Td= 7 r=0.0990 R_seir=1.81 R_point(upper)=2.00
+Td=10 r=0.0693 R_seir=1.54 R_point(upper)=1.62
+Td=14 r=0.0495 R_seir=1.38 R_point(upper)=1.41
+Td=21 r=0.0330 R_seir=1.24 R_point(upper)=1.26
+== Check: formula vs simulation (Tlat=3, Tinf=4)
+R0=1.5: r formula=0.06433 simulated=0.06433 diff=0.00000
+R0=2: r formula=0.11870 simulated=0.11871 diff=0.00001
+R0=3: r formula=0.21007 simulated=0.21009 diff=0.00002
+== Table 3: threshold, final size, extinction prob
+R=1.2: threshold 1-1/R=16.7%  final size z=31.4%  P(introduction fizzles, Poisson)=68.6%
+R=1.5: threshold 1-1/R=33.3%  final size z=58.3%  P(introduction fizzles, Poisson)=41.7%
+R=2: threshold 1-1/R=50.0%  final size z=79.7%  P(introduction fizzles, Poisson)=20.3%
+R=2.5: threshold 1-1/R=60.0%  final size z=89.3%  P(introduction fizzles, Poisson)=10.7%
+R=3: threshold 1-1/R=66.7%  final size z=94.0%  P(introduction fizzles, Poisson)=6.0%
+R=4: threshold 1-1/R=75.0%  final size z=98.0%  P(introduction fizzles, Poisson)=2.0%
+R=6: threshold 1-1/R=83.3%  final size z=99.7%  P(introduction fizzles, Poisson)=0.3%
+== Table 4: SEIR peak, N=300 (and N=1000), Tlat=3, Tinf=4, I0=1
+N=300 R=1.5: attack=58.7% peak infectious=11.2 (3.7%) peak E+I=19.6 day of peak=67
+N=300 R=2: attack=79.8% peak infectious=26.4 (8.8%) peak E+I=46.6 day of peak=45
+N=300 R=3: attack=94.1% peak infectious=50.6 (16.9%) peak E+I=90.7 day of peak=29
+N=300 R=4: attack=98.0% peak infectious=66.9 (22.3%) peak E+I=121.5 day of peak=23
+N=1000 R=1.5: attack=58.4% peak infectious=36.4 (3.6%) peak E+I=63.8 day of peak=87
+N=1000 R=2: attack=79.7% peak infectious=87.4 (8.7%) peak E+I=154.2 day of peak=55
+N=1000 R=3: attack=94.1% peak infectious=168.3 (16.8%) peak E+I=301.4 day of peak=35
+N=1000 R=4: attack=98.0% peak infectious=222.7 (22.3%) peak E+I=404.5 day of peak=27
+== Worked example care load: N=300, R=2.5, fraction needing bed care f=0.20 [ASSUMED], bed-care duration 7 d [ASSUMED]
+attack=0.893 total ill=268.0 need bed care=53.6 person-days of bed care=375; nurse-hours at 3 h/patient/day=1125
+== Intervention needed: contact reduction c so that R(1-c)<1
+R=1.5: c>33.3%  ; if achieved c=40% -> Reff=0.90
+R=2: c>50.0%  ; if achieved c=40% -> Reff=1.20
+R=2.5: c>60.0%  ; if achieved c=40% -> Reff=1.50
+R=3: c>66.7%  ; if achieved c=40% -> Reff=1.80
+R=4: c>75.0%  ; if achieved c=40% -> Reff=2.40
+== Hand-iteration check z for R=2:  [0.8647]
+  iter 1: 0.8647
+  iter 2: 0.8226
+  iter 3: 0.8070
+  iter 4: 0.8009
+  iter 5: 0.7985
+  iter 6: 0.7975
+== Check scale: 1 case, Td=5 d, cases after 30 d (no depletion): 64.0
