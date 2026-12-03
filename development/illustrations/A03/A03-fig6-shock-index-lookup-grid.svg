@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" font-family="Arial, sans-serif" font-size="13"><defs><pattern id="h1" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0,6 L6,0" stroke="#000" stroke-width="1"/></pattern><pattern id="h2" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0,0 L5,5 M0,5 L5,0" stroke="#000" stroke-width="1"/></pattern></defs><rect width="760" height="520" fill="#fff"/>
+<text x="20" y="26" font-size="17" font-weight="bold">A03 Fig 6. Shock index = pulse / systolic pressure (look up, do not calculate in a crisis)</text>
+<text x="110" y="62">Systolic blood pressure, mmHg (columns)</text><text x="14" y="80">Pulse /min</text>
+<text x="140.0" y="82" font-weight="bold">70</text>
+<text x="220.0" y="82" font-weight="bold">80</text>
+<text x="300.0" y="82" font-weight="bold">90</text>
+<text x="380.0" y="82" font-weight="bold">100</text>
+<text x="460.0" y="82" font-weight="bold">110</text>
+<text x="540.0" y="82" font-weight="bold">120</text>
+<text x="620.0" y="82" font-weight="bold">130</text>
+<text x="70" y="117.0" font-weight="bold">70</text>
+<rect x="110" y="90" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="126" y="102" width="48" height="20" fill="#fff"/><text x="132" y="117">1.00</text>
+<rect x="190" y="90" width="80" height="44" fill="none" stroke="#000"/>
+<rect x="206" y="102" width="48" height="20" fill="#fff"/><text x="212" y="117">0.88</text>
+<rect x="270" y="90" width="80" height="44" fill="none" stroke="#000"/>
+<rect x="286" y="102" width="48" height="20" fill="#fff"/><text x="292" y="117">0.78</text>
+<rect x="350" y="90" width="80" height="44" fill="none" stroke="#000"/>
+<rect x="366" y="102" width="48" height="20" fill="#fff"/><text x="372" y="117">0.70</text>
+<rect x="430" y="90" width="80" height="44" fill="none" stroke="#000"/>
+<rect x="446" y="102" width="48" height="20" fill="#fff"/><text x="452" y="117">0.64</text>
+<rect x="510" y="90" width="80" height="44" fill="none" stroke="#000"/>
+<rect x="526" y="102" width="48" height="20" fill="#fff"/><text x="532" y="117">0.58</text>
+<rect x="590" y="90" width="80" height="44" fill="none" stroke="#000"/>
+<rect x="606" y="102" width="48" height="20" fill="#fff"/><text x="612" y="117">0.54</text>
+<text x="70" y="161.0" font-weight="bold">80</text>
+<rect x="110" y="134" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="126" y="146" width="48" height="20" fill="#fff"/><text x="132" y="161">1.14</text>
+<rect x="190" y="134" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="206" y="146" width="48" height="20" fill="#fff"/><text x="212" y="161">1.00</text>
+<rect x="270" y="134" width="80" height="44" fill="none" stroke="#000"/>
+<rect x="286" y="146" width="48" height="20" fill="#fff"/><text x="292" y="161">0.89</text>
+<rect x="350" y="134" width="80" height="44" fill="none" stroke="#000"/>
+<rect x="366" y="146" width="48" height="20" fill="#fff"/><text x="372" y="161">0.80</text>
+<rect x="430" y="134" width="80" height="44" fill="none" stroke="#000"/>
+<rect x="446" y="146" width="48" height="20" fill="#fff"/><text x="452" y="161">0.73</text>
+<rect x="510" y="134" width="80" height="44" fill="none" stroke="#000"/>
+<rect x="526" y="146" width="48" height="20" fill="#fff"/><text x="532" y="161">0.67</text>
+<rect x="590" y="134" width="80" height="44" fill="none" stroke="#000"/>
+<rect x="606" y="146" width="48" height="20" fill="#fff"/><text x="612" y="161">0.62</text>
+<text x="70" y="205.0" font-weight="bold">90</text>
+<rect x="110" y="178" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="126" y="190" width="48" height="20" fill="#fff"/><text x="132" y="205">1.29</text>
+<rect x="190" y="178" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="206" y="190" width="48" height="20" fill="#fff"/><text x="212" y="205">1.12</text>
+<rect x="270" y="178" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="286" y="190" width="48" height="20" fill="#fff"/><text x="292" y="205">1.00</text>
+<rect x="350" y="178" width="80" height="44" fill="url(#h1)" stroke="#000"/>
+<rect x="366" y="190" width="48" height="20" fill="#fff"/><text x="372" y="205">0.90</text>
+<rect x="430" y="178" width="80" height="44" fill="none" stroke="#000"/>
+<rect x="446" y="190" width="48" height="20" fill="#fff"/><text x="452" y="205">0.82</text>
+<rect x="510" y="178" width="80" height="44" fill="none" stroke="#000"/>
+<rect x="526" y="190" width="48" height="20" fill="#fff"/><text x="532" y="205">0.75</text>
+<rect x="590" y="178" width="80" height="44" fill="none" stroke="#000"/>
+<rect x="606" y="190" width="48" height="20" fill="#fff"/><text x="612" y="205">0.69</text>
+<text x="70" y="249.0" font-weight="bold">100</text>
+<rect x="110" y="222" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="126" y="234" width="48" height="20" fill="#fff"/><text x="132" y="249">1.43</text>
+<rect x="190" y="222" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="206" y="234" width="48" height="20" fill="#fff"/><text x="212" y="249">1.25</text>
+<rect x="270" y="222" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="286" y="234" width="48" height="20" fill="#fff"/><text x="292" y="249">1.11</text>
+<rect x="350" y="222" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="366" y="234" width="48" height="20" fill="#fff"/><text x="372" y="249">1.00</text>
+<rect x="430" y="222" width="80" height="44" fill="url(#h1)" stroke="#000"/>
+<rect x="446" y="234" width="48" height="20" fill="#fff"/><text x="452" y="249">0.91</text>
+<rect x="510" y="222" width="80" height="44" fill="none" stroke="#000"/>
+<rect x="526" y="234" width="48" height="20" fill="#fff"/><text x="532" y="249">0.83</text>
+<rect x="590" y="222" width="80" height="44" fill="none" stroke="#000"/>
+<rect x="606" y="234" width="48" height="20" fill="#fff"/><text x="612" y="249">0.77</text>
+<text x="70" y="293.0" font-weight="bold">110</text>
+<rect x="110" y="266" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="126" y="278" width="48" height="20" fill="#fff"/><text x="132" y="293">1.57</text>
+<rect x="190" y="266" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="206" y="278" width="48" height="20" fill="#fff"/><text x="212" y="293">1.38</text>
+<rect x="270" y="266" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="286" y="278" width="48" height="20" fill="#fff"/><text x="292" y="293">1.22</text>
+<rect x="350" y="266" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="366" y="278" width="48" height="20" fill="#fff"/><text x="372" y="293">1.10</text>
+<rect x="430" y="266" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="446" y="278" width="48" height="20" fill="#fff"/><text x="452" y="293">1.00</text>
+<rect x="510" y="266" width="80" height="44" fill="url(#h1)" stroke="#000"/>
+<rect x="526" y="278" width="48" height="20" fill="#fff"/><text x="532" y="293">0.92</text>
+<rect x="590" y="266" width="80" height="44" fill="none" stroke="#000"/>
+<rect x="606" y="278" width="48" height="20" fill="#fff"/><text x="612" y="293">0.85</text>
+<text x="70" y="337.0" font-weight="bold">120</text>
+<rect x="110" y="310" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="126" y="322" width="48" height="20" fill="#fff"/><text x="132" y="337">1.71</text>
+<rect x="190" y="310" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="206" y="322" width="48" height="20" fill="#fff"/><text x="212" y="337">1.50</text>
+<rect x="270" y="310" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="286" y="322" width="48" height="20" fill="#fff"/><text x="292" y="337">1.33</text>
+<rect x="350" y="310" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="366" y="322" width="48" height="20" fill="#fff"/><text x="372" y="337">1.20</text>
+<rect x="430" y="310" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="446" y="322" width="48" height="20" fill="#fff"/><text x="452" y="337">1.09</text>
+<rect x="510" y="310" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="526" y="322" width="48" height="20" fill="#fff"/><text x="532" y="337">1.00</text>
+<rect x="590" y="310" width="80" height="44" fill="url(#h1)" stroke="#000"/>
+<rect x="606" y="322" width="48" height="20" fill="#fff"/><text x="612" y="337">0.92</text>
+<text x="70" y="381.0" font-weight="bold">130</text>
+<rect x="110" y="354" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="126" y="366" width="48" height="20" fill="#fff"/><text x="132" y="381">1.86</text>
+<rect x="190" y="354" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="206" y="366" width="48" height="20" fill="#fff"/><text x="212" y="381">1.62</text>
+<rect x="270" y="354" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="286" y="366" width="48" height="20" fill="#fff"/><text x="292" y="381">1.44</text>
+<rect x="350" y="354" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="366" y="366" width="48" height="20" fill="#fff"/><text x="372" y="381">1.30</text>
+<rect x="430" y="354" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="446" y="366" width="48" height="20" fill="#fff"/><text x="452" y="381">1.18</text>
+<rect x="510" y="354" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="526" y="366" width="48" height="20" fill="#fff"/><text x="532" y="381">1.08</text>
+<rect x="590" y="354" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="606" y="366" width="48" height="20" fill="#fff"/><text x="612" y="381">1.00</text>
+<text x="70" y="425.0" font-weight="bold">140</text>
+<rect x="110" y="398" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="126" y="410" width="48" height="20" fill="#fff"/><text x="132" y="425">2.00</text>
+<rect x="190" y="398" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="206" y="410" width="48" height="20" fill="#fff"/><text x="212" y="425">1.75</text>
+<rect x="270" y="398" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="286" y="410" width="48" height="20" fill="#fff"/><text x="292" y="425">1.56</text>
+<rect x="350" y="398" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="366" y="410" width="48" height="20" fill="#fff"/><text x="372" y="425">1.40</text>
+<rect x="430" y="398" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="446" y="410" width="48" height="20" fill="#fff"/><text x="452" y="425">1.27</text>
+<rect x="510" y="398" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="526" y="410" width="48" height="20" fill="#fff"/><text x="532" y="425">1.17</text>
+<rect x="590" y="398" width="80" height="44" fill="url(#h2)" stroke="#000"/>
+<rect x="606" y="410" width="48" height="20" fill="#fff"/><text x="612" y="425">1.08</text>
+<rect x="110" y="468" width="26" height="16" fill="none" stroke="#000"/><text x="144" y="481">below 0.90: usual range after birth</text>
+<rect x="390" y="468" width="26" height="16" fill="url(#h1)" stroke="#000"/><text x="424" y="481">0.90 to 0.99: watch every 5 minutes</text>
+<rect x="390" y="492" width="26" height="16" fill="url(#h2)" stroke="#000"/><text x="424" y="505">1.00 or more: act now, as for shock</text>
+<text x="20" y="534" font-size="11">Thresholds from the literature are about 0.9 to 1.0 (PMC5173287 gives 0.52 to 0.89 as the normal range in the first hour). Arithmetic: review/calc/A03_ch4_birth_calc.py section 4.</text>
+<text x="20" y="550" font-size="11">Not specialist-reviewed. A cuff reading can be wrong; trust the woman's colour, thirst and alertness as much as the number.</text></svg>
