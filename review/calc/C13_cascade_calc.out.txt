@@ -1,0 +1,30 @@
+== T1 coincidence of independent events: rate = l1*l2*(d1+d2)
+ independent overlap rate 0.006575/yr = once in 152 yr
+ correlated rate 0.0600/yr = once in 16.7 yr; ratio 9.1x
+ P(at least one in 10 yr) indep 0.064, correlated 0.451
+== T2 series/parallel availability
+ series chain A=0.99601, unavailable 1.46 d/yr
+ two backups Q=0.05 each, independent: 0.00250
+ beta=0.05: Q_sys~0.00476 (1.9x worse)
+ beta=0.10: Q_sys~0.00703 (2.8x worse)
+ beta=0.20: Q_sys~0.01160 (4.6x worse)
+== T3 heat load and wood reserve (UA ASSUMED 250 W/K, Tin 18 C, 9 MJ/kg delivered, 1500 kg)
+ Tout    0:  4.50 kW,  388.8 MJ/d,  43.2 kg/d,  34.7 d
+ Tout  -10:  7.00 kW,  604.8 MJ/d,  67.2 kg/d,  22.3 d
+ Tout  -20:  9.50 kW,  820.8 MJ/d,  91.2 kg/d,  16.4 d
+ Tout  -30: 12.00 kW, 1036.8 MJ/d, 115.2 kg/d,  13.0 d
+ Tout  -40: 14.50 kW, 1252.8 MJ/d, 139.2 kg/d,  10.8 d
+ ratio -30 vs -10 load: 1.714
+== T3b gasoline shared by generator and evacuation vehicle (ASSUMED)
+ vehicle reserve 14.4 L; generator 8.0 L/d; days 10.7
+== T4 binding constraint (days of cover ASSUMED)
+ binding: radio batteries 3 d
+== T5 historical arithmetic
+ 2003: load loss 0.8008; MW lost 22984
+ first trip to cascade: 2:08:34 7714
+== T6 dependency graph: SCC (cycles) and restart levels (graph ILLUSTRATIVE)
+ cycles (components >1): [['Crews', 'Fuel', 'Gas', 'Grid', 'Road', 'Spares', 'Telecom']]
+ level 0: ['Crews', 'Fuel', 'Gas', 'Grid', 'Road', 'Spares', 'Telecom']
+ level 1: ['Water']
+ level 1: ['Food']
+ level 2: ['Hospital']
