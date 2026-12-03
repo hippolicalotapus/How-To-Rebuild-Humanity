@@ -86,3 +86,4 @@ B01-F01 ice section and measurement (development/illustrations/B01/B01-F01-ice-s
 | ID | Subject | File | Status |
 |---|---|---|---|
 | D08-F01 | Distance to horizon vs height, geometric and refracted (monochrome, labelled axes) | development/illustrations/D08/D08-F01-horizon-distance-vs-height.svg | Draft; XML well-formed; values from review/calc/D08_make_figure.py; not rendered or viewed; no print proof |
+| D09-F01 | Mean time in system vs utilisation, M/M/1 single station (monochrome, labelled axes) | development/illustrations/D09/D09-F01-time-in-system-vs-utilisation.svg | Draft; XML well-formed; values from review/calc/D09_make_figure.py; not rendered or viewed; no print proof |
