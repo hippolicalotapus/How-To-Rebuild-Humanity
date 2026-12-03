@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" font-family="sans-serif" font-size="11">
+<title>C04-F01 Timeline from solar flare to geomagnetic storm (log time axis, not to scale beyond axis)</title>
+<rect width="720" height="330" fill="white"/>
+<text x="360" y="20" text-anchor="middle" font-size="14" font-weight="bold">C04-F01 Time after flare seen (log axis, minutes)</text>
+<line x1="70" y1="200" x2="690" y2="200" stroke="black" stroke-width="2"/>
+<line x1="70.0" y1="195" x2="70.0" y2="206" stroke="black"/><text x="70.0" y="220" text-anchor="middle">1 min</text>
+<line x1="225.0" y1="195" x2="225.0" y2="206" stroke="black"/><text x="225.0" y="220" text-anchor="middle">10 min</text>
+<line x1="345.6" y1="195" x2="345.6" y2="206" stroke="black"/><text x="345.6" y="220" text-anchor="middle">1 h</text>
+<line x1="500.6" y1="195" x2="500.6" y2="206" stroke="black"/><text x="500.6" y="220" text-anchor="middle">10 h</text>
+<line x1="559.5" y1="195" x2="559.5" y2="206" stroke="black"/><text x="559.5" y="220" text-anchor="middle">1 d</text>
+<line x1="633.5" y1="195" x2="633.5" y2="206" stroke="black"/><text x="633.5" y="220" text-anchor="middle">3 d</text>
+<line x1="690.0" y1="195" x2="690.0" y2="206" stroke="black"/><text x="690.0" y="220" text-anchor="middle">6.9 d</text>
+<line x1="212.6" y1="200" x2="212.6" y2="136" stroke="black"/>
+<circle cx="212.6" cy="200" r="4" fill="black"/>
+<text x="212.6" y="106" text-anchor="start">(1) 8.3 min</text>
+<text x="212.6" y="118" text-anchor="start">light-speed effects:</text>
+<text x="212.6" y="130" text-anchor="start">HF radio, GPS errors</text>
+<line x1="538.7" y1="200" x2="538.7" y2="116" stroke="black"/>
+<circle cx="538.7" cy="200" r="4" fill="black"/>
+<text x="538.7" y="86" text-anchor="middle">(2) 17.6 h</text>
+<text x="538.7" y="98" text-anchor="middle">Carrington CME</text>
+<text x="538.7" y="110" text-anchor="middle">arrival (estimate)</text>
+<line x1="606.2" y1="200" x2="606.2" y2="76" stroke="black"/>
+<circle cx="606.2" cy="200" r="4" fill="black"/>
+<text x="606.2" y="46" text-anchor="middle">(3) 2 d</text>
+<text x="606.2" y="58" text-anchor="middle">CME at about</text>
+<text x="606.2" y="70" text-anchor="middle">866 km/s</text>
+<rect x="538.7" y="245" width="94.8" height="18" fill="none" stroke="black"/>
+<text x="586.1" y="258" text-anchor="middle">(4) warning window for CME-driven effects: about 17.6 h to several days</text>
+<text x="70" y="295" font-size="10">Sources: Wikipedia Carrington Event (17.6 h est.); light time computed (review/calc/C04_solar_calc.py T1). Proton arrival not drawn: not verified.</text>
+<text x="70" y="310" font-size="10">Axis is logarithmic: equal distances are equal ratios of time. Not to scale as a drawing.</text>
+</svg>

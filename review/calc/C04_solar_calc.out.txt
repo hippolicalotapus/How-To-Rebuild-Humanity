@@ -1,0 +1,63 @@
+T1 light travel time Sun-Earth
+  499.0 s = 8.32 min
+T2 CME transit time t = D/v (constant speed ASSUMED; real CMEs decelerate or accelerate)
+  v=  400 km/s ->  103.9 h =  4.33 d
+  v=  800 km/s ->   51.9 h =  2.16 d
+  v= 1200 km/s ->   34.6 h =  1.44 d
+  v= 1600 km/s ->   26.0 h =  1.08 d
+  v= 2000 km/s ->   20.8 h =  0.87 d
+  v= 2400 km/s ->   17.3 h =  0.72 d
+  Carrington implied mean speed: 150e6 km / 17.6 h = 2367 km/s
+  with 1 AU = 1.496e8 km: 2361 km/s
+T3 induced voltage and current V = E*L ; I = V/R  (E values ASSUMED, R values ASSUMED)
+   E V/km | L km | V volts
+       1     0.03      0.030
+       1      0.1      0.100
+       1        1      1.000
+       1       10     10.000
+       1      100    100.000
+       1      500    500.000
+       5     0.03      0.150
+       5      0.1      0.500
+       5        1      5.000
+       5       10     50.000
+       5      100    500.000
+       5      500   2500.000
+      10     0.03      0.300
+      10      0.1      1.000
+      10        1     10.000
+      10       10    100.000
+      10      100   1000.000
+      10      500   5000.000
+      20     0.03      0.600
+      20      0.1      2.000
+      20        1     20.000
+      20       10    200.000
+      20      100   2000.000
+      20      500  10000.000
+  worked: E=5 V/km L=200 km R=20 ohm -> V=1000 V I=50.0 A
+  worked: E=10 V/km L=200 km R=20 ohm -> V=2000 V I=100.0 A
+  worked: E=5 V/km L=500 km R=20 ohm -> V=2500 V I=125.0 A
+  worked: E=5 V/km L=100 km R=20 ohm -> V=500 V I=25.0 A
+  worked: E=5 V/km L=200 km R=5 ohm -> V=1000 V I=200.0 A
+T4 compass deflection d = atan(dB/BH); BH ASSUMED
+  BH=10 uT: dB 0.1,0.3,0.5,1.0,1.75 uT ->   0.6   1.7   2.9   5.7   9.9 deg
+  BH=15 uT: dB 0.1,0.3,0.5,1.0,1.75 uT ->   0.4   1.1   1.9   3.8   6.7 deg
+  BH=20 uT: dB 0.1,0.3,0.5,1.0,1.75 uT ->   0.3   0.9   1.4   2.9   5.0 deg
+  BH=30 uT: dB 0.1,0.3,0.5,1.0,1.75 uT ->   0.2   0.6   1.0   1.9   3.3 deg
+  BH = F cos I = 13.3 uT for F=59.0, I=77.0 (assumed)
+T5 unit check: Dst -800 to -1750 nT = -0.80 to -1.75 uT
+T6 Quebec 1989: 9450 MW x 9 h
+  85050 MWh = 85.05 GWh (upper bound if load were constant)
+T7 X-ray flare classes W/m2: X1=1e-4, X10=1e-3, X20=2e-3; ratio X20/M1 = 200.0
+T8 NOAA frequencies converted: G5 4 days per cycle of 11 y
+  G5: 4 d/4018 d = 0.10% of days
+  G4: 60 d/4018 d = 1.49% of days
+  G3: 130 d/4018 d = 3.24% of days
+  G2: 360 d/4018 d = 8.96% of days
+  G1: 900 d/4018 d = 22.40% of days
+T9 auroral distance: 1 deg latitude = 111.2 km (R=6371 km)
+  5 deg = 556 km
+  10 deg = 1112 km
+  15 deg = 1668 km
+  20 deg = 2224 km
