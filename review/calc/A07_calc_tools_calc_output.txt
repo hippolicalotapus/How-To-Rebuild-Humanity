@@ -1,0 +1,189 @@
+== T1 re-read the printed four-figure log table (Addendum A) and compare with true values
+PASS 90 rows x 10 columns = 900 entries parsed
+   entries differing from correctly rounded value: []
+PASS all 900 printed entries equal the correctly rounded 4-figure log (no transcription error in the original table)
+PASS table is non-decreasing, starts 0000, ends 9996
+== T2 original anchors by near-miss series (Part 6.1 Method 1)
+   log2 two-term: 0.30103 true 0.30103
+PASS log 2 = 0.30103 from 2^10
+   log3: 0.47712 true 0.47712
+PASS log 3 = 0.47712 from 3^4=81
+   log7: 0.84510 true 0.84510
+PASS log 7 = 0.84510 from 7^2=49
+   term error of one-term, two-term, three-term series at e=0.024: 1.23e-04 1.97e-06 3.53e-08
+   two-term series for 1.0125: 0.005395 (true 0.005395; original prints 0.00540, the true value rounded; the series alone gives 0.00539)
+PASS series values 0.00540 (within 1e-5) and -0.00877 in original
+   largest e (positive) where 2-term series is within 5e-6: 0.032
+   same for 3-term series: 0.083
+== T3 near-miss relations for all primes to 100 (own addition)
+   p=11  p^3 / 1323 - 1 = +0.00605  err 2-term 1.1e-08  3-term 4.8e-11
+   p=13  p^3 / 2205 - 1 = -0.00363  err 2-term 2.3e-09  3-term 6.3e-12
+   p=17  p^3 / 4900 - 1 = +0.00265  err 2-term 9.0e-10  3-term 1.8e-12
+   p=19  p^3 / 6860 - 1 = -0.00015  err 2-term 1.5e-13  3-term 0.0e+00
+   p=23  p^3 / 12150 - 1 = +0.00140  err 2-term 1.3e-10  3-term 1.4e-13
+   p=29  p^2 / 840 - 1 = +0.00119  err 2-term 1.2e-10  3-term 1.1e-13
+   p=31  p^2 / 960 - 1 = +0.00104  err 2-term 8.2e-11  3-term 6.4e-14
+   p=37  p^3 / 50625 - 1 = +0.00055  err 2-term 8.2e-12  3-term 3.6e-15
+   p=41  p^2 / 1680 - 1 = +0.00060  err 2-term 1.5e-11  3-term 6.9e-15
+   p=43  p^3 / 79380 - 1 = +0.00160  err 2-term 2.0e-10  3-term 2.4e-13
+   p=47  p^3 / 103680 - 1 = +0.00138  err 2-term 1.3e-10  3-term 1.3e-13
+   p=53  p^2 / 2800 - 1 = +0.00321  err 2-term 2.4e-09  3-term 5.8e-12
+   p=59  p^3 / 205800 - 1 = -0.00205  err 2-term 4.1e-10  3-term 6.3e-13
+   p=61  p^3 / 226800 - 1 = +0.00080  err 2-term 2.5e-11  3-term 1.4e-14
+   p=67  p^3 / 301056 - 1 = -0.00097  err 2-term 4.5e-11  3-term 3.2e-14
+   p=71  p^2 / 5040 - 1 = +0.00020  err 2-term 5.7e-13  3-term 2.2e-16
+   p=73  p^3 / 388962 - 1 = +0.00014  err 2-term 1.4e-13  3-term 0.0e+00
+   p=79  p^2 / 6250 - 1 = -0.00144  err 2-term 2.2e-10  3-term 2.3e-13
+   p=83  p^3 / 571536 - 1 = +0.00044  err 2-term 4.1e-12  3-term 1.3e-15
+   p=89  p^3 / 705600 - 1 = -0.00089  err 2-term 3.5e-11  3-term 2.3e-14
+   p=97  p^2 / 9408 - 1 = +0.00011  err 2-term 8.7e-14  3-term 0.0e+00
+PASS 21 primes beyond 7 below 100
+PASS three-term near-miss with 2,3,5,7 gives every prime to 100 within 5e-6 (exact arithmetic)
+   worst 2-term error: 1.1e-08
+   hand run at 5 decimals: worst error in any prime log 8.3e-06
+PASS 5-decimal hand run keeps every prime log within 1.5e-5
+== T4 Briggs repeated square roots (Method 2)
+   1: 3.162278  log 0.500000  (1+e)=3.162278
+   2: 1.778279  log 0.250000  (1+e)=1.778279
+   3: 1.333521  log 0.125000  (1+e)=1.333521
+   4: 1.154782  log 0.062500  (1+e)=1.154782
+   5: 1.074608  log 0.031250  (1+e)=1.074608
+   6: 1.036633  log 0.015625  (1+e)=1.036633
+   7: 1.018152  log 0.007812  (1+e)=1.018152
+   8: 1.009035  log 0.003906  (1+e)=1.009035
+PASS original roots 3.16228, 1.77828, 1.33352
+PASS 1.15478, 1.07461
+   log 2 binary expansion uses roots k = [2, 5, 6, 8, 12, 18]
+   first root where M*(r-1) is within 5e-6 of 1/2^k: k = 9
+PASS linear shortcut needs about 8+ square roots for 5 decimals
+== T5 slide rule distances (Part 6.2)
+PASS d(1) = 0.00 cm
+PASS d(2) = 7.53 cm
+PASS d(3) = 11.93 cm
+PASS d(4) = 15.05 cm
+PASS d(5) = 17.47 cm
+PASS d(6) = 19.45 cm
+PASS d(7) = 21.13 cm
+PASS d(8) = 22.58 cm
+PASS d(9) = 23.86 cm
+PASS d(10) = 25.00 cm
+PASS 7.53 + 11.93 -> 19.45 (printed 19.46 is rounding sum)
+   7.53+11.93 = 19.46, true d(6)= 19.454
+   scale 25 cm: 1:0.00 2:7.53 3:11.93 4:15.05 5:17.47 6:19.45 7:21.13 8:22.58 9:23.86 10:25.00
+   scale 50 cm: 1:0.00 2:15.05 3:23.86 4:30.10 5:34.95 6:38.91 7:42.25 8:45.15 9:47.71 10:50.00
+   L=25 cm, reading/graduation error +-0.25 mm: relative error per reading 0.230%; product of two readings + result ~ 0.691% worst (3 readings)
+   L=25 cm, reading/graduation error +-0.50 mm: relative error per reading 0.461%; product of two readings + result ~ 1.382% worst (3 readings)
+   L=50 cm, reading/graduation error +-0.25 mm: relative error per reading 0.115%; product of two readings + result ~ 0.345% worst (3 readings)
+   L=50 cm, reading/graduation error +-0.50 mm: relative error per reading 0.230%; product of two readings + result ~ 0.691% worst (3 readings)
+PASS 0.25 mm error on 25 cm scale = 0.23 % per reading
+   L=25 cm: 1.0-1.1 interval is 10.35 mm, 9-10 interval is 11.44 mm
+   L=50 cm: 1.0-1.1 interval is 20.70 mm, 9-10 interval is 22.88 mm
+PASS 2 x 3 = 6
+PASS 4 x 5 reads 2 on D with right index (answer 20)
+   Intermediate 25-cm marks every 0.1 from 1.0 to 3.0:
+   1.0:0.00 1.2:1.98 1.4:3.65 1.6:5.10 1.8:6.38 2.0:7.53 2.2:8.56 2.4:9.51 2.6:10.37 2.8:11.18 3.0:11.93
+PASS Ex 6.2 5 and 50 at 17.47 cm
+   25 cm rule, 3 readings each uniform +-0.25 mm: median error 0.164%, 95th 0.446%, max 0.673%
+PASS worst case under 0.70 % (3 x 0.23 % = 0.69 %)
+PASS 95 % of runs within 0.3-0.5 % (matches the original claim of 0.3-0.5 %)
+== T6 table interpolation and antilog error (A.1, A.2)
+   worst |interpolated - true log| over 1.000..9.989: 5.00e-05 at n=3.560
+PASS interpolated table within 1e-4 of true log
+   relative size in the number: 0.0115 %
+PASS A.1 log 3.472 = 0.54056 (true 0.54058)
+   A.2-1: 3.47 x 2.86 -> 9.925 true 9.9242
+PASS A.2-1 9.925 (true 9.924)
+PASS A.2-2 6.25 x 0.384 = 2.40
+   A.2-3 9.2/3.1 = 2.9673 (true 2.9677)
+PASS A.2-3 2.97 (true 2.968)
+   4.8^3: 3 log = 2.0436 antilog 110.56410256410258 true 110.59199999999998
+PASS A.2-4 110.6 (true 110.59)
+   sqrt700:  26.459375 true 26.457513110645905
+PASS A.2-5 26.46 (true 26.458)
+PASS A.2-6 gears 3.4 x 2.7 = 9.18
+PASS A.3 log 4.2 = log6+log7-1; log1.6 = 4 log2 - 1 = 0.2041
+PASS table entry 1.60 = 2041
+PASS Ex 6.1 12x14 = 168 via 2.22531
+PASS 6.1 cube root of 500 = 7.937
+PASS 6.1 36 x 25: 2.95424 -> 900
+   cube root of 500: 7.93701, 7.937^3 = 499.999
+== T7 table copy-check by second differences (own addition)
+   true table: max |second difference| = 1 (min -1), range of first difference 4..43
+PASS second differences of the correct table are only -1, 0 or +1
+PASS no false alarm on the correct table
+   digit position 0 (10^0): detected 2565 of 2700 = 95.0 %
+   digit position 1 (10^1): detected 2700 of 2700 = 100.0 %
+   digit position 2 (10^2): detected 2700 of 2700 = 100.0 %
+   digit position 3 (10^3): detected 2700 of 2700 = 100.0 %
+PASS differences catch >99 % of errors in the tens, hundreds, thousands digit
+PASS units-digit errors are not all caught (stated limit; rate printed above)
+PASS row sums detect 100 % of single-digit substitutions (4644 tests)
+   row-sum check misses an equal-and-opposite pair of errors in one row (stated limit)
+== T8 abacus and counting board (6.3), simulated
+PASS 478 + 256 = 734 with carries at ones (14) and tens (13)
+PASS Ex 6.3: 395 + 128 = 523, carries 13 then 12
+PASS rod-and-carry algorithm equals a+b for 143 x 91 pairs
+PASS soroban 5+4 bead rod represents every digit 0-9
+   beads per rod: Russian 10; soroban 5; a 13-rod frame: 130 vs 65 beads
+PASS 13 rods hold a product of two six-digit numbers (needs 12 rods)
+   largest product of two n-digit numbers needs 2n rods: n=6 -> 12 rods
+PASS line board with a 5-space needs at most 5 counters per line (1 + 4)
+== T9 doubling-and-halving, binary, rule of 72, exponents (Addendum B)
+   steps: [(36, 47), (18, 94), (9, 188), (4, 376), (2, 752), (1, 1504)]
+PASS 47 x 36 = 1692 with rows 36..1
+PASS peasant algorithm exact for 100 x 60 pairs
+PASS numbers below 1024 take at most 10 rows (ten halvings)
+PASS binary 100 = 1100100; ten fingers count to 1023
+   47 x 36 with 47 on the left: rows = 6 vs 36 on the left: 6
+PASS both orders 6 rows here (47 and 36 both 6 bits)
+PASS B.3 squares ending in 5
+PASS B.3 rule exact for all numbers 5..995 ending in 5
+PASS B.3 times 5
+PASS B.1 scientific notation example
+   Rule of 72 and neighbours (true doubling = ln2/ln(1+r)):
+   r%   true   72/r   70/r   69.3/r+0.35(=rule of 69.3)  err72%
+   1     69.66  72.00  70.00   69.65       +3.4
+   2     35.00  36.00  35.00   35.00       +2.8
+   3     23.45  24.00  23.33   23.45       +2.3
+   4     17.67  18.00  17.50   17.68       +1.9
+   5     14.21  14.40  14.00   14.21       +1.4
+   6     11.90  12.00  11.67   11.90       +0.9
+   8      9.01   9.00   8.75    9.01       -0.1
+   10     7.27   7.20   7.00    7.28       -1.0
+   12     6.12   6.00   5.83    6.12       -1.9
+   15     4.96   4.80   4.67    4.97       -3.2
+   20     3.80   3.60   3.50    3.81       -5.3
+PASS B.5 3 % -> 23.4 (printed) true 23.45; 2 % -> 35.0
+PASS 72/3 = 24, 72/2 = 36
+   whole-number r where 72-rule is within 2.5 %: 3 to 13
+   2^10 = 1024 ; generations for 1000-fold: log2(1000) = 9.966
+PASS Ex 6.4: about 10 generations
+PASS 2^10 ~ 10^3 consistent: 10 log2 = 3.0103
+== T10 what a book of tables costs (Section 6.4)
+   {'squares 1-100': 100, 'log table 1.00-9.99': 900, 'trig table 1 deg': 273, 'mult table 20x20': 400, 'reciprocals 1-100': 100} total entries 1773
+PASS table-book entry count 1773
+== T11 extra worked examples used in the chapter
+   row 1.0 entries [0, 43, 86, 128, 170, 212, 253, 294, 334, 374]
+   first differences [43, 43, 42, 42, 42, 41, 41, 40, 40]
+   second differences [0, -1, 0, 0, -1, 0, -1, 0]
+PASS row 1.0 second differences are 0 or -1
+   with 0128 miscopied as 0182: first diff [43, 43, 96, -12, 42, 41, 41, 40, 40] second diff [0, 53, -108, 54, -1, 0, -1, 0]
+PASS miscopied 0182 is flagged by second differences
+PASS log 11 = 2 + log 0.99 - 2 log 3
+PASS log 13 from 7 x 11 x 13 = 1001
+   log 0.99 two-term: -0.00436 ; log 1.001 two-term: 0.000434
+   log 11 = 1.04140, log 13 = 1.11393
+PASS hand values 1.04139 and 1.11394
+   log 143 = 2.15533 ; 10^0.15533 = 1.4300
+PASS antilog of log 11 + log 13 is 143
+   cylinder V (table): log = 0.2122 -> 1.6301 m3 ; true 1.6303 m3 (-0.013 % off)
+PASS cylinder volume by 4-figure table within 0.05 %
+PASS 1.06^10: 10 x 0.0253 = 0.2530 -> 1.791 (true 1.7908)
+   years for herd at 6% to triple: log 3 / log 1.06 = 18.85 ; table: 18.86
+PASS tripling time at 6 %/yr is 18.85 years
+   with 4-figure table: 0.4771/0.0253 = 18.86 (small mantissa 0.0253 has only 3 digits: error 0.0 %)
+PASS table quotient 18.86 for tripling time
+   slide rule 7.2/4.5 = 1.6 ; 2.4 x 3.5 x 1.8 = 15.120000000000001
+PASS slide-rule practice answers 1.6 and 15.12
+PASS three factors add three distances
+ALL PASS
