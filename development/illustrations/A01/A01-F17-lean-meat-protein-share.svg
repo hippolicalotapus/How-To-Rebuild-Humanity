@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 556" width="900" height="556" font-family="Helvetica,Arial,sans-serif" font-size="13">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>A01-F17 Lean meat protein share</title>
+<text x="450" y="26" font-size="14" text-anchor="middle" font-weight="bold">A01-F17  Share of a 2,500 kcal day that is protein, by how much comes from lean meat</text>
+<rect x="120.0" y="70.0" width="720.0" height="350.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<line x1="120.0" y1="420.0" x2="840.0" y2="420.0" stroke="#888" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="112" y="424.0" font-size="12" text-anchor="end">0 %</text>
+<line x1="120.0" y1="350.0" x2="840.0" y2="350.0" stroke="#888" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="112" y="354.0" font-size="12" text-anchor="end">20 %</text>
+<line x1="120.0" y1="280.0" x2="840.0" y2="280.0" stroke="#888" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="112" y="284.0" font-size="12" text-anchor="end">40 %</text>
+<line x1="120.0" y1="210.0" x2="840.0" y2="210.0" stroke="#888" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="112" y="214.0" font-size="12" text-anchor="end">60 %</text>
+<line x1="120.0" y1="140.0" x2="840.0" y2="140.0" stroke="#888" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="112" y="144.0" font-size="12" text-anchor="end">80 %</text>
+<line x1="120.0" y1="70.0" x2="840.0" y2="70.0" stroke="#888" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="112" y="74.0" font-size="12" text-anchor="end">100 %</text>
+<rect x="165.0" y="152.2" width="90.0" height="267.8" fill="#9a9a9a" stroke="#000" stroke-width="1.5"/>
+<rect x="165.0" y="70.0" width="90.0" height="82.2" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="210.0" y="170.17391304347825" font-size="13" text-anchor="middle" font-weight="bold">77 %</text>
+<text x="210.0" y="438" font-size="12" text-anchor="middle">100% lean meat</text>
+<text x="210.0" y="454" font-size="12" text-anchor="middle">2.0 kg meat</text>
+<rect x="300.0" y="205.7" width="90.0" height="214.3" fill="#9a9a9a" stroke="#000" stroke-width="1.5"/>
+<rect x="300.0" y="140.0" width="90.0" height="65.7" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="345.0" y="223.73913043478257" font-size="13" text-anchor="middle" font-weight="bold">61 %</text>
+<text x="345.0" y="438" font-size="12" text-anchor="middle">80% lean meat</text>
+<text x="345.0" y="454" font-size="12" text-anchor="middle">1.6 kg meat</text>
+<rect x="435.0" y="259.3" width="90.0" height="160.7" fill="#9a9a9a" stroke="#000" stroke-width="1.5"/>
+<rect x="435.0" y="210.0" width="90.0" height="49.3" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="480.0" y="277.304347826087" font-size="13" text-anchor="middle" font-weight="bold">46 %</text>
+<text x="480.0" y="438" font-size="12" text-anchor="middle">60% lean meat</text>
+<text x="480.0" y="454" font-size="12" text-anchor="middle">1.2 kg meat</text>
+<rect x="570.0" y="312.9" width="90.0" height="107.1" fill="#9a9a9a" stroke="#000" stroke-width="1.5"/>
+<rect x="570.0" y="280.0" width="90.0" height="32.9" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="615.0" y="330.86956521739125" font-size="13" text-anchor="middle" font-weight="bold">31 %</text>
+<text x="615.0" y="438" font-size="12" text-anchor="middle">40% lean meat</text>
+<text x="615.0" y="454" font-size="12" text-anchor="middle">0.8 kg meat</text>
+<rect x="705.0" y="339.7" width="90.0" height="80.3" fill="#9a9a9a" stroke="#000" stroke-width="1.5"/>
+<rect x="705.0" y="315.0" width="90.0" height="24.7" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="750.0" y="357.6521739130435" font-size="13" text-anchor="middle" font-weight="bold">23 %</text>
+<text x="750.0" y="438" font-size="12" text-anchor="middle">30% lean meat</text>
+<text x="750.0" y="454" font-size="12" text-anchor="middle">0.6 kg meat</text>
+<line x1="120.0" y1="297.5" x2="840.0" y2="297.5" stroke="#000" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="846" y="301.5" font-size="12" text-anchor="start">35 %</text>
+<text x="846" y="315.5" font-size="12" text-anchor="start">cap</text>
+<text x="34" y="245.0" font-size="13" text-anchor="middle" transform="rotate(-90 34 245.0)">Protein as % of the day's energy</text>
+<line x1="500.0" y1="485.0" x2="540.0" y2="485.0" stroke="#000" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="546" y="490" font-size="12" text-anchor="start">35 % cap (original: 30-35 % of calories)</text>
+<rect x="120.0" y="478.0" width="14.0" height="14.0" fill="#9a9a9a" stroke="#000" stroke-width="1"/>
+<text x="140" y="490" font-size="12" text-anchor="start">protein energy</text>
+<rect x="280.0" y="478.0" width="14.0" height="14.0" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="300" y="490" font-size="12" text-anchor="start">fat in the meat</text>
+<text x="450" y="520" font-size="11" text-anchor="middle">Lean moose-type meat from CNF: protein 22 g, fat 3 g per 100 g (protein = 77 % of its energy). Lean rabbit/hare is 90 % protein, so its ceiling is lower (39 % of calories).</text>
+<text x="450" y="536" font-size="11" text-anchor="middle">Rule: no more than about 40 % of calories from lean meat or lean fish; make the rest fat and starch. Draft; review/calc/a01_food_procurement_checks.py T4-T6.</text>
+</svg>

@@ -1,0 +1,153 @@
+
+T1  Original 5.22 worked example (6 adults, 120 d)
+  [ok] need kcal: got 1.8e+06, expected 1.8e+06
+  [ok] have kcal (orig lists 280k+60k+85k+40k=465k): got 4.662e+05, expected 4.662e+05
+  have = 466,250  (25.9 % of need);  gap = 1,333,750
+  [ok] percent of need: got 25.9, expected 25.8
+  moose-equivalents to close gap, original table moose 200,000: 6.7
+  moose-equivalents to close gap, CNF moose raw 124 kcal/kg*10 x 150-250 kg midpoint: 5.4
+  [ok] moose to close gap at 200,000 each (orig says 'roughly 4'): got 6.669, expected 6.7
+  CNF moose raw 124 kcal/100 g x 150-250 kg edible = 186,000-310,000 kcal per animal
+
+T2  First-winter target (orig 5.16.3) and effect of activity level
+  [ok] per adult 180 d at 2,500: got 4.5e+05, expected 4.5e+05
+  2500 kcal/d x 180 d = 450,000 kcal per adult; 1.00 x orig target
+  3000 kcal/d x 180 d = 540,000 kcal per adult; 1.20 x orig target
+  3500 kcal/d x 180 d = 630,000 kcal per adult; 1.40 x orig target
+  4000 kcal/d x 180 d = 720,000 kcal per adult; 1.60 x orig target
+  [ok] 3,500 kcal/d target relative to 450k: got 1.4, expected 1.4
+
+T3  Days of food and rationing (have 465,000 kcal, 6 adults)
+  ration 1.00 of 2,500: 31.1 days
+  ration 0.75 of 2,500: 41.4 days
+  ration 0.55 of 2,500: 56.5 days
+  [ok] days at 100 %: got 31.08, expected 31
+  [ok] days at 75 %: got 41.44, expected 41.3
+  [ok] max whole-period ration fraction = 25.8 %: got 0.259, expected 0.2583
+  Ration at 75 % of 2,500 = 1,875 kcal: below the original's own heavy-labour/cold band 3,000-4,000.
+
+T4  Energy in a hare; protein share (CNF wild rabbit used as the nearest record)
+  listed 64 kcal/100 g;  Atwater from listed macros = 95.5 kcal/100 g (CNF record is internally inconsistent: protein alone 4x21.5 = 86)
+  edible 0.7-1.0 kg: listed 448-640 kcal; Atwater 668-954 kcal; original 1,000-1,200
+  [ok] Atwater mid hare (0.85 kg): got 811.3, expected 812
+  hares per person-day at 2,500 kcal: 3.1 (Atwater) to 4.6 (listed); original says 2-3
+  [ok] protein share of lean rabbit energy: got 0.901, expected 0.9
+  [ok] protein share of lean moose energy: got 0.7652, expected 0.765
+  protein cap 30%: lean rabbit may supply at most 33% of calories (moose 39%)
+  protein cap 35%: lean rabbit may supply at most 39% of calories (moose 46%)
+  [ok] lean-rabbit ceiling at 35 % cap: got 0.3885, expected 0.39
+
+T5  Protein cap in grams: percentage rule vs original '300 g'
+  2000 kcal: 30 % = 150 g, 35 % = 175 g protein; 300 g = 60 % of energy
+  2500 kcal: 30 % = 188 g, 35 % = 219 g protein; 300 g = 48 % of energy
+  3000 kcal: 30 % = 225 g, 35 % = 262 g protein; 300 g = 40 % of energy
+  4000 kcal: 30 % = 300 g, 35 % = 350 g protein; 300 g = 30 % of energy
+  [ok] 300 g protein as % of 2,500 kcal: got 48, expected 48
+  [ok] 35 % of 2,500 kcal in g: got 218.8, expected 218.8
+
+T6  Lean-meat day: what the rest must be (2,500 kcal, lean moose-type meat 124 kcal/100 g)
+  lean meat 40%: 0.81 kg meat -> protein 191 g (31 % of energy); rest 1500 kcal = 167 g fat if all fat
+  lean meat 60%: 1.21 kg meat -> protein 287 g (46 % of energy); rest 1000 kcal = 111 g fat if all fat
+  lean meat 100%: 2.02 kg meat -> protein 478 g (77 % of energy); rest 0 kcal = 0 g fat if all fat
+  [ok] 40 % lean day protein %: got 30.6, expected 30.6
+
+T7  Snare line: size, loop time, energy return (ASSUMED rates, orig 1 hare per 5-10 snares per night)
+  4 people, hare 25% of energy, 5 snares/hare: 3.1 hares/d, 15 snares, check loop 0.7 h, cost 235 kcal, gain 2500 kcal, ratio 10.7
+  4 people, hare 25% of energy, 10 snares/hare: 3.1 hares/d, 31 snares, check loop 1.5 h, cost 469 kcal, gain 2500 kcal, ratio 5.3
+  4 people, hare 40% of energy, 5 snares/hare: 4.9 hares/d, 25 snares, check loop 1.2 h, cost 375 kcal, gain 4000 kcal, ratio 10.7
+  4 people, hare 40% of energy, 10 snares/hare: 4.9 hares/d, 49 snares, check loop 2.4 h, cost 751 kcal, gain 4000 kcal, ratio 5.3
+  6 people, hare 40% of energy, 5 snares/hare: 7.4 hares/d, 37 snares, check loop 1.8 h, cost 563 kcal, gain 6000 kcal, ratio 10.7
+  6 people, hare 40% of energy, 10 snares/hare: 7.4 hares/d, 74 snares, check loop 3.6 h, cost 1126 kcal, gain 6000 kcal, ratio 5.3
+  [ok] 4 people, 40 %, 10 snares/hare: hares/day: got 4.93, expected 4.93
+  Two checks a day (orig) doubles walking cost; ratio still > 1 but falls with low catch rates (see T8).
+
+T8  Break-even catch rate for a 30-snare loop (2 checks/day)
+  loop of 30 snares at 30 m spacing: 1.45 h per check, 914 kcal/day for two checks
+  break-even catch = 1.13 hares/day = 0.038 hares per snare-night (1/27); original range 1/5-1/10 = 0.20-0.10
+
+T9  Weekly time budget (orig 5.11 table)
+  [ok] hours/week low: got 38, expected 38
+  [ok] hours/week high: got 52, expected 52
+  38-52 h/week per adult = 5.4-7.4 h/day, every day
+
+T10  Whole fish -> fillet -> dried fish, from moisture (CNF)
+  pike_raw: 0.089 kg dried per kg whole fish (1:11.3);  0.253 kg dried per kg fillet (1:4.0)
+  whitefish_raw: 0.101 kg dried per kg whole fish (1:9.9);  0.288 kg dried per kg fillet (1:3.5)
+  walleye_raw: 0.085 kg dried per kg whole fish (1:11.7);  0.243 kg dried per kg fillet (1:4.1)
+  [ok] pike whole:dried: got 11.3, expected 11.3
+  [ok] pike fillet:dried: got 3.953, expected 3.95
+  [ok] whitefish fillet:dried: got 3.469, expected 3.47
+  Original 5.21 '4-5 kg fresh makes about 1 kg dried' matches FILLET weight (3.5-4 ideal plus trim and salt loss), not whole fish (10-11).
+  walleye fillet energy ~87 kcal/100 g (fat ASSUMED 1.2 g); protein share 88%
+  lean fish only: 2.9 kg fillet = 8.2 kg whole fish per person-day; protein 548 g
+  So lean fish alone breaks the protein cap just as hare does; fatty species or added fat/starch needed.
+
+T11  Jerky: strip count, rack length, water to remove
+  strip 6 x 30 x 300 mm = 57 g; 15 kg fresh = 265 strips; at 20 mm pitch 5.3 m of rail in one row (or 1.8 m on 3 rails)
+  [ok] strip mass g: got 56.7, expected 56.7
+  dry to 8 % moisture (CNF dried moose): final 4.40 kg, water 10.60 kg; fresh:dried 3.41:1
+  [ok] fresh:dried meat: got 3.407, expected 3.41
+  fire-only drying at 10% heat transfer: 17.8 kg wood (wood 14.3 MJ/kg net, A01 Ch3)
+  fire-only drying at 25% heat transfer: 7.1 kg wood (wood 14.3 MJ/kg net, A01 Ch3)
+  Sun and wind do this for free; fire only finishes the job. Dry thin, not hot.
+
+T12  Pemmican 1:1 by weight (dried moose CNF + rendered fat ASSUMED 8,800 kcal/kg)
+  energy 6,275 kcal/kg; protein 398 g/kg = 25% of energy
+  [ok] pemmican kcal/kg: got 6275, expected 6275
+  [ok] pemmican protein share: got 0.2534, expected 0.253
+  2,500 kcal/day = 0.40 kg; 180 days = 72 kg per adult
+  fresh lean meat per kg pemmican 1.70 kg; fat 0.50 kg
+  [ok] fresh meat per kg pemmican: got 1.704, expected 1.7
+  180 days per adult: 122 kg fresh lean meat + 36 kg rendered fat
+  one deer (30 kg lean ASSUMED) -> 17.6 kg pemmican, needing 8.8 kg of rendered fat; a lean deer carries far less (fat per animal ASSUMED 2-4 kg). Fat is the bottleneck.
+
+T13  Sap to syrup: fuel (latent heat 2.257 MJ/kg SRC physical constant; wood 14.3 MJ/kg A01 Ch3; efficiencies ASSUMED)
+  maple/box-elder 40:1, eff 15%: 104 MJ per kg syrup; 48.7 kg wood per kg syrup
+  maple/box-elder 40:1, eff 30%: 104 MJ per kg syrup; 24.3 kg wood per kg syrup
+  birch 100:1, eff 15%: 264 MJ per kg syrup; 123.3 kg wood per kg syrup
+  birch 100:1, eff 30%: 264 MJ per kg syrup; 61.6 kg wood per kg syrup
+  [ok] 40:1 heat MJ per kg syrup: got 104.4, expected 104.4
+  1 kg syrup ~2,554 kcal; wood heat per food kcal at 40:1, 15 %: 65 kcal of wood per kcal of syrup
+
+T14  Berries: energy per litre and a picking budget (energy per 100 g ASSUMED, no CNF record found for saskatoon)
+  implied by original 350 kcal/0.6 kg: 348 kcal per litre
+  author recollection of serviceberry: 510 kcal per litre
+  [ok] original implied kcal/100 g: got 58.33, expected 58.3
+  picking 1 L/h at 58 kcal/100 g: gain 348 kcal/h vs cost ~210 kcal/h (3 MET x 70 kg)
+  picking 1 L/h at 85 kcal/100 g: gain 510 kcal/h vs cost ~210 kcal/h (3 MET x 70 kg)
+  picking 2 L/h at 58 kcal/100 g: gain 696 kcal/h vs cost ~210 kcal/h (3 MET x 70 kg)
+  picking 2 L/h at 85 kcal/100 g: gain 1020 kcal/h vs cost ~210 kcal/h (3 MET x 70 kg)
+  1 L fresh (0.6 kg, 80 % water) dries to 141 g at 15 % moisture; 4.3:1
+  [ok] fresh:dried berries: got 4.25, expected 4.25
+
+T15  Core cooling of a thick cut: infinite cylinder, one-term series (ASSUMED k, rho, c, h)
+  alpha = 1.29e-07 m2/s (ASSUMED meat properties)
+  check D 15 cm, h 10, 0 C air, target 4 C: series 13.86 h (Bi 1.56, zeta1 1.477, Fo 1.15); finite difference 13.93 h
+  Hours for a 38 C core to reach 4 C, by thickness (diameter of the thickest part, bone-in) and air temperature:
+   D(cm) |  h  |  -10 C |   0 C |   2 C |  4+ C
+     10  |  10 |    4.7 |   8.1 |  10.2 |  never (ambient >= target)
+     10  |  25 |    2.8 |   4.7 |   5.8 |  never (ambient >= target)
+     15  |  10 |    8.2 |  13.9 |  17.4 |  never (ambient >= target)
+     15  |  25 |    5.4 |   8.8 |  11.0 |  never (ambient >= target)
+     20  |  10 |   12.5 |  20.9 |  26.1 |  never (ambient >= target)
+     20  |  25 |    8.8 |  14.2 |  17.7 |  never (ambient >= target)
+     25  |  10 |   17.6 |  29.1 |  36.3 |  never (ambient >= target)
+     25  |  25 |   13.0 |  20.9 |  25.9 |  never (ambient >= target)
+     30  |  10 |   23.5 |  38.6 |  48.0 |  never (ambient >= target)
+     30  |  25 |   17.9 |  28.8 |  35.7 |  never (ambient >= target)
+  [ok] D=20 cm, 0 C, h=10 hours: got 20.87, expected 20.87
+  Quarter 25-30 cm thick in 0 C still air: a day. At or above 4 C ambient the core never gets below 4 C.
+  This is why the original orders boning and cutting thin strips as soon as possible.
+
+T16  Gill-net mesh rule (ASSUMED: gill girth = 0.8 x max girth, max girth = 0.42 x length)
+  stretched 5 cm -> mesh perimeter 10 cm -> modal fish length about 30 cm
+  stretched 6 cm -> mesh perimeter 12 cm -> modal fish length about 36 cm
+  stretched 7 cm -> mesh perimeter 14 cm -> modal fish length about 42 cm
+  [ok] 6 cm stretched mesh -> fish length cm: got 35.71, expected 35.7
+
+T17  Cooking temperatures: original vs Health Canada chart (SRC read 2026-12-04)
+  fish: original 63 C, Health Canada 70 C, difference +7 C
+  small game and birds: original 74 C, Health Canada 74 C, difference +0 C
+  bear/large game: original 74 C, Health Canada 74 C, difference +0 C
+
+FAILURES: none

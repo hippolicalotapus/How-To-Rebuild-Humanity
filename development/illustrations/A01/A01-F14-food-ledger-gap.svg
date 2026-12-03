@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 510" width="900" height="510" font-family="Helvetica,Arial,sans-serif" font-size="13">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>A01-F14 Food ledger gap</title>
+<defs><pattern id="h" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#000" stroke-width="1.2"/></pattern></defs>
+<text x="450" y="26" font-size="14" text-anchor="middle" font-weight="bold">A01-F14  Food ledger check: 6 adults x 2,500 kcal x 120 days (original Vol 1 Ch 5, s5.22 example)</text>
+<text x="130" y="68" font-size="13" text-anchor="start" font-weight="bold">NEED  1,800,000 kcal</text>
+<rect x="130.0" y="76.0" width="710.0" height="36.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="130" y="150" font-size="13" text-anchor="start" font-weight="bold">HAVE  466,250 kcal  (25.9 % of need)</text>
+<rect x="130.0" y="158.0" width="110.4" height="36.0" fill="#cfcfcf" stroke="#000" stroke-width="1.5"/>
+<rect x="240.4" y="158.0" width="23.7" height="36.0" fill="#9a9a9a" stroke="#000" stroke-width="1.5"/>
+<rect x="264.1" y="158.0" width="33.5" height="36.0" fill="#6a6a6a" stroke="#000" stroke-width="1.5"/>
+<rect x="297.6" y="158.0" width="16.3" height="36.0" fill="#e8e8e8" stroke="#000" stroke-width="1.5"/>
+<rect x="130.0" y="214.0" width="14.0" height="14.0" fill="#cfcfcf" stroke="#000" stroke-width="1"/>
+<text x="150" y="226" font-size="12" text-anchor="start">80 kg wheat = 280,000 kcal</text>
+<rect x="460.0" y="214.0" width="14.0" height="14.0" fill="#9a9a9a" stroke="#000" stroke-width="1"/>
+<text x="480" y="226" font-size="12" text-anchor="start">20 kg dried meat = 60,000 kcal</text>
+<rect x="130.0" y="236.0" width="14.0" height="14.0" fill="#6a6a6a" stroke="#000" stroke-width="1"/>
+<text x="150" y="248" font-size="12" text-anchor="start">10 kg rendered fat = 85,000 kcal</text>
+<rect x="460.0" y="236.0" width="14.0" height="14.0" fill="#e8e8e8" stroke="#000" stroke-width="1"/>
+<text x="480" y="248" font-size="12" text-anchor="start">15 kg dried fish = 41,250 kcal</text>
+<text x="130" y="292" font-size="13" text-anchor="start" font-weight="bold">GAP  1,333,750 kcal</text>
+<rect x="313.9" y="300.0" width="526.1" height="36.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<rect x="313.9" y="300" width="526.1" height="36" fill="url(#h)" stroke="#000" stroke-width="1.5"/>
+<text x="130" y="366" font-size="13" text-anchor="start" font-weight="bold">Moose-sized kills needed to close the gap:</text>
+<text x="130" y="386" font-size="13" text-anchor="start">at 200,000 kcal each (original table)  = 6.7</text>
+<text x="130" y="404" font-size="13" text-anchor="start">at 248,000 kcal each (CNF raw moose 124 kcal/100 g x 200 kg edible)  = 5.4</text>
+<text x="130" y="426" font-size="13" text-anchor="start">The original says 'roughly 4': true only if every kill is a 250 kg moose (310,000 kcal -> 4.3). Correction C-A01-FP-1.</text>
+<text x="130" y="456" font-size="12" text-anchor="start">Rationing trigger (original): stock under 70 % of need -> start at 75 % rations before hunger. Here stock is 25.9 % of need.</text>
+<text x="450" y="490" font-size="11" text-anchor="middle">Draft; arithmetic by review/calc/a01_food_procurement_checks.py T1. Item kcal/kg are the original's order-of-magnitude values (unverified).</text>
+<line x1="130.0" y1="76.0" x2="130.0" y2="112.0" stroke="#000" stroke-width="1"/>
+</svg>
