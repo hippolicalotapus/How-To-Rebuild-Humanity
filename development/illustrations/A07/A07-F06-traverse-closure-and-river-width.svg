@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 595" width="900" height="595" font-family="serif" font-size="13">
+<title>A07-F06 Traverse closure and Bowditch adjustment, and river width by congruent triangles</title>
+<rect width="900" height="595" fill="#fff" stroke="#000"/>
+<text x="450.0" y="24.0" text-anchor="middle" font-weight="bold" font-size="16">Figure A07-F06. Compass-and-chain traverse closure, and river width by congruent triangles (NOT TO SCALE for panel 2)</text>
+<text x="16.0" y="48.0" text-anchor="start" font-weight="bold">Panel 1. Traverse ABCD of the original 7.6 (1.5 px per m); dashed = as measured, solid = after Bowditch adjustment</text>
+<polyline points="150.0,105.0 327.3,73.7 350.7,206.7 157.6,233.8 150.8,104.3" fill="none" stroke="#000" stroke-width="1.2" stroke-dasharray="5,3"/>
+<polygon points="150.0,105.0 327.0,74.0 350.3,207.1 157.0,234.4" fill="none" stroke="#000" stroke-width="2"/>
+<circle cx="150.0" cy="105.0" r="3.5" fill="#000"/>
+<text x="158.0" y="97.0" text-anchor="start" font-weight="bold">A</text>
+<circle cx="327.0" cy="74.0" r="3.5" fill="#000"/>
+<text x="335.0" y="66.0" text-anchor="start" font-weight="bold">B</text>
+<circle cx="350.3" cy="207.1" r="3.5" fill="#000"/>
+<text x="358.3" y="199.1" text-anchor="start" font-weight="bold">C</text>
+<circle cx="157.0" cy="234.4" r="3.5" fill="#000"/>
+<text x="165.0" y="226.4" text-anchor="start" font-weight="bold">D</text>
+<circle cx="150.8" cy="104.3" r="3.5" fill="none" stroke="#000"/>
+<text x="80.8" y="92.3" text-anchor="start" font-size="11">A' (end of walk)</text>
+<text x="560.0" y="80.0" text-anchor="start" font-size="13">Sum of northings +0.49 m, eastings +0.54 m</text>
+<text x="560.0" y="100.0" text-anchor="start" font-size="13">Closing error 0.73 m in 426.5 m = 1 in 581</text>
+<text x="560.0" y="120.0" text-anchor="start" font-size="13">Correction to a leg = -(total error) x leg / perimeter</text>
+<text x="560.0" y="150.0" text-anchor="start" font-size="13">Area (shoelace, adjusted) = 11,000 m2 = 1.10 ha</text>
+<text x="560.0" y="190.0" text-anchor="start" font-weight="bold">How good is a compass traverse? (this field, simulated)</text>
+<text x="560.0" y="210.0" text-anchor="start" font-size="13">bearing error sd 0.25 deg: median closure 1 in 540</text>
+<text x="560.0" y="228.0" text-anchor="start" font-size="13">bearing error sd 0.50 deg: median closure 1 in 276</text>
+<text x="560.0" y="246.0" text-anchor="start" font-size="13">bearing error sd 1.00 deg: median closure 1 in 139</text>
+<text x="560.0" y="264.0" text-anchor="start" font-size="13">1 in 500 needs the bearing error under about 0.27 deg</text>
+<text x="16.0" y="300.0" text-anchor="start" font-size="12">Bearings are clockwise from north; north is at the top. Keep iron (knife, belt buckle, chain) away from the compass.</text>
+<text x="16.0" y="372.0" text-anchor="start" font-weight="bold">Panel 2. River width without crossing (original 7.4C): triangles ABT and CBD are congruent when AB = BC</text>
+<line x1="40.0" y1="440.0" x2="820.0" y2="440.0" stroke="#000" stroke-width="1" stroke-dasharray="2,4"/>
+<text x="780.0" y="434.0" text-anchor="end" font-size="11">far bank</text>
+<line x1="40.0" y1="470.0" x2="820.0" y2="470.0" stroke="#000" stroke-width="1" stroke-dasharray="2,4"/>
+<text x="780.0" y="488.0" text-anchor="end" font-size="11">near bank (base line)</text>
+<line x1="120.0" y1="426.0" x2="120.0" y2="470.0" stroke="#000" stroke-width="1.5"/>
+<line x1="120.0" y1="470.0" x2="600.0" y2="470.0" stroke="#000" stroke-width="1.5"/>
+<line x1="600.0" y1="470.0" x2="600.0" y2="530.0" stroke="#000" stroke-width="1.5"/>
+<line x1="120.0" y1="426.0" x2="600.0" y2="530.0" stroke="#000" stroke-width="1" stroke-dasharray="6,3"/>
+<circle cx="120" cy="410" r="3.5" fill="#000"/>
+<text x="128.0" y="416.0" text-anchor="start" font-weight="bold">T (tree)</text>
+<circle cx="120" cy="470" r="3.5" fill="#000"/>
+<text x="128.0" y="482.0" text-anchor="start" font-weight="bold">A</text>
+<circle cx="360" cy="470" r="3.5" fill="#000"/>
+<text x="368.0" y="482.0" text-anchor="start" font-weight="bold">B</text>
+<circle cx="600" cy="470" r="3.5" fill="#000"/>
+<text x="608.0" y="482.0" text-anchor="start" font-weight="bold">C</text>
+<circle cx="600" cy="530" r="3.5" fill="#000"/>
+<text x="608.0" y="542.0" text-anchor="start" font-weight="bold">D</text>
+<text x="240.0" y="464.0" text-anchor="middle" font-size="12">AB = 30 m</text>
+<text x="480.0" y="464.0" text-anchor="middle" font-size="12">BC = 30 m</text>
+<text x="612.0" y="505.0" text-anchor="start" font-size="12">CD = 47 m = AT</text>
+<text x="16.0" y="575.0" text-anchor="start" font-size="13">If AB and BC differ, the width is CD x AB / BC. The walked line must be 90 deg to AT: 1 deg off gives +2.8 %, 2 deg +5.7 %, 5 deg +15 % (script T10).</text>
+</svg>

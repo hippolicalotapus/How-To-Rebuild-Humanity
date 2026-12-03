@@ -1,0 +1,360 @@
+
+=== T1 differential levelling worked example (original 7.5) ===
+HI1 101.52 TP1 99.22 HI2 100.32 B 99.47
+
+=== T2 curvature and refraction ===
+curvature at 1 km: 0.0785 m -> coefficient 0.0785 d^2 (original 0.0785)
+with refraction 1/7 removed: coefficient 0.0673 d^2 (0.0673 m at 1 km)
+  sight   30 m: curvature 0.07 mm, net of refraction 0.06 mm
+  sight   50 m: curvature 0.20 mm, net of refraction 0.17 mm
+  sight  100 m: curvature 0.78 mm, net of refraction 0.67 mm
+  sight  200 m: curvature 3.14 mm, net of refraction 2.69 mm
+  sight  300 m: curvature 7.06 mm, net of refraction 6.05 mm
+  sight  500 m: curvature 19.62 mm, net of refraction 16.82 mm
+100 m: 0.785 mm (original 0.8 mm correct); 1 km: 78.5 mm (original 8 cm correct)
+
+=== T3 unequal sight distances: error per set-up ===
+  BS  50 m FS  50 m: curvature+refraction 0.00 mm, collimation (5 mm/100 m) 0.00 mm
+  BS  30 m FS  70 m: curvature+refraction -0.27 mm, collimation (5 mm/100 m) -2.00 mm
+  BS  20 m FS  80 m: curvature+refraction -0.40 mm, collimation (5 mm/100 m) -3.00 mm
+  BS  10 m FS  90 m: curvature+refraction -0.54 mm, collimation (5 mm/100 m) -4.00 mm
+  BS   0 m FS 100 m: curvature+refraction -0.67 mm, collimation (5 mm/100 m) -5.00 mm
+  1 km run, 10 set-ups, each 30 m back / 70 m fore, 5 mm/100 m collimation error: cumulative -22.7 mm (curvature -2.7 + collimation -20.0)
+
+=== T4 the two-peg test of a level (collimation check) ===
+true diff 0; apparent -0.0030 m; recovers collimation 0.0050 m per 100 m
+
+=== T5 level-loop misclosure: what tolerance is reasonable ===
+sigma_read(mm)  sight(m)  loop(km)  sets  rms miss(mm)  tol=10*sqrt(km)  fraction beyond tol
+    1              30       0.25       4       2.8           5.0              7.8 %
+    1              30       1.00      17       5.8          10.0              8.5 %
+    1              30       4.00      67      11.6          20.0              8.7 %
+    1              50       0.25       2       2.0           5.0              1.3 %
+    1              50       1.00      10       4.5          10.0              2.5 %
+    1              50       4.00      40       8.9          20.0              2.5 %
+    2              30       0.25       4       5.7           5.0             37.4 %
+    2              30       1.00      17      11.7          10.0             39.5 %
+    2              30       4.00      67      23.1          20.0             38.5 %
+    2              50       0.25       2       4.0           5.0             21.3 %
+    2              50       1.00      10       8.9          10.0             26.2 %
+    2              50       4.00      40      17.9          20.0             26.5 %
+    3              30       0.25       4       8.5           5.0             55.4 %
+    3              30       1.00      17      17.4          10.0             56.4 %
+    3              30       4.00      67      34.7          20.0             56.3 %
+    3              50       0.25       2       6.0           5.0             40.4 %
+    3              50       1.00      10      13.5          10.0             45.6 %
+    3              50       4.00      40      26.8          20.0             45.7 %
+    5              30       0.25       4      14.1           5.0             72.2 %
+    5              30       1.00      17      29.1          10.0             73.4 %
+    5              30       4.00      67      57.9          20.0             73.1 %
+    5              50       0.25       2      10.0           5.0             61.4 %
+    5              50       1.00      10      22.3          10.0             65.4 %
+    5              50       4.00      40      44.6          20.0             65.5 %
+  sight  30 m: reading sigma that puts 95% of loops inside 10 mm sqrt(km): 0.88 mm
+  sight  50 m: reading sigma that puts 95% of loops inside 10 mm sqrt(km): 1.14 mm
+  sight  80 m: reading sigma that puts 95% of loops inside 10 mm sqrt(km): 1.44 mm
+
+=== T6 reciprocal levelling (D.2 and exercise I.8) ===
+D1 -0.80 D2 -0.70 mean -0.750 half-diff 0.050
+model: far reading too high by c gives D1 = t - c, D2 = t + c; mean is t, half-difference is c
+  river 100 m: curvature+refraction in far sight 0.7 mm (single set error); reciprocal mean cancels it
+  river 200 m: curvature+refraction in far sight 2.7 mm (single set error); reciprocal mean cancels it
+  river 300 m: curvature+refraction in far sight 6.1 mm (single set error); reciprocal mean cancels it
+  river 500 m: curvature+refraction in far sight 16.8 mm (single set error); reciprocal mean cancels it
+  => the 50 mm in the original example is mostly instrument tilt/collimation or a mis-set rod, not curvature (6 mm at 300 m)
+  50 mm over 300 m is 16.7 mm per 100 m of collimation error: a badly out level
+  1 pair(s): mean -0.7500 sd 2.98 mm (true -0.750)
+  2 pair(s): mean -0.7500 sd 2.13 mm (true -0.750)
+  4 pair(s): mean -0.7500 sd 1.50 mm (true -0.750)
+
+=== T7 compass-and-chain traverse, original 7.6 worked example ===
+  AB 120.0 080  N +20.838  E +118.177
+  BC 90.0 170  N -88.633  E +15.628
+  CD 130.0 262  N -18.093  E -128.735
+  DA 86.5 357  N +86.381  E -4.527
+sum N +0.4940 sum E +0.5434 perimeter 426.5 closing error 0.734 m ratio 1 in 581
+adjusted vertices (east, north): ['(0.00, 0.00)', '(118.02, 20.70)', '(133.54, -68.04)', '(4.64, -86.28)', '(0.00, 0.00)']
+shoelace area 11000.3 m2 = 1.100 ha
+  adj AB: N +20.70 E +118.02
+  adj BC: N -88.74 E +15.51
+  adj CD: N -18.24 E -128.90
+  adj DA: N +86.28 E -4.64
+original quotes D (4.64, -86.28): computed D = (4.64, -86.28)
+unadjusted area (ignore the gap) 10974.2 m2
+
+=== T8 how good can a compass traverse be? (Monte Carlo) ===
+closed legs (length, bearing): ['AB 119.83 80.05', 'BC 90.08 170.08', 'CD 130.19 261.94', 'DA 86.41 356.92']
+sig bearing(deg)  sig chain   median closure(m)  median ratio  95th pct ratio  frac within 1:300  frac within 1:500
+   0.10              0.001          0.36            1 in  1181      1 in   563       100.0 %          97.8 %
+   0.10              0.003          0.63            1 in   681      1 in   327        97.2 %          72.4 %
+   0.25              0.001          0.79            1 in   540      1 in   251        88.2 %          55.2 %
+   0.25              0.003          0.95            1 in   449      1 in   215        78.3 %          42.8 %
+   0.50              0.001          1.55            1 in   276      1 in   128        44.4 %          19.3 %
+   0.50              0.003          1.64            1 in   261      1 in   122        40.9 %          17.3 %
+   1.00              0.001          3.08            1 in   139      1 in    64        14.0 %           5.1 %
+   1.00              0.003          3.12            1 in   137      1 in    63        13.5 %           5.0 %
+   2.00              0.001          6.14            1 in    69      1 in    32         3.6 %           1.4 %
+   2.00              0.003          6.17            1 in    69      1 in    32         3.6 %           1.4 %
+theory (each leg's bearing error moves its end by s*L, perpendicular to the leg): rms closure ~ s*sqrt(sum L^2) = 1.89 m for 0.5 deg
+  bearing sigma at which MEDIAN closure is 1 in 300 (chain 1:1000): 0.45 deg
+  bearing sigma at which MEDIAN closure is 1 in 500 (chain 1:1000): 0.27 deg
+  bearing sigma at which MEDIAN closure is 1 in 1000 (chain 1:1000): 0.12 deg
+
+=== T9 chain slope and 'stepping' (7.2) ===
+slope angle  horizontal/slope  error
+    1.00 deg   0.99985   0.015 % (1 in 6566)
+    2.00 deg   0.99939   0.061 % (1 in 1642)
+    2.56 deg   0.99900   0.100 % (1 in 1002)
+    3.00 deg   0.99863   0.137 % (1 in 730)
+    5.00 deg   0.99619   0.381 % (1 in 263)
+   10.00 deg   0.98481   1.519 % (1 in 66)
+   15.00 deg   0.96593   3.407 % (1 in 29)
+   20.00 deg   0.93969   6.031 % (1 in 17)
+slope angle at which the error reaches 1 part in 1000: 2.56 deg (gradient 4.5 %)
+steel chain 20 m, 10 K above standard: 2.30 mm (assumed 11.5e-6 /K)
+  pace sd 2 % per pace, distance  50 m: total sd 1.03 % (0.52 m) incl. 1 % terrain/fatigue
+  pace sd 2 % per pace, distance 100 m: total sd 1.02 % (1.02 m) incl. 1 % terrain/fatigue
+  pace sd 2 % per pace, distance 300 m: total sd 1.01 % (3.03 m) incl. 1 % terrain/fatigue
+  pace sd 4 % per pace, distance  50 m: total sd 1.13 % (0.56 m) incl. 1 % terrain/fatigue
+  pace sd 4 % per pace, distance 100 m: total sd 1.08 % (1.08 m) incl. 1 % terrain/fatigue
+  pace sd 4 % per pace, distance 300 m: total sd 1.03 % (3.10 m) incl. 1 % terrain/fatigue
+  sound at -20 C: 319.2 m/s; 3 s -> 958 m; 1 km takes 3.13 s
+  sound at  +0 C: 331.3 m/s; 3 s -> 994 m; 1 km takes 3.02 s
+  sound at +20 C: 343.4 m/s; 3 s -> 1030 m; 1 km takes 2.91 s
+  timing error 0.5 s on a 3 s flash-to-bang: 172 m
+
+=== T10 heights and distances (7.4), 1-in-60 rule (7.3) ===
+3 m object spanning 2 deg: distance exact 85.9 m, rule 1-in-60: 85.9 m (original 86)
+   1 deg: 1-in-57.3 rule error -0.01 %
+   2 deg: 1-in-57.3 rule error -0.04 %
+   5 deg: 1-in-57.3 rule error -0.25 %
+  10 deg: 1-in-57.3 rule error -1.02 %
+  20 deg: 1-in-57.3 rule error -4.09 %
+staff method: h=0.30 above eye, d1=1.0, d2=40 -> H above eye = 12.0 m
+   with h +-2 mm, d1 +-5 mm, d2 +-0.2 m: H = 12.00 +- 0.12 m (1.0 %)
+river width = CD * AB / BC = 47.0 m (general rule; equals CD when AB = BC)
+   position/measure error 0.3 m on each of AB, BC, CD: original rule CD gives sd 0.30 m; CD*AB/BC gives sd 0.73 m; see next lines
+   position/measure error 1.0 m on each of AB, BC, CD: original rule CD gives sd 1.00 m; CD*AB/BC gives sd 2.45 m; see next lines
+  walked line off the perpendicular to AT by 0 deg: measured CD = 47.00 m vs true width 47.00 (+0.0 %)
+  walked line off the perpendicular to AT by 1 deg: measured CD = 48.31 m vs true width 47.00 (+2.8 %)
+  walked line off the perpendicular to AT by 2 deg: measured CD = 49.69 m vs true width 47.00 (+5.7 %)
+  walked line off the perpendicular to AT by 5 deg: measured CD = 54.23 m vs true width 47.00 (+15.4 %)
+  AB 30 and BC 32 (unequal by 2 m) but CD used as the width: error +6.7 %
+
+=== T11 chord table (C.2) recomputed, pentagon, setting-out accuracy ===
+  10 deg  chord 1.7431  printed 1.743
+  15 deg  chord 2.6105  printed 2.611
+  20 deg  chord 3.4730  printed 3.473
+  30 deg  chord 5.1764  printed 5.176
+  36 deg  chord 6.1803  printed 6.180
+  45 deg  chord 7.6537  printed 7.654
+  60 deg  chord 10.0000  printed 10.000
+  90 deg  chord 14.1421  printed 14.142
+  r =  3 m: angle error from +-5 mm chord error at 30 deg: 0.099 deg; at 90 deg: 0.135 deg
+  r = 10 m: angle error from +-5 mm chord error at 30 deg: 0.030 deg; at 90 deg: 0.041 deg
+  r = 30 m: angle error from +-5 mm chord error at 30 deg: 0.010 deg; at 90 deg: 0.014 deg
+
+=== T12 arch radius, Simpson, earthwork, granary (C.3 to C.5) ===
+arch 4 x 1 m: dr/dh = -1.50 (10 mm rise error -> 15 mm radius), dr/dc = 1.00 (10 mm span error -> 10 mm)
+  half circle r=10 (true 157.080): n= 4 strips trapezoid 136.603 (-13.04 %) simpson 148.803 (-5.27 %)
+  half circle r=10 (true 157.080): n= 6 strips trapezoid 145.878 (-7.13 %) simpson 152.601 (-2.85 %)
+  half circle r=10 (true 157.080): n= 8 strips trapezoid 149.785 (-4.64 %) simpson 154.180 (-1.85 %)
+  half circle r=10 (true 157.080): n=10 strips trapezoid 151.852 (-3.33 %) simpson 155.009 (-1.32 %)
+  half circle r=10 (true 157.080): n=20 strips trapezoid 155.226 (-1.18 %) simpson 156.350 (-0.46 %)
+parabola base 10 height 4: true 26.667 simpson 26.667 trap 25.000
+trench spoil heap with swell 20-30 %: 28.8 to 31.2 m3 from 24 m3 in the ground
+granary 16.022 m3; wheat at 0.75 t/m3 -> 12.0 t
+end-area overestimate for a pyramid-shaped cut (A1=0, A2=6, L=30): average end areas 90 m3, true cone/pyramid 60 m3 (+50 %)
+
+=== T13 gradient table recomputed ===
+  1 in 3000  0.033 %  0.0191 deg  (printed 0.033 0.019)
+  1 in 1000  0.100 %  0.0573 deg  (printed 0.1 0.057)
+  1 in  500  0.200 %  0.1146 deg  (printed 0.2 0.115)
+  1 in  200  0.500 %  0.2865 deg  (printed 0.5 0.286)
+  1 in  100  1.000 %  0.5729 deg  (printed 1 0.573)
+  1 in   50  2.000 %  1.1458 deg  (printed 2 1.15)
+  1 in   20  5.000 %  2.8624 deg  (printed 5 2.86)
+  1 in   10  10.000 %  5.7106 deg  (printed 10 5.71)
+rule of thumb angle = 0.573 x percent: at 10 % -> 5.73 vs exact 5.71 deg
+Roman 1 in 200 = 5.00 m/km; 1 in 3000 = 333 mm/km
+profile exaggeration x10: 1 in 100 draws as 1 in 10 (5.71 deg instead of 0.57 deg)
+
+=== T14 declination formula vs a Fourier-series ephemeris; latitude examples ===
+date      doy   simple   Spencer   printed   simple-Spencer
+  doy   1   -23.00   -23.06    -23.0   +0.06
+  doy  32   -17.51   -17.34    -17.5   -0.17
+  doy  60    -8.29    -7.88     -8.3   -0.41
+  doy  91    +4.02    +4.24     +4.0   -0.23
+  doy 121   +14.89   +14.83    +14.9   +0.07
+  doy 152   +22.03   +21.95    +22.0   +0.08
+  doy 182   +23.11   +23.18    +23.1   -0.07
+  doy 213   +17.91   +18.22    +17.9   -0.32
+  doy 244    +7.72    +8.57     +7.7   -0.85
+  doy 274    -4.21    -2.87     -4.2   -1.35
+  doy 305   -15.36   -14.19    -15.4   -1.17
+  doy 335   -22.10   -21.69    -22.1   -0.41
+max |simple - Spencer| over the year: 1.39 deg (original claims +-0.5 deg)
+FINDING: the printed table and sine formula are within 0.5 deg only Dec-Aug; Sep-Nov values are 0.9-1.4 deg off the Spencer series
+doy 80 (21 Mar) simple -0.40; doy 266 (23 Sep) simple -1.01; doy 172 (21 Jun) +23.44; doy 355 (21 Dec) -23.44
+  Lethbridge     49.69 N: 21 Dec 16.9 deg (shadow of 1 m stake 3.30 m); equinox 40.3 deg (shadow of 1 m stake 1.18 m); 21 Jun 63.8 deg (shadow of 1 m stake 0.49 m)
+  Calgary        51.05 N: 21 Dec 15.5 deg (shadow of 1 m stake 3.60 m); equinox 39.0 deg (shadow of 1 m stake 1.24 m); 21 Jun 62.4 deg (shadow of 1 m stake 0.52 m)
+  Red Deer       52.27 N: 21 Dec 14.3 deg (shadow of 1 m stake 3.93 m); equinox 37.7 deg (shadow of 1 m stake 1.29 m); 21 Jun 61.2 deg (shadow of 1 m stake 0.55 m)
+  Edmonton       53.55 N: 21 Dec 13.0 deg (shadow of 1 m stake 4.33 m); equinox 36.5 deg (shadow of 1 m stake 1.35 m); 21 Jun 59.9 deg (shadow of 1 m stake 0.58 m)
+  Grande Prairie 55.17 N: 21 Dec 11.4 deg (shadow of 1 m stake 4.96 m); equinox 34.8 deg (shadow of 1 m stake 1.44 m); 21 Jun 58.3 deg (shadow of 1 m stake 0.62 m)
+  Red Deer, equinox: noon timing off by  5 min (1.25 deg of hour angle): altitude lost 0.011 deg
+  Red Deer, equinox: noon timing off by 10 min (2.50 deg of hour angle): altitude lost 0.042 deg
+  Red Deer, equinox: noon timing off by 20 min (5.00 deg of hour angle): altitude lost 0.169 deg
+  Red Deer, equinox: noon timing off by 30 min (7.50 deg of hour angle): altitude lost 0.378 deg
+  Red Deer, 21 Dec: off by 30 min: 0.284 deg
+  shadow 0.5 m (alt 63.43 deg): 5 mm shadow error -> 0.229 deg = latitude error 25.4 km
+  shadow 1.0 m (alt 45.00 deg): 5 mm shadow error -> 0.143 deg = latitude error 15.9 km
+  shadow 2.0 m (alt 26.57 deg): 5 mm shadow error -> 0.057 deg = latitude error 6.4 km
+  shadow 4.0 m (alt 14.04 deg): 5 mm shadow error -> 0.017 deg = latitude error 1.9 km
+  sun's disc ~0.53 deg: a shadow tip cannot be located better than about +-0.27 deg of altitude (about 30 km of latitude) unless a pinhole disc is used
+
+=== T14b declination: the printed table and sine formula against a published table ===
+month  doy  published   sine-formula  err    Spencer   err
+   1/ 1    1    -23.07      -23.00   +0.06   -23.06  +0.01
+   1/11   11    -21.93      -21.89   +0.04   -21.93  +0.01
+   1/21   21    -20.08      -20.13   -0.05   -20.09  -0.00
+   2/ 1   32    -17.33      -17.51   -0.18   -17.34  -0.00
+   2/11   42    -14.30      -14.58   -0.28   -14.29  +0.01
+   2/21   52    -10.87      -11.22   -0.35   -10.84  +0.02
+   3/ 1   60     -7.82       -8.29   -0.47    -7.88  -0.06
+   3/11   70     -3.95       -4.41   -0.46    -4.01  -0.06
+   3/21   80     +0.00       -0.40   -0.40    -0.07  -0.07
+   4/ 1   91     +4.30       +4.02   -0.28    +4.24  -0.06
+   4/11  101     +8.12       +7.91   -0.21    +8.03  -0.09
+   4/21  111    +11.65      +11.57   -0.08   +11.58  -0.07
+   5/ 1  121    +14.90      +14.89   -0.01   +14.83  -0.07
+   5/11  131    +17.72      +17.77   +0.06   +17.67  -0.05
+   5/21  141    +20.07      +20.13   +0.06   +20.02  -0.05
+   6/ 1  152    +21.97      +22.03   +0.06   +21.95  -0.02
+   6/11  162    +23.03      +23.08   +0.04   +23.04  +0.00
+   6/21  172    +23.43      +23.44   +0.01   +23.45  +0.02
+   7/ 1  182    +23.15      +23.11   -0.04   +23.18  +0.03
+   7/11  192    +22.18      +22.10   -0.09   +22.23  +0.04
+   7/21  202    +20.60      +20.43   -0.17   +20.64  +0.04
+   8/ 1  213    +18.17      +17.91   -0.26   +18.22  +0.06
+   8/11  223    +15.45      +15.05   -0.40   +15.51  +0.06
+   8/21  233    +12.32      +11.75   -0.57   +12.38  +0.06
+   9/ 1  244     +8.50       +7.72   -0.78    +8.57  +0.07
+   9/11  254     +4.80       +3.82   -0.98    +4.87  +0.07
+   9/21  264     +0.95       -0.20   -1.15    +1.03  +0.08
+  10/ 1  274     -2.95       -4.21   -1.26    -2.87  +0.08
+  10/11  284     -6.80       -8.10   -1.30    -6.71  +0.09
+  10/21  294    -10.48      -11.75   -1.27   -10.42  +0.07
+  11/ 1  305    -14.23      -15.36   -1.12   -14.19  +0.04
+  11/11  315    -17.25      -18.16   -0.91   -17.22  +0.03
+  11/21  325    -19.78      -20.43   -0.65   -19.76  +0.02
+  12/ 1  335    -21.72      -22.10   -0.38   -21.69  +0.03
+  12/11  345    -22.95      -23.11   -0.16   -22.93  +0.02
+  12/21  355    -23.43      -23.44   -0.01   -23.42  +0.01
+worst error against the published table over these 36 dates: sine formula 1.30 deg, Spencer series 0.09 deg
+worst sine-formula error by month: 1:0.06 2:0.35 3:0.47 4:0.28 5:0.06 6:0.06 7:0.17 8:0.57 9:1.15 10:1.30 11:1.12 12:0.38
+original printed 1st-of-month values against the published table:
+   month  1 printed  -23.0 published -23.07 diff +0.07
+   month  2 printed  -17.5 published -17.33 diff -0.17
+   month  3 printed   -8.3 published  -7.82 diff -0.48
+   month  4 printed   +4.0 published  +4.30 diff -0.30
+   month  5 printed  +14.9 published +14.90 diff +0.00
+   month  6 printed  +22.0 published +21.97 diff +0.03
+   month  7 printed  +23.1 published +23.15 diff -0.05
+   month  8 printed  +17.9 published +18.17 diff -0.27
+   month  9 printed   +7.7 published  +8.50 diff -0.80
+   month 10 printed   -4.2 published  -2.95 diff -1.25
+   month 11 printed  -15.4 published -14.23 diff -1.17
+   month 12 printed  -22.1 published -21.72 diff -0.38
+worst original-table error 1.25 deg = 139 km of latitude
+corrected 1st-of-month table (published, rounded 0.1 deg): 1:-23.1 2:-17.3 3:-7.8 4:+4.3 5:+14.9 6:+22.0 7:+23.1 8:+18.2 9:+8.5 10:-3.0 11:-14.2 12:-21.7
+Polaris offset 0.62 deg in 2026 (sterngucker.de excerpt; Britannica: closest about 2100) -> latitude from Polaris good to +-0.62 deg = +-69 km, unless corrected
+  Alberta 4 deg of longitude at 49.69 N = 288 km
+  Alberta 4 deg of longitude at 52.27 N = 272 km
+  Alberta 4 deg of longitude at 55.17 N = 254 km
+longitude: 1 deg of longitude = 68.1 km at 52.27 N; 111.3 km at equator; 4 deg = 272 km at 52.27 N, 341 km at 40 N, 445 km at equator
+15 deg/hour: 1 minute of time = 0.25 deg = 17.0 km at 52.27 N
+   4 deg at 25 N = 404 km
+   4 deg at 30 N = 386 km
+   4 deg at 35 N = 365 km
+   4 deg at 40 N = 341 km
+   4 deg at 45 N = 315 km
+   4 deg at 47 N = 304 km
+equation of time extremes: max +16.4 min on day 305; min -14.3 min on day 45
+  => original 'up to about +-16 min' is the larger of the two extremes (+16.4 early Nov... check) ; swing = 30.6 min = 7.7 deg
+  equinox: tips E/N (-1.634, 1.292) and (1.634, 1.292); bisector azimuth 180.00 deg from north (true north = 0 or 180); chord direction 0.00 deg
+  June: tips E/N (-0.912, 0.379) and (0.912, 0.379); bisector azimuth 180.00 deg from north (true north = 0 or 180); chord direction 0.00 deg
+  December: tips E/N (-7.874, 9.183) and (7.874, 9.183); bisector azimuth 180.00 deg from north (true north = 0 or 180); chord direction -0.00 deg
+  equinox, declination changes by 0.0 deg between the marks (about 0.39 deg per day): north error 0.000 deg
+  equinox, declination changes by 0.1 deg between the marks (about 0.39 deg per day): north error 0.116 deg
+  equinox, declination changes by 0.2 deg between the marks (about 0.39 deg per day): north error 0.231 deg
+  equinox, declination changes by 0.4 deg between the marks (about 0.39 deg per day): north error 0.463 deg
+  mark error 5 mm on a mark midpoint 1.2 m from the stake: bearing error 0.24 deg; with the sun's fuzzy edge (+-10 mm) 0.48 deg
+
+=== T15 setting out: diagonal test sensitivity (7.9) and exercise 7.4 ===
+   8 x 10 m (diag 12.81): corner error 0.05 deg -> diagonals differ 5.5 mm (formula 2abe/d = 10.9 mm)
+   8 x 10 m (diag 12.81): corner error 0.10 deg -> diagonals differ 10.9 mm (formula 2abe/d = 21.8 mm)
+   8 x 10 m (diag 12.81): corner error 0.50 deg -> diagonals differ 54.6 mm (formula 2abe/d = 109.0 mm)
+   9 x 12 m (diag 15.00): corner error 0.05 deg -> diagonals differ 6.3 mm (formula 2abe/d = 12.6 mm)
+   9 x 12 m (diag 15.00): corner error 0.10 deg -> diagonals differ 12.6 mm (formula 2abe/d = 25.1 mm)
+   9 x 12 m (diag 15.00): corner error 0.50 deg -> diagonals differ 63.0 mm (formula 2abe/d = 125.7 mm)
+  12 x 16 m (diag 20.00): corner error 0.05 deg -> diagonals differ 8.4 mm (formula 2abe/d = 16.8 mm)
+  12 x 16 m (diag 20.00): corner error 0.10 deg -> diagonals differ 16.8 mm (formula 2abe/d = 33.5 mm)
+  12 x 16 m (diag 20.00): corner error 0.50 deg -> diagonals differ 84.0 mm (formula 2abe/d = 167.6 mm)
+  20 x 20 m (diag 28.28): corner error 0.05 deg -> diagonals differ 12.3 mm (formula 2abe/d = 24.7 mm)
+  20 x 20 m (diag 28.28): corner error 0.10 deg -> diagonals differ 24.7 mm (formula 2abe/d = 49.4 mm)
+  20 x 20 m (diag 28.28): corner error 0.50 deg -> diagonals differ 123.7 mm (formula 2abe/d = 246.8 mm)
+single misplaced corner: diagonals differ by 0.500 of the parallelogram formula (about one half)
+exercise 7.4: assuming a 20 x 20 m square: corner error e = 0.0070 rad = 0.40 deg
+  a 1 cm diagonal difference in a 20 x 20 m square = corner error 0.020 deg = 7.1 mm of side shift at 20 m
+  and the original rule 'adjust if unequal by more than 1 cm in 10 m' (1 in 1000): for a 10 x 10 m room that means a diagonal difference of 14.1 mm
+   10 x 10 m: corner error 1 part in 1000 (0.0573 deg) -> diagonal difference 14.1 mm
+   20 x 20 m: corner error 1 part in 1000 (0.0573 deg) -> diagonal difference 28.3 mm
+   30 x 40 m: corner error 1 part in 1000 (0.0573 deg) -> diagonal difference 48.0 mm
+
+=== T16 teaching plan arithmetic (Part 9, own addition) ===
+   1 Cord, rod, standard length; measure twice                   3 h
+   2 Rope square 3-4-5 and 5-12-13; diagonals                    3 h
+   3 Chain a line on slope; stepping; pacing calibration         4 h
+   4 Ranging, offsets, area by triangles and offsets             4 h
+   5 Water level and levelling run with closing check            6 h
+   6 Compass traverse, Bowditch, shoelace area                   6 h
+   7 Heights: staff, shadow, clinometer; river width             3 h
+   8 Latitude from the noon sun; true north from shadow          3 h
+   9 Field book, fair copy, map and profile                      4 h
+   10 Assessment: closed level loop and traverse                 6 h
+total 42 contact hours; at 3 h per session = 14 sessions; two sessions a week = 7 weeks
+one survey party = 4 people (instrument, rod, booker, tape/chain). A class of 12 = 3 parties; the closed loop (1 km at 60 m sights) takes ~17 set-ups
+1 km loop at 12 set-ups x 6 min = 1.7 h per party for the level run
+a 10 mm line spacing on an A4-equivalent (297 mm) page gives about 27 lines; a level run of 17 set-ups uses about 40 lines (2 per set-up + checks)
+
+=== T17 new exercises (answers used in the chapter) ===
+X1: sum BS 6.501 sum FS 6.507 misclosure -0.006 m = -6.0 mm; run 320 m; tolerance 10 sqrt(km) = 5.7 mm
+   running elevations: ['50.000', '50.514', '49.859', '50.470', '49.994']
+X2: sum N +0.015 sum E -1.745 closure 1.745 m = 1 in 172
+   adjusted vertices ['(0.00, 0.00)', '(0.58, 99.99)', '(86.88, 48.49)', '(0.00, 0.00)'] area 4329.7 m2
+X3: 72 deg at r = 15 m: chord 17.634 m
+X4: 1 Nov noon sun 24.5 deg south: z = 65.5; lat = -14.23 + 65.5 = 51.27 N (published declination); with the original table value -15.4: 50.1 N
+X5: Edmonton 21 Dec: altitude 13.01 deg; 1.5 m stake shadow 6.49 m
+X6: 1 in 250 over 1800 m: fall 7.2 m; angle 0.229 deg; percent 0.4
+X7: average end areas 91.2 m3; prismoidal 92.8 m3; spoil with 25 % swell 116.0 m3 (from prismoidal)
+X8: 12x16 m diagonals 20.034/19.987: diff 0.047 m; corner error 0.00245 rad = 0.140 deg (shear model) up to 0.281 deg (one peg); 1 in 409
+X9: AB 25, BC 40, CD 52: width = 32.5 m
+X10: pace 0.7463 m; 410 paces = 306.0 m
+X11: w=4: simpson 72.0 trapezoid 70.0
+X12: 1 Nov equation of time +16.4 min: sundial noon at 12:00 - 16.4 min = 11:43.6 (mean solar time)
+
+=== T18 small items quoted in the chapter ===
+chord of 5 deg at r = 10 m: 0.8724 m
+staff leaning 2 deg reads 0.061 % long = 1.8 mm at 3 m
+staff leaning 10 deg reads 1.519 % long = 45.6 mm at 3 m
+45 deg method: 1 deg error: tan46/tan45 = 1.0355
+sound: 3 s at 20 C 1030 m (3.0 % high vs 1000), at -20 C 958 m (4.2 % low)
+tolerance 20 mm sqrt(0.32 km) = 11.3 mm
+A-frame/plumb: 1 mm on a 1.5 m bar = 1 in 1500
+equilateral triangle side 100: 4330.1 m2
+pentagon etc ok
+
+=== T19 linear interpolation of declination between dates 10 days apart (Spencer series as proxy) ===
+worst linear-interpolation error 0.098 deg at day 356
+
+TOTAL: 143 checks passed, 0 failed
