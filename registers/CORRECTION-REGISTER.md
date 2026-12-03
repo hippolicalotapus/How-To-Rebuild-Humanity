@@ -120,3 +120,11 @@ Approval meaning changed: "Owner-approved" (write as additive note, banner "Not 
 | C-A02-6 | Unchecked claim | Vol02 Ch3 s3.4.5 | Weevils dormant below ~10 C, die after days at about -15 C | Flag unverified; Canadian Grain Commission PDF was unreachable (robots.txt) | none read | Open for X4 |
 | C-A02-7 | Consistency check | Vol02 Ch3 s3.9.2 | 650 kg/m3, ~400 kg per 1 x 1 x 0.6 m bin | No change (650 x 0.6 = 390) | review/calc/a02_storage_checks.py | Noted |
 | C-A04-CH-1 | Source difference (additive note) | Vol04 Ch2 s1.2 | Mound yield 10-20 % of dry wood weight | Keep original; note FAO 63 ch.6 gives 1 t per 4 t (25 %) good practice and 1 t per 6 t (16.7 %) common; plan a first burn at the original figure | FAO fao.org/4/x5328e/x5328e07.htm, review/calc/a04_charcoal_checks.py | Noted, Tier 1 additive; open for X4 primary-source check |
+
+## A02 livestock winter chapter (added 2026-12-03, development/A02/A02-ch-livestock-winter-feed-water-and-shelter-20261203T230500Z.md)
+
+| ID | Type | Location | Original says | Proposed note | Evidence | Status |
+|---|---|---|---|---|---|---|
+| C-A02-8 | External source units | NDSU release reprinted at Alberta Farmer Express (2022-12-31) | "increase TDN by one per cent for each degree below the LCT"; example: 5 degrees below LCT gives +9 % TDN | The example reconciles only if degrees are Fahrenheit (5 C = 9 F). BeefResearch Canada states 2 % per degree C. Chapter uses 2 % per C (1.8 % variant) | review/calc/a02_livestock_winter_checks.py L2 | Noted; not used as a correction to an original; Tier 2 style (primary NDSU page not read) |
+| C-A02-9 | External source ambiguity | same | Adds percentage points to a 50 % TDN diet (50 to 59 = +18 % relative) | Treat energy-requirement multiplier as relative (BeefResearch); flag that NDSU reading is higher | script L2 | Noted |
+| C-A02-10 | Not yet compared | Vol02 Ch5 (livestock) vs the new chapter | Original Ch5 not compared line by line in this run | Next A02 run: compare Ch5 feed, water and sheltering figures with the chapter and log differences additively | none | Open |

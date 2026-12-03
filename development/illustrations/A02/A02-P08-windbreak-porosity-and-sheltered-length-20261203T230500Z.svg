@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300" font-family="sans-serif" font-size="11">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="black"/></marker></defs>
+<text x="280.0" y="20" text-anchor="middle" font-size="13" font-weight="bold">A02-P08  Windbreak fence: height, porosity and sheltered length</text>
+<line x1="20" y1="200" x2="540" y2="200" stroke="black" stroke-width="1.5"/>
+<rect x="100" y="164" width="3" height="36" fill="black"/>
+<rect x="105" y="164" width="3" height="36" fill="black"/>
+<rect x="110" y="164" width="3" height="36" fill="black"/>
+<rect x="115" y="164" width="3" height="36" fill="black"/>
+<rect x="120" y="164" width="3" height="36" fill="black"/>
+<rect x="125" y="164" width="3" height="36" fill="black"/>
+<rect x="130" y="164" width="3" height="36" fill="black"/>
+<line x1="90" y1="164" x2="90" y2="200" stroke="black" stroke-width="0.8"/><text x="86" y="216" text-anchor="end">h = 2.4 m</text>
+<line x1="30" y1="150" x2="70" y2="150" stroke="black" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="30" y1="164" x2="70" y2="164" stroke="black" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="30" y1="178" x2="70" y2="178" stroke="black" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="40" y="138">wind</text>
+<line x1="132" y1="222" x2="266.4" y2="222" stroke="black" stroke-width="1.5"/><line x1="266.4" y1="222" x2="300.0" y2="222" stroke="black" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="132" y="240" text-anchor="middle">0</text><text x="258.4" y="240" text-anchor="end">8h = 19.2 m</text><text x="304.0" y="240" text-anchor="start">10h = 24 m</text>
+<text x="246.0" y="160" text-anchor="middle">sheltered zone downwind: 8 to 10 x fence height</text>
+<text x="280.0" y="264" text-anchor="middle">Horizontal scale 1 m = 7 px; fence drawn about 2x too tall for legibility.</text>
+<text x="280.0" y="280" text-anchor="middle">Slat gaps leave 25 to 33 % of the face open (a solid fence makes eddies behind it).</text>
+<text x="280.0" y="296" text-anchor="middle">Source: BeefResearch Canada, read 2026-12-03. Draft, not field-tested, not specialist-reviewed.</text>
+</svg>

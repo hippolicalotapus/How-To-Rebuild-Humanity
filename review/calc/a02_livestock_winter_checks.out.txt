@@ -1,0 +1,89 @@
+== L1 effective (wind-chill) temperature ==
+air -15 C, wind 30 km/h -> -26.0 C
+air -20 C, wind 10 km/h -> -27.2 C
+air -25 C, wind 20 km/h -> -36.8 C
+air -30 C, wind 30 km/h -> -45.6 C
+air -5 C, wind 40 km/h -> -14.1 C
+PASS NDSU example -15 C / 30 km/h: got -26.0443 want -26.0000 tol 0.2
+PASS calm: wind chill at 5 km/h and 0 C: got -1.5894 want -1.5894 tol 1e-09
+== L2 energy multiplier f = 1 + m*k*(LCT - Teff) ==
+k=0.020/C (BeefResearch), 0.018/C (NDSU 1 %/F x 1.8 F/C); m = maintenance share of total need (1.0 = whole need scaled, conservative)
+Teff  -10 C  heavy coat: k.02 1.040 k.018 1.036 m=0.8 1.032  |  wet coat 1.500
+Teff  -15 C  heavy coat: k.02 1.140 k.018 1.126 m=0.8 1.112  |  wet coat 1.600
+Teff  -20 C  heavy coat: k.02 1.240 k.018 1.216 m=0.8 1.192  |  wet coat 1.700
+Teff  -26 C  heavy coat: k.02 1.360 k.018 1.324 m=0.8 1.288  |  wet coat 1.820
+Teff  -30 C  heavy coat: k.02 1.440 k.018 1.396 m=0.8 1.352  |  wet coat 1.900
+Teff  -35 C  heavy coat: k.02 1.540 k.018 1.486 m=0.8 1.432  |  wet coat 2.000
+PASS f at -26.04, heavy coat, k .02: got 1.3608 want 1.3608 tol 1e-09
+PASS f value: got 1.3608 want 1.3608 tol 0.0001
+PASS NDSU units: 5 C = 9 F: got 9.0000 want 9.0000 tol 1e-09
+PASS wet coat at -5 C equals dry heavy coat at: got 1.4000 want 1.4000 tol 1e-09
+A wet coat at -5 C costs the same extra energy (+40 %) as a dry heavy coat at -28 C.
+Intake ceiling +25 % reached at effective T = -20.5 C (k .02) and -21.9 C (k .018); below that hay alone cannot meet the need
+PASS deficit onset: got -20.5000 want -20.5000 tol 1e-09
+== L3 one cow on a -26 C effective day ==
+base DMI 11.00 kg DM; need at f 1.3608: 14.969 kg DM-equivalent of the same hay; ceiling (+25 %) 13.750
+shortfall 1.219 kg hay DM = 0.670 kg TDN -> barley 0.838 kg DM = 0.952 kg as fed
+PASS base DMI: got 11.0000 want 11.0000 tol 1e-09
+PASS need: got 14.9688 want 14.9690 tol 0.005
+PASS shortfall: got 1.2188 want 1.2190 tol 0.005
+PASS TDN shortfall: got 0.6703 want 0.6700 tol 0.005
+PASS grain as fed: got 0.9522 want 0.9520 tol 0.01
+midday air -20 C: rule-of-thumb extra grain 0.00 kg
+midday air -25 C: rule-of-thumb extra grain 0.45 kg
+midday air -30 C: rule-of-thumb extra grain 0.90 kg
+midday air -35 C: rule-of-thumb extra grain 1.35 kg
+midday air -40 C: rule-of-thumb extra grain 1.80 kg
+PASS rule at -30 C is 0.9 kg (2 lb): got 0.9000 want 0.9000 tol 1e-09
+The rule uses midday AIR temperature; my figure uses effective temperature; they agree only loosely - treat both as a start, then watch body condition.
+== L4 season budget, 20 cows, 180 feeding days (ILLUSTRATIVE climate mix, not Alberta normals) ==
+mean multiplier 1.0900
+PASS mean f: got 1.0900 want 1.0900 tol 0.0015
+per head: DM 11.99 kg/d, as fed 13.62, with 15% feeding waste 16.03 kg/d, season 2885 kg
+PASS per head season: got 2885.2941 want 2885.0000 tol 8.0
+herd 57.7 t fed; with 10% reserve and 5% storage loss, store 66.8 t
+PASS store tonnes: got 66.8173 want 66.8000 tol 0.4
+  density 150 kg/m3 (small square bales or loose stack): 445 m3
+  density 110 kg/m3 (round bales stacked, ASSUMED): 607 m3
+  density 80 kg/m3 (loose hay, ASSUMED): 835 m3
+  Densities are ASSUMED and must be replaced by weighing sample bales and measuring the stack.
+  feeding waste 5%: as fed per head per day 14.34 kg; season for herd 51.6 t
+  feeding waste 15%: as fed per head per day 16.03 kg; season for herd 57.7 t
+  feeding waste 20%: as fed per head per day 17.03 kg; season for herd 61.3 t
+  feeding waste 40%: as fed per head per day 22.71 kg; season for herd 81.8 t
+PASS 40% waste vs 5%: got 1.5833 want 1.5833 tol 0.001
+carrying capacity of 30 t of stored hay: 8.98 head -> 8 whole head with the reserve
+PASS capacity: got 8.9797 want 8.9800 tol 0.05
+Shortfall table: stored hay for 20 cows, 180 days:
+  20 t -> carries 6.0 cows with the reserve; 15 to sell or eat before winter
+  30 t -> carries 9.0 cows with the reserve; 12 to sell or eat before winter
+  45 t -> carries 13.5 cows with the reserve; 7 to sell or eat before winter
+  60 t -> carries 18.0 cows with the reserve; 3 to sell or eat before winter
+  67 t -> carries 20.1 cows with the reserve; 0 to sell or eat before winter
+field-to-mouth: 1.238 kg stored per kg eaten (waste 15%, storage loss 5%)
+PASS compounding: got 1.2384 want 1.2383 tol 0.001
+== L5 water ==
+WVU rule 1 US gal per 100 lb per day = 8.35 L per 100 kg
+PASS L per 100 kg: got 8.3454 want 8.3450 tol 0.005
+500 kg non-lactating cow: 41.7 L/day (inside the 22-75 L range of Saskatchewan)
+PASS cow water: got 41.7270 want 41.7000 tol 0.1
+20 cows: 835 L/day; 3-day tank with 15 % margin: 2.88 m3
+PASS tank: got 2.8792 want 2.8800 tol 0.01
+fresh snow at 100 kg/m3 (ASSUMED): 0.42 m3 per cow-day; 20 cows 8.3 m3; at 0.20 m depth 42 m2 of snow per day
+PASS snow volume per cow: got 0.4173 want 0.4170 tol 0.001
+heat to bring 41.7 L from 0 C to 38 C: 6.6 MJ; extra to melt snow first: 13.9 MJ (upper bound; fermentation heat offsets part; Alberta studies cited by Saskatchewan found no performance loss in cows)
+PASS warm: got 6.6374 want 6.6300 tol 0.02
+PASS melt: got 13.9368 want 13.9300 tol 0.02
+horse using snow at 6-10 x volume: 2.40-4.00 m3 of snow for 40 L of water (source: 6-10 x volume)
+== L6 windbreak == fence height 2.4 m: protected length 19.2-24.0 m downwind at porosity 25-33 %
+PASS protected min: got 19.2000 want 19.2000 tol 1e-09
+PASS protected max: got 24.0000 want 24.0000 tol 1e-09
+== L7 relative maintenance by body weight^0.75 (ASSUMED scaling) vs 500 kg cow, and DM intake at assumed % BW ==
+cow           500 kg  relative maintenance 1.000  DM at 2.2% BW 11.00 kg/day  hay as fed 12.50 kg/day
+ewe            70 kg  relative maintenance 0.229  DM at 2.5% BW 1.75 kg/day  hay as fed 1.99 kg/day
+horse         500 kg  relative maintenance 1.000  DM at 2.0% BW 10.00 kg/day  hay as fed 11.36 kg/day
+calf 200 kg   200 kg  relative maintenance 0.503  DM at 2.5% BW 5.00 kg/day  hay as fed 5.68 kg/day
+PASS ewe relative: got 0.2289 want 0.2289 tol 0.001
+Intake percentages for ewe, horse, calf are ASSUMED typical values; no cold multiplier is applied to them because no source was read.
+
+FAILS: none
