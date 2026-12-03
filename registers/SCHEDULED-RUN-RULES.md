@@ -21,3 +21,6 @@ A volume is complete only when every planned chapter is written to the 20-elemen
 
 ## Honest reporting
 The handoff states what was actually written this run, what was checked and how, and what remains. Distinguish completed work from proposed work.
+
+## Standing decisions (read before each run)
+Read every file in handoffs/decisions/. They bind all runs: DECISION-001 (Collection D scope, B/C chapter lists), DECISION-002 (correction tiers, review banner rule, no spend). Tier 1 corrections may be written into chapters as additive notes now; Tier 2 only after X4 records a primary source; Tier 3 not at all.

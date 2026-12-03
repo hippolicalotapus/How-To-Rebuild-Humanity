@@ -25,3 +25,6 @@ For every volume, extracted section bytes plus addendum bytes equal the original
 - Section (Cnn) and addendum files carry pass numbers (pass2–pass5); the original files already incorporate those passes. Pass-by-pass history of earlier revisions is not in the archive.
 - ZIP also holds expansions/ (R01–R11, S01–S09 README placeholders), editorial/inventory.json, TOOLMAKING.md, illustrations/README.md; these were not audited here.
 - Duplicate V01 chapter number noted in ZIP PROJECT-STATUS.md; not yet reconciled.
+
+## Reassembly test 2026-12-03
+Byte-for-byte reassembly performed: all ten originals match SHA256SUMS; every section and addendum in editorial/inventory.json is an exact contiguous substring of its original, with 0 missing, 0 overlaps and 0 gaps. The 2-byte residue is two leading newlines (0x0A 0x0A). Open item closed. See handoffs/decisions/DECISION-002-corrections-reassembly-and-review.md.
