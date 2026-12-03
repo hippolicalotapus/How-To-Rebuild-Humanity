@@ -1,0 +1,84 @@
+TABLE_LOADS
+| Tier | Load (assumed) | Watts | h/day | Wh/day |
+|---|---|---|---|---|
+| 0 | Medical oxygen concentrator (example only; use device label) | 300 | 24 | 7,200 |
+| 1 | LED lamps, 3 x 5 W, 5 h | 15 | 5 | 75 |
+| 1 | Radio, 3 W, 4 h | 3 | 4 | 12 |
+| 1 | Phone/radio charging (30 Wh/day total) | 30 | 1 | 30 |
+| 2 | Well pump 750 W run, 1 h/day (surge not counted) | 750 | 1 | 750 |
+| 3 | Refrigerator, label ~1.0 kWh/day | 1000 | 1 | 1,000 |
+| 3 | Chest freezer, label ~0.8 kWh/day | 800 | 1 | 800 |
+| 4 | Furnace/stove blower 250 W, 10 h | 250 | 10 | 2,500 |
+
+TABLE_CUM
+| Served through tier | Cumulative Wh/day | kWh/day |
+|---|---|---|
+| 0 | 7,200 | 7.20 |
+| 1 | 7,317 | 7.32 |
+| 2 | 8,067 | 8.07 |
+| 3 | 9,867 | 9.87 |
+| 4 | 12,367 | 12.37 |
+
+TABLE_BANK
+| Batteries (12 V 100 Ah) | Nominal Wh | Usable DC Wh @50% DoD | Deliverable AC Wh (x0.85) |
+|---|---|---|---|
+| 1 | 1,200 | 600 | 510 |
+| 2 | 2,400 | 1,200 | 1,020 |
+| 4 | 4,800 | 2,400 | 2,040 |
+| 8 | 9,600 | 4,800 | 4,080 |
+
+TABLE_AUTONOMY (hours, AC loads, bank of 4 = 2040 Wh; daily need excluding tier 0 oxygen)
+| Tiers served | Wh/day (excl. tier 0) | Days on 4 batteries | Days on 8 batteries |
+|---|---|---|---|
+| 1..1 | 117 | 17.44 | 34.87 |
+| 1..2 | 867 | 2.35 | 4.71 |
+| 1..3 | 2,667 | 0.76 | 1.53 |
+| 1..4 | 5,167 | 0.39 | 0.79 |
+
+TABLE_DOD (days of tier 1 only, 4 batteries, effect of DoD)
+| DoD | Usable AC Wh | Days (tier 1 = 117 Wh/day) |
+|---|---|---|
+| 30% | 1,224 | 10.5 |
+| 50% | 2,040 | 17.4 |
+| 80% | 3,264 | 27.9 |
+
+OXY: 4 batteries run a 300 W load for 6.8 h
+
+GAS kWh/L = 8.90
+TABLE_ETA
+| Load fraction | Assumed electrical efficiency | L fuel per kWh delivered |
+|---|---|---|
+| <25% | 8% | 1.40 |
+| 25-50% | 15% | 0.75 |
+| >=50% | 20% | 0.56 |
+
+TABLE_FUEL (daily need = tier 1-4 excluding oxygen; 5,000 Wh? computed)
+Daily energy E=5.167 kWh
+A continuous: avg load 215 W = 14% of 1.5 kW -> eta 0.08 -> 7.3 L/day
+B batch via battery: gen output 6.89 kWh at 1.0 kW -> 6.9 h run, eta 0.20 -> 3.9 L/day
+  3 d: A 22 L, B 12 L
+  7 d: A 51 L, B 27 L
+  30 d: A 218 L, B 116 L
+TABLE_FUELDAYS
+| Days | Continuous (A) L | Batch (B) L |
+|---|---|---|
+| 3 | 22 | 12 |
+| 7 | 51 | 27 |
+| 30 | 218 | 116 |
+
+ICE: heat gain 40 W = 3456 kJ/day -> 10.3 kg ice melted/day (latent only)
+  leak 20 W -> 5.2 kg/day
+  leak 40 W -> 10.3 kg/day
+  leak 80 W -> 20.7 kg/day
+1 kg ice = 0.0928 kWh thermal
+HUMAN 75 W x 1 h x chain eff 0.6 = 45 Wh electrical; phones(15 Wh each)=3.0
+HUMAN 100 W x 1 h x chain eff 0.6 = 60 Wh electrical; phones(15 Wh each)=4.0
+HUMAN 75 W x 1 h x chain eff 0.4 = 30 Wh electrical; phones(15 Wh each)=2.0
+
+TABLE_DROP (copper, 12 V, round trip length 2L, load current I)
+| Wire mm2 | L (one way m) | I (A) | Drop V | % of 12 V |
+|---|---|---|---|---|
+| 2.5 | 5 | 10 | 0.69 | 5.7 |
+| 2.5 | 10 | 10 | 1.38 | 11.5 |
+| 4 | 10 | 10 | 0.86 | 7.2 |
+| 6 | 10 | 20 | 1.15 | 9.6 |
