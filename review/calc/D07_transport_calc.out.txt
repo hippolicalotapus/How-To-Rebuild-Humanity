@@ -1,0 +1,69 @@
+T1 draw force (N) for 1000 kg total mass = 9.81*1000*(Crr cos+sin)
+surface;Crr;0%;2%;5%;10%
+iron wheel on iron rail (upper of mine-car range);0.0065;64;260;554;1040
+rolled gravel (car tyre value);0.02;196;392;686;1171
+unpaved road (car tyre value);0.05;490;687;980;1464
+medium-hard soil;0.08;785;981;1274;1757
+soft sand;0.3;2943;3139;3429;3905
+
+T2 payload per animal (kg) = F_s/(g*(Crr cos+sin)) - tare ; animal 500 kg, k=0.10, F_s= 490.5 N ; tare 150 kg
+surface;Crr;0%;1%;2%;5%;10%
+iron wheel on iron rail (upper of mine-car range);0.0065;7542;2880;1737;736;322
+rolled gravel (car tyre value);0.02;2350;1517;1100;565;269
+unpaved road (car tyre value);0.05;850;683;564;351;185
+medium-hard soil;0.08;475;406;350;235;129
+soft sand;0.3;17;11;6;0;0
+k=0.12 check, Crr .05 level payload: 1050
+
+T3 axle friction increment mu*r/R, R=0.5 m
+dry metal on wood;r=0.03;0.0180
+dry metal on wood;r=0.04;0.0240
+dry metal on wood;r=0.05;0.0300
+oiled steel on steel (proxy for greased);r=0.03;0.0018
+oiled steel on steel (proxy for greased);r=0.04;0.0024
+oiled steel on steel (proxy for greased);r=0.05;0.0030
+
+T4 self-running grade tan(theta)=Crr
+Crr 0.0065: 0.65 %
+Crr 0.02: 2.00 %
+Crr 0.05: 5.00 %
+Crr 0.08: 8.00 %
+
+T5 braking force to hold steady speed downhill, 1000 kg total: F=m g (sin - Crr cos), Crr=0.05
+2%: -294 N
+5%: 0 N
+10%: 488 N
+15%: 970 N
+
+T6 locked-wheel stop distance d=v^2/(2a), a=g(mu cos - sin); '-' = cannot stop
+v=4 km/h = 1.111 m/s
+dry earth;mu=0.65;0.10;0.11;0.11;0.13  (grades 0,5,10,15 %) metres
+wet earth (low end);mu=0.4;0.16;0.18;0.21;0.25  (grades 0,5,10,15 %) metres
+hard snow;mu=0.15;0.42;0.63;1.26;-  (grades 0,5,10,15 %) metres
+ice;mu=0.07;0.90;3.15;-;-  (grades 0,5,10,15 %) metres
+v=8 km/h = 2.222 m/s
+dry earth;mu=0.65;0.39;0.42;0.46;0.51  (grades 0,5,10,15 %) metres
+wet earth (low end);mu=0.4;0.63;0.72;0.84;1.02  (grades 0,5,10,15 %) metres
+hard snow;mu=0.15;1.68;2.52;5.06;-  (grades 0,5,10,15 %) metres
+ice;mu=0.07;3.60;12.60;-;-  (grades 0,5,10,15 %) metres
+
+T7 sled pull (N), 1000 kg, level, F=mu m g
+steel on ice;0.02;196
+waxed wood on wet snow;0.1;981
+wood on wood;0.3;2943
+wheeled ref Crr .05: 490   stage coach soft snow worst 0.073: 716
+
+T8 wheelbarrow: hand force = W a/b ; W=100 kg, a=0.4, b=1.2
+hand N 327.0 kgf 33.3 wheel N 654.0
+
+T9 grade gauge: lift h under 2.000 m straightedge -> grade %=100*h/L (small-angle; exact tan form)
+h=0.05 m: simple 2.50%  exact(sin form) 2.50%
+h=0.1 m: simple 5.00%  exact(sin form) 5.01%
+h=0.2 m: simple 10.00%  exact(sin form) 10.05%
+
+T10 day range & tonne-km, 24 km/day (pony test, A02 8.1), payload from T2
+Crr .05 level: payload 850 kg -> 20.40 t-km/day
+Crr .05 5%: payload 351 kg -> 8.41 t-km/day
+rail .0065 level: payload 7542 kg -> 181.02 t-km/day
+
+T11 field Crr from test: Crr=F/(m g) ; example pull 245 N, total 1000 kg: 0.025
