@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" font-family="sans-serif" font-size="12">
+<rect width="100%" height="100%" fill="white"/>
+<text x="320" y="22" text-anchor="middle" font-size="14" font-weight="bold">A10-P01 Plank on edge versus flat (same section, rectangular, solid wood)</text>
+<line x1="70" y1="380.0" x2="600" y2="380.0" stroke="#bbb"/><text x="64" y="384.0" text-anchor="end">0</text>
+<line x1="70" y1="337.5" x2="600" y2="337.5" stroke="#bbb"/><text x="64" y="341.5" text-anchor="end">8</text>
+<line x1="70" y1="295.0" x2="600" y2="295.0" stroke="#bbb"/><text x="64" y="299.0" text-anchor="end">16</text>
+<line x1="70" y1="252.5" x2="600" y2="252.5" stroke="#bbb"/><text x="64" y="256.5" text-anchor="end">24</text>
+<line x1="70" y1="210.0" x2="600" y2="210.0" stroke="#bbb"/><text x="64" y="214.0" text-anchor="end">32</text>
+<line x1="70" y1="167.5" x2="600" y2="167.5" stroke="#bbb"/><text x="64" y="171.5" text-anchor="end">40</text>
+<line x1="70" y1="125.0" x2="600" y2="125.0" stroke="#bbb"/><text x="64" y="129.0" text-anchor="end">48</text>
+<line x1="70" y1="82.5" x2="600" y2="82.5" stroke="#bbb"/><text x="64" y="86.5" text-anchor="end">56</text>
+<line x1="70" y1="40.0" x2="600" y2="40.0" stroke="#bbb"/><text x="64" y="44.0" text-anchor="end">64</text>
+<line x1="70.0" y1="40" x2="70.0" y2="380" stroke="#ddd"/><text x="70.0" y="396" text-anchor="middle">1</text>
+<line x1="145.71428571428572" y1="40" x2="145.71428571428572" y2="380" stroke="#ddd"/><text x="145.71428571428572" y="396" text-anchor="middle">2</text>
+<line x1="221.42857142857142" y1="40" x2="221.42857142857142" y2="380" stroke="#ddd"/><text x="221.42857142857142" y="396" text-anchor="middle">3</text>
+<line x1="297.1428571428571" y1="40" x2="297.1428571428571" y2="380" stroke="#ddd"/><text x="297.1428571428571" y="396" text-anchor="middle">4</text>
+<line x1="372.85714285714283" y1="40" x2="372.85714285714283" y2="380" stroke="#ddd"/><text x="372.85714285714283" y="396" text-anchor="middle">5</text>
+<line x1="448.57142857142856" y1="40" x2="448.57142857142856" y2="380" stroke="#ddd"/><text x="448.57142857142856" y="396" text-anchor="middle">6</text>
+<line x1="524.2857142857142" y1="40" x2="524.2857142857142" y2="380" stroke="#ddd"/><text x="524.2857142857142" y="396" text-anchor="middle">7</text>
+<line x1="600.0" y1="40" x2="600.0" y2="380" stroke="#ddd"/><text x="600.0" y="396" text-anchor="middle">8</text>
+<rect x="70" y="40" width="530" height="340" fill="none" stroke="black"/>
+<polyline points="70.0,374.7 77.6,374.2 85.1,373.6 92.7,373.1 100.3,372.6 107.9,372.0 115.4,371.5 123.0,371.0 130.6,370.4 138.1,369.9 145.7,369.4 153.3,368.8 160.9,368.3 168.4,367.8 176.0,367.2 183.6,366.7 191.1,366.2 198.7,365.7 206.3,365.1 213.9,364.6 221.4,364.1 229.0,363.5 236.6,363.0 244.1,362.5 251.7,361.9 259.3,361.4 266.9,360.9 274.4,360.3 282.0,359.8 289.6,359.3 297.1,358.8 304.7,358.2 312.3,357.7 319.9,357.2 327.4,356.6 335.0,356.1 342.6,355.6 350.1,355.0 357.7,354.5 365.3,354.0 372.9,353.4 380.4,352.9 388.0,352.4 395.6,351.8 403.1,351.3 410.7,350.8 418.3,350.2 425.9,349.7 433.4,349.2 441.0,348.7 448.6,348.1 456.1,347.6 463.7,347.1 471.3,346.5 478.9,346.0 486.4,345.5 494.0,344.9 501.6,344.4 509.1,343.9 516.7,343.3 524.3,342.8 531.9,342.3 539.4,341.8 547.0,341.2 554.6,340.7 562.1,340.2 569.7,339.6 577.3,339.1 584.9,338.6 592.4,338.0 600.0,337.5" fill="none" stroke="black" stroke-width="2"/>
+<polyline points="70.0,374.7 77.6,373.6 85.1,372.4 92.7,371.0 100.3,369.6 107.9,368.0 115.4,366.4 123.0,364.6 130.6,362.8 138.1,360.8 145.7,358.8 153.3,356.6 160.9,354.3 168.4,351.9 176.0,349.4 183.6,346.8 191.1,344.1 198.7,341.3 206.3,338.4 213.9,335.3 221.4,332.2 229.0,328.9 236.6,325.6 244.1,322.1 251.7,318.6 259.3,314.9 266.9,311.1 274.4,307.3 282.0,303.3 289.6,299.2 297.1,295.0 304.7,290.7 312.3,286.3 319.9,281.8 327.4,277.1 335.0,272.4 342.6,267.6 350.1,262.6 357.7,257.6 365.3,252.4 372.9,247.2 380.4,241.8 388.0,236.3 395.6,230.8 403.1,225.1 410.7,219.3 418.3,213.4 425.9,207.4 433.4,201.3 441.0,195.1 448.6,188.8 456.1,182.3 463.7,175.8 471.3,169.1 478.9,162.4 486.4,155.5 494.0,148.6 501.6,141.5 509.1,134.3 516.7,127.1 524.3,119.7 531.9,112.2 539.4,104.6 547.0,96.9 554.6,89.1 562.1,81.2 569.7,73.1 577.3,65.0 584.9,56.8 592.4,48.4 600.0,40.0" fill="none" stroke="black" stroke-width="2" stroke-dasharray="7,4"/>
+<circle cx="221.42857142857142" cy="332.1875" r="4" fill="black"/><text x="240" y="260">d/b = 3 (dot): strength x3, stiffness x9</text><line x1="222" y1="325" x2="250" y2="264" stroke="black"/>
+<text x="330" y="300">solid line: strength ratio = d/b</text>
+<text x="85.14285714285714" y="103.75">dashed line: stiffness ratio = (d/b)&#178;</text>
+<text x="335" y="416" text-anchor="middle">d/b = depth in load direction when on edge (d) divided by width (b)   [dimensionless]</text>
+<text x="14" y="210" transform="rotate(-90 14 210)" text-anchor="middle">on-edge value divided by flat value</text>
+<text x="320" y="436" text-anchor="middle" font-size="11">Not to scale as a drawing; plotted from S=bd&#178;/6 and I=bd&#179;/12 (rectangular solid wood).</text><text x="320" y="452" text-anchor="middle" font-size="11">Examples: 38x89 d/b 2.34; 38x140 d/b 3.68; 38x235 d/b 6.18. Draft; no print proof.</text>
+</svg>
