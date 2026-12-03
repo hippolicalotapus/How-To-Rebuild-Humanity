@@ -1,0 +1,59 @@
+PASS external cap volume 4 m dia, 1.2 m high, m3: got 8.4446, want 8.4445 +/- 0.001
+PASS inner wood pile (cover 0.15 m: a 1.85, h 1.05), m3: got 6.251, want 6.2511 +/- 0.001
+  mound stacked volume 6.25 m3
+  aspen: wood 1563 kg; charcoal 1:6 260 kg, 1:4 391 kg
+  birch: wood 2188 kg; charcoal 1:6 365 kg, 1:4 547 kg
+PASS aspen wood mass kg: got 1562.7, want 1562.8 +/- 0.2
+PASS aspen charcoal at 1:6 kg: got 260.46, want 260.5 +/- 0.1
+PASS aspen charcoal at 1:4 kg: got 390.69, want 390.7 +/- 0.1
+PASS birch wood mass kg: got 2187.8, want 2188 +/- 0.5
+PASS birch charcoal 1:6 kg: got 364.64, want 364.7 +/- 0.1
+PASS birch charcoal 1:4 kg: got 546.96, want 547 +/- 0.1
+PASS original aspen cord kg/stacked m3 (900-1000 kg over 3.62 m3), low: got 248.62, want 248.6 +/- 0.1
+PASS original aspen cord kg/stacked m3, high: got 276.24, want 276.2 +/- 0.1
+PASS 1:6 as percent: got 16.667, want 16.667 +/- 0.001
+PASS 1:4 as percent: got 25, want 25 +/- 1e-09
+  120 kg charcoal per stere with 480 kg wood/stere -> 25.0 %
+  120 kg charcoal per stere with 600 kg wood/stere -> 20.0 %
+  120 kg charcoal per stere with 720 kg wood/stere -> 16.7 %
+PASS wood per stere for 1:4 at 120 kg: got 480, want 480 +/- 1e-09
+PASS wood per stere for 1:6 at 120 kg: got 720, want 720 +/- 1e-09
+PASS circumference of 4 m base m: got 12.566, want 12.566 +/- 0.001
+PASS vent spacing 10 inlets m: got 1.2566, want 1.2566 +/- 0.001
+PASS vent spacing 6 inlets m: got 2.0944, want 2.0944 +/- 0.001
+PASS energy retained 1:4, 30 MJ/kg: got 0.48387, want 0.4839 +/- 0.001
+PASS energy retained 1:6, 27.5 MJ/kg: got 0.2957, want 0.2957 +/- 0.001
+PASS MJ per kg water from 15 C to steam: got 2.6128, want 2.6128 +/- 0.001
+PASS extra water per 1000 kg wet vs air-dry kg: got 250, want 250 +/- 1e-09
+PASS extra heat MJ: got 653.2, want 653.2 +/- 0.2
+PASS equivalent kg air-dry wood burnt: got 42.142, want 42.14 +/- 0.05
+PASS dry matter green kg: got 600, want 600 +/- 1e-09
+PASS charcoal from 1000 kg air-dry at 20 %: got 200, want 200 +/- 1e-09
+PASS charcoal from 1000 kg green at same dry-basis yield: got 141.18, want 141.2 +/- 0.1
+PASS loss versus air-dry percent: got 29.412, want 29.4 +/- 0.1
+PASS carbon retained at 20 % yield: got 0.37647, want 0.3765 +/- 0.001
+  bloom planning (charcoal 4-7 kg/kg, wood 4-6 x charcoal):
+   bloom 2 kg: charcoal 8-14; wood 32-84; aspen mounds at 1563 kg: 0.02-0.05
+   bloom 5 kg: charcoal 20-35; wood 80-210; aspen mounds at 1563 kg: 0.05-0.13
+   bloom 8 kg: charcoal 32-56; wood 128-336; aspen mounds at 1563 kg: 0.08-0.21
+   bloom 10 kg: charcoal 40-70; wood 160-420; aspen mounds at 1563 kg: 0.10-0.27
+PASS 8 kg bloom wood min kg: got 128, want 128 +/- 1e-09
+PASS 8 kg bloom wood max kg: got 336, want 336 +/- 1e-09
+PASS 8 kg bloom mound fraction max: got 0.21501, want 0.215 +/- 0.001
+PASS forging 8 h at 1-3 kg/h charcoal low: got 8, want 8 +/- 1e-09
+PASS forging 8 h high: got 24, want 24 +/- 1e-09
+PASS wood for 24 kg charcoal at 1:6: got 144, want 144 +/- 1e-09
+PASS bulk volume 100 kg at 160 kg/m3: got 0.625, want 0.625 +/- 1e-09
+PASS bulk volume 100 kg at 130 kg/m3: got 0.76923, want 0.7692 +/- 0.001
+PASS 200 L drum wood at 250 kg/m3 kg: got 50, want 50 +/- 1e-09
+PASS drum charcoal 1:6 kg: got 8.3333, want 8.33 +/- 0.01
+PASS drum charcoal 1:4 kg: got 12.5, want 12.5 +/- 1e-09
+PASS small mound external m3: got 2.2316, want 2.2316 +/- 0.001
+PASS small mound inner m3: got 1.6338, want 1.6338 +/- 0.001
+PASS small mound wood kg at 250: got 408.44, want 408.4 +/- 0.2
+PASS small mound charcoal low 1:6 kg: got 68.073, want 68.07 +/- 0.01
+PASS small mound charcoal high 1:4 kg: got 102.11, want 102.11 +/- 0.01
+PASS first bloom attempt 120 kg charcoal wood x6: got 720, want 720 +/- 1e-09
+PASS 260 kg bulk at 160: got 1.625, want 1.625 +/- 1e-09
+PASS 260 kg bulk at 130: got 2, want 2 +/- 1e-09
+FAILS 0
