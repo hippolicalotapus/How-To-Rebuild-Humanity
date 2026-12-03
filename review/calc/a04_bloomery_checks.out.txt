@@ -1,0 +1,47 @@
+PASS Fe in Fe2O3 %: got 69.943, want 69.94 +/- 0.01
+PASS Fe in Fe3O4 %: got 72.36, want 72.36 +/- 0.01
+PASS Fe in FeOOH %: got 62.852, want 62.85 +/- 0.01
+PASS Fe in FeCO3 %: got 48.203, want 48.2 +/- 0.01
+PASS siderite roast mass retained (Fe2O3 per 2 FeCO3) %: got 68.918, want 68.9 +/- 0.1
+PASS goethite roast mass retained (Fe2O3 per 2 FeOOH) %: got 89.862, want 89.9 +/- 0.1
+PASS minimum C per kg Fe (direct): got 0.32262, want 0.3226 +/- 0.0005
+PASS Fe locked per kg SiO2 as fayalite: got 1.8589, want 1.859 +/- 0.001
+PASS example max Fe from 100 kg ore 48% Fe 10% SiO2, kg: got 29.411, want 29.4 +/- 0.1
+PASS same ore with 5% SiO2, kg Fe: got 38.706, want 38.7 +/- 0.1
+ exp 50: yield computed 28.0 % (source states 28 %); charcoal/ore 1.09; ore/bloom 3.57; charcoal/bloom 3.90
+ exp 51: yield computed 34.9 % (source states 35 %); charcoal/ore 1.54; ore/bloom 2.86; charcoal/bloom 4.41
+ exp 52: yield computed 29.6 % (source states 22 %); charcoal/ore 2.08; ore/bloom 3.38; charcoal/bloom 7.04
+PASS exp50 yield: got 28.018, want 28 +/- 0.1
+PASS exp51 yield: got 34.906, want 34.9 +/- 0.1
+PASS exp52 yield (source says 22) computed: got 29.583, want 29.6 +/- 0.1
+PASS exp50 charcoal per kg raw bloom: got 3.9024, want 3.9 +/- 0.01
+PASS exp51 charcoal per kg bloom: got 4.4144, want 4.41 +/- 0.01
+PASS exp52 charcoal per kg bloom: got 7.0423, want 7.04 +/- 0.01
+PASS exp50 charcoal per kg compressed bloom: got 5.4545, want 5.45 +/- 0.01
+PASS exp51 Fe in ore kg: got 15.264, want 15.26 +/- 0.01
+PASS exp51 bloom/Fe ceiling %: got 72.72, want 72.7 +/- 0.1
+PASS exp52 Fe in ore kg: got 13.2, want 13.2 +/- 0.01
+PASS exp52 bloom/Fe ceiling %: got 53.788, want 53.8 +/- 0.1
+PASS area 28.5 cm ID cm2: got 637.94, want 637.9 +/- 0.1
+PASS blast 1.2 L/min/cm2 on 28.5: got 765.53, want 765.5 +/- 0.5
+PASS blast 1.5 L/min/cm2 on 28.5: got 956.91, want 956.8 +/- 0.5
+  ID 25: area 490.9 cm2; blast 0.6 295; 1.2 589; 1.5 736 L/min
+  ID 30: area 706.9 cm2; blast 0.6 424; 1.2 848; 1.5 1060 L/min
+  ID 35: area 962.1 cm2; blast 0.6 577; 1.2 1155; 1.5 1443 L/min
+PASS area 25: got 490.87, want 490.9 +/- 0.1
+PASS area 30: got 706.86, want 706.9 +/- 0.1
+PASS area 35: got 962.11, want 962.1 +/- 0.1
+PASS tuyere area cm2: got 4.9087, want 4.909 +/- 0.001
+PASS tuyere velocity m/s at 800 L/min: got 27.162, want 27.2 +/- 0.1
+PASS tuyere velocity 400 L/min via two 2.5 cm: got 13.581, want 13.6 +/- 0.1
+PASS charcoal rate kg/h: got 9, want 9 +/- 0.001
+PASS air L/min if all C burns to CO: got 609.55, want 612 +/- 3
+PASS air L/min if all C burns to CO2: got 1219.1, want 1224 +/- 6
+PASS air per g carbon to CO2 at 20 C, L: got 9.5616, want 9.56 +/- 0.01
+PASS wedge bellows displaced L (40x60 board, 25 cm gap): got 30, want 30 +/- 0.001
+PASS nominal displacement L/min at 60% efficiency: got 1333.3, want 1333.3 +/- 0.1
+PASS strokes/min of 30 L at 800 L/min delivered: got 44.444, want 44.4 +/- 0.1
+  gap 20 cm: 24 L/stroke; strokes/min for 1333: 55.6
+  gap 25 cm: 30 L/stroke; strokes/min for 1333: 44.4
+  gap 30 cm: 36 L/stroke; strokes/min for 1333: 37.0
+FAILS 0

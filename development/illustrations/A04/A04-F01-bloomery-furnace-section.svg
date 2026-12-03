@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 445" width="520" height="445" font-family="sans-serif" font-size="12">
+<title>A04-F01 Clay shaft furnace, side section (not to scale)</title>
+<rect x="0" y="0" width="520" height="440" fill="#fff"/>
+<text x="260" y="22" text-anchor="middle" font-size="14" font-weight="bold">A04-F01  Bloomery shaft furnace, side section (NOT TO SCALE)</text>
+<!-- walls -->
+<rect x="150" y="50" width="40" height="300" fill="none" stroke="#000" stroke-width="2"/>
+<rect x="330" y="50" width="40" height="300" fill="none" stroke="#000" stroke-width="2"/>
+<line x1="150" y1="350" x2="370" y2="350" stroke="#000" stroke-width="3"/>
+<!-- wall hatch -->
+<g stroke="#000" stroke-width="1"><path d="M150 70 l40 -20 M150 100 l40 -40 M150 130 l40 -40 M150 160 l40 -40 M150 190 l40 -40 M150 220 l40 -40 M150 250 l40 -40 M150 280 l40 -40 M150 310 l40 -40 M150 340 l40 -40"/>
+<path d="M330 70 l40 -20 M330 100 l40 -40 M330 130 l40 -40 M330 160 l40 -40 M330 190 l40 -40 M330 220 l40 -40 M330 250 l40 -40 M330 280 l40 -40 M330 310 l40 -40 M330 340 l40 -40"/></g>
+<!-- charge -->
+<g fill="none" stroke="#000"><path d="M192 120 h136" stroke-dasharray="6 3"/><path d="M192 180 h136" stroke-dasharray="6 3"/><path d="M192 240 h136" stroke-dasharray="6 3"/></g>
+<text x="260" y="108" text-anchor="middle">charcoal + ore layers (2)</text>
+<!-- bloom -->
+<ellipse cx="260" cy="318" rx="52" ry="20" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="2 3"/>
+<text x="260" y="322" text-anchor="middle">bloom (4)</text>
+<text x="260" y="366" text-anchor="middle" font-size="11">slag bath / slag room (5), below bloom</text>
+<!-- tuyere -->
+<line x1="60" y1="262" x2="215" y2="292" stroke="#000" stroke-width="8"/>
+<line x1="60" y1="262" x2="215" y2="292" stroke="#fff" stroke-width="3"/>
+<text x="60" y="250">tuyere (3)</text>
+<text x="48" y="282" font-size="11">blast in</text>
+<text x="60" y="296" font-size="11">22 deg down</text>
+<!-- dims -->
+<g stroke="#000" stroke-width="1" fill="none">
+<line x1="190" y1="385" x2="330" y2="385"/><path d="M190 380 v10 M330 380 v10"/>
+<line x1="410" y1="50" x2="410" y2="350"/><path d="M405 50 h10 M405 350 h10"/>
+<line x1="450" y1="262" x2="450" y2="350"/><path d="M445 262 h10 M445 350 h10"/><path d="M370 262 h80" stroke-dasharray="3 3"/>
+</g>
+<text x="260" y="402" text-anchor="middle">inside diameter D (1): 25 to 35 cm, source runs 27 to 29 cm</text>
+<text x="418" y="205" transform="rotate(90 418 205)" text-anchor="middle">shaft height H: about 50 to 100 cm</text>
+<text x="462" y="312" transform="rotate(90 462 312)" text-anchor="middle">tuyere height 10 to 20 cm</text>
+<text x="260" y="40" text-anchor="middle" font-size="11">top: flame, add charge here</text>
+<text x="20" y="424" font-size="11">Parts: 1 inside diameter, 2 charge, 3 tuyere, 4 bloom, 5 slag bath.</text><text x="20" y="438" font-size="11">Ranges from Vol04 Ch2 6.3 and Wareham runs; unvalidated.</text>
+</svg>
