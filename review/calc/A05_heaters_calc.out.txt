@@ -1,0 +1,133 @@
+== 1. Fuel and flue gas ==
+HV of 1 kg air-dry wood = 18.5*0.8 - 2.44*0.2 = 14.31 MJ/kg (original: 14-15)
+PASS  air-dry HV within original 14-15 MJ/kg
+O2 needed 43.1 mol/kg dry; stoichiometric air 5.94 kg/kg dry wood (assumed C/H/O 50/6/43.5 %)
+PASS  stoich air between 5 and 6.5 kg/kg
+Ambient pressure at 650 m = 93.8 kPa
+PASS  Antoine psat(100 C) ~101.3 kPa
+lambda  H2O mol% wet flue  dew point C (at site pressure)
+  1.2     15.2            53.0
+  1.6     11.8            47.9
+  2.0      9.7            44.0
+  2.5      7.9            40.1
+  3.0      6.7            37.0
+PASS  dew point at lambda 1.6 between 40 and 55 C
+
+== 2. Heat load and wood per day (design day) ==
+design dT = 50 K; eta 0.75; HV 14.3 MJ/kg
+UA W/K  kWh/day  MJ/day  kg wood/day  burns of 10 kg
+   60       72     259      24.1      2.4
+  100      120     432      40.2      4.0
+  150      180     648      60.4      6.0
+  200      240     864      80.5      8.0
+PASS  UA 100: about 40 kg/day (3-4 burns of 10 kg)
+Largest UA coverable at 3 burns x 15 kg/day = 112 W/K
+
+== 3. Draft budget for the 15 cm system ==
+Flow area 177 cm2 (original: 180 cm2)
+PASS  round 15 cm area ~177 cm2
+Design point (burn 6.7 kg/h, lambda 2.0, bench 5.5 m, U 12 W/m2K, ASSUMED):
+  P=26.6 kW mdot=19.6 g/s Triser_out=1027 C T_barrel_out=612 C T_exhaust=184 C Qbench=9.6 kW draft=13.9 Pa loss=14.7 Pa
+PASS  exhaust temp above chimney dew point at design point
+PASS  FINDING: design point is draft-limited (margin within +-5 Pa of zero)
+
+Exhaust temperature and draft margin vs bench length (burn 6.7 kg/h, lambda 2.0, U 12):
+L_m  T_exhaust_C  draft_Pa  loss_Pa  margin_Pa  bench_share_of_fire_%
+ 2.0       386      20.8     15.3      5.6     19.1
+ 4.0       249      16.7     14.8      2.0     30.6
+ 5.5       184      13.9     14.7     -0.8     36.2
+ 8.0       117       9.9     14.8     -4.9     41.9
+12.0        68       6.0     15.4     -9.3     45.9
+16.0        50       4.3     16.2    -11.9     47.4
+20.0        44       3.6     17.2    -13.6     48.0
+30.0        40       3.2     19.7    -16.5     48.3
+First bench length with negative margin in this table: 5.5
+
+U sensitivity at L=5.5 m (U is the least certain input):
+U= 6 W/m2K -> exhaust 327 C, draft margin 3.4 Pa
+U=12 W/m2K -> exhaust 184 C, draft margin -0.8 Pa
+U=20 W/m2K -> exhaust 97 C, draft margin -5.4 Pa
+
+Lambda sensitivity (air excess) at L=5.5 m, U 12:
+lambda=1.5: riser-out 1300 C, exhaust 161 C, margin 3.0 Pa
+lambda=2.0: riser-out 1027 C, exhaust 184 C, margin -0.8 Pa
+lambda=3.0: riser-out 713 C, exhaust 190 C, margin -12.3 Pa
+lambda=4.0: riser-out 549 C, exhaust 181 C, margin -27.3 Pa
+PASS  lower air excess gives hotter riser
+
+== 4. Barrel surface temperature and wall clearance ==
+Barrel area 1.83 m2 (57 cm x 88 cm incl. top)
+Share of 26.6 kW fire to barrel  -> barrel surface C (solved)
+  f=0.20: barrel 5.3 kW, 2909 W/m2, surface 182 C
+  f=0.30: barrel 8.0 kW, 4364 W/m2, surface 234 C
+  f=0.40: barrel 10.7 kW, 5819 W/m2, surface 275 C
+Radiant flux on a wall facing the barrel (upper bound: infinite cylinder, F=r/d)
+Tbarrel C  clearance m  F      flux W/m2  bare-wall steady surface C
+   250       0.3      0.49      1343      105
+   250       0.6      0.32       888       79
+   250       1.0      0.22       611       63
+   350       0.3      0.49      2852      172
+   350       0.6      0.32      1885      132
+   350       1.0      0.22      1298      102
+   450       0.3      0.49      5292      250
+   450       0.6      0.32      3498      196
+   450       1.0      0.22      2409      155
+PASS  FINDING: at 350 C barrel, 1 m unshielded wall still reaches about 100 C (not safe by distance alone)
+PASS  at the solved 275 C barrel (40 % share), 1 m wall surface under 80 C
+PASS  at 450 C barrel, 0.6 m unshielded: wall surface above 100 C (shield needed)
+
+== 5. Thermal storage ==
+Bench volume 1.42 m3, mass 2406 kg, heat capacity 2.17 MJ/K
+Burn  5 kg ->    54 MJ delivered; if 70 % goes to the bench its mean rise = 17 K
+Burn 10 kg ->   107 MJ delivered; if 70 % goes to the bench its mean rise = 35 K
+Burn 15 kg ->   161 MJ delivered; if 70 % goes to the bench its mean rise = 52 K
+PASS  10 kg burn raises this bench by 30-60 K
+Masonry heater lumped model (ASSUMED: 2000 kg brick, cp 900, 6 m2 surface, h 9 W/m2K, 1 burn/day 10 kg, 80 % kept):
+time constant C/UA = 9.3 h; burn 114 MJ; mean power 1.33 kW; mean surface rise = 25 K
+one burn/day: surface min 26 C, max 84 C, mean 45 C
+two half burns/day: surface min 33 C, max 60 C, mean 45 C
+PASS  one burn/day peaks above 60 C surface (contact hazard)
+PASS  two half burns/day gives lower peak than one burn
+  wall thickness 10 cm: one-sided slab time constant 2.6 h (alpha 4.32e-07 m2/s)
+  wall thickness 20 cm: one-sided slab time constant 10.4 h (alpha 4.32e-07 m2/s)
+  wall thickness 30 cm: one-sided slab time constant 23.4 h (alpha 4.32e-07 m2/s)
+PASS  20 cm wall time constant 8-14 h
+Peak surface (C) vs burn size, one burn/day:
+   5 kg -> 52
+  10 kg -> 84
+  15 kg -> 115
+  20 kg -> 147
+Mass needed to keep peak surface <= 60 C for 10 kg one burn/day (bisection):
+  about 3176 kg of mass if the surface area scales with mass (UA proportional to mass)
+
+== 6. Contact burn time on ceramics/stone (BS EN 13202 table as quoted in IEEE PSTC slides) ==
+       1 s : contact-surface limit 80 C
+      10 s : contact-surface limit 66 C
+     100 s : contact-surface limit 56 C
+    1000 s : contact-surface limit 47 C
+   10000 s : contact-surface limit 44 C
+PASS  a 90 C masonry surface exceeds the 1 s limit of 80 C
+PASS  a 60 C masonry surface exceeds the 100 s limit of 56 C
+
+== 7. Chimney inner-wall temperature vs insulation (outdoor, -30 C) ==
+gas 80.0 C, outdoor -30.0 C, dew point 48 C (lambda 1.6)
+insulation mm  R m2K/W  inner wall C  condenses?
+     0         0.00        1.4      YES
+    25         0.62       65.6      no
+    50         1.25       72.1      no
+   100         2.50       75.8      no
+PASS  uncoated outdoor pipe below dew point
+PASS  50 mm insulation keeps wall above dew point
+
+== 8. Water in a new bench and drying time ==
+dry mass 2406 kg; water at 15 % = 361 kg (L); latent 816 MJ
+  at 5 L/day lost -> 72 days to dry
+  at 10 L/day lost -> 36 days to dry
+  at 15 L/day lost -> 24 days to dry
+PASS  water content of a 1.4 m3 bench is hundreds of litres
+Early-fire ration: a 20 min fire of 1.5 kg wood gives (80 % to bench) 17 MJ, mean bench rise 8 K, would evaporate at most 7.6 L if all went to drying
+
+== 9. Room air used ==
+Combustion air at lambda 2, 6.7 kg/h: 17.7 g/s = 56 m3/h (original stove figure 10-20 m3/h)
+
+FAILED CHECKS: none

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 0 740 470" font-family="sans-serif" font-size="12">
+<rect x="-40" width="740" height="470" fill="#fff"/>
+<text x="350" y="22" text-anchor="middle" font-size="14" font-weight="bold">A05-F05 Rocket mass heater, section (15 cm system, not to scale)</text>
+<!-- floor -->
+<line x1="20" y1="400" x2="680" y2="400" stroke="#000" stroke-width="2"/>
+<!-- feed tube -->
+<rect x="60" y="250" width="30" height="150" fill="none" stroke="#000" stroke-width="2"/>
+<text x="75" y="242" text-anchor="middle">1 feed</text>
+<!-- burn tunnel -->
+<rect x="90" y="370" width="60" height="30" fill="none" stroke="#000" stroke-width="2"/>
+<text x="120" y="364" text-anchor="middle">2 tunnel</text>
+<!-- riser insulation and riser -->
+<rect x="150" y="150" width="70" height="250" fill="#ddd" stroke="#000" stroke-width="2"/>
+<rect x="170" y="150" width="30" height="250" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="185" y="300" text-anchor="middle" font-size="11" transform="rotate(-90 185 300)">3 riser (insulated)</text>
+<!-- barrel -->
+<rect x="130" y="125" width="130" height="275" fill="none" stroke="#000" stroke-width="3"/>
+<text x="195" y="115" text-anchor="middle">4 barrel</text>
+<!-- gas arrows -->
+<path d="M185 380 L185 160 Q185 135 230 135 Q245 135 245 160 L245 395" fill="none" stroke="#000" stroke-width="1.2" stroke-dasharray="5 3"/>
+<!-- bench duct -->
+<rect x="260" y="340" width="330" height="60" fill="#eee" stroke="#000" stroke-width="2"/>
+<rect x="270" y="360" width="310" height="20" fill="#fff" stroke="#000"/>
+<text x="425" y="333" text-anchor="middle">5 bench duct in clay-sand mass (about 5.5 m total, folded)</text>
+<!-- chimney -->
+<rect x="590" y="130" width="40" height="270" fill="none" stroke="#000" stroke-width="2"/>
+<text x="610" y="122" text-anchor="middle">6 chimney</text>
+<!-- dimensions -->
+<line x1="40" y1="250" x2="40" y2="400" stroke="#000"/><text x="36" y="320" text-anchor="end">35-45</text><text x="36" y="334" text-anchor="end">cm</text>
+<line x1="110" y1="418" x2="150" y2="418" stroke="#000"/><text x="130" y="434" text-anchor="middle">30-40 cm</text>
+<line x1="112" y1="150" x2="112" y2="345" stroke="#000"/><text x="108" y="200" text-anchor="end">riser</text><text x="108" y="214" text-anchor="end">1.0-1.2 m</text>
+<line x1="270" y1="150" x2="270" y2="125" stroke="#000"/><text x="276" y="145">top gap 5-8 cm</text>
+<line x1="640" y1="130" x2="640" y2="400" stroke="#000"/><text x="646" y="270">chimney</text><text x="646" y="284">2.5-3 m</text>
+<text x="330" y="458" text-anchor="middle" font-size="10">Equal cross-section about 180 cm2 in 1, 2, 3 and 5. Dashed: hot gas path. Sizes from original Vol05 Ch2 s6.2 (unverified).</text>
+</svg>
