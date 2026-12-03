@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 570" width="940" height="570" font-family="Helvetica,Arial,sans-serif" font-size="13">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>A01-F06 Severe bleeding decision flow</title>
+<text x="450" y="26" font-size="15" text-anchor="middle" font-weight="bold">A01-F06  Severe bleeding: what to do, in order (not to scale; read left to right, top to bottom)</text>
+<rect x="300" y="45" width="300" height="52" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="450.0" y="65" font-size="13" text-anchor="middle" font-weight="bold">1  SEE BLOOD: shout for help</text>
+<text x="450.0" y="81" font-size="13" text-anchor="middle">Wear gloves/bag if possible; do not delay</text>
+<line x1="450" y1="97" x2="450" y2="118" stroke="#000" stroke-width="1.5"/><polygon points="450,118 446.9,110.6 453.1,110.6" fill="#000"/>
+<rect x="250" y="118" width="400" height="66" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="450.0" y="138" font-size="13" text-anchor="middle" font-weight="bold">2  Spurting, pooling, or limb cut off?</text>
+<text x="450.0" y="154" font-size="13" text-anchor="middle">Or cannot keep pressure on?</text>
+<text x="450.0" y="170" font-size="13" text-anchor="middle">Is the wound on a limb?</text>
+<line x1="300" y1="184" x2="150" y2="222" stroke="#000" stroke-width="1.5"/><polygon points="150,222 156.4,217.2 157.9,223.2" fill="#000"/>
+<text x="150" y="212" font-size="13" text-anchor="end">YES, limb</text>
+<line x1="600" y1="184" x2="750" y2="222" stroke="#000" stroke-width="1.5"/><polygon points="750,222 742.1,223.2 743.6,217.2" fill="#000"/>
+<text x="660" y="212" font-size="13" text-anchor="start">NO: neck, groin, armpit, trunk</text>
+<rect x="20" y="222" width="260" height="100" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="150.0" y="242" font-size="13" text-anchor="middle" font-weight="bold">3A  TOURNIQUET</text>
+<text x="150.0" y="258" font-size="13" text-anchor="middle">5-8 cm above wound, not on a joint</text>
+<text x="150.0" y="274" font-size="13" text-anchor="middle">strap 4 cm or wider; tighten until</text>
+<text x="150.0" y="290" font-size="13" text-anchor="middle">bleeding stops; lock; write the time</text>
+<rect x="620" y="222" width="270" height="100" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="755.0" y="242" font-size="13" text-anchor="middle" font-weight="bold">3B  PACK + PRESS</text>
+<text x="755.0" y="258" font-size="13" text-anchor="middle">stuff the wound full of gauze/cloth</text>
+<text x="755.0" y="274" font-size="13" text-anchor="middle">press with body weight, 10 min by</text>
+<text x="755.0" y="290" font-size="13" text-anchor="middle">the clock (3 min if hemostatic gauze)</text>
+<line x1="150" y1="322" x2="150" y2="352" stroke="#000" stroke-width="1.5"/><polygon points="150,352 146.9,344.6 153.1,344.6" fill="#000"/>
+<line x1="755" y1="322" x2="755" y2="352" stroke="#000" stroke-width="1.5"/><polygon points="755,352 751.9,344.6 758.1,344.6" fill="#000"/>
+<rect x="20" y="352" width="260" height="66" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="150.0" y="372" font-size="13" text-anchor="middle" font-weight="bold">4  STILL BLEEDING?</text>
+<text x="150.0" y="388" font-size="13" text-anchor="middle">Second tourniquet, hand's width above</text>
+<rect x="620" y="352" width="270" height="66" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="755.0" y="372" font-size="13" text-anchor="middle" font-weight="bold">4  STILL SOAKING THROUGH?</text>
+<text x="755.0" y="388" font-size="13" text-anchor="middle">Add cloth on top; never lift the first</text>
+<line x1="280" y1="385" x2="330" y2="440" stroke="#000" stroke-width="1.5"/><polygon points="330,440 322.7,436.6 327.3,432.5" fill="#000"/>
+<line x1="620" y1="385" x2="570" y2="440" stroke="#000" stroke-width="1.5"/><polygon points="570,440 572.7,432.5 577.3,436.6" fill="#000"/>
+<rect x="250" y="440" width="400" height="82" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="450.0" y="460" font-size="13" text-anchor="middle" font-weight="bold">5  KEEP WARM, LIE FLAT, RECHECK EVERY 15 MIN</text>
+<text x="450.0" y="476" font-size="13" text-anchor="middle">Insulate underneath. Do not loosen a tourniquet.</text>
+<text x="450.0" y="492" font-size="13" text-anchor="middle">Chart: time of injury, time applied, pulse, colour</text>
+<text x="450" y="552" font-size="11" text-anchor="middle">Not specialist-reviewed. Draft. Source: original Vol 1 Ch 4 s5; this chapter s5. Practise with winter gloves on.</text>
+</svg>

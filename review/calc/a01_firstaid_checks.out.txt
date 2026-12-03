@@ -1,0 +1,105 @@
+== T1 estimated blood volume (EBV) and hemorrhage-class volumes ==
+PASS EBV 70 kg male L: got 4.9 want 4.9 +/-1e-09
+weight kg / group | EBV L | 15 % | 30 % | 40 % (L)
+ 70 adult male   |  4.90 |  0.73 |  1.47 |  1.96
+ 55 adult female |  3.58 |  0.54 |  1.07 |  1.43
+ 90 adult male   |  6.30 |  0.94 |  1.89 |  2.52
+ 30 child        |  2.40 |  0.36 |  0.72 |  0.96
+ 15 child        |  1.20 |  0.18 |  0.36 |  0.48
+  8 infant       |  0.68 |  0.10 |  0.20 |  0.27
+
+== T2 time to lose 30 % and 40 % of blood volume, 70 kg adult, by constant loss rate ==
+rate mL/min | min to 30 % | min to 40 %
+    50      |     29.4   |     39.2
+   100      |     14.7   |     19.6
+   250      |      5.9   |      7.8
+   500      |      2.9   |      3.9
+  1000      |      1.5   |      2.0
+PASS worked: 500 mL/min to 40 % (min): got 3.92 want 3.92 +/-0.005
+PASS worked: 100 mL/min to 30 % (min): got 14.7 want 14.7 +/-0.005
+
+== T3 fracture blood loss as % of EBV (70 kg male, 4.9 L) ==
+closed femur shaft, ~1 L (original Ch4 s10.3): 20.4 % of EBV
+pelvis, 1.5 L (assumed upper planning): 30.6 % of EBV
+PASS 1 L = % EBV: got 20.408 want 20.4 +/-0.05
+
+== T4 tourniquet strap: surface pressure p = F/(w*r) ==
+thigh circumference 0.55 m -> radius 8.75 cm
+PASS radius cm: got 8.7535 want 8.754 +/-0.005
+strap tension F (N) needed for 40 kPa (300 mmHg) surface pressure, by strap width:
+w= 1.0 cm : F =   35.0 N (  3.6 kgf)
+w= 1.9 cm : F =   66.5 N (  6.8 kgf)
+w= 3.8 cm : F =  133.1 N ( 13.6 kgf)
+w= 5.0 cm : F =  175.1 N ( 17.9 kgf)
+PASS worked F for w=3.8 cm, 40 kPa: got 133.05 want 133.1 +/-0.1
+surface pressure (mmHg) from 100 N strap tension:
+w= 1.0 cm :    857 mmHg
+w= 1.9 cm :    451 mmHg
+w= 3.8 cm :    225 mmHg
+w= 5.0 cm :    171 mmHg
+PASS 100 N, 3.8 cm width, mmHg: got 225.49 want 225.1 +/-0.5
+
+windlass take-up per turn = pi*(d_rod + t_strap); turns needed to shorten loop by dC:
+rod d=1.0 cm: take-up 3.8 cm/turn; 8 cm slack removed in 2.1 turns, 15 cm in 4.0
+rod d=1.5 cm: take-up 5.3 cm/turn; 8 cm slack removed in 1.5 turns, 15 cm in 2.8
+rod d=2.0 cm: take-up 6.9 cm/turn; 8 cm slack removed in 1.2 turns, 15 cm in 2.2
+PASS take-up d=1.5 cm, 2 mm strap, cm: got 5.3407 want 5.34 +/-0.01
+torque to hold windlass: tau = F * r_rod_eff (F = strap tension 133 N, r_eff = 0.0085 m):
+  1.13 N m  -> a 10 cm free rod end needs a hold-down force of 11.3 N
+PASS windlass torque N m: got 1.1314 want 1.13 +/-0.01
+
+== T5 burns: rule of nines sum, Parkland planning numbers ==
+adult rule of nines total %: 100
+PASS rule of nines sum: got 100 want 100 +/-0
+Parkland k=4 mL/kg/%: 24-h total L | first 8 h (mL/h) | next 16 h (mL/h)
+70 kg, 20 %:  5.60 L |    350 |    175
+70 kg, 30 %:  8.40 L |    525 |    262
+70 kg, 40 %: 11.20 L |    700 |    350
+50 kg, 20 %:  4.00 L |    250 |    125
+90 kg, 30 %: 10.80 L |    675 |    338
+PASS 70 kg 20 % total mL (k=4): got 5600 want 5600 +/-0
+PASS 70 kg 20 % total mL (k=3): got 4200 want 4200 +/-0
+PASS 70 kg 30 % first-8h mL/h: got 525 want 525 +/-0
+child palm rule: palm incl. fingers approx 1 % TBSA (original); 4 palms burned -> ~4 %
+oral feasibility (assumed ceiling 500 mL/h sipping in an alert adult): 70 kg 30 % needs 525 mL/h first 8 h -> at/over ceiling
+
+== T6 home oral rehydration mix (1 L water, 6 level tsp sugar, 1/2 level tsp salt) ==
+sugar 25.2 g = 74 mmol sucrose; salt 3.0 g = 51 mmol NaCl (Na 51 mmol/L)
+approx osmolarity 176 mOsm/L (WHO reduced-osmolarity ORS: 245 mOsm/L, Na 75 mmol/L, glucose 75 mmol/L -- remembered, unverified)
+PASS sugar g: got 25.2 want 25.2 +/-0.01
+PASS salt g: got 3 want 3 +/-0.01
+PASS Na mmol/L: got 51.335 want 51.3 +/-0.1
+PASS osmolarity mOsm/L: got 176.29 want 176.5 +/-1.0
+a 1.5 g error per level 1/2 tsp of salt (spoon 7.5 g vs 6 g)-> Na mmol/L would be 64.2
+
+== T7 CPR cycle arithmetic ==
+rate 100/min: 30 compressions 18.0 s; cycle 23.0 s; compression fraction 0.78; per 2 min: 5.2 cycles, 157 compressions
+rate 110/min: 30 compressions 16.4 s; cycle 21.4 s; compression fraction 0.77; per 2 min: 5.6 cycles, 169 compressions
+rate 120/min: 30 compressions 15.0 s; cycle 20.0 s; compression fraction 0.75; per 2 min: 6.0 cycles, 180 compressions
+PASS 30 at 110/min seconds: got 16.364 want 16.36 +/-0.01
+30 min at 110/min continuous compressions-only: 3300
+PASS 30 min x 110: got 3300 want 3300 +/-0
+
+== T8 insulating a casualty from frozen ground ==
+contact area 0.3 m2, dT 48.0 K. Allowed ground loss Q (W) -> required R (m2K/W) = A*dT/Q, thickness = R*k
+Q=15 W: R = 0.96; wool blanket 4.8 cm; packed spruce boughs 9.6 cm; closed-cell foam pad 3.4 cm; dry straw/hay 5.8 cm
+Q=20 W: R = 0.72; wool blanket 3.6 cm; packed spruce boughs 7.2 cm; closed-cell foam pad 2.5 cm; dry straw/hay 4.3 cm
+Q=30 W: R = 0.48; wool blanket 2.4 cm; packed spruce boughs 4.8 cm; closed-cell foam pad 1.7 cm; dry straw/hay 2.9 cm
+PASS R at 20 W: got 0.72 want 0.72 +/-0.001
+PASS boughs thickness cm at 20 W: got 7.2 want 7.2 +/-0.01
+resting human heat output ~80-100 W (assumed); shivering can raise it several fold until energy runs out.
+
+== T9 two-pole stretcher: pole bending (simple beam, centre load) ==
+stress (MPa) at 100 kg, 2 poles, span 2.0 m between bearers' hands, dynamic factor 2:
+d=4 cm:   78.0 MPa
+d=5 cm:   40.0 MPa
+d=6 cm:   23.1 MPa
+d=7 cm:   14.6 MPa
+PASS 5 cm pole, static MPa: got 19.978 want 20 +/-0.1
+PASS 6 cm pole, dyn 2 MPa: got 23.123 want 23.1 +/-0.1
+Compare with GREEN spruce bending strength of about 35 MPa (remembered; knots, rot and splits lower it a lot);
+rule used in the chapter: keep dynamic stress under 1/2 of that, i.e. under ~17 MPa -> pole >= 6.5 cm over 2 m span.
+minimum diameter for 17 MPa limit: 6.6 cm
+PASS min d cm: got 6.6478 want 6.6 +/-0.1
+
+FAILS: 0
