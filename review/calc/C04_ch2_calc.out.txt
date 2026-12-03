@@ -1,0 +1,144 @@
+T1 HAF = 10*log10(flux W/m2) + 65 MHz at sub-solar point (D-RAP doc); NOAA table: M1 15, M5 20, X1 25, X5 30
+  M1  flux=1.0e-05 HAF= 15.00 MHz
+  M5  flux=5.0e-05 HAF= 21.99 MHz
+  X1  flux=1.0e-04 HAF= 25.00 MHz
+  X5  flux=5.0e-04 HAF= 31.99 MHz
+  X10 flux=1.0e-03 HAF= 35.00 MHz
+  X20 flux=2.0e-03 HAF= 38.01 MHz
+T2 HAF away from sub-solar point: HAF*cos(chi)^0.75 ; X1 and X5 flares
+   M5 chi=0: 20.0 chi=30: 18.0 chi=45: 15.4 chi=60: 11.9 chi=75:  7.3 chi=85:  3.2
+   X1 chi=0: 25.0 chi=30: 22.4 chi=45: 19.3 chi=60: 14.9 chi=75:  9.1 chi=85:  4.0
+   X5 chi=0: 30.0 chi=30: 26.9 chi=45: 23.1 chi=60: 17.8 chi=75: 10.9 chi=85:  4.8
+T3 absorption A(f)=(f0/f)^1.5*A(f0); f0=HAF where A=1 dB. X1 flare HAF=25
+  f=  3.5 MHz A= 19.09 dB
+  f=  5.0 MHz A= 11.18 dB
+  f=  7.0 MHz A=  6.75 dB
+  f= 10.0 MHz A=  3.95 dB
+  f= 14.0 MHz A=  2.39 dB
+  f= 18.0 MHz A=  1.64 dB
+  f= 21.0 MHz A=  1.30 dB
+  f= 25.0 MHz A=  1.00 dB
+  f= 30.0 MHz A=  0.76 dB
+  oblique scaling 1/sin(alpha): at 10 MHz X1 vertical 3.95 dB; alpha=30 deg -> 7.91 dB
+T4 recovery time formulas (D-RAP), flux X-ray
+  M1     24.7 min   (NOAA table: M1 25, M5 40, X1 60, X5 120)
+  M5     41.5 min   (NOAA table: M1 25, M5 40, X1 60, X5 120)
+  X1     58.4 min   (NOAA table: M1 25, M5 40, X1 60, X5 120)
+  X5    120.2 min   (NOAA table: M1 25, M5 40, X1 60, X5 120)
+  X10   150.0 min   (NOAA table: M1 25, M5 40, X1 60, X5 120)
+  X20   180.1 min   (NOAA table: M1 25, M5 40, X1 60, X5 120)
+T5 SEP: Dur=24.235*log10(J/15) h, J=>10MeV flux pfu; empirical, 30 largest events 1997-2003
+  S2 J=100 Dur= 20.0 h
+  S3 J=1000 Dur= 44.2 h
+  S4 J=10000 Dur= 68.4 h
+  S5 J=100000 Dur= 92.7 h
+T6 polar cap absorption at 30 MHz daytime Ad=0.115*sqrt(J>5.2MeV); J ASSUMED 100,1000,10000
+  J=100: A30=1.15 dB; at 10 MHz x(30/10)^1.5=6.0 dB; at 5 MHz 16.9 dB
+  J=1000: A30=3.64 dB; at 10 MHz x(30/10)^1.5=18.9 dB; at 5 MHz 53.4 dB
+  J=10000: A30=11.50 dB; at 10 MHz x(30/10)^1.5=59.8 dB; at 5 MHz 169.0 dB
+T7 geomagnetic latitude: sin(phim)=sin(phi)sin(phip)+cos(phi)cos(phip)cos(lam-lamp); pole 80.79N 72.76W geocentric (WMM2025)
+  Yellowknife     62.45  -114.37 ->  68.5 deg
+  Fort McMurray   56.73  -111.38 ->  63.4 deg
+  Edmonton        53.55  -113.49 ->  60.0 deg
+  Red Deer        52.27  -113.81 ->  58.7 deg
+  Calgary         51.05  -114.07 ->  57.5 deg
+  Lethbridge      49.69  -112.84 ->  56.3 deg
+  Winnipeg        49.90   -97.14 ->  58.1 deg
+  Toronto         43.65   -79.38 ->  52.8 deg
+  Miami           25.76   -80.19 ->  34.9 deg
+  London UK       51.51    -0.13 ->  53.4 deg
+  Reykjavik       64.15   -21.94 ->  68.8 deg
+  Moscow          55.76    37.62 ->  51.7 deg
+  geodetic vs geocentric latitude difference max about 0.19 deg at 45 deg (0.1924 deg=11.5 arcmin, standard)
+T8 solar declination: simple cos formula vs Spencer 1971 series (author-remembered coefficients)
+  1 Jan   N=  1 simple=-23.02 spencer=-23.06
+  1 Feb   N= 32 simple=-17.58 spencer=-17.34
+  1 Mar   N= 60 simple= -8.38 spencer= -7.88
+  21 Mar  N= 80 simple= -0.50 spencer= -0.07
+  1 Apr   N= 91 simple=  3.92 spencer=  4.24
+  1 May   N=121 simple= 14.82 spencer= 14.83
+  1 Jun   N=152 simple= 22.00 spencer= 21.95
+  21 Jun  N=172 simple= 23.44 spencer= 23.45
+  1 Jul   N=182 simple= 23.13 spencer= 23.18
+  1 Aug   N=213 simple= 17.97 spencer= 18.22
+  1 Sep   N=244 simple=  7.82 spencer=  8.57
+  23 Sep  N=266 simple= -0.91 spencer=  0.25
+  1 Oct   N=274 simple= -4.11 spencer= -2.87
+  1 Nov   N=305 simple=-15.28 spencer=-14.19
+  1 Dec   N=335 simple=-22.06 spencer=-21.69
+  3 Dec   N=337 simple=-22.32 spencer=-22.00
+  21 Dec  N=355 simple=-23.44 spencer=-23.42
+  max difference 1.25 deg
+T9 equation of time (min) E=9.87 sin2B' -7.53 cosB' -1.5 sinB', B'=360(N-81)/364
+  11 Feb  N=42 E= -14.6 min
+  15 Apr  N=105 E=  -0.2 min
+  14 May  N=134 E=   3.8 min
+  26 Jul  N=207 E=  -6.2 min
+  3 Nov   N=307 E=  16.4 min
+  3 Dec   N=337 E=   9.1 min
+  25 Dec  N=359 E=  -0.8 min
+T10 noon altitude method lat = 90 - alt + dec
+  3 Dec dec=-22.00; Edmonton lat 53.55 -> noon alt=14.45; 1 m stick shadow=3.88 m
+  measured shadow 3.94 m -> alt 14.24; lat = 53.76
+  1 deg altitude error = 111.2 km
+  shadow length table for 1 m stick vs altitude:
+   alt 10 -> shadow   5.67 m
+   alt 15 -> shadow   3.73 m
+   alt 20 -> shadow   2.75 m
+   alt 30 -> shadow   1.73 m
+   alt 45 -> shadow   1.00 m
+   alt 60 -> shadow   0.58 m
+   alt 70 -> shadow   0.36 m
+T11 longitude from solar noon: lon(deg W)=15*(UTC noon h -12) + 15*E/60 sign check
+  1 min time error = 0.25 deg; at 53.55 N = 16.5 km; at equator 27.8
+  EoT 16 min =  4.0 deg
+T12 line-of-sight d=3.57*sqrt(h) km geometric; 4.12*sqrt(h) with k=4/3
+  coefficient geometric 3.57 k=4/3 4.122
+  h=  2 m geom   5.0 km, refr   5.8 km
+  h= 10 m geom  11.3 km, refr  13.0 km
+  h= 30 m geom  19.6 km, refr  22.6 km
+  h=100 m geom  35.7 km, refr  41.2 km
+  pair 2+2 m:  11.7 km
+  pair 2+10 m:  18.9 km
+  pair 2+30 m:  28.4 km
+  pair 30+30 m:  45.2 km
+  pair 30+100 m:  63.8 km
+  pair 100+100 m:  82.4 km
+T13 longitude from true solar noon: lon_east_deg = 15*(12 - T_UTC_h - E/60)  (E minutes, positive = sun ahead of mean)
+  Edmonton mean noon UTC = 19.5660 h = 19:33.96; true noon 3 Dec = 19.4147 h = 19:24.88
+  observed 19:25 UTC -> lon = -113.52 deg (east positive)
+  observed 19:31 UTC (6 min late) -> lon = -115.02; error 1.5 deg = 99 km at 53.55N
+T14 first-of-month declination (Spencer) and equation of time (non-leap N)
+  1 Jan N=  1 dec= -23.1 E=  -3.6 min
+  1 Feb N= 32 dec= -17.3 E= -13.7 min
+  1 Mar N= 60 dec=  -7.9 E= -13.1 min
+  1 Apr N= 91 dec=   4.2 E=  -4.3 min
+  1 May N=121 dec=  14.8 E=   2.9 min
+  1 Jun N=152 dec=  21.9 E=   2.3 min
+  1 Jul N=182 dec=  23.2 E=  -3.5 min
+  1 Aug N=213 dec=  18.2 E=  -6.0 min
+  1 Sep N=244 dec=   8.6 E=   0.6 min
+  1 Oct N=274 dec=  -2.9 E=  11.3 min
+  1 Nov N=305 dec= -14.2 E=  16.4 min
+  1 Dec N=335 dec= -21.7 E=   9.9 min
+T15 shadow ratio s/H = 1/tan(alt) for altitude 5..80 step 5
+  alt  5 ratio  11.43
+  alt 10 ratio   5.67
+  alt 15 ratio   3.73
+  alt 20 ratio   2.75
+  alt 25 ratio   2.14
+  alt 30 ratio   1.73
+  alt 35 ratio   1.43
+  alt 40 ratio   1.19
+  alt 45 ratio   1.00
+  alt 50 ratio   0.84
+  alt 55 ratio   0.70
+  alt 60 ratio   0.58
+  alt 65 ratio   0.47
+  alt 70 ratio   0.36
+  alt 75 ratio   0.27
+  alt 80 ratio   0.18
+T16 haf for X-ray at Kp-free zenith: noon zenith angle at 53.55N on 3 Dec chi= 75.55 HAF X1 = 8.8
+T17 worked: X5 flare at Edmonton local noon 3 Dec: chi=75.55; HAF = 10.6 MHz; A at 5 MHz = 3.1 dB; at 3.5 MHz 5.3
+T18 recovery example: X5 ->  120.0 min from peak (statistical average)
+T19 relay chain: 60 km with 30 m masts both ends 4.122*(sqrt30*2)= 45.2 km per hop; hops for 60 km = 2  ; for 120 km: 3
