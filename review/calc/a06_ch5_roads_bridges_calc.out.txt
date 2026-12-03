@@ -1,0 +1,139 @@
+
+=== 1 Grade board and crown ===
+grade  5%: rise over 3 m board =  15.0 cm; over 100 m = 5 m
+grade  8%: rise over 3 m board =  24.0 cm; over 100 m = 8 m
+grade 10%: rise over 3 m board =  30.0 cm; over 100 m = 10 m
+grade 12%: rise over 3 m board =  36.0 cm; over 100 m = 12 m
+grade 15%: rise over 3 m board =  45.0 cm; over 100 m = 15 m
+half-width 2.0 m crown rise at 3,4,5%: [6.0, 8.0, 10.0] cm
+half-width 3.0 m crown rise at 3,4,5%: [9.0, 12.0, 15.0] cm
+pull per tonne gross at grade g (rolling c=0.04 gravel, 0.10 soft earth, assumed): kN
+  grade 0.05 c 0.04: 0.88 kN/t
+  grade 0.05 c 0.10: 1.47 kN/t
+  grade 0.08 c 0.04: 1.18 kN/t
+  grade 0.08 c 0.10: 1.77 kN/t
+  grade 0.10 c 0.04: 1.37 kN/t
+  grade 0.10 c 0.10: 1.96 kN/t
+  grade 0.15 c 0.04: 1.86 kN/t
+  grade 0.15 c 0.10: 2.45 kN/t
+
+=== 2 Culvert capacity and flood-mark rule ===
+45x45 box, planed/unplaned wood 0.013, S=2%: Q=513 L/s, V=2.54 m/s
+45x45 box, planed/unplaned wood 0.013, S=4%: Q=726 L/s, V=3.59 m/s
+45x45 box, rubble masonry 0.022, S=2%: Q=303 L/s, V=1.50 m/s
+45x45 box, rubble masonry 0.022, S=4%: Q=429 L/s, V=2.12 m/s
+creek flood mark 1.2 x 0.40 m, S=1%, n=0.035: Q=0.53 m3/s, V=1.10 m/s
+culvert opening area by '+ a third' rule: 0.638 m2 (original); by Addendum C 1.3x: 0.624 m2
+square box side 0.80 m full flow at 3%, n 0.022: 1.72 m3/s (creek flood 0.53 m3/s)
+45x45 inlet orifice, head 0.3 m above centre, Cd 0.6 (assumed): 295 L/s
+45x45 inlet orifice, head 0.6 m above centre, Cd 0.6 (assumed): 417 L/s
+45x45 inlet orifice, head 0.9 m above centre, Cd 0.6 (assumed): 511 L/s
+Rational Q=C*i*A/360 (i mm/h, A ha). Catchment area a 45x45 stone box (Q=303 L/s at 2%) can serve:
+  C=0.3 i=50 mm/h: 7.3 ha (0.07 km2)
+  C=0.5 i=50 mm/h: 4.4 ha (0.04 km2)
+  C=0.5 i=100 mm/h: 2.2 ha (0.02 km2)
+
+=== 3 Culvert cover: stone cap slab and pole cover ===
+slab 0.60 m span x 0.12 m thick, 0.30 m fill: wheel 14.7 kPa + fill 5.4 + self 3.1 = 23.2 kPa; bending stress 0.44 MPa
+factor vs assumed flexural strength 3 MPa (cracked, flawed): 6.9
+  slab span 0.60 t 0.10: 0.61 MPa
+  slab span 0.80 t 0.10: 1.09 MPa
+  slab span 0.80 t 0.15: 0.51 MPa
+  slab span 1.00 t 0.15: 0.80 MPa
+20 cm pole across 0.60 m gap, whole wheel on one pole: 1.98 MPa (planning Fb 5 MPa)
+
+=== 4 Log stringer bridge ===
+original 4 m, 30 cm: stress 3.77 MPa (orig 3.8), deflection 4.2 mm (orig ~4), S=2650719
+25 cm: 6.52 MPa (orig 6.5)
+Addendum B.1 round-log table re-run (wheel only, no dead load, 1 stringer takes whole wheel):
+  L=2 m D=23 cm: 4.19 MPa  OK<=4.5
+  L=3 m D=26 cm: 4.35 MPa  OK<=4.5
+  L=4 m D=29 cm: 4.18 MPa  OK<=4.5
+  L=5 m D=31 cm: 4.27 MPa  OK<=4.5
+  L=6 m D=33 cm: 4.25 MPa  OK<=4.5
+Hewn square table re-run:
+  L=2 side 19 cm: 4.37 MPa  defl 1.9 mm (orig 2)
+  L=3 side 22 cm: 4.23 MPa  defl 3.6 mm (orig 4)
+  L=4 side 24 cm: 4.34 MPa  defl 6.0 mm (orig 6)
+  L=5 side 26 cm: 4.27 MPa  defl 8.5 mm (orig 9)
+  L=6 side 28 cm: 4.10 MPa  defl 11.0 mm (orig 12)
+Dead load added (stringer self + 2 plank layers total thickness t, spacing 0.70 m), green spruce 7 kN/m3 (assumed):
+  L=2 D=23 deck 10 cm: dead 0.78 kN/m -> +0.33 MPa, total 4.51 MPa
+  L=2 D=23 deck 20 cm: dead 1.27 kN/m -> +0.53 MPa, total 4.72 MPa
+  L=3 D=26 deck 10 cm: dead 0.86 kN/m -> +0.56 MPa, total 4.91 MPa
+  L=3 D=26 deck 20 cm: dead 1.35 kN/m -> +0.88 MPa, total 5.23 MPa
+  L=4 D=29 deck 10 cm: dead 0.95 kN/m -> +0.80 MPa, total 4.97 MPa
+  L=4 D=29 deck 20 cm: dead 1.44 kN/m -> +1.20 MPa, total 5.38 MPa
+  L=5 D=31 deck 10 cm: dead 1.02 kN/m -> +1.09 MPa, total 5.36 MPa
+  L=5 D=31 deck 20 cm: dead 1.51 kN/m -> +1.61 MPa, total 5.89 MPa
+  L=6 D=33 deck 10 cm: dead 1.09 kN/m -> +1.39 MPa, total 5.64 MPa
+  L=6 D=33 deck 20 cm: dead 1.58 kN/m -> +2.01 MPa, total 6.27 MPa
+  L=4 D=30 deck 10 cm: dead 0.98 kN/m -> +0.74 MPa, total 4.52 MPa
+  L=4 D=30 deck 20 cm: dead 1.47 kN/m -> +1.11 MPa, total 4.89 MPa
+FINDING: 30 cm at 4 m, two-layer 20 cm deck: 4.89 MPa total > 4.5 design target (wheel alone 3.77)
+Required round D (cm), no load sharing, dead load included, target 4.5 MPa:
+  L=2: deck 10 cm -> 24 cm ; deck 20 cm -> 24 cm
+  L=3: deck 10 cm -> 27 cm ; deck 20 cm -> 28 cm
+  L=4: deck 10 cm -> 31 cm ; deck 20 cm -> 31 cm
+  L=5: deck 10 cm -> 34 cm ; deck 20 cm -> 35 cm
+  L=6: deck 10 cm -> 36 cm ; deck 20 cm -> 38 cm
+Same at Ch1 planning Fb 5.0 MPa, deck 20 cm: [23, 27, 30, 33, 36]
+with sharing factor f=0.6 (assumed, not verified): 4 m 30 cm deck 20: 3.38 MPa
+shear 30 cm, wheel at support, V=12.9 kN: tau=0.24 MPa (Fv assumed 0.5 -> margin 2.0); original 0.19 is for V=P/2
+original 0.19 MPa reproduced: 0.19
+bearing: V=12.9 kN on 80 x 500 mm seat: 0.32 MPa (assumed cross-grain 1.5)
+bearing: V=12.9 kN on 100 x 500 mm seat: 0.26 MPa (assumed cross-grain 1.5)
+bearing: V=12.9 kN on 150 x 500 mm seat: 0.17 MPa (assumed cross-grain 1.5)
+
+=== 5 Deck plank (Addendum B.2) re-run ===
+plank 100 mm, span 700 mm, width 250: bending 4.20 MPa, shear 0.30 MPa, rule thickness>=span/7: need 100.0 mm
+plank 100 mm, span 900 mm, width 250: bending 5.40 MPa, shear 0.30 MPa, rule thickness>=span/7: need 128.6 mm
+plank 120 mm, span 900 mm, width 250: bending 3.75 MPa, shear 0.25 MPa, rule thickness>=span/7: need 128.6 mm
+
+=== 6 Stone arch: order-of-magnitude thrust and abutment ===
+span 3.0 m rise 1.50 m ring 0.30 m: avg load 23.7 kPa, total 71.1 kN/m, crown thrust H=17.8 kN/m (uniform load, parabolic-line approx)
+  abutment 1.0 wide x 1.5 high: sliding factor 1.93, overturning factor 1.75
+  abutment 1.2 wide x 1.5 high: sliding factor 2.11, overturning factor 2.29
+  abutment 1.5 wide x 1.5 high: sliding factor 2.39, overturning factor 3.19
+wheel adds about 2.4 kPa over a 2.0 m patch, versus 23.7 kPa dead load (point-load/line-of-thrust check NOT done)
+
+=== 7 Ice bearing (Gold, P = A h^2, P kg, h cm); A=4 NWT routine, 5,6 enhanced (Norex guide, fetched 2026-12-03) ===
+h=10 cm: A=4 ->   400 kg ; A=5 ->   500 kg ; white ice (half thickness) A=4 ->   100 kg
+h=15 cm: A=4 ->   900 kg ; A=5 ->  1125 kg ; white ice (half thickness) A=4 ->   225 kg
+h=20 cm: A=4 ->  1600 kg ; A=5 ->  2000 kg ; white ice (half thickness) A=4 ->   400 kg
+h=25 cm: A=4 ->  2500 kg ; A=5 ->  3125 kg ; white ice (half thickness) A=4 ->   625 kg
+h=30 cm: A=4 ->  3600 kg ; A=5 ->  4500 kg ; white ice (half thickness) A=4 ->   900 kg
+h=40 cm: A=4 ->  6400 kg ; A=5 ->  8000 kg ; white ice (half thickness) A=4 ->  1600 kg
+person 80 kg + 20 kg pack                                                  100 kg -> clear ice >= 5.0 cm (A=4)
+horse + light sleigh + driver                                              930 kg -> clear ice >= 15.2 cm (A=4)
+loaded team sled (2 horses 1,300 + sled 300 + load 1,500 + driver 80)     3180 kg -> clear ice >= 28.2 cm (A=4)
+Original thresholds 15/25-30/40 cm all exceed the A=4 requirement; margin at 40 cm: 2.0
+
+=== 8 Reaction ferry: hull force, cable tension, rope size, deadman ===
+CN 0.3 v 1.0 m/s: hull force 0.6 kN
+CN 0.3 v 1.5 m/s: hull force 1.4 kN
+CN 0.3 v 2.0 m/s: hull force 2.4 kN
+CN 0.6 v 1.0 m/s: hull force 1.2 kN
+CN 0.6 v 1.5 m/s: hull force 2.7 kN
+CN 0.6 v 2.0 m/s: hull force 4.8 kN
+CN 1.0 v 1.0 m/s: hull force 2.0 kN
+CN 1.0 v 1.5 m/s: hull force 4.5 kN
+CN 1.0 v 2.0 m/s: hull force 8.0 kN
+Cable midspan tension T = F L / (4 d), d = lateral deflection (small-angle). Span 100 m:
+  sag 1/15 v 1.0: F 1.2 kN, T 4.5 kN, break load SF5 22 kN -> rope dia 24 mm (new manila-type k=0.04 kN/mm2)
+  sag 1/15 v 1.0: F 1.2 kN, T 4.5 kN, break load SF5 22 kN -> rope dia 34 mm (hand-made/aged fibre k=0.02)
+  sag 1/15 v 1.5: F 2.7 kN, T 10.1 kN, break load SF5 51 kN -> rope dia 36 mm (new manila-type k=0.04 kN/mm2)
+  sag 1/15 v 1.5: F 2.7 kN, T 10.1 kN, break load SF5 51 kN -> rope dia 50 mm (hand-made/aged fibre k=0.02)
+  sag 1/15 v 2.0: F 4.8 kN, T 18.0 kN, break load SF5 90 kN -> rope dia 47 mm (new manila-type k=0.04 kN/mm2)
+  sag 1/15 v 2.0: F 4.8 kN, T 18.0 kN, break load SF5 90 kN -> rope dia 67 mm (hand-made/aged fibre k=0.02)
+  sag 1/20 v 1.0: F 1.2 kN, T 6.0 kN, break load SF5 30 kN -> rope dia 27 mm (new manila-type k=0.04 kN/mm2)
+  sag 1/20 v 1.0: F 1.2 kN, T 6.0 kN, break load SF5 30 kN -> rope dia 39 mm (hand-made/aged fibre k=0.02)
+  sag 1/20 v 1.5: F 2.7 kN, T 13.5 kN, break load SF5 68 kN -> rope dia 41 mm (new manila-type k=0.04 kN/mm2)
+  sag 1/20 v 1.5: F 2.7 kN, T 13.5 kN, break load SF5 68 kN -> rope dia 58 mm (hand-made/aged fibre k=0.02)
+  sag 1/20 v 2.0: F 4.8 kN, T 24.0 kN, break load SF5 120 kN -> rope dia 55 mm (new manila-type k=0.04 kN/mm2)
+  sag 1/20 v 2.0: F 4.8 kN, T 24.0 kN, break load SF5 120 kN -> rope dia 77 mm (hand-made/aged fibre k=0.02)
+deadman log top 1.7 m bottom 2.0 m, length 2.0 m: passive resistance 60 kN (phi 30, Kp 3.0, dry); half for saturated = 30 kN
+deadman log top 1.5 m bottom 2.0 m, length 2.0 m: passive resistance 94 kN (phi 30, Kp 3.0, dry); half for saturated = 47 kN
+T at 1.5 m/s, sag 1/20: 13.5 kN; deadman factor (saturated half value): 2.2
+
+ALL CHECKS PASSED

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="sans-serif" font-size="12" fill="none" stroke="#000" stroke-width="1.5">
+<title>A06-P07 Road crown and ditch, stone box culvert section (not to scale)</title>
+<rect width="800" height="400" fill="#fff" stroke="none"/>
+<text x="20" y="22" font-size="14" fill="#000" stroke="none" font-weight="bold">A06-P07  Road crown, ditches and stone box culvert (not to scale)</text>
+<!-- crown -->
+<path d="M20 160 L80 190 L110 190 L240 168 L370 190 L400 190 L460 160" />
+<line x1="240" y1="168" x2="240" y2="120" stroke-dasharray="4 3"/>
+<text x="248" y="125" fill="#000" stroke="none">centre 8-10 cm above edge (4 m road)</text>
+<text x="20" y="215" fill="#000" stroke="none">1 crown 4-5 % each side (3 % = only 6 cm)  2 ditch 40-60 cm deep, 2:1 sides  3 gravel 10-15 cm  4 compacted base</text>
+<!-- culvert -->
+<g transform="translate(0,230)">
+<path d="M20 60 L200 60 L200 110 L600 110 L600 60 L780 60"/>
+<rect x="260" y="70" width="280" height="12" /> 
+<rect x="260" y="82" width="20" height="28"/><rect x="520" y="82" width="20" height="28"/>
+
+<text x="330" y="102" fill="#000" stroke="none">clear opening &#8805; 45 x 45 cm</text>
+<text x="265" y="64" fill="#000" stroke="none">&#8805; 30-45 cm fill over slab (&#8805; 45 after repair)</text>
+<text x="262" y="66" fill="none" stroke="none"> </text>
+<path d="M200 110 L250 112 L250 120 L200 120" stroke-dasharray="5 3"/><path d="M550 112 L600 110 L600 120 L550 120" stroke-dasharray="5 3"/>
+<text x="150" y="138" fill="#000" stroke="none">5 riprap apron 20-30 cm stone, 1.5 m</text>
+<text x="500" y="138" fill="#000" stroke="none">6 outlet apron, bottom falls 2-4 %</text>
+<text x="20" y="160" fill="#000" stroke="none">7 slab &#8805; 12 cm  8 walls dry stone  9 trash rack of upright poles 1 m upstream of inlet  10 spillway dip beside culvert</text>
+</g>
+</svg>
