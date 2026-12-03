@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="sans-serif" font-size="13" fill="none" stroke="#000" stroke-width="2">
+<title>D04-F01 Loop length and voltage drop (monochrome, not to scale)</title>
+<rect x="30" y="100" width="60" height="100"/><text x="60" y="155" text-anchor="middle" stroke="none" fill="#000">12 V</text>
+<text x="60" y="220" text-anchor="middle" stroke="none" fill="#000">source</text>
+<rect x="140" y="82" width="30" height="16"/><text x="155" y="76" text-anchor="middle" stroke="none" fill="#000">fuse</text>
+<path d="M90 90 H140 M170 90 H520 V120"/><path d="M90 210 H520 V180"/>
+<rect x="500" y="120" width="40" height="60"/><text x="520" y="155" text-anchor="middle" stroke="none" fill="#000">load</text>
+<text x="520" y="200" text-anchor="middle" stroke="none" fill="#000">10 A</text>
+<line x1="170" y1="250" x2="520" y2="250" stroke-width="1"/><text x="345" y="270" text-anchor="middle" stroke="none" fill="#000">one-way length 15 m; loop = 2 x 15 = 30 m</text>
+<text x="345" y="60" text-anchor="middle" stroke="none" fill="#000">R_w = r x L_loop; drop = I x R_w; loss = I^2 x R_w</text>
+<text x="345" y="125" text-anchor="middle" stroke="none" fill="#000">AWG 12: 0.152 ohm, 1.52 V (12.7%), 15.2 W</text>
+<text x="345" y="185" text-anchor="middle" stroke="none" fill="#000">AWG 8: 0.060 ohm, 0.60 V (5.0%), 6.0 W</text>
+</svg>
