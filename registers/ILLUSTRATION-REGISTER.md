@@ -186,3 +186,10 @@ B01-F01 ice section and measurement (development/illustrations/B01/B01-F01-ice-s
 | A08-F06 | Bars: share of slips missed by casting out nines and elevens (monochrome, fixed axes 0-100%) | development/illustrations/A08/A08-F06-casting-out-checks-missed-slips.svg | Draft; XML valid; rendered and viewed, legend and footer moved after first render; exhaustive count script S1; no print proof |
 | A08-F07 | Lines: borrower's kept grain after repayment vs yield for fixed, original-clause and min-rule seed loans, cliff marked (monochrome, dash patterns) | development/illustrations/A08/A08-F07-seed-loan-borrower-kept.svg | Draft; XML valid; rendered and viewed; script S5; min-rule is an untested proposal; no print proof |
 | A08-F08 | Lines: chance a public reserve fails at least once vs years for 40%, 80%, 120% reserves, p(bad year)=0.10 (monochrome, fixed axes) | development/illustrations/A08/A08-F08-granary-reserve-failure-odds.svg | Draft; XML valid; rendered and viewed, label overlap fixed; script S4 exact; bad-year odds and independence are assumptions; no print proof |
+
+## A09 Ch1E (2026-12-03T23:00Z)
+| ID | Subject | File | Status |
+|---|---|---|---|
+| A09-F07 | Settling velocity vs grain size for quartz, hematite, gold (log-log, monochrome, dash patterns) | development/illustrations/A09/A09-F07-settling-velocity-vs-grain-size-20261203T230000Z.svg | Draft; XML valid; rendered and viewed twice (labels moved); plotted by review/calc/a09_ore_make_figures.py from a09_ore_prep_calc.py section 3; Ferguson-Church constants recalled, UNVERIFIED model; gold label touches its curve slightly |
+| A09-F08 | Largest grain moved by a 0.35 m sluice at 1 in 12 vs water depth, quartz and magnetite | development/illustrations/A09/A09-F08-sluice-threshold-grain-size-20261203T230000Z.svg | Draft; XML valid; rendered and viewed twice; Shields 0.05 recalled, smooth bed only, cleats not modelled |
+| A09-F09 | Sluice box side view, 4 m, 1 in 12, cleats, head box, two settling pits (not to scale) | development/illustrations/A09/A09-F09-sluice-box-side-view-20261203T230000Z.svg | Draft; XML valid; rendered and viewed twice; schematic; no print proof |

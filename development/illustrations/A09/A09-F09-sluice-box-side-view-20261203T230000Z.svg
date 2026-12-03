@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="sans-serif" font-size="12" stroke="#000" fill="none" stroke-width="2">
+<title>A09-F09 Sluice box side view: 4 m long, 1 in 12 slope, cleats, settling pits (sketch, not to scale)</title>
+<line x1="60" y1="110" x2="500" y2="146.66666666666666" stroke-width="4"/>
+<line x1="60" y1="65" x2="500" y2="101.66666666666666"/>
+<line x1="100" y1="113.33333333333333" x2="100" y2="99.33333333333333" stroke-width="3"/>
+<line x1="140" y1="116.66666666666667" x2="140" y2="102.66666666666667" stroke-width="3"/>
+<line x1="180" y1="120.0" x2="180" y2="106.0" stroke-width="3"/>
+<line x1="220" y1="123.33333333333333" x2="220" y2="109.33333333333333" stroke-width="3"/>
+<line x1="260" y1="126.66666666666667" x2="260" y2="112.66666666666667" stroke-width="3"/>
+<line x1="300" y1="130.0" x2="300" y2="116.0" stroke-width="3"/>
+<line x1="340" y1="133.33333333333334" x2="340" y2="119.33333333333334" stroke-width="3"/>
+<line x1="380" y1="136.66666666666666" x2="380" y2="122.66666666666666" stroke-width="3"/>
+<line x1="420" y1="140.0" x2="420" y2="126.0" stroke-width="3"/>
+<line x1="460" y1="143.33333333333334" x2="460" y2="129.33333333333334" stroke-width="3"/>
+<path d="M 60 98 L 30 90 L 30 50 L 60 65 Z" fill="#ddd"/>
+<text x="15" y="40" fill="#000" stroke="none" >head box, water in</text>
+<text x="70" y="58" fill="#000" stroke="none" >water flow 2 to 3 cm deep, left to right</text>
+<text x="70" y="160" fill="#000" stroke="none" >cleats 3 to 4 cm high, every 40 cm</text>
+<line x1="60" y1="200" x2="500" y2="200" stroke-width="1"/>
+<text x="230" y="218" fill="#000" stroke="none" >box length 4.0 m (drawn short), width 0.35 m</text>
+<line x1="525" y1="110" x2="525" y2="146.66666666666666" stroke-width="1"/>
+<text x="530" y="130" fill="#000" stroke="none" >fall 0.33 m</text>
+<rect x="510" y="156.66666666666666" width="90" height="50" fill="#ddd"/><rect x="610" y="176.66666666666666" width="90" height="50" fill="#ddd"/>
+<text x="514" y="190.66666666666666" fill="#000" stroke="none" >pit 1</text>
+<text x="614" y="210.66666666666666" fill="#000" stroke="none" >pit 2</text>
+<text x="510" y="238.66666666666666" fill="#000" stroke="none" >settle, reuse water</text>
+<text x="20" y="350" fill="#000" stroke="none" >Slope 1 in 12 over 4.0 m is a fall of 0.33 m. Never put tailings or pit overflow near a creek or well.</text>
+</svg>
