@@ -1,0 +1,30 @@
+T1 boil-down: fraction boiled away -> concentration factor
+  0.05 -> x1.053
+  0.10 -> x1.111
+  0.20 -> x1.250
+  0.30 -> x1.429
+  0.50 -> x2.000
+Ex1: nitrate 40.0 mg/L as NO3, 20% boiled away -> 50.0 mg/L (limit 45)
+  start 30: reaches 45 after 33.3% boiled away
+  start 35: reaches 45 after 22.2% boiled away
+  start 40: reaches 45 after 11.1% boiled away
+  start 44: reaches 45 after 2.2% boiled away
+T2 blending: clean-water fraction needed
+  bad 60, clean 5, target 45: clean fraction 0.273; litres clean per 10 L bad 3.75
+  bad 90, clean 5, target 45: clean fraction 0.529; litres clean per 10 L bad 11.25
+  bad 135, clean 5, target 45: clean fraction 0.692; litres clean per 10 L bad 22.50
+  check mix 45.0
+T3 intake mg/kg/day = C*V/BW
+  adult: V=2.0 L/d, BW=70 kg, at 45 mg/L -> 1.29 mg/kg/d ; at 5 ug/L Pb -> 0.143 ug/kg/d
+  child: V=1.0 L/d, BW=10 kg, at 45 mg/L -> 4.50 mg/kg/d ; at 5 ug/L Pb -> 0.500 ug/kg/d
+  infant: V=0.75 L/d, BW=5 kg, at 45 mg/L -> 6.75 mg/kg/d ; at 5 ug/L Pb -> 0.750 ug/kg/d
+T4 still energy per litre of distillate (heat to 100C + vaporise), MJ
+  start 0C: 2.676 MJ/L
+  start 10C: 2.634 MJ/L
+  start 20C: 2.592 MJ/L
+Ex4: 10 L from 10C: 26.34 MJ (7.32 kWh)
+  eff 10%, wood 15.0 MJ/kg: 17.56 kg wood per 10 L
+  eff 20%, wood 15.0 MJ/kg: 8.78 kg wood per 10 L
+  eff 30%, wood 15.0 MJ/kg: 5.85 kg wood per 10 L
+Ex5: 20 L charged, stop at 80% distillate collected -> 16 L, residue 4 L, residue conc factor x5 (solutes)
+  discard first 5% of 16 L = 0.8 L

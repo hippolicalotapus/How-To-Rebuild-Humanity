@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" font-family="sans-serif" font-size="11">
+<title>C11-F01 Boil-down concentration factor (not to scale beyond axis ticks)</title>
+<rect width="400" height="300" fill="#fff"/>
+<g stroke="#000" fill="none"><path d="M50 250H370M50 250V40"/>
+<path d="M50 250 L82 237 L114 222 L146 205 L178 185 L210 160 L242 130 L274 90 L306 40" stroke-width="2"/></g>
+<g stroke="#000" stroke-dasharray="4 3"><path d="M50 160H370"/></g>
+<text x="52" y="156">x1.25 (20% boiled away)</text>
+<text x="200" y="280">fraction boiled away f</text>
+<text x="10" y="28">factor 1/(1-f)</text>
+<g text-anchor="middle"><text x="50" y="265">0</text><text x="178" y="265">0.2</text><text x="306" y="265">0.4*</text></g>
+<text x="60" y="52">* axes schematic; exact values in Table 1 (f=0.5 gives x2.000)</text>
+<text x="60" y="296">Fig C11-F01. Non-volatile solute concentration after boiling. Not to scale.</text>
+</svg>
