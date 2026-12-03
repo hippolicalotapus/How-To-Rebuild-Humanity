@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="sans-serif" font-size="13">
+<title>C03-F02 Slot leakage: shielding effectiveness against longest gap length</title>
+<rect width="800" height="420" fill="#fff"/>
+<text x="20" y="26" font-size="16" font-weight="bold">C03-F02  A gap, not the metal wall, limits a home-made shield</text>
+<text x="20" y="46">Rule-of-thumb SE = 20 log10(lambda / 2L), L = longest gap dimension. Values from review/calc/C03_ch2_shielding_calc.py. Not a measurement.</text>
+<!-- axes: x = L (mm) categories, y = SE 0..70 dB -->
+<line x1="80" y1="340" x2="740" y2="340" stroke="#000" stroke-width="2"/>
+<line x1="80" y1="340" x2="80" y2="70" stroke="#000" stroke-width="2"/>
+<g stroke="#000" stroke-width="1"><line x1="76" y1="340" x2="80" y2="340"/><line x1="76" y1="274" x2="80" y2="274"/><line x1="76" y1="207" x2="80" y2="207"/><line x1="76" y1="140" x2="80" y2="140"/><line x1="76" y1="73" x2="80" y2="73"/></g>
+<text x="40" y="344">0</text><text x="32" y="278">20</text><text x="32" y="211">40</text><text x="32" y="144">60</text><text x="32" y="77">80</text>
+<text x="16" y="60" font-size="12">SE (dB), scale 3.35 px per dB</text>
+<!-- 100 MHz bars (hatched) and 1 GHz bars (solid white with thick outline) -->
+<defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6 L6 0" stroke="#000" stroke-width="1"/></pattern></defs>
+<!-- L=1: 64,44 ; 5: 50,30 ; 20: 37,17 ; 100: 24,4 ; 300: 14,0 -->
+<rect x="110" y="125.6" width="40" height="214.4" fill="url(#h)" stroke="#000" stroke-width="2"/><rect x="155" y="192.6" width="40" height="147.4" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="250" y="172.5" width="40" height="167.5" fill="url(#h)" stroke="#000" stroke-width="2"/><rect x="295" y="239.5" width="40" height="100.5" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="390" y="216" width="40" height="124" fill="url(#h)" stroke="#000" stroke-width="2"/><rect x="435" y="283" width="40" height="57" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="530" y="259.6" width="40" height="80.4" fill="url(#h)" stroke="#000" stroke-width="2"/><rect x="575" y="326.6" width="40" height="13.4" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="670" y="293" width="40" height="47" fill="url(#h)" stroke="#000" stroke-width="2"/>
+<text x="122" y="118">64</text><text x="167" y="185">44</text><text x="262" y="165">50</text><text x="307" y="232">30</text><text x="402" y="209">37</text><text x="447" y="276">17</text><text x="542" y="252">24</text><text x="590" y="320">4</text><text x="682" y="286">14</text><text x="718" y="334">0</text>
+<text x="118" y="362">1 mm</text><text x="258" y="362">5 mm</text><text x="394" y="362">20 mm</text><text x="534" y="362">100 mm</text><text x="672" y="362">300 mm</text>
+<text x="330" y="384">Longest gap or opening L (seam, lid, hole)</text>
+<rect x="520" y="62" width="14" height="14" fill="url(#h)" stroke="#000" stroke-width="2"/><text x="540" y="74">100 MHz</text>
+<rect x="620" y="62" width="14" height="14" fill="#fff" stroke="#000" stroke-width="2"/><text x="640" y="74">1 GHz</text>
+<text x="20" y="408">Numbered parts: none. Not to scale in physical size; vertical scale as printed. 1 GHz at 300 mm: rule invalid (L above half wavelength), treat as 0 dB.</text>
+</svg>
