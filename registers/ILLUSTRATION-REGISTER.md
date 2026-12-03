@@ -45,3 +45,4 @@ B01-F01 ice section and measurement (development/illustrations/B01/B01-F01-ice-s
 | ID | Subject | File | Status |
 |---|---|---|---|
 | B05-F01 | Monthly rainfall bar chart, Athens NOA 1961-1990 (axis fixed 0-80 mm, dry months hatched, monochrome) | development/illustrations/B05/B05-F01-dry-summer-rainfall-pattern.svg | Draft; rendered and viewed once; data and Apr-Sep/Oct-Mar sums (75.8/300.4 mm) checked by script; print proof pending. Planned and not drawn: F02 roof/gutter/first-flush, F03 cistern section, F04 dip-stick geometry |
+| B10-F01 | Rising tide: rule of twelfths against cosine curve (monochrome, fixed axes 0-6.21 h, 0-3.6 m) | development/illustrations/B10/B10-F01-rule-of-twelfths-20261204T010000Z.svg | Draft; XML well-formed; rendered once in Chromium; not print-proofed; model curve only |
