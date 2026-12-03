@@ -1,0 +1,105 @@
+== S1 source worked examples (Alberta) ==
+PASS wheat 16/ft2 35 g 0.90 -> 60 lb/ac: got 59.8291 want 60.0000 tol 0.5
+PASS wheat 30/ft2 35 g 0.90 -> 112 lb/ac: got 112.1795 want 112.0000 tol 0.5
+PASS metric vs imperial consistency (lb/ac): got 59.7541 want 60.0000 tol 0.6
+PASS UMN viable seeds per lb: got 14250.0000 want 14250.0000 tol 0.1
+PASS UMN lb/ac with x1.10 as printed: got 96.4912 want 96.4900 tol 0.01
+   (strict divide by 1-0.10: 97.47 lb/ac; printed example uses x1.10)
+PASS UMN seeds/ft2 as printed: got 31.5657 want 31.5600 tol 0.01
+   NOTE: 1,375,000/43,560 = 31.6 seeds/ft2, not 28; printed figure 28 is not reproduced
+
+== S2 Alberta crop table, seed rate (kg/ha) over survival 0.80-0.90 ==
+Wheat hard red   250/m2 TKW 31-38 g ->    86 to   119 kg/ha ( 8.6-11.9 g/m2)
+Wheat CPS        250/m2 TKW 39-50 g ->   108 to   156 kg/ha (10.8-15.6 g/m2)
+Wheat durum      210/m2 TKW 41-45 g ->    96 to   118 kg/ha ( 9.6-11.8 g/m2)
+Barley 2-row     210/m2 TKW 40-50 g ->    93 to   131 kg/ha ( 9.3-13.1 g/m2)
+Barley 6-row     210/m2 TKW 30-45 g ->    70 to   118 kg/ha ( 7.0-11.8 g/m2)
+Oats             250/m2 TKW 30-45 g ->    83 to   141 kg/ha ( 8.3-14.1 g/m2)
+Fall rye         250/m2 TKW 30-35 g ->    83 to   109 kg/ha ( 8.3-10.9 g/m2)
+Peas              75/m2 TKW 125-300 g ->   104 to   281 kg/ha (10.4-28.1 g/m2)
+Flax            300-400/m2 TKW 5-6.5 g ->    17 to    32 kg/ha (1.7-3.2 g/m2)
+
+== S3 Vol02 hand-broadcast rates (g/m2 -> kg/ha) vs formula range ==
+Wheat      Vol02  150- 200 kg/ha | formula   86- 119 | ratio low/low 1.74, high/high 1.68, mid/mid 1.71
+Barley     Vol02  150- 250 kg/ha | formula   93- 131 | ratio low/low 1.61, high/high 1.90, mid/mid 1.78
+Oats       Vol02  120- 200 kg/ha | formula   83- 141 | ratio low/low 1.44, high/high 1.42, mid/mid 1.43
+Fall rye   Vol02  120- 180 kg/ha | formula   83- 109 | ratio low/low 1.44, high/high 1.65, mid/mid 1.56
+Field peas Vol02  250- 350 kg/ha | formula  104- 281 | ratio low/low 2.40, high/high 1.24, mid/mid 1.56
+Flax       Vol02   40-  60 kg/ha | formula   17-  32 | ratio low/low 2.40, high/high 1.85, mid/mid 2.03
+PASS Vol02 'one kg sows' wheat 15 g/m2 -> 66.7 m2: got 66.6667 want 66.7000 tol 0.1
+PASS Vol02 'one kg sows' wheat 20 g/m2 -> 50 m2 (source says 50-65): got 50.0000 want 50.0000 tol 0.1
+
+== S4 Vol02 A2 per-100 m2 checks ==
+potato plants per 100 m2 at 30x75 cm: 444
+PASS potato plants: got 444.4444 want 444.0000 tol 1
+  x 60 g piece = 26.7 kg (Vol02 25-35 kg)
+  garlic 12-15 kg per 100 m2 at 25 cloves/m2 = 4.8-6.0 g per clove
+  garlic 15x25 cm spacing -> 26.7 cloves/m2
+  cereal 1.0-1.5 kg/100 m2 = 100-150 kg/ha
+
+== S5 Vol02 seed-budget internal consistency ==
+sown 12 g/m2, harvest 100 g/m2 -> 8.3-fold, seed share 12%
+sown 12 g/m2, harvest 200 g/m2 -> 16.7-fold, seed share 6%
+sown 25 g/m2, harvest 100 g/m2 -> 4.0-fold, seed share 25%
+sown 25 g/m2, harvest 200 g/m2 -> 8.0-fold, seed share 12%
+Vol02 s3.3 says 6-10 fold; Vol02 A2 says 15-40 fold for wheat/oats/barley: inconsistent (C-A02-2)
+seed fraction 1/m and with second reserve 2/m:
+  m= 4: keep  25.0% ; with second full reserve  50.0% ; left to eat  50.0%
+  m= 5: keep  20.0% ; with second full reserve  40.0% ; left to eat  60.0%
+  m= 6: keep  16.7% ; with second full reserve  33.3% ; left to eat  66.7%
+  m= 8: keep  12.5% ; with second full reserve  25.0% ; left to eat  75.0%
+  m=10: keep  10.0% ; with second full reserve  20.0% ; left to eat  80.0%
+  m=15: keep   6.7% ; with second full reserve  13.3% ; left to eat  86.7%
+  m=20: keep   5.0% ; with second full reserve  10.0% ; left to eat  90.0%
+  m=40: keep   2.5% ; with second full reserve   5.0% ; left to eat  95.0%
+
+== S6 germination test uncertainty: Wilson 95% interval ==
+   20/ 20 = 100.0%  95% interval  83.9-100.0%
+   18/ 20 =  90.0%  95% interval  69.9- 97.2%
+   16/ 20 =  80.0%  95% interval  58.4- 91.9%
+   12/ 20 =  60.0%  95% interval  38.7- 78.1%
+   90/100 =  90.0%  95% interval  82.6- 94.5%
+   80/100 =  80.0%  95% interval  71.1- 86.7%
+   60/100 =  60.0%  95% interval  50.2- 69.1%
+  360/400 =  90.0%  95% interval  86.7- 92.6%
+  180/200 =  90.0%  95% interval  85.1- 93.4%
+PASS 18/20 lower: got 0.6990 want 0.6990 tol 0.005
+PASS 18/20 upper: got 0.9721 want 0.9720 tol 0.005
+PASS 90/100 lower: got 0.8256 want 0.8260 tol 0.005
+PASS 90/100 upper: got 0.9448 want 0.9450 tol 0.005
+
+== S7 thousand-kernel weight from a counted sample ==
+  scale reading step 1.0 g: mass >= 25.0 g for <=2% reading error = 714 seeds at TKW 35 g
+  scale reading step 0.5 g: mass >= 12.5 g for <=2% reading error = 357 seeds at TKW 35 g
+  scale reading step 0.1 g: mass >= 2.5 g for <=2% reading error = 71 seeds at TKW 35 g
+  100 seeds of TKW 35 g = 3.5 g; +/-0.5 g step = +/-14% -> seed rate error equal
+  Example: 500 seeds weigh 17.6 g -> TKW = 35.2 g
+
+== S8 hand-broadcast calibration ==
+flow = rate*swath*speed = 72 g/s at 3.0 m swath, 1.2 m/s (4.3 km/h)
+10 m2 strip at 20 g/m2 -> 200 g total; two crossing passes of 100 g each
+strip 3 m x 10 m = 30 m2 -> 600 g ; per 100 m2 -> 2.0 kg
+cup of 250 mL at bulk 0.78 kg/L = 195 g -> sows 9.8 m2 at 20 g/m2
+tarp test CV: CV% = 100*SD/mean of seed mass (or count) per tray; sample trays in example below
+  example trays mean 2.15 g sd 0.37 -> CV 17%; target mean for 20 g/m2 on 0.1 m2 = 2.00 g
+
+== S9 ground-wheel drill calibration ==
+wheel D 0.5 m -> C 1.5708 m ; width 1.2 m ; 20 turns -> 37.70 m2
+PASS area: got 37.6991 want 37.7000 tol 0.01
+target 100 kg/ha = 10 g/m2 -> collect 377 g total, 62.8 g per spout (6 spouts)
+PASS collect: got 376.9911 want 377.0000 tol 0.5
+if 410 g caught -> 108.8 kg/ha
+seeds/m2 = 250/0.9 = 278; per m of row at 20 cm = 55.6
+PASS seed per 100 m row, 100 kg/ha at 20 cm (g): got 200.0000 want 200.0000 tol 0.01
+   independent: row area 100 m x 0.20 m = 20 m2 = 0.002 ha x 100 kg/ha = 200.0 g
+   Alberta imperial: 100 lb/ac, 8 in -> 69.56521739130434 g/100 ft ; direct: 69.42026323844505 g
+
+== S10 dilution of fine seed with a carrier ==
+  carrier:seed 4:1 by mass -> spread 2.00 g/m2 of mix; per 10 m2 strip 20.0 g
+  carrier:seed 9:1 by mass -> spread 4.00 g/m2 of mix; per 10 m2 strip 40.0 g
+
+== S11 scarce-seed lower bound ==
+  Alberta wheat range 16-30 plants/ft2 = 172-323 plants/m2 (table plants/m2 250)
+  wheat at low end: 70 kg/ha vs mid 101 -> saves 31%
+
+FAILS: []

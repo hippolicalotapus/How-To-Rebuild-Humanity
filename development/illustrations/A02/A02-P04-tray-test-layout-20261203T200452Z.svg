@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300" font-family="sans-serif" font-size="11">
+<rect width="100%" height="100%" fill="white"/>
+<text x="260" y="20" text-anchor="middle" font-size="13" font-weight="bold">A02-P04  Tray test across a broadcast swath (plan view)</text>
+<rect x="60" y="50" width="400" height="150" fill="none" stroke="black"/>
+<rect x="70" y="105" width="30" height="40" fill="none" stroke="black" stroke-width="1.4"/><text x="85" y="129" text-anchor="middle">1</text>
+<rect x="109" y="105" width="30" height="40" fill="none" stroke="black" stroke-width="1.4"/><text x="124" y="129" text-anchor="middle">2</text>
+<rect x="148" y="105" width="30" height="40" fill="none" stroke="black" stroke-width="1.4"/><text x="163" y="129" text-anchor="middle">3</text>
+<rect x="187" y="105" width="30" height="40" fill="none" stroke="black" stroke-width="1.4"/><text x="202" y="129" text-anchor="middle">4</text>
+<rect x="226" y="105" width="30" height="40" fill="none" stroke="black" stroke-width="1.4"/><text x="241" y="129" text-anchor="middle">5</text>
+<rect x="265" y="105" width="30" height="40" fill="none" stroke="black" stroke-width="1.4"/><text x="280" y="129" text-anchor="middle">6</text>
+<rect x="304" y="105" width="30" height="40" fill="none" stroke="black" stroke-width="1.4"/><text x="319" y="129" text-anchor="middle">7</text>
+<rect x="343" y="105" width="30" height="40" fill="none" stroke="black" stroke-width="1.4"/><text x="358" y="129" text-anchor="middle">8</text>
+<rect x="382" y="105" width="30" height="40" fill="none" stroke="black" stroke-width="1.4"/><text x="397" y="129" text-anchor="middle">9</text>
+<rect x="421" y="105" width="30" height="40" fill="none" stroke="black" stroke-width="1.4"/><text x="436" y="129" text-anchor="middle">10</text>
+<line x1="60" y1="225" x2="460" y2="225" stroke="black"/><line x1="60" y1="219" x2="60" y2="231" stroke="black"/><line x1="460" y1="219" x2="460" y2="231" stroke="black"/>
+<text x="260" y="243" text-anchor="middle">Swath width w = 3.0 m (10 trays, centre line of walker between 5 and 6)</text>
+<text x="260" y="70" text-anchor="middle">walk direction (run length 10 m, trays at mid-length)</text>
+<line x1="190" y1="80" x2="330" y2="80" stroke="black"/><polygon points="330,76 338,80 330,84" fill="black"/>
+<text x="260" y="170" text-anchor="middle">Tray 0.1 m2 each. Weigh seed per tray; CV = 100 x SD / mean</text>
+<text x="60" y="275">Schematic, not to scale. Dimensions are the worked example of chapter section 8.6.</text></svg>
