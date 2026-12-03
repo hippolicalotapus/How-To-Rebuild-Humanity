@@ -1,0 +1,94 @@
+== 2.1 Water, family of 4 at 20 L/p/d ==
+per day 80 L; pails(20 L) 4.0 ; week 560 L = 28.0 pails; 2 wk 1120 L = 56.0 pails = 5.6 x200L barrels
+== 2.2 Food table: kcal -> grams (kcal/kg midpoints given in 3.1) ==
+grain: 1200 kcal / 3400 kcal/kg = 353 g/day = 129 kg/yr
+potatoes: 400 kcal / 770 kcal/kg = 519 g/day = 190 kg/yr
+dry pulses: 300 kcal / 3400 kcal/kg = 88 g/day = 32 kg/yr
+fat: 200 kcal / 8750 kcal/kg = 23 g/day = 8 kg/yr
+sum of listed kcal 2100 +300 unweighed = 2400
+table grams vs table kg/yr: 350*365/1000= 127.75 ; 520-> 189.8 ; 90-> 32.85 ; 23-> 8.395
+storage/milling x1.10 x carry-over 1.25 = 1.375
+grain 129 kg x1.375 = 177.375
+== 2.2 V2C4 annual plan kcal ==
+grain: 150 x 3400 = 510,000
+legumes: 30 x 3400 = 102,000
+potatoes/roots: 100 x 770 = 77,000
+fat: 15 x 8750 = 131,250
+milk L: 200 x 635 = 127,000
+sugar/honey: 10 x 3500 = 35,000
+total 982,250 kcal/yr = 2691 kcal/day; stated ~965,000
+2,400 kcal x365 = 876000
+== 2.3 Village ==
+100 people x 2,400 x 365 = 87.6 million kcal/yr
+100 x 2,260 x 365 = 82.49
+== 2.4 Cropland check: 2,400 kcal/day, 1 ha wheat 1,345 kg/ha at 3,400 kcal/kg ==
+kcal/yr per person 876000 ; per ha 4573000 ; ha/person if all wheat at 20 bu/ac 0.19155915154165756
+same at 30 bu/ac (2,018 kg/ha) 0.12767445927826035
+== 3.1 fat share: 20-30% of 2,400 kcal ==
+0.2 480.0 kcal = 53.333333333333336 g fat (9 kcal/g)
+0.3 720.0 kcal = 80.0 g fat (9 kcal/g)
+protein cap 1/3 of 2,400 kcal = 800.0 kcal = 200.0 g (4 kcal/g)
+protein 0.8-1.2 g/kg at 70 kg: 56.0 84.0 g = 224.0 336.0 kcal = 9.333333333333334 - 14.000000000000002 % of 2400
+== 4 Temperatures ==
+63 C = 145.4 F
+71 C = 159.8 F
+72 C = 161.6 F
+74 C = 165.2 F
+80 C = 176.0 F
+85 C = 185.0 F
+116 C = 240.8 F
+121 C = 249.8 F
+160 C = 320.0 F
+170 C = 338.0 F
+-20 C = -4.0 F
+4 C = 39.2 F
+60 C = 140.0 F
+35 C = 95.0 F
+36.1 C = 97.0 F
+37.2 C = 99.0 F
+39.5 C = 103.1 F
+38.5 C = 101.3 F
+37 C = 98.6 F
+39 C = 102.2 F
+psi->kPa: 15 psi 103.421355 ; 11 75.842327 ; 12 82.73708400000001
+== 4.3 water-bath & elevation: boiling point vs altitude (standard atmosphere) ==
+0 m: P=101.3 kPa, boil 100.0 C
+300 m: P=97.8 kPa, boil 99.0 C
+650 m: P=93.8 kPa, boil 97.8 C
+900 m: P=91.0 kPa, boil 97.0 C
+1000 m: P=89.9 kPa, boil 96.7 C
+1200 m: P=87.7 kPa, boil 96.0 C
+2000 m: P=79.5 kPa, boil 93.4 C
+== 4.4 dew point: simple rule vs Magnus (a=17.62,b=243.12) ==
+ T  RH  rule  Magnus  diff
+  5  40   -7.0   -7.5   0.5
+  5  60   -3.0   -2.1  -0.9
+  5  80    1.0    1.8  -0.8
+  5  95    4.0    4.3  -0.3
+ 10  40   -2.0   -3.0   1.0
+ 10  60    2.0    2.6  -0.6
+ 10  80    6.0    6.7  -0.7
+ 10  95    9.0    9.2  -0.2
+ 15  40    3.0    1.5   1.5
+ 15  60    7.0    7.3  -0.3
+ 15  80   11.0   11.6  -0.6
+ 15  95   14.0   14.2  -0.2
+ 20  40    8.0    6.0   2.0
+ 20  60   12.0   12.0   0.0
+ 20  80   16.0   16.4  -0.4
+ 20  95   19.0   19.2  -0.2
+ 25  40   13.0   10.5   2.5
+ 25  60   17.0   16.7   0.3
+ 25  80   21.0   21.3  -0.3
+ 25  95   24.0   24.1  -0.1
+== 2.4 cropland with losses (x1.375) and yield scenarios; 2,400 kcal/day ==
+wheat 20 bu/ac: 0.263 ha per person incl. x1.375
+wheat 30 bu/ac: 0.176 ha per person incl. x1.375
+wheat 15 bu/ac: 0.351 ha per person incl. x1.375
+== 4.1 Health Canada comparison (2024-06-04 page) ==
+whole poultry/waterfowl (82, 'Vol10 says 74') 82 C = 180 F
+poultry pieces (74, 'Vol10 74 ok') 74 C = 165 F
+ground meat (71, 'ok') 71 C = 160 F
+whole game cuts (74, 'Vol10 >=71') 74 C = 165 F
+ground game (74, 'Vol10 71/74 if wild') 74 C = 165 F
+fish (70, 'Vol10 63+') 70 C = 158 F
