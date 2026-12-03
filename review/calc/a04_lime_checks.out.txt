@@ -1,0 +1,176 @@
+molar masses g/mol: CaCO3 100.086, CaO 56.077, CO2 44.009, H2O 18.015, Ca(OH)2 74.092
+
+== 1 Stoichiometry ==
+PASS quicklime per kg pure stone: got 0.56029, want 0.5603 +/- 5e-05
+PASS stone per kg quicklime (original says 1.8): got 1.7848, want 1.7848 +/- 0.0005
+PASS CO2 lost per kg pure stone: got 0.43971, want 0.4397 +/- 5e-05
+PASS CO2 per kg CaO: got 0.7848, want 0.7848 +/- 5e-05
+PASS Ca(OH)2 per kg CaO (NLA table 1.32): got 1.3213, want 1.3213 +/- 0.0005
+PASS slaking water per kg CaO: got 0.32125, want 0.32126 +/- 5e-05
+PASS hydrate combined water % (NLA 23-24 for commercial): got 24.314, want 24.31 +/- 0.01
+PASS hydrate CaO % (NLA 72-74 commercial): got 75.686, want 75.69 +/- 0.01
+PASS carbonation mass gain per kg hydrate: got 1.3508, want 1.3509 +/- 0.0005
+PASS CO2 absorbed per kg hydrate: got 0.59398, want 0.59396 +/- 5e-05
+PASS dolomite loss on ignition fraction: got 0.47732, want 0.4773 +/- 0.0001
+  dolomite 184.40 g/mol; LOI 47.73 % vs calcite 43.97 %: only 3.8 points apart
+
+== 2 Stone purity, burn completeness, available CaO ==
+  purity p | quicklime kg per kg stone (full burn) | stone kg per kg quicklime | LOI of dry stone %
+  1.00   0.5603   1.785   43.97
+  0.95   0.5823   1.717   41.77
+  0.90   0.6043   1.655   39.57
+  0.85   0.6262   1.597   37.38
+  0.80   0.6482   1.543   35.18
+  0.70   0.6922   1.445   30.78
+PASS original '1 t stone gives 0.55 t' would need purity (impossible, >1): got 1.0234, want 1.0234 +/- 0.0005
+  (0.55 t per t is below the 0.560 theoretical minimum product mass of pure stone; real product is 0.58-0.65 t per t, of which CaO is 0.50-0.54 t. Treat 0.55 as the usable CaO-ish figure after dust and fines losses)
+PASS worked: product kg per kg stone: got 0.60316, want 0.60317 +/- 5e-05
+PASS worked: CaO kg per kg stone: got 0.50566, want 0.50567 +/- 5e-05
+PASS worked: available CaO % of product: got 83.835, want 83.83 +/- 0.02
+PASS LOI worked: 40.0 g lost of 100.0 g -> purity: got 0.90969, want 0.9097 +/- 0.0005
+
+== 3 Decomposition temperature vs CO2 partial pressure (constant dH, dS, 25 C values) ==
+  P_CO2 =  1.00 atm: T_eq =  1107.8 K =  834.6 C
+  P_CO2 =  0.50 atm: T_eq =  1069.4 K =  796.2 C
+  P_CO2 =  0.20 atm: T_eq =  1022.5 K =  749.4 C
+  P_CO2 =  0.10 atm: T_eq =   989.7 K =  716.6 C
+  P_CO2 =  0.05 atm: T_eq =   959.0 K =  685.8 C
+  P_CO2 =  0.03 atm: T_eq =   937.5 K =  664.3 C
+PASS T_eq at 1 atm, C: got 834.64, want 834.7 +/- 0.1
+PASS T_eq at 0.2 atm, C: got 749.38, want 749.4 +/- 0.2
+PASS T_eq at 0.03 atm, C: got 664.34, want 664.3 +/- 0.2
+  independent check dG(0.2 atm, 1024 K) = -255 J/mol (should be near 0)
+PASS dG near zero at 1024 K, J/mol: got -254.77, want 0 +/- 400
+
+== 4 Energy and fuel ==
+PASS reaction heat per kg CaO, MJ: got 3.1706, want 3.1707 +/- 0.0005
+PASS reaction heat per kg pure stone, MJ: got 1.7765, want 1.7765 +/- 0.0005
+PASS sensible heat of stone to 900 C per kg, MJ (cp assumed 1.0): got 0.885, want 0.885 +/- 1e-06
+PASS wood for reaction heat only, kg per t CaO (100 % efficient): got 204.56, want 204.56 +/- 0.05
+PASS Wingate/lowimpact: wood per t quicklime from 250 kg per t stone (98 % pure): got 455.31, want 455.3 +/- 0.5
+PASS implied reaction-heat efficiency, continuous kiln: got 0.44928, want 0.4493 +/- 0.002
+  original 1000 kg wood per t quicklime -> reaction-heat efficiency 20.5 %
+  original 2000 kg wood per t quicklime -> reaction-heat efficiency 10.2 %
+  original 3000 kg wood per t quicklime -> reaction-heat efficiency 6.8 %
+PASS efficiency at 1 t wood per t quicklime, %: got 20.456, want 20.46 +/- 0.01
+PASS efficiency at 3 t wood per t quicklime, %: got 6.8187, want 6.82 +/- 0.01
+  no-recovery heat per kg 95 % stone: 2.573 MJ -> wood at 100 %: 166 g per kg stone
+PASS heat per kg 95 % stone, MJ: got 2.5726, want 2.5727 +/- 0.002
+
+== 5 Kiln charge, shrinkage, gas volume ==
+  shaft dia D x stone column H -> stone mass kg at 1.5 t/m3 (range 1.4-1.6)
+  D=0.8: H=0.8:    603 kg   H=1.0:    754 kg   H=1.2:    905 kg   
+  D=1.0: H=0.8:    942 kg   H=1.0:   1178 kg   H=1.2:   1414 kg   
+  D=1.2: H=0.8:   1357 kg   H=1.0:   1696 kg   H=1.2:   2036 kg   
+  D=1.5: H=0.8:   2121 kg   H=1.0:   2651 kg   H=1.2:   3181 kg   
+PASS D 1.2 m, H 1.0 m stone mass kg: got 1696.5, want 1696.5 +/- 0.1
+PASS D 1.0 m, H 0.8 m stone mass kg: got 942.48, want 942.5 +/- 0.1
+PASS pure-stone charge settles: bulk volume of quicklime / stone (rho 1500 vs 920): got 0.91351, want 0.9135 +/- 0.0005
+PASS molar volume at 20 C, L/mol: got 24.055, want 24.055 +/- 0.005
+PASS CO2 from 500 kg of 95 % stone, m3 at 20 C: got 114.16, want 114.2 +/- 0.3
+PASS CO2 mass from 500 kg of 95 % stone, kg: got 208.86, want 208.86 +/- 0.05
+  CO2 release averaged over 24 h: 4.76 m3/h; 20 m3 closed shed reaches 40,000 ppm in 10.1 min
+PASS minutes to 4 % in 20 m3 unventilated shed: got 10.091, want 10.1 +/- 0.2
+PASS same gas at 900 C is bigger by factor: got 4.0019, want 4.002 +/- 0.005
+
+== 6 Slaking heat and water ==
+PASS slaking heat kJ/mol (NLA 15,300 cal): got 64.015, want 64.015 +/- 0.01
+PASS slaking heat per kg CaO, kJ: got 1141.6, want 1141.6 +/- 0.5
+PASS sensitivity: 65.2 kJ/mol gives kJ/kg: got 1162.7, want 1162.7 +/- 0.5
+  water kg per kg CaO | final T C | water boiled off kg per kg CaO (start 10 C, no losses)
+  1.0    100.0   0.329
+  1.5    100.0   0.245
+  2.0    100.0   0.162
+  2.5    100.0   0.078
+  3.0     99.1   0.000
+  4.0     77.2   0.000
+  5.0     63.9   0.000
+  6.0     55.0   0.000
+PASS w=3: final T: got 99.101, want 99.1 +/- 0.2
+PASS w=2: boiled off kg: got 0.16182, want 0.1615 +/- 0.003
+PASS w=6: final T: got 54.997, want 55.1 +/- 0.2
+PASS lumps 0.92 kg/L: 2 L water per L lumps -> w: got 2.1739, want 2.174 +/- 0.001
+PASS lumps 0.92 kg/L: 3 L water per L lumps -> w: got 3.2609, want 3.261 +/- 0.001
+  putty 1.25 kg/L: solids 34.9 % by mass; 3.03 L putty per kg CaO; 2.78 L per L of lumps
+  putty 1.30 kg/L: solids 40.3 % by mass; 2.52 L putty per kg CaO; 2.32 L per L of lumps
+  putty 1.35 kg/L: solids 45.3 % by mass; 2.16 L putty per kg CaO; 1.99 L per L of lumps
+  putty 1.40 kg/L: solids 49.9 % by mass; 1.89 L putty per kg CaO; 1.74 L per L of lumps
+PASS solids at 1.35 kg/L, %: got 45.274, want 45.29 +/- 0.05
+PASS solids at 1.25 kg/L, %: got 34.925, want 34.91 +/- 0.05
+PASS putty litres per kg CaO at 1.35: got 2.1618, want 2.161 +/- 0.005
+PASS putty litres per L lumps at 1.35 (original says 1.5-2): got 1.9888, want 1.988 +/- 0.01
+PASS density from solids 45.29 %: got 1.3502, want 1.35 +/- 0.001
+  Ca(OH)2 loses its water at about 510-512 C in 1 atm steam (Schaube 2012): lime mortar must not sit in a firebox.
+
+== 7 Mortar, plaster and the stone behind them ==
+  joint 8 mm: 0.262 m3 per 1000 bricks (no waste), x1.25 = 0.328
+  joint 10 mm: 0.330 m3 per 1000 bricks (no waste), x1.25 = 0.413
+  joint 12 mm: 0.399 m3 per 1000 bricks (no waste), x1.25 = 0.498
+  joint 15 mm: 0.503 m3 per 1000 bricks (no waste), x1.25 = 0.629
+PASS 10 mm joints, 22x11x7 brick, m3/1000: got 0.33, want 0.33 +/- 0.0001
+PASS 15 mm joints, m3/1000: got 0.50325, want 0.50325 +/- 0.0001
+  original 0.5-0.6 m3 per 1000 bricks = 15 mm joints with no waste, or 10-12 mm joints with 25-60 % waste (hand-made bricks, filled frogs, droppings)
+PASS sand void fraction (bulk 1.6, grain 2.65): got 0.39623, want 0.3962 +/- 0.0005
+PASS mortar volume per sand volume at 1:3 putty:sand: got 1, want 1 +/- 1e-09
+PASS mortar volume per sand volume at 1:2: got 1.1, want 1.1 +/- 1e-09
+PASS mortar volume per sand volume at 1:1: got 1.6, want 1.6 +/- 1e-09
+  per 1000 bricks, 0.5 m3 mortar 1:3: putty 167 L -> CaO 77.1 kg -> stone 149 kg -> quicklime product 89 kg
+PASS putty litres: got 166.67, want 166.67 +/- 0.01
+PASS CaO eq kg: got 77.125, want 77.12 +/- 0.05
+PASS stone kg: got 149.38, want 149.4 +/- 0.5
+PASS quicklime product kg: got 88.851, want 88.9 +/- 0.3
+  wood at 500 kg per t quicklime: 44 kg per 1000 bricks laid
+  wood at 1000 kg per t quicklime: 89 kg per 1000 bricks laid
+  wood at 2000 kg per t quicklime: 178 kg per 1000 bricks laid
+PASS wood at 2 t/t, kg: got 177.7, want 177.9 +/- 0.6
+PASS plaster mortar m3 per m2: got 0.01875, want 0.01875 +/- 1e-06
+PASS plaster putty litres per m2: got 6.25, want 6.25 +/- 1e-06
+PASS CaO kg per m2 plaster: got 2.8922, want 2.892 +/- 0.005
+PASS stone kg per m2 plaster (95 %, 97 % burnt): got 5.6017, want 5.6 +/- 0.02
+  100 m2 of 15 mm plaster: putty 625 L, CaO 289 kg, stone 560 kg
+
+== 8 Carbonation ==
+PASS hydrate kg in 1 m2 of 15 mm plaster: got 3.82, want 3.822 +/- 0.01
+PASS CO2 absorbed per m2, kg: got 2.269, want 2.27 +/- 0.01
+PASS CO2 volume per m2 at 20 C, m3: got 1.2402, want 1.241 +/- 0.005
+PASS air to be scrubbed at 0.042 % CO2, m3 per m2: got 2952.9, want 2955 +/- 15
+PASS k from 3 mm at 30 days, mm/sqrt(day): got 0.54772, want 0.5477 +/- 0.0005
+PASS days to carbonate 15 mm at that k: got 750, want 750 +/- 0.5
+PASS days to carbonate 5 mm at that k: got 83.333, want 83.3 +/- 0.1
+PASS water released by carbonation per kg hydrate (kg): got 0.24314, want 0.2431 +/- 0.0002
+
+== 9 Hot-mixed lime heat illustration (assumed masses) ==
+  1 L lumps (0.92 kg) + 3 L damp sand (4.5 kg, 0.27 kg water): heat 1050 kJ; water needed 0.296 kg; moisture available 0.270 kg
+PASS heat released kJ: got 1050.2, want 1050.3 +/- 0.5
+PASS water needed kg: got 0.29555, want 0.2956 +/- 0.0005
+PASS moisture in damp sand kg: got 0.27, want 0.27 +/- 1e-09
+PASS adiabatic rise (no free water) K: got 207.11, want 207.12 +/- 1.0
+  adiabatic rise 207 K: far above the 85 K that reaches boiling from 15 C -> steam and spitting unless more water is added
+
+== 10 Field acid tests (vinegar) ==
+PASS g acetic acid per g CaCO3 (2 per Ca): got 1.2, want 1.2 +/- 0.0005
+PASS g of 5 % vinegar per g CaCO3: got 24, want 24 +/- 0.02
+  10 g of stone needs at least 240 g (about 240 mL) of 5 % vinegar; use 400 mL for margin.
+PASS vinegar for 10 g, g: got 240, want 240 +/- 0.2
+
+== 11 Original Vol04 numbers re-read ==
+  s6.3 '1.8 kg stone per kg quicklime': pure stone gives 1.785; 95 % stone gives 1.717 kg stone per kg product, or 1.879 per kg CaO
+PASS stone per kg CaO at 95 % purity: got 1.8787, want 1.879 +/- 0.0005
+PASS original 1 L lumps -> 1.5-2 L putty: model 1.99 L at 1.35 kg/L putty (see section 6): got 1.988, want 1.99 +/- 0.02
+  s4.2 'slaked lime loses bound water around 450-550 C': equilibrium 510-512 C at 1 atm steam, lower at lower steam pressure.
+
+== 12 Batch end-of-burn mass check, fuel feed, wood volume ==
+PASS burn fraction from product/stone ratio 0.65, purity 0.95: got 0.83787, want 0.838 +/- 0.0005
+PASS forward check: R at that alpha: got 0.65, want 0.65 +/- 1e-09
+PASS R expected fully burnt 95 % stone: got 0.58227, want 0.5823 +/- 5e-05
+PASS R at 97 % burn, 95 % stone: got 0.59481, want 0.59481 +/- 5e-05
+PASS 1.2 m x 1.0 m charge gives product kg: got 1009.1, want 1009.1 +/- 0.5
+  wood 500 kg/t: 505 kg; over 48 h = 10.5 kg/h; stacked aspen 250 kg/m3 = 2.0 m3; birch 350 = 1.4 m3
+  wood 1000 kg/t: 1009 kg; over 48 h = 21.0 kg/h; stacked aspen 250 kg/m3 = 4.0 m3; birch 350 = 2.9 m3
+  wood 2000 kg/t: 2018 kg; over 48 h = 42.0 kg/h; stacked aspen 250 kg/m3 = 8.1 m3; birch 350 = 5.8 m3
+PASS wood feed at 1 t/t over 48 h, kg/h: got 21.022, want 21.02 +/- 0.02
+PASS stacked aspen volume at 1 t/t, m3: got 4.0363, want 4.036 +/- 0.01
+PASS bulk settling of 95 % stone burnt 97 % (rho 1500 -> 920), fraction: got 0.030208, want 0.0301 +/- 0.002
+  small-batch penalty: a 200 kg charge is 8.5 x smaller than the 1.7 t charge
+
+FAILS: 0
