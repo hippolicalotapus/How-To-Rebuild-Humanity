@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" font-family="sans-serif" font-size="12">
+<title>A05-F03 Drum retort in firebox, section (not to scale)</title>
+<rect width="1000" height="520" fill="#fff"/>
+<text x="20" y="24" font-size="14">A05-F03 Drum retort in a firebox, vertical section (NOT TO SCALE; outdoors only)</text>
+<!-- ground -->
+<path d="M20 470 H620" stroke="#000" stroke-width="3"/>
+<path d="M20 470 l-10 12 M60 470 l-10 12 M100 470 l-10 12 M140 470 l-10 12 M180 470 l-10 12 M220 470 l-10 12 M260 470 l-10 12 M300 470 l-10 12 M340 470 l-10 12 M380 470 l-10 12 M420 470 l-10 12 M460 470 l-10 12 M500 470 l-10 12 M540 470 l-10 12 M580 470 l-10 12" stroke="#000"/>
+<!-- firebox wall left and right (bricks or stone) -->
+<rect x="110" y="340" width="40" height="130" fill="none" stroke="#000" stroke-width="2"/>
+<rect x="450" y="340" width="40" height="130" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M110 360 H150 M110 380 H150 M110 400 H150 M110 420 H150 M110 440 H150 M450 360 H490 M450 380 H490 M450 400 H490 M450 420 H490 M450 440 H490" stroke="#000" stroke-width="0.8"/>
+<!-- stoke opening gap in left wall -->
+<path d="M110 440 H150" stroke="#fff" stroke-width="4"/>
+<!-- bricks under drum -->
+<rect x="190" y="440" width="40" height="30" fill="#ddd" stroke="#000"/>
+<rect x="370" y="440" width="40" height="30" fill="#ddd" stroke="#000"/>
+<!-- drum -->
+<rect x="160" y="120" width="280" height="320" rx="6" fill="none" stroke="#000" stroke-width="3"/>
+<!-- lid -->
+<rect x="156" y="104" width="288" height="16" fill="#ddd" stroke="#000" stroke-width="2"/>
+<!-- clay seal -->
+<path d="M150 104 q-6 8 0 16 M450 104 q6 8 0 16" stroke="#000" stroke-width="5" fill="none"/>
+<!-- wood load hatching -->
+<g stroke="#000" stroke-width="1.2">
+<path d="M175 180 V425 M195 180 V425 M215 180 V425 M235 180 V425 M255 180 V425 M275 180 V425 M295 180 V425 M315 180 V425 M335 180 V425 M355 180 V425 M375 180 V425 M395 180 V425 M415 180 V425"/>
+</g>
+<path d="M160 180 H440" stroke="#000" stroke-dasharray="6 4"/>
+<text x="228" y="165">head space about 5 cm</text>
+<!-- vent pipe -->
+<rect x="296" y="60" width="20" height="44" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M306 60 q-14 -16 0 -30 q14 -14 0 -28" fill="none" stroke="#000" stroke-dasharray="4 3"/>
+<!-- gas return pipe -->
+<path d="M316 80 H520 V400 H492" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M492 400 l8 -5 v10 z" fill="#000"/>
+<!-- fire -->
+<path d="M230 440 q10 -40 20 -10 q10 -40 20 -5 q10 -30 20 0 q10 -35 20 -5 q10 -35 20 5 q10 -25 20 0 q10 -30 20 0" fill="none" stroke="#000" stroke-width="2"/>
+<!-- labels -->
+<g font-size="12">
+<text x="640" y="70">1  steel drum, 200 L, clean bare steel</text>
+<text x="640" y="95">2  lid wired or clamped; joint sealed with wet clay</text>
+<text x="640" y="120">3  vent pipe, 30-40 mm, kept open while gas flows</text>
+<text x="640" y="145">4  gas return pipe into firebox (optional; saves wood)</text>
+<text x="640" y="170">5  firebox wall: brick, stone or sod</text>
+<text x="640" y="195">6  support bricks; space below for fire</text>
+<text x="640" y="220">7  fire of scrap wood and bark under and around</text>
+<text x="640" y="245">8  stoke opening</text>
+<text x="640" y="270">9  upright split wood, 8-10 cm, tight pack</text>
+</g>
+<g font-size="14" font-weight="bold">
+<text x="204" y="90">2</text><text x="322" y="50">3</text><text x="510" y="240">4</text><text x="124" y="334">5</text><text x="198" y="458">6</text><text x="288" y="455">7</text><text x="122" y="435">8</text><text x="296" y="300" fill="#000" stroke="#fff" stroke-width="4" paint-order="stroke">9</text><text x="166" y="280" stroke="#fff" stroke-width="4" paint-order="stroke">1</text>
+</g>
+<path d="M440 280 H520" stroke="#000" stroke-width="0"/>
+<text x="20" y="505">Dimensions: standard 55-gallon drum is about 0.57 m across and 0.88 m high. Stoke and plug the vent as in Section 7. Not tested.</text>
+</svg>
