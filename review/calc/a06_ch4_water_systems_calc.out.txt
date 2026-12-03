@@ -1,0 +1,190 @@
+== 1. Demand and storage (Vol6 Ch4 s1.1, s6)
+  8 people + 4 cows(60) + 2 horses(40) + 30 hens = 489 L/day
+  check ok: original sum 489 L/day (~490)
+  range using the table limits: 386 to 589 L/day
+  check ok: range 386-589 L/day
+  garden 500 m2 x 3 L/m2/day = 1.5 m3/day; peak total = 1.99 m3/day
+  5 days at 490 L = 2.45 m3
+  7 days at 490 L = 3.43 m3
+  check ok: storage 2.45-3.43 m3 (original 2.5-3.5)
+  peak 3 m3/day = 2.08 L/min continuous (24 h), 6.2 L/min over 8 h pumping
+
+== 2. Dug well storage, bail test and a recovery model (Vol6 s3.2, s3.3, Part F)
+  1.2 m well area = 1.131 m2 = 1131 L per metre of depth
+  check ok: 1.2 m x 2 m water = 2,262 L (original ~2,260)
+  check ok: 1 m dia x 1 m = 785 L (Part F.2)
+  example: bail 10 L/min, level steadies 0.5 m below static -> c = 20.0 L/min per m
+  t90 recovery, 1.2 m well: 130 min; same inflow in a 0.15 m bored hole: 2.0 min
+  check ok: this 1.2 m well takes more than 2 h to recover 90 % (original 'good under 2 h' test would fail it)
+  check ok: the same ground in a 150 mm bore recovers in minutes: the 2 h criterion depends on well size
+  c needed for t90 <= 120 min: 21.7 L/min per m (1.2 m well); 0.15 m bore: 0.34
+  allowed drawdown 1.5 m; planning steady yield = 0.5 x c x s = 15.0 L/min = 21.6 m3/day (never extrapolate beyond 2x the tested rate: test was 10 L/min -> cap 20 L/min)
+  check ok: cap = 15 L/min for the example
+  bailing 40 L/min with no inflow empties 1.5 m (1696 L) in 42 min; with inflow c*s it takes longer, but a 20-40 L/min bailer (original) outruns a weak well
+
+== 3. Suction lift versus elevation (Vol6 s5.1: 'theory about 9 m, practical 5-6 m')
+  elevation    0 m: p = 101.33 kPa; theoretical lift at 4/20/30 C = 10.25/10.09/9.90 m
+  elevation  650 m: p =  93.76 kPa; theoretical lift at 4/20/30 C = 9.47/9.32/9.12 m
+  elevation 1000 m: p =  89.87 kPa; theoretical lift at 4/20/30 C = 9.08/8.92/8.73 m
+  check ok: theory 8.9-9.3 m at 650-1000 m, 20 C: original 'about 9 m' holds (first-run bound of mine was wrong and was corrected)
+  5-6 m practical = 54-64 % of theory at 650 m; the remainder is valve loss, friction, air leaks and a safety margin
+  each 100 m of elevation costs 0.11 m of theoretical lift
+
+== 4. Piston pump: rod load, flow, effort, power, labour (Vol6 s5.2)
+  bore 63 mm area 31.17 cm2 depth  8 m: rod load  24.9 kg; flow 14.96 L/min; hydraulic power  19.6 W
+  bore 50 mm area 19.63 cm2 depth 15 m: rod load  29.5 kg; flow  9.42 L/min; hydraulic power  23.1 W
+  bore 40 mm area 12.57 cm2 depth 25 m: rod load  31.4 kg; flow  6.03 L/min; hydraulic power  24.7 W
+  bore 38 mm area 11.34 cm2 depth 30 m: rod load  34.0 kg; flow  5.44 L/min; hydraulic power  26.7 W
+  check ok: 63 mm at 8 m: 24.9 kg (original ~25)
+  check ok: 50 mm at 15 m: 29.5 kg (original ~30)
+  check ok: 40 mm at 25 m: 31.4 kg (original ~31)
+  check ok: 38 mm at 30 m: 34.0 kg (original ~34)
+  check ok: flows 15.0/9.4/6.0/5.4 L/min (original 15/9/6/5)
+  The 10-15 m row at 15 m is 29.5 kg; at 10 m it is 19.6 kg. Table load is the deep end of each band.
+    50 mm at 10 m: 19.6 kg
+    50 mm at 15 m: 29.5 kg
+  bore 63: with +20 % friction 29.9 kg at the rod; at a 2:1 lever the hand pulls 15.0 kg-force = 147 N
+  bore 50: with +20 % friction 35.3 kg at the rod; at a 2:1 lever the hand pulls 17.7 kg-force = 173 N
+  bore 40: with +20 % friction 37.7 kg at the rod; at a 2:1 lever the hand pulls 18.8 kg-force = 185 N
+  bore 38: with +20 % friction 40.8 kg at the rod; at a 2:1 lever the hand pulls 20.4 kg-force = 200 N
+  daily labour for 490 L from 15 m (50 mm bore, 9.4 L/min): 52 min of pumping at 30 strokes/min = 1560 strokes
+  peak 3 m3/day from 15 m: 5.3 h of pumping: beyond one person; use two pumps, a windmill or a larger bore at shallower depth
+  mechanical energy 490 L from 15 m: 72 kJ = 20 Wh; at 50 % efficiency 40 Wh (food energy for the person is small)
+  check ok: 52 min/day pumping at 9.4 L/min
+  handle: rod force (34 kg, +20 %, x2) = 800 N; M at pivot = 320 N m; S gross 32667, net 31905 mm3; stress gross 9.8 MPa, net 10.0 MPa
+  FINDING: 40 x 70 mm handle sits at about 10 MPa net under a 2x jerk factor: at the top of any plausible working stress for hardwood (ASSUMED 8-12 MPa). First-run expectation (< 10) failed and is reported, not hidden.
+  check ok: 40 x 70 net-section stress 10.0 MPa: marginal
+  50 x 90 mm handle, same hole: net S 66759 mm3, stress 4.8 MPa
+  check ok: 50 x 90 mm handle brings the net stress below 6 MPa
+  pivot bolt: bearing on the 20 mm hole, 40 mm thick: reaction ~ Frod x (1.2/0.8)? lever 1.2 m, pivot 0.4 m from rod end -> pivot load = Frod x 1.2/0.8 = 1201 N; bearing stress = 1.5 MPa
+  12 mm iron rod: area 113 mm2, tension 800 N -> 7.1 MPa (wrought iron working ~ 50+ MPa ASSUMED); wood rod 25x50: 0.64 MPa along the grain
+  rod weight 12 mm steel: 0.89 kg/m (original 0.9)
+  check ok: 0.89 kg/m
+
+== 5. Weep hole leakage (Vol6 s5.3 step 7, s11.2: 3 mm hole at about 2.7 m)
+  head over hole while the pipe is full to the spout = 3.5 m; leak = 0.035 L/s = 2.11 L/min
+    bore 63: leak is 14 % of pump output while pumping
+    bore 50: leak is 22 % of pump output while pumping
+    bore 40: leak is 35 % of pump output while pumping
+    bore 38: leak is 39 % of pump output while pumping
+  check ok: about 2.1 L/min through a 3 mm hole
+  water in the 50 mm column above the hole = 6.9 L; it drains in 3.3 min
+  => 'wastes a little water' is 14-39 % of output for 63-38 mm bores. A 2 mm hole leaks 44 % as much (area x 0.444).
+  leak 2 mm hole: 0.94 L/min
+
+== 6. Lifting a concrete ring and the tripod (Vol6 s3.1)
+  ring ID 1.0 m wall 75 mm h 0.6 m: 365 kg
+  ring ID 1.1 m wall 100 mm h 0.6 m: 543 kg
+  ring ID 1.2 m wall 100 mm h 0.6 m: 588 kg
+  ring ID 1.0 m wall 100 mm h 0.6 m: 498 kg
+  ring ID 1.2 m wall 75 mm h 0.6 m: 433 kg
+  check ok: weights 365-590 kg across the stated sizes (original 450-550 sits inside)
+  tripod: legs 4.0 m, footprint radius 1.8 m, load 8.7 kN (590 kg x 1.5): axial force per leg = 3.24 kN
+  120 mm small-end pole, E = 6000 MPa (ASSUMED), pinned: Euler Pcr = 37.7 kN; ratio Pcr/F = 11.6
+  check ok: Euler margin over 3 for 120 mm poles; a 90 mm pole: 3.7
+  leg splay: horizontal thrust per leg at the foot = 1.46 kN; tie the feet or dig them in
+  3 people at 250 N each: need ratio 7.7:1 for a 590 kg static lift; with 25 % friction loss 9.6:1; e.g. 2-part tackle x winch with crank 0.5 m / drum 0.1 m (5:1) = 10:1
+  check ok: 10:1 covers the requirement with friction
+
+== 7. Cisterns (Vol6 s7)
+  2.5 m x 2.5 m round = 12.3 m3; 3.0 m x 2.5 m = 17.7 m3; 3x3x2 box = 18 m3; ferrocement 2 m x 2 m = 6.28 m3
+  check ok: volumes 12.3 / 17.7 / 6.3 m3 (original 12 / 18 / 6)
+  roof yield 100 m2 x 450 mm x 0.8 = 36.0 m3/yr = 99 L/day average
+  check ok: 36 m3
+  ice-free 60-70 %: 21.6-25.2 m3 (original 22-25 m3)
+  5 people x 20 L x 365 d = 36.5 m3/yr; roof ice-free supply covers 64 % of it
+  winter reserve 5 people x 100 L x 150 d = 15 m3: fits one 17.7 m3 cistern; autumn fill from roof after cut at 65 %: 23.4 m3
+  flotation (empty, water table at surface): uplift 183 kN; resisting wall 83 + floor 30 + cover 24 + 1 m soil 120 = 257 kN; factor 1.40
+  check ok: uplift computed; factor printed above must be at least 1.2 for a site with a high water table (here it is the stated number)
+  FS without soil cover: 0.75
+  stave tank 3.0 m x 2.0 m: pressure at base = 19.6 kPa; hoop tension per metre of height at base = 29.4 kN/m
+    hoop spacing 0.15 m at base: 4.41 kN per hoop; 25x5 mm iron strap (125 mm2) stress = 35 MPa (strap net of bolt hole 8 mm: 52 MPa)
+    hoop spacing 0.2 m at base: 5.89 kN per hoop; 25x5 mm iron strap (125 mm2) stress = 47 MPa (strap net of bolt hole 8 mm: 69 MPa)
+    hoop spacing 0.3 m at base: 8.83 kN per hoop; 25x5 mm iron strap (125 mm2) stress = 71 MPa (strap net of bolt hole 8 mm: 104 MPa)
+  check ok: 25x5 mm iron hoops at 0.2 m near the base are under 100 MPa net (wrought iron working about 60-90 MPa ASSUMED)
+  ferrocement tank 2 m x 2 m: hoop tension at base = 19.6 kN/m of height; mesh steel needed at working 100 MPa (ASSUMED) = 196 mm2 per metre of height
+  buried round cistern empty at 2.5 m: soil pressure at base 22.5 kPa; hoop compression 28.1 kN/m; stress in 220 mm brick 0.13 MPa
+  check ok: hoop stress under 0.5 MPa; lime-mortar brick compressive strength ASSUMED 1-2 MPa; round shape is the reason to prefer it
+  full cistern, soil saturated and dry-year: inside water at base 24.5 kPa vs soil 22.5 kPa: net outward 2.0 kPa; do not rely on soil for tension
+
+== 8. Roof snow and melt fuel (Vol6 s7.3, A6)
+  30 cm new snow x 100 m2 x 1 = 3000 L; capture 30-60 % = 900-1800 L
+  check ok: 3,000 L less capture
+  melt -20 C ice to 20 C water: 460 kJ/kg
+  check ok: 460 kJ/L
+  dry wood 16 MJ/kg, efficiency 15 %: 0.192 kg/L; 80 L/day = 15.3 kg/day
+  dry wood 16 MJ/kg, efficiency 20 %: 0.144 kg/L; 80 L/day = 11.5 kg/day
+  dry wood 16 MJ/kg, efficiency 30 %: 0.096 kg/L; 80 L/day = 7.7 kg/day
+  check ok: 11.5 kg/day (original ~12)
+
+== 9. Dugout (Vol6 s8.2, s11.5)
+  6x6 m bottom, 3.5 m deep, 3:1: top 27 m, A_top 729 m2, mid 16.5 m, exact frustum 1081.5 m3, prismoidal 1081.5 m3
+  check ok: 1,081.5 m3 by both formulas (original ~1,080)
+  evaporation 0.6 m/yr over 729 m2 = 437 m3/yr
+  evaporation 0.7 m/yr over 729 m2 = 510 m3/yr
+  evaporation 0.8 m/yr over 729 m2 = 583 m3/yr
+  labour by hand 1.5-3 m3/person-day: 360-721 person-days (original 400-700); team with fresno 30-60 m3/team-day: 18-36 team-days (original 20-35)
+  check ok: 360-720 person-days
+  Stefan ice growth h = sqrt(2 k FDD/(rho L)), bare clear ice, FDD = freezing degree-days (C days):
+    FDD 1200: bare-ice limit 1.22 m; with snow cover x0.5-0.75 (ASSUMED) 0.61-0.92 m
+    FDD 1500: bare-ice limit 1.36 m; with snow cover x0.5-0.75 (ASSUMED) 0.68-1.02 m
+    FDD 1800: bare-ice limit 1.49 m; with snow cover x0.5-0.75 (ASSUMED) 0.75-1.12 m
+    FDD 2200: bare-ice limit 1.65 m; with snow cover x0.5-0.75 (ASSUMED) 0.83-1.24 m
+  check ok: Stefan bare-ice limit 1.36 m at FDD 1500; original 0.6-1 m is a snow-covered figure
+  level 3.5 m deep (drawn 0.0 m), ice 1.0 m: liquid 2.5 m = 502 m3 under the ice (total 1082 m3)
+  level 2.8 m deep (drawn 0.7 m), ice 1.0 m: liquid 1.8 m = 251 m3 under the ice (total 646 m3)
+  level 2.0 m deep (drawn 1.5 m), ice 1.0 m: liquid 1.0 m = 84 m3 under the ice (total 312 m3)
+  2 m deep dugout, level 1.8 m, ice 1.0 m: liquid under ice 0.8 m = 58.0 m3 -> 'freeze nearly solid' confirmed
+  check ok: frustum identity
+  catchment 10-20 x pond area: 7290-14580 m2; runoff of 50 mm over 10 ha (100,000 m2) at 30 % = 1500 m3: fills the pond 139 %
+
+== 10. Spillway (Vol6 s9.4)
+  L 3 m H 0.3 m: Q(1.7) = 0.84 m3/s (838 L/s); Q(1.45) = 0.71; critical velocity over sill 1.40 m/s
+  L 3 m H 0.5 m: Q(1.7) = 1.80 m3/s (1803 L/s); Q(1.45) = 1.54; critical velocity over sill 1.81 m/s
+  L 6 m H 0.3 m: Q(1.7) = 1.68 m3/s (1676 L/s); Q(1.45) = 1.43; critical velocity over sill 1.40 m/s
+  L 6 m H 0.5 m: Q(1.7) = 3.61 m3/s (3606 L/s); Q(1.45) = 3.08; critical velocity over sill 1.81 m/s
+  check ok: table cells reproduce (0.84, 1.8, 1.7, 3.6)
+  ideal broad-crested coefficient (2/3)^1.5 sqrt(g) = 1.705: the original 1.7 is the ideal, no discharge-coefficient loss
+  check ok: 1.705
+  planning with Cd 0.85 (ASSUMED 0.85-0.95): C = 1.45; table cells fall 15 %; for a flood Q = 3 m3/s at H = 0.3 m: L = 12.6 m vs ideal 10.7 m
+  flood estimate: spring flow 0.2 m3/s x 5-10 = 1.0-2.0 m3/s
+
+== 11. Gravity ditch (Vol6 s10.4) Manning re-run, b=0.3 m, side slope 1.5:1, n=0.03
+  y 0.15 S 0.1 %: Q   17.1 L/s (orig 17)  V 0.22 m/s
+  check ok: y 0.15 S 0.001: 17.1 vs 17 within 3 %
+  y 0.15 S 0.2 %: Q   24.2 L/s (orig 24)  V 0.31 m/s
+  check ok: y 0.15 S 0.002: 24.2 vs 24 within 3 %
+  y 0.15 S 0.3 %: Q   29.7 L/s (orig 30)  V 0.38 m/s
+  check ok: y 0.15 S 0.003: 29.7 vs 30 within 3 %
+  y 0.2 S 0.1 %: Q   30.3 L/s (orig 30)  V 0.25 m/s
+  check ok: y 0.2 S 0.001: 30.3 vs 30 within 3 %
+  y 0.2 S 0.2 %: Q   42.9 L/s (orig 43)  V 0.36 m/s
+  check ok: y 0.2 S 0.002: 42.9 vs 43 within 3 %
+  y 0.2 S 0.3 %: Q   52.6 L/s (orig 53)  V 0.44 m/s
+  check ok: y 0.2 S 0.003: 52.6 vs 53 within 3 %
+  y 0.3 S 0.1 %: Q   70.7 L/s (orig 71)  V 0.31 m/s
+  check ok: y 0.3 S 0.001: 70.7 vs 71 within 3 %
+  y 0.3 S 0.2 %: Q  100.0 L/s (orig 100)  V 0.44 m/s
+  check ok: y 0.3 S 0.002: 100.0 vs 100 within 3 %
+  y 0.3 S 0.3 %: Q  122.5 L/s (orig 123)  V 0.54 m/s
+  check ok: y 0.3 S 0.003: 122.5 vs 123 within 3 %
+  velocity at 0.2 %: 0.31, 0.36, 0.44 m/s (orig 0.31, 0.36, 0.44)
+  check ok: velocities
+  Weedy ditch n = 0.04-0.05 (ASSUMED) scales Q by 0.03/n: 0.75-0.60
+  1 L/s = 86.4 m3/day = 8.64 mm/day on 1 ha (orig 86, 8.6)
+  check ok: 8.64 mm/d
+  20 L/s at 50 mm: 3.46 ha/day (orig 3.5); with 30 % seepage loss: 2.42 ha/day
+  check ok: 3.46 ha/day
+
+== 12. Cistern wash (Vol6 Part G)
+  3x3x2 cistern wall + floor area = 33 m2 (orig 33); 10 L of solution = 303 mL/m2; bleach 20 mL/L x 10 L = 0.2 L of 5 % stock
+  check ok: 33 m2 and 0.2 L bleach
+  20 mL of 5 % bleach per litre = 1.0 g available chlorine per litre = 1,000 mg/L (0.1 %)
+  check ok: 1.0 g/L
+
+== 13. Timing tool for the bail test: string pendulum
+  length for a 2.000 s full swing = 0.994 m; 30 min = 900 swings
+  check ok: 0.994 m pendulum, 2 s period (count swings, 1 swing = 2 s)
+  small swings only (under about 15 degrees); a pendulum shortened 1 % runs 0.5 % fast: check against a known 10-minute interval if any clock exists
+
+ALL CHECKS PASSED

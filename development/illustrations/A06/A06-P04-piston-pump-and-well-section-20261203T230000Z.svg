@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700" font-family="sans-serif" font-size="12">
+<title>A06-P04 Deep-well piston pump, weep hole and frost line (not to scale)</title>
+<rect width="960" height="700" fill="#fff"/>
+<text x="20" y="24" font-size="14" font-weight="bold">A06-P04  Lift pump in a well: weep hole above water, cylinder under the dry-year level (NOT TO SCALE)</text>
+<text x="20" y="42" font-size="11">Rod load = bore area (cm2) x depth to piston (m) x 0.1 kg.  Weep hole leaks about 2.1 L/min at 3 mm (A06 Ch4 s6).  Draft; not engineer-reviewed.</text>
+<g transform="translate(0,40)">
+<!-- ground -->
+<line x1="40" y1="120" x2="920" y2="120" stroke="#000" stroke-width="3"/>
+<g stroke="#000" stroke-width="1">
+<line x1="60" y1="120" x2="50" y2="132"/><line x1="100" y1="120" x2="90" y2="132"/><line x1="140" y1="120" x2="130" y2="132"/><line x1="180" y1="120" x2="170" y2="132"/>
+<line x1="740" y1="120" x2="730" y2="132"/><line x1="780" y1="120" x2="770" y2="132"/><line x1="820" y1="120" x2="810" y2="132"/><line x1="860" y1="120" x2="850" y2="132"/>
+</g>
+<!-- frost line -->
+<line x1="40" y1="300" x2="920" y2="300" stroke="#000" stroke-width="1.5" stroke-dasharray="10 5"/>
+<text x="50" y="294">frost depth 2.4 m (use for what you cannot lose)</text>
+<!-- weep hole depth line -->
+<line x1="40" y1="330" x2="920" y2="330" stroke="#000" stroke-width="0.8" stroke-dasharray="2 4"/>
+<text x="50" y="348">weep hole level about 2.7 m (0.3 m below frost)</text>
+<!-- highest water -->
+<line x1="40" y1="380" x2="920" y2="380" stroke="#000" stroke-width="1.5"/>
+<g stroke="#000"><line x1="60" y1="386" x2="100" y2="386"/><line x1="70" y1="392" x2="110" y2="392"/></g>
+<text x="50" y="374">highest water level (spring)  - hole must be ABOVE this</text>
+<!-- dry-year water -->
+<line x1="40" y1="470" x2="920" y2="470" stroke="#000" stroke-width="1" stroke-dasharray="6 3"/>
+<text x="50" y="464">lowest water level ever seen (dry year)</text>
+<!-- casing -->
+<rect x="440" y="120" width="12" height="470" fill="#bbb" stroke="#000"/>
+<rect x="540" y="120" width="12" height="470" fill="#bbb" stroke="#000"/>
+<!-- drop pipe -->
+<rect x="474" y="80" width="44" height="470" fill="#fff" stroke="#000" stroke-width="2"/>
+<!-- rod -->
+<line x1="496" y1="40" x2="496" y2="560" stroke="#000" stroke-width="3"/>
+<!-- weep hole -->
+<circle cx="518" cy="330" r="4" fill="#000"/>
+<line x1="522" y1="330" x2="640" y2="330" stroke="#000" stroke-width="1"/>
+<text x="646" y="326">(3) weep hole 3 mm</text>
+<!-- cylinder -->
+<rect x="470" y="500" width="52" height="60" fill="#ddd" stroke="#000" stroke-width="2"/>
+<rect x="480" y="520" width="32" height="14" fill="#fff" stroke="#000" stroke-width="2"/>
+<polygon points="478,560 514,560 496,580" fill="#000"/>
+<line x1="490" y1="590" x2="502" y2="590" stroke="#000" stroke-width="1"/>
+<rect x="488" y="588" width="16" height="14" fill="#fff" stroke="#000" stroke-dasharray="2 2"/>
+<!-- head and handle -->
+<rect x="450" y="70" width="90" height="14" fill="#ddd" stroke="#000" stroke-width="2"/>
+<polygon points="540,66 600,56 600,64 540,74" fill="#fff" stroke="#000"/>
+<text x="608" y="62">(2) spout, sloped apron</text>
+<line x1="496" y1="52" x2="496" y2="40" stroke="#000" stroke-width="3"/>
+<line x1="330" y1="20" x2="520" y2="52" stroke="#000" stroke-width="5"/>
+<circle cx="440" cy="36" r="6" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="200" y="16">(1) handle 1.2 m, pivot 0.4 m from rod end (2:1)</text>
+<!-- leader labels -->
+<g font-size="12">
+<text x="560" y="182">casing / lining</text><line x1="556" y1="178" x2="552" y2="170" stroke="#000"/>
+<text x="560" y="222">(4) drop pipe 50 mm: holds the water column</text>
+<text x="560" y="242">(5) pump rod 12 mm iron or 25 x 50 wood</text>
+<text x="590" y="512">(6) cylinder, bore 38-63 mm, smooth</text>
+<text x="590" y="530">(7) piston: cup leather lip UP + flap valve</text>
+<text x="590" y="548">(8) foot valve 1 m or more below dry-year level</text>
+<text x="590" y="590">(9) strainer / screen</text>
+</g>
+<g stroke="#000" stroke-width="1"><line x1="586" y1="508" x2="524" y2="515"/><line x1="586" y1="526" x2="514" y2="527"/><line x1="586" y1="544" x2="522" y2="548"/><line x1="586" y1="586" x2="506" y2="594"/></g>
+<!-- dimensions -->
+<g stroke="#000" stroke-width="1">
+<line x1="230" y1="120" x2="230" y2="330"/><line x1="224" y1="120" x2="236" y2="120"/><line x1="224" y1="330" x2="236" y2="330"/>
+<line x1="330" y1="120" x2="330" y2="380"/><line x1="324" y1="380" x2="336" y2="380"/><line x1="324" y1="120" x2="336" y2="120"/>
+<line x1="380" y1="120" x2="380" y2="500"/><line x1="374" y1="500" x2="386" y2="500"/><line x1="374" y1="120" x2="386" y2="120"/>
+</g>
+<text x="222" y="228" text-anchor="end">2.7 m to hole</text>
+<text x="322" y="210" text-anchor="middle" transform="rotate(-90 322 210)">depth to highest water</text>
+<text x="372" y="210" text-anchor="middle" transform="rotate(-90 372 210)">piston depth = lift H</text>
+</g>
+<text x="40" y="670" font-size="11">Worked load: 50 mm bore (19.6 cm2) at 15 m = 29.5 kg on the rod; +20 % friction = 35 kg; at 2:1 the hand pulls about 17.7 kgf (173 N).</text>
+<text x="40" y="686" font-size="11">Prime with a cup of water; 3 mm weep hole at a 50 mm bore costs about 22 % of output while pumping (calc section 5).</text>
+</svg>

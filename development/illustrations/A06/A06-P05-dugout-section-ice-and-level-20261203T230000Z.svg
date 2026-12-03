@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="sans-serif" font-size="12">
+<title>A06-P05 Dugout section: depth, 3:1 slopes, ice and liquid water (not to scale)</title>
+<rect width="960" height="560" fill="#fff"/>
+<text x="20" y="24" font-size="14" font-weight="bold">A06-P05  Dugout 6 x 6 m bottom, 3.5 m deep, 3:1 slopes: what is left under the ice (NOT TO SCALE)</text>
+<text x="20" y="42" font-size="11">V = d/3 (A_top + A_bottom + sqrt(A_top A_bottom)) = 1,081 m3.  Ice 0.6-1.0 m with snow cover; bare-ice Stefan limit 1.2-1.6 m (A06 Ch4 s9).  Draft.</text>
+<!-- ground -->
+<line x1="30" y1="120" x2="930" y2="120" stroke="#000" stroke-width="3"/>
+<!-- pit: top 27 m = 540 px (20 px/m), depth 3.5 m = 175 px, bottom 6 m = 120 px -> slope 3:1 means 60 px horizontal per 20 px?? use 3.5 m x 3 = 10.5 m = 210 px each side; scale 10 px/m vertical 50px? use 20 px/m horiz, 40 px/m vert -->
+<polygon points="210,120 750,120 540,260 420,260" fill="#fff" stroke="#000" stroke-width="3"/>
+<!-- water level at 3.5 m = full: surface at ground minus 0.3 for freeboard -->
+<!-- ice 1 m -->
+<polygon points="210,120 750,120 690,160 270,160" fill="#ddd" stroke="#000"/>
+<text x="480" y="146" text-anchor="middle">ice 0.6-1.0 m (snow-covered)</text>
+<text x="480" y="212" text-anchor="middle" font-size="13">liquid water</text>
+<!-- dimensions -->
+<g stroke="#000" stroke-width="1">
+<line x1="210" y1="100" x2="750" y2="100"/><line x1="210" y1="94" x2="210" y2="106"/><line x1="750" y1="94" x2="750" y2="106"/>
+<line x1="420" y1="290" x2="540" y2="290"/><line x1="420" y1="284" x2="420" y2="296"/><line x1="540" y1="284" x2="540" y2="296"/>
+<line x1="800" y1="120" x2="800" y2="260"/><line x1="794" y1="120" x2="806" y2="120"/><line x1="794" y1="260" x2="806" y2="260"/>
+<line x1="180" y1="120" x2="210" y2="120" stroke-dasharray="3 3"/>
+</g>
+<text x="480" y="94" text-anchor="middle">top 27 m (A_top 729 m2)</text>
+<text x="480" y="310" text-anchor="middle">bottom 6 m (36 m2)</text>
+<text x="812" y="196">depth 3.5 m</text>
+<text x="150" y="190" text-anchor="middle">slope 3:1</text>
+<line x1="170" y1="196" x2="260" y2="196" stroke="none"/>
+<!-- inlet, trap, spillway -->
+<rect x="40" y="108" width="120" height="12" fill="#bbb" stroke="#000"/>
+<text x="40" y="100">inlet ditch + sediment trap</text>
+<rect x="780" y="112" width="130" height="8" fill="#bbb" stroke="#000"/>
+<text x="780" y="104">spillway (sod/stone)</text>
+<!-- table of liquid under ice -->
+<g font-size="12">
+<text x="40" y="360" font-weight="bold">Liquid under 1.0 m ice (calc section 9):</text>
+<text x="40" y="380">level 3.5 m (full):        2.5 m of liquid = 502 m3  (of 1,082 m3)</text>
+<text x="40" y="400">level 2.8 m (drawn 0.7 m): 1.8 m of liquid = 251 m3  (of 646 m3)</text>
+<text x="40" y="420">level 2.0 m (drawn 1.5 m): 1.0 m of liquid =  84 m3  (of 312 m3)</text>
+<text x="40" y="440">2 m deep pond, level 1.8 m: 0.8 m of liquid = 58 m3 -> can freeze nearly solid</text>
+</g>
+<g font-size="12">
+<text x="520" y="360" font-weight="bold">Rules the figure encodes</text>
+<text x="520" y="380">1. Depth 3.5 m or more; slopes 3:1 or flatter.</text>
+<text x="520" y="400">2. Fence 15 m clear; one stock ramp 5:1-6:1.</text>
+<text x="520" y="420">3. Spillway built BEFORE filling.</text>
+<text x="520" y="440">4. Keep one hole open in the ice; never stand on drawn-down ice.</text>
+<text x="520" y="460">5. Evaporation 0.6-0.8 m per year over 729 m2 = 437-583 m3.</text>
+</g>
+<text x="40" y="520" font-size="11">Vertical scale exaggerated 2:1 against horizontal for legibility. Dimensions are planning values. Not engineer-reviewed; not dam-safety reviewed.</text>
+</svg>
