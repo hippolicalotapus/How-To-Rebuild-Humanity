@@ -26,3 +26,5 @@ Rule: no dosing illustration is finalised until its correction entry is approved
 | A06-P01 | Beam checks: load, span, section, midspan test load | development/illustrations/A06/A06-P01-beam-checks-20261203T210000Z.svg | Draft, not to scale, formulas only; rendered and viewed; no print proof |
 | A08-F01 | First-cousin pedigree with numbered step counts (monochrome, not to scale) | development/illustrations/A08/A08-F01-first-cousin-path-count.svg | Draft; XML well-formed; rendered and viewed 2026-12-03; no print proof |
 | A10-P01 | Plank on edge versus flat: strength ratio d/b and stiffness ratio (d/b)^2 plotted 1-8 (monochrome, fixed axes) | development/illustrations/A10/A10-P01-plank-edge-vs-flat-20261203T192000Z.svg | Draft; XML well-formed; rendered and viewed 2026-12-03; plotted from formulas; no print proof |
+
+B01-F01 ice section and measurement (development/illustrations/B01/B01-F01-ice-section-and-measurement.svg): original monochrome SVG, not to scale, rendered and viewed 2026-12-03; draft, no print proof, rights: original.

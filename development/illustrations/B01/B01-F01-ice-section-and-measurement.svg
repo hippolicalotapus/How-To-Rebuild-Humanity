@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="sans-serif" font-size="12">
+<title>B01-F01 Ice section and thickness measurement (not to scale)</title>
+<rect width="640" height="360" fill="#fff"/>
+<text x="320" y="20" text-anchor="middle" font-weight="bold">B01-F01 Ice section and thickness measurement - NOT TO SCALE</text>
+<defs><pattern id="w" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8L8 0" stroke="#000"/></pattern>
+<pattern id="s" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#000"/></pattern></defs>
+<rect x="20" y="60" width="400" height="20" fill="url(#s)" stroke="#000"/>
+<rect x="20" y="80" width="400" height="40" fill="#fff" stroke="#000"/>
+<rect x="20" y="120" width="400" height="60" fill="url(#w)" stroke="#000"/>
+<rect x="20" y="180" width="400" height="120" fill="#fff" stroke="#000" stroke-dasharray="6 4"/>
+<rect x="190" y="60" width="44" height="120" fill="#fff" stroke="#000"/>
+<line x1="212" y1="40" x2="212" y2="250" stroke="#000" stroke-width="4"/>
+<line x1="212" y1="250" x2="190" y2="250" stroke="#000" stroke-width="4"/>
+<line x1="190" y1="92" x2="234" y2="92" stroke="#000" stroke-width="2" stroke-dasharray="4 2"/>
+<line x1="176" y1="80" x2="176" y2="92" stroke="#000" stroke-width="2"/><text x="60" y="50" >F freeboard (see 7)</text><line x1="176" y1="52" x2="176" y2="80" stroke="#000" stroke-dasharray="2 2"/>
+<g font-size="12">
+<rect x="430" y="55" width="205" height="20" fill="#fff"/><text x="432" y="70">1 snow (not counted)</text>
+<text x="432" y="104">2 white ice, h_w (x 0.5)</text>
+<text x="432" y="154">3 blue ice, h_b (x 1.0)</text>
+<text x="432" y="204">4 water below the ice</text>
+<text x="432" y="236">5 hole through ice</text>
+<text x="432" y="256">6 hooked stick (hook under ice)</text>
+<text x="432" y="276">7 dashed = water level in hole</text>
+</g>
+<line x1="405" y1="80" x2="405" y2="120" stroke="#000"/><text x="350" y="104" >h_w</text>
+<line x1="405" y1="120" x2="405" y2="180" stroke="#000"/><text x="350" y="154" >h_b</text>
+<text x="20" y="330">h = h_b + 0.5 h_w.   P = A h^2   (P kg, h cm, A kg/cm^2).   Read h at top of ice.</text>
+<text x="20" y="348">Flag if F &lt; 0.10 h.  Use the thinnest reading on the line.  Parts numbered 1-7.</text>
+</svg>
