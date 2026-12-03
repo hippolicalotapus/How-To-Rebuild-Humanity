@@ -1,0 +1,185 @@
+== 1. CEMENTATION: carbon diffusion into a plate (bar) with constant surface carbon, both faces
+T(C)  D(m2/s)    Cs%(approx)
+900  5.913e-12  1.33
+950  1.099e-11  1.50
+1000  1.947e-11  1.66
+1050  3.303e-11  1.82
+ratio D(1050)/D(1000) = 1.70  (time shortens by factor 1/1.70 = 0.59 per +50 C); D(950)/D(900)=1.86
+
+Days at temperature for the CENTRE to reach 0.6 %C, and the MEAN to reach 0.8 %C and 1.0 %C (C0 0.05; Cs from interpolation)
+bar thick(mm) T(C) | centre0.6 d | mean0.8 d | mean1.0 d
+    6   900 |     5.71 |     4.77 |     8.11
+    6   950 |     2.76 |     2.00 |     3.30
+    6  1000 |     1.43 |     0.91 |     1.48
+    6  1050 |     0.78 |     0.44 |     0.71
+    8   900 |    10.16 |     8.47 |    14.42
+    8   950 |     4.91 |     3.56 |     5.86
+    8  1000 |     2.53 |     1.62 |     2.63
+    8  1050 |     1.39 |     0.79 |     1.27
+   12   900 |    22.85 |    19.07 |    32.44
+   12   950 |    11.04 |     8.02 |    13.18
+   12  1000 |     5.70 |     3.65 |     5.91
+   12  1050 |     3.12 |     1.77 |     2.85
+
+worked check, 8 mm bar, 1000 C, centre to 0.6 %: frac 0.342  Fo 0.267  t = Fo*l^2/D = 2.53 days
+thickness scaling 6 mm vs 8 mm: time ratio (6/8)^2 = 0.562 ; days saved from 4.5 d = 1.97
+depth where C=0.4 % after 24 h at 1000 C: 2.26 mm (semi-infinite solid)
+depth where C=0.4 % after 48 h at 1000 C: 3.20 mm (semi-infinite solid)
+
+Warm-up of the packed box (charcoal powder, k 0.1 W/mK, bulk density 250 kg/m3, cp 1.0 kJ/kgK: ALL ASSUMED)
+alpha 4.00e-07 m2/s ; Fo for centre to reach 95 % of step = 1.31 ; t = 5.1 h (box centre lags the furnace by this)
+
+-- Cementation fuel (ALL INPUTS ASSUMED; sensitivity, not a measurement)
+excess air x1.2: air 11.7 kg/kg, flue loss 15.6 MJ/kg, usable fraction 46 % (flue gas leaves at furnace temp)
+excess air x1.5: air 14.7 kg/kg, flue loss 19.2 MJ/kg, usable fraction 34 % (flue gas leaves at furnace temp)
+excess air x2.0: air 19.5 kg/kg, flue loss 25.2 MJ/kg, usable fraction 13 % (flue gas leaves at furnace temp)
+low: wall k 0.5 W/mK, thick 0.35 m, area 2.5 m2 -> 1.40 kW/m2, 3.5 kW, 1.81 GJ over 6 d hold
+mid: wall k 0.8 W/mK, thick 0.3 m, area 3.1 m2 -> 2.61 kW/m2, 8.1 kW, 4.20 GJ over 6 d hold
+high: wall k 1.0 W/mK, thick 0.25 m, area 4.0 m2 -> 3.92 kW/m2, 15.7 kW, 8.13 GJ over 6 d hold
+  low, excess 1.2: charcoal for hold 135 kg = 7.1 kg per kg of 19 kg steel (+ about 10 % for warm-up)
+  low, excess 2.0: charcoal for hold 473 kg = 24.9 kg per kg of 19 kg steel (+ about 10 % for warm-up)
+  mid, excess 1.2: charcoal for hold 313 kg = 16.5 kg per kg of 19 kg steel (+ about 10 % for warm-up)
+  mid, excess 2.0: charcoal for hold 1094 kg = 57.6 kg per kg of 19 kg steel (+ about 10 % for warm-up)
+  high, excess 1.2: charcoal for hold 606 kg = 31.9 kg per kg of 19 kg steel (+ about 10 % for warm-up)
+  high, excess 2.0: charcoal for hold 2118 kg = 111.5 kg per kg of 19 kg steel (+ about 10 % for warm-up)
+sensible heat of the 19 kg of bars alone: 12.1 MJ = 0.42 kg charcoal at 100 % (negligible vs losses)
+carbon actually absorbed by the bars: 161 g, i.e. 190 g charcoal at 85 % C
+
+== 2. CRUCIBLE CHARGE: carbon balance, sizing, energy
+fraction of cast iron x for target C (Cc 3.5, Cw 0.05):  x=(Ct-Cw)/(Cc-Cw)
+target 0.4 %C -> cast iron 10.1 % of charge
+target 0.6 %C -> cast iron 15.9 % of charge
+target 0.8 %C -> cast iron 21.7 % of charge
+target 1.0 %C -> cast iron 27.5 % of charge
+target 1.2 %C -> cast iron 33.3 % of charge
+target 1.5 %C -> cast iron 42.0 % of charge
+check original 27/73: 0.98 %C ; R3.3 batch 0.7 kg CI + 1.8 kg wrought: 1.02 %C ; 1:5 spring mix 0.62 %C
+sensitivity of the R3.3 batch to the assumed carbon of each ingredient:
+  cast iron 3.0 %, wrought 0.02 % -> 0.85 %C
+  cast iron 3.0 %, wrought 0.05 % -> 0.88 %C
+  cast iron 3.0 %, wrought 0.15 % -> 0.95 %C
+  cast iron 3.5 %, wrought 0.02 % -> 0.99 %C
+  cast iron 3.5 %, wrought 0.05 % -> 1.02 %C
+  cast iron 3.5 %, wrought 0.15 % -> 1.09 %C
+  cast iron 4.0 %, wrought 0.02 % -> 1.13 %C
+  cast iron 4.0 %, wrought 0.05 % -> 1.16 %C
+  cast iron 4.0 %, wrought 0.15 % -> 1.23 %C
+with burn-off b (fraction of carbon lost) 0, 10, 20 %:  1.02, 0.91, 0.81
+
+Liquidus approx 1538-55*C (C <= 1.5; approximation to recalled diagram)
+  0.1 %C liquidus about 1532 C ; pour needs about +50 to +100 C = 1582-1632 C
+  0.6 %C liquidus about 1505 C ; pour needs about +50 to +100 C = 1555-1605 C
+  1.0 %C liquidus about 1483 C ; pour needs about +50 to +100 C = 1533-1583 C
+  1.5 %C liquidus about 1456 C ; pour needs about +50 to +100 C = 1506-1556 C
+grey iron (3.5 %C, 2 %Si) melts roughly 1150-1250 C: cast-iron-only pots need far less heat (recalled)
+
+Pot sizing. Loose charge volume = mass /(7.8 g/cm3 x packing); packing 0.30-0.45 for pieces <= 3 cm (ASSUMED)
+  charge 2.55 kg packing 0.30: loose volume 1090 cm3
+  charge 2.55 kg packing 0.37: loose volume 884 cm3
+  charge 2.55 kg packing 0.45: loose volume 726 cm3
+  pot A 15 cm tall: inside depth 13.0 cm, radii 5.0/4.0 cm: inside volume 830 cm3 ; 2/3 full = 554 cm3 ; fired clay mass approx 2.21 kg (1.9 g/cm3 ASSUMED)
+      loose charge mass that fits in 2/3 of the volume at packing 0.30: 1.30 kg
+      loose charge mass that fits in 2/3 of the volume at packing 0.37: 1.60 kg
+      loose charge mass that fits in 2/3 of the volume at packing 0.45: 1.94 kg
+      molten volume of 2.4 kg at 6.9 g/cm3: 348 cm3
+  pot B 20 cm tall: inside depth 17.0 cm, radii 6.0/4.5 cm: inside volume 1482 cm3 ; 2/3 full = 988 cm3 ; fired clay mass approx 3.17 kg (1.9 g/cm3 ASSUMED)
+      loose charge mass that fits in 2/3 of the volume at packing 0.30: 2.31 kg
+      loose charge mass that fits in 2/3 of the volume at packing 0.37: 2.85 kg
+      loose charge mass that fits in 2/3 of the volume at packing 0.45: 3.47 kg
+      molten volume of 2.4 kg at 6.9 g/cm3: 348 cm3
+
+Melt energy for 2.4 kg steel, 20 -> 1550 C: cp avg 0.75 kJ/kgK (ASSUMED), latent 0.27 MJ/kg
+steel 3.4 MJ ; pot 3.17 kg x 1.1 kJ/kgK to 1550 = 5.3 MJ ; total 8.7 MJ
+  furnace efficiency 3 %: charcoal 10.0 kg per melt = 4.2 kg per kg steel (about 21 kg dry wood per kg at 20 % char yield)
+  furnace efficiency 5 %: charcoal 6.0 kg per melt = 2.5 kg per kg steel (about 13 kg dry wood per kg at 20 % char yield)
+  furnace efficiency 8 %: charcoal 3.8 kg per melt = 1.6 kg per kg steel (about 8 kg dry wood per kg at 20 % char yield)
+each melt also needs the pot pre-heated and the furnace brought up: these are inside the efficiency band.
+
+== 3. BLAST FURNACE: round balance, air, slag, wood, hearth
+air per kg carbon (STP): to CO 4.47 m3 ; to CO2 8.93 m3
+3 t/week = 17.9 kg/h ; 1 t/wk = 6.0 ; 17 t/wk = 101 kg/h
+  1 t/wk: 6.0 kg/h x 1.3 kg C/kg x 4.47 = 35 m3/h = 0.58 m3/min (STP)
+  3 t/wk: 17.9 kg/h x 1.3 kg C/kg x 4.47 = 104 m3/h = 1.73 m3/min (STP)
+  17 t/wk: 101.2 kg/h x 1.3 kg C/kg x 4.47 = 587 m3/h = 9.79 m3/min (STP)
+
+Round R4.5: 30 kg charcoal (85 % C), 40 kg roasted ore, 6-10 kg lime; recovery of ore Fe to iron 0.90 (ASSUMED), pig iron 94 % Fe (ASSUMED)
+roasted-ore Fe %  | iron/round kg | charcoal kg per kg iron | interval for 17.9 kg/h (min) | iron per h if round every 20 / 30 min (kg/h) | t/week at 20 / 30 min
+    30 |  11.5 | 2.61 |    39 |    34 /    23 |  5.8 /  3.9
+    35 |  13.4 | 2.24 |    45 |    40 /    27 |  6.8 /  4.5
+    40 |  15.3 | 1.96 |    51 |    46 /    31 |  7.7 /  5.1
+    50 |  19.1 | 1.57 |    64 |    57 /    38 |  9.7 /  6.4
+    60 |  23.0 | 1.31 |    77 |    69 /    46 | 11.6 /  7.7
+t/week if a round (40 kg ore) is charged every 25 min (2.4 rounds/h): Fe 30%: 4.6, Fe 35%: 5.4, Fe 40%: 6.2, Fe 50%: 7.7, Fe 60%: 9.3
+case-hardening skin depth scaling (sqrt t) from 2.26 mm at 24 h, 1000 C: 2 h 0.65 mm, 4 h 0.92 mm
+carbon in the round 25.5 kg -> at 1.3 kg C per kg iron = 19.6 kg iron per round; at 17.9 kg/h the round lasts 66 min
+air for one round to CO: 114 m3 -> at a 25 min round 4.6 m3/min ; at a 66 min round 1.7 m3/min (table says 1.7)
+
+Ore per 30 kg charcoal needed for 1.5 kg charcoal per kg iron (20 kg iron per round) at ore Fe %: ore = 20*0.94/(Fe*0.90)
+  ore 30 % Fe: 70 kg ore per 30 kg charcoal
+  ore 35 % Fe: 60 kg ore per 30 kg charcoal
+  ore 40 % Fe: 52 kg ore per 30 kg charcoal
+  ore 50 % Fe: 42 kg ore per 30 kg charcoal
+  ore 60 % Fe: 35 kg ore per 30 kg charcoal
+
+Slag per kg iron: oxides = 1 - Fe/0.699 of ore (all Fe as Fe2O3), plus 2 % Fe lost, lime flux CaO, charcoal ash 3 % (ASSUMED)
+  ore Fe 35 %: gangue 20.0 kg + CaO 4.5 kg(if 8 kg CaCO3) + ash 0.9 + lost-Fe oxide 2.0 -> slag about 27 kg per round = 2.0 kg slag per kg iron
+  ore Fe 50 %: gangue 11.4 kg + CaO 4.5 kg(if 8 kg CaCO3) + ash 0.9 + lost-Fe oxide 2.9 -> slag about 20 kg per round = 1.0 kg slag per kg iron
+  ore Fe 60 %: gangue 5.7 kg + CaO 4.5 kg(if 8 kg CaCO3) + ash 0.9 + lost-Fe oxide 3.4 -> slag about 14 kg per round = 0.6 kg slag per kg iron
+heat to melt slag ~2 MJ/kg (ASSUMED); at 1.5 kg slag per kg iron and 17.9 kg/h: 54 MJ/h = 1.8 kg charcoal/h at 100 %
+calcining 8 kg CaCO3 -> CaO + CO2: 178 kJ/mol -> 14.2 MJ per round (0.5 kg charcoal at 100 %); round heat content 870 MJ
+
+Hearth capacity: 0.6 m round, 0.25 m of iron below the slag notch, iron 6.9 g/cm3
+  volume 71 L -> 488 kg iron ; tapping every 4 / 8 h at 17.9 kg/h = 71 / 143 kg
+
+Fuel and wood per tonne of iron: charcoal 1-3 t; wood = charcoal / yield, yield 15-25 % by mass
+  1.0 t charcoal/t iron -> dry wood 4 to 7 t per t iron
+  1.5 t charcoal/t iron -> dry wood 6 to 10 t per t iron
+  3.0 t charcoal/t iron -> dry wood 12 to 20 t per t iron
+Woodlot (yield ASSUMED): clearing a 20-yr coppice stand yielding 60 t dry wood/ha (3 t/ha/yr ASSUMED)
+  12 weeks at 3.0 t/wk = 36 t iron -> charcoal 54 t -> wood 270 t -> 4.5 ha cut ; standing wood on 20-yr rotation 90 ha
+  52 weeks at 3.0 t/wk = 156 t iron -> charcoal 234 t -> wood 1170 t -> 19.5 ha cut ; standing wood on 20-yr rotation 390 ha
+  52 weeks at 1.0 t/wk = 52 t iron -> charcoal 78 t -> wood 390 t -> 6.5 ha cut ; standing wood on 20-yr rotation 130 ha
+
+== 4. BLAST POWER: P_air = Q*dP, shaft power = P_air/eta ; people at 75 W useful each (ASSUMED sustained), eta 0.5 (ASSUMED bellows incl. leaks)
+  blast furnace 1 t/wk: Q 0.6 m3/min, dP 10 kPa -> air power 100 W, shaft 200 W, 2.7 people
+  blast furnace 3 t/wk: Q 1.7 m3/min, dP 10 kPa -> air power 283 W, shaft 567 W, 7.6 people
+  blast furnace 3 t/wk @20 kPa: Q 1.7 m3/min, dP 20 kPa -> air power 567 W, shaft 1133 W, 15.1 people
+  blast furnace 17 t/wk: Q 9.0 m3/min, dP 15 kPa -> air power 2250 W, shaft 4500 W, 60.0 people
+  cupola 45 cm (8 m3/min, 2 kPa): Q 8.0 m3/min, dP 2 kPa -> air power 267 W, shaft 533 W, 7.1 people
+  cupola 45 cm (12 m3/min, 5 kPa): Q 12.0 m3/min, dP 5 kPa -> air power 1000 W, shaft 2000 W, 26.7 people
+  cupola 30 cm (5 m3/min, 3 kPa): Q 5.0 m3/min, dP 3 kPa -> air power 250 W, shaft 500 W, 6.7 people
+  crucible pot furnace 1.5 m3/min, 5 kPa: Q 1.5 m3/min, dP 5 kPa -> air power 125 W, shaft 250 W, 3.3 people
+water wheel/turbine to supply 500 W shaft at overall 0.5: hydraulic power 1000 W ; flow = P/(rho g H)
+  head 2.0 m: 51.0 L/s
+  head 3.0 m: 34.0 L/s
+  head 5.0 m: 20.4 L/s
+
+Force on a bellows board of area 0.5 m2 (1.0 x 0.5 m) at blast pressure dP: F = dP*A ; equivalent weight m = F/g
+  2 kPa: 1000 N = 102 kg-force (a regulating weight on a 0.5 m2 board would be 102 kg)
+  3 kPa: 1500 N = 153 kg-force (a regulating weight on a 0.5 m2 board would be 153 kg)
+  5 kPa: 2500 N = 255 kg-force (a regulating weight on a 0.5 m2 board would be 255 kg)
+  10 kPa: 5000 N = 510 kg-force (a regulating weight on a 0.5 m2 board would be 510 kg)
+  20 kPa: 10000 N = 1019 kg-force (a regulating weight on a 0.5 m2 board would be 1019 kg)
+  same pressure on a 0.1 m2 regulator board (0.32 x 0.32 m): 10 kPa -> 102 kg
+
+Bellows displacement: 1.0 x 0.5 x 0.4 m = 0.2 m3 per stroke (original R3.2); volumetric efficiency 0.5 (original says about half)
+  crucible 1.5 m3/min -> 15 strokes/min = 0.25 per second
+  blast furnace 3 t/wk m3/min -> 17 strokes/min = 0.28 per second
+  cupola 45 cm 10 m3/min -> 100 strokes/min = 1.67 per second
+
+== 5. CUPOLA energy and charge check (45 cm, charcoal 8 kg per 25 kg iron)
+heat to bring cast iron 20->1450 C: cp avg 0.75 kJ/kgK + latent 0.25 MJ/kg (ASSUMED) = 1.32 MJ/kg
+25 kg: 33.1 MJ ; 8 kg charcoal at 29 MJ/kg = 232 MJ ; thermal efficiency 14 %
+  coke 28 MJ/kg, iron:coke 4:1 -> efficiency 19 %
+  coke 28 MJ/kg, iron:coke 6:1 -> efficiency 28 %
+  coke 28 MJ/kg, iron:coke 8:1 -> efficiency 38 %
+  coke 28 MJ/kg, iron:coke 10:1 -> efficiency 47 %
+charge masses and air: carbon in 8 kg charcoal = 6.8 kg; air to CO / to CO2 (STP):
+  30 / 61 m3 per charge ; at 8-12 m3/min (STP ~ 0.93 of that) one charge lasts 2.7-8.2 min
+  250 kg melt (10 charges) at 10 m3/min blast needs 33-65 min
+cupola area 0.159 m2 ; tuyere area 3 x 6x8 cm = 0.0144 m2 ; air velocity at 10 m3/min = 11.6 m/s
+bed charcoal: area*height 0.5-0.6 m above tuyeres x bulk 180-250 kg/m3 (ASSUMED): 14-24 kg
+hand-blast limit: 2 treadlers (150 W useful each ASSUMED) at eta 0.5, dP 3 kPa -> Q = 3.0 m3/min
+   -> 250 kg melt time at that blast: 109-218 min
+
+== 6. Melting-point ladder (recalled handbook values, C): NaCl 801 ; brass 900-940 ; silver 962 ; copper 1085 ; grey iron 1150-1250 ; steel 1400-1500

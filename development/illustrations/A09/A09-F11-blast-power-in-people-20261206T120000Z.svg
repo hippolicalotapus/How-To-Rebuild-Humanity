@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" font-family="sans-serif" font-size="12" fill="none" stroke="#000" stroke-width="1.5">
+<title>A09-F11 People needed on the bellows: shaft power Q x dP / 0.5 divided by 75 W per person</title>
+<text x="20" y="28" fill="#000" stroke="none">People needed to drive the blast by hand (75 W useful each, bellows efficiency 0.5, both ASSUMED)</text>
+<text x="14" y="76" fill="#000" stroke="none">blast furnace 1 t/wk, 0.6 m3/min, 10 kPa</text>
+<rect x="330" y="60" width="16.2" height="22" fill="#bbb"/><text x="352.2" y="76" fill="#000" stroke="none">2.7</text>
+<text x="14" y="112" fill="#000" stroke="none">crucible pot furnace, 1.5 m3/min, 5 kPa</text>
+<rect x="330" y="96" width="19.8" height="22" fill="#bbb"/><text x="355.8" y="112" fill="#000" stroke="none">3.3</text>
+<text x="14" y="148" fill="#000" stroke="none">cupola 30 cm, 5 m3/min, 3 kPa</text>
+<rect x="330" y="132" width="40.2" height="22" fill="#bbb"/><text x="376.2" y="148" fill="#000" stroke="none">6.7</text>
+<text x="14" y="184" fill="#000" stroke="none">cupola 45 cm, 8 m3/min, 2 kPa</text>
+<rect x="330" y="168" width="42.6" height="22" fill="#bbb"/><text x="378.6" y="184" fill="#000" stroke="none">7.1</text>
+<text x="14" y="220" fill="#000" stroke="none">blast furnace 3 t/wk, 1.7 m3/min, 10 kPa</text>
+<rect x="330" y="204" width="45.6" height="22" fill="#bbb"/><text x="381.6" y="220" fill="#000" stroke="none">7.6</text>
+<text x="14" y="256" fill="#000" stroke="none">blast furnace 3 t/wk, 1.7 m3/min, 20 kPa</text>
+<rect x="330" y="240" width="90.6" height="22" fill="#bbb"/><text x="426.6" y="256" fill="#000" stroke="none">15.1</text>
+<text x="14" y="292" fill="#000" stroke="none">cupola 45 cm, 12 m3/min, 5 kPa</text>
+<rect x="330" y="276" width="160.2" height="22" fill="#bbb"/><text x="496.2" y="292" fill="#000" stroke="none">26.7</text>
+<text x="14" y="328" fill="#000" stroke="none">blast furnace 17 t/wk, 9 m3/min, 15 kPa</text>
+<rect x="330" y="312" width="360.0" height="22" fill="#bbb"/><text x="696.0" y="328" fill="#000" stroke="none">60.0</text>
+<line x1="330" y1="52" x2="330" y2="348"/>
+<line x1="378.0" y1="52" x2="378.0" y2="348" stroke-dasharray="3 4"/><text x="318.0" y="46" fill="#000" stroke="none">8 people on bellows</text>
+<text x="14" y="390" fill="#000" stroke="none">Water wheel for 3 t/wk at 10 kPa: 567 W shaft = about 1 kW hydraulic = 34 L/s at 3 m head.</text>
+<text x="14" y="408" fill="#000" stroke="none">Source: calc script section 4. Draft; arithmetic only; assumptions mark the result, not a measurement.</text></svg>
