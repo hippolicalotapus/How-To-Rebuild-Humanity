@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340" font-family="sans-serif" font-size="11">
+<title>B08-F02 Hand-dug well section and rock-catchment cistern (not to scale)</title>
+<rect x="1" y="1" width="638" height="338" fill="none" stroke="#000"/>
+<text x="10" y="18" font-size="13" font-weight="bold">B08-F02  Well (left) and rock catchment cistern (right). NOT TO SCALE.</text>
+<line x1="10" y1="80" x2="300" y2="80" stroke="#000" stroke-width="2"/>
+<g stroke="#000" fill="none" stroke-width="2"><rect x="120" y="60" width="60" height="20"/><line x1="125" y1="80" x2="125" y2="270"/><line x1="175" y1="80" x2="175" y2="270"/><line x1="105" y1="80" x2="195" y2="80"/></g>
+<line x1="125" y1="270" x2="175" y2="270" stroke="#000" stroke-width="3"/>
+<path d="M126 200 Q 150 195 174 200" stroke="#000" fill="none" stroke-dasharray="4 3"/>
+<text x="205" y="64">1 Lid and hatch</text>
+<text x="205" y="100">2 Lined shaft, inside diameter 1.2 m (Table 1)</text>
+<text x="205" y="125">3 Apron 1 m, slopes away</text>
+<text x="205" y="205">4 Water level (Ex. C)</text>
+<text x="205" y="265">5 Curb and gravel bed 0.2 m</text>
+<text x="10" y="300">Rim 0.3 m above ground. Air check and belay before any descent (s7, s15).</text>
+<g stroke="#000" fill="none" stroke-width="2"><polyline points="340,140 470,100 560,150"/><rect x="520" y="200" width="90" height="70"/></g>
+<line x1="480" y1="104" x2="480" y2="140" stroke="#000" stroke-dasharray="4 3"/>
+<text x="400" y="170">6 Rock slab, area A (Table 3)</text>
+<text x="400" y="190">7 Screen + first flush</text>
+<text x="400" y="210">8 Settling pit 0.5 m</text>
+<text x="520" y="290">9 Covered cistern</text>
+<text x="520" y="305">(Table 4, 6)</text>
+<text x="330" y="325" font-size="9">Dimensions are planning values only; not validated.</text>
+</svg>

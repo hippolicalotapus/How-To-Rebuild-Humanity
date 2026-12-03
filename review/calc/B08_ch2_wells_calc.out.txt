@@ -1,0 +1,53 @@
+T1 water in casing per metre depth of water (L/m) and per ft (L)
+4 in 8.1 L/m 2.47 L/ft
+6 in 18.2 L/m 5.56 L/ft
+8 in 32.4 L/m 9.88 L/ft
+36 in 656.7 L/m 200.16 L/ft
+48 in 1167.5 L/m 355.84 L/ft
+
+T2 AHS 50 mg/L dose check: mL of 5.25% bleach = V_L*50 mg/L / 52500 mg/mL
+5 L -> 4.76 mL (source 4.75 )
+10.9 L -> 10.38 mL (source 10.5 )
+19.1 L -> 18.19 mL (source 18 )
+4 in: table volume / casing volume per ft = 2.02
+6 in: table volume / casing volume per ft = 1.96
+8 in: table volume / casing volume per ft = 1.93
+
+T3 dig well 1.2 m dia inside lining, 12 m deep, water 3 m: standing volume and 50 mg/L dose (5.25% bleach, 1.5x vol)
+standing L 3393
+solution L 5089 bleach mL 4847
+
+T4 rock/hardpan catchment yield L = A*P(mm)*C ; A m2
+200 150 0.5 15000
+200 150 0.7 21000
+200 250 0.5 25000
+500 150 0.5 37500
+500 150 0.7 52500
+500 250 0.5 62500
+1000 150 0.5 75000
+1000 150 0.7 105000
+1000 250 0.5 125000
+
+T5 cistern size to bridge dry period: demand L/day * people * days, + evap loss
+10 10 180 m3 18.0
+10 5 180 m3 9.0
+20 10 240 m3 48.0
+
+T6 open vs covered tank evaporation loss (assume 2.5 m/yr open pan-type surface, UNVERIFIED; lake factor 0.7)
+surface m2 2 loss m3/yr open 3.5
+surface m2 5 loss m3/yr open 8.75
+surface m2 10 loss m3/yr open 17.5
+
+T7 tank geometry: cylinder d,h volume m3; and wall hoop tension T=rho*g*h*r (N/m) at base
+2 3 V m3 9.42 hoop N/m at base 29430
+3 3 V m3 21.21 hoop N/m at base 44145
+4 2.5 V m3 31.42 hoop N/m at base 49050
+
+T8 well recovery test: drawdown s, recovery rate r = A*ds/dt
+area m2 1.131 inflow L/min 14.1 L/day 20358
+
+T9 buoyancy of empty buried tank: uplift N = rho_w*g*V displaced; compare tank weight
+V 7.85 uplift kN 77.0
+
+T10 rope/bucket hoist: load kN-> bucket 20 L water+bucket 4 kg -> 24 kg = 235 N
+OK
