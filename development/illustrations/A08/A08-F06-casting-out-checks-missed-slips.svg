@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#000">
+<rect width="760" height="520" fill="#fff"/>
+<text x="380" y="26" text-anchor="middle" font-size="16" font-weight="bold">Figure A08-F06. Slips that casting out nines and elevens fail to catch</text>
+<text x="380" y="46" text-anchor="middle" font-size="12">Share of slips missed (exhaustive count of all 5-digit amounts; script S1). Lower is better; 0 means every slip is caught.</text>
+<line x1="90" y1="440.0" x2="720" y2="440.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="444.0" text-anchor="end">0%</text>
+<line x1="90" y1="365.0" x2="720" y2="365.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="369.0" text-anchor="end">25%</text>
+<line x1="90" y1="290.0" x2="720" y2="290.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="294.0" text-anchor="end">50%</text>
+<line x1="90" y1="215.0" x2="720" y2="215.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="219.0" text-anchor="end">75%</text>
+<line x1="90" y1="140.0" x2="720" y2="140.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="144.0" text-anchor="end">100%</text>
+<line x1="90" y1="140" x2="90" y2="440" stroke="#000" stroke-width="1.5"/><line x1="90" y1="440" x2="720" y2="440" stroke="#000" stroke-width="1.5"/>
+<rect x="108.0" y="434.546" width="42" height="5.454" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="129.0" y="429.546" text-anchor="middle" font-size="12">1.818%</text>
+<rect x="154.0" y="440.0" width="42" height="0.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="175.0" y="435.0" text-anchor="middle" font-size="12">0%</text>
+<text x="152.0" y="458" text-anchor="middle" font-size="12">Single digit</text>
+<text x="152.0" y="472" text-anchor="middle" font-size="12">wrong</text>
+<rect x="234.0" y="140.0" width="42" height="300.0" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="255.0" y="135.0" text-anchor="middle" font-size="12">100%</text>
+<rect x="280.0" y="440.0" width="42" height="0.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="301.0" y="435.0" text-anchor="middle" font-size="12">0%</text>
+<text x="278.0" y="458" text-anchor="middle" font-size="12">Two neighbouring</text>
+<text x="278.0" y="472" text-anchor="middle" font-size="12">digits swapped</text>
+<rect x="360.0" y="140.0" width="42" height="300.0" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="381.0" y="135.0" text-anchor="middle" font-size="12">100%</text>
+<rect x="406.0" y="140.0" width="42" height="300.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="427.0" y="135.0" text-anchor="middle" font-size="12">100%</text>
+<text x="404.0" y="458" text-anchor="middle" font-size="12">Digits swapped</text>
+<text x="404.0" y="472" text-anchor="middle" font-size="12">with one between</text>
+<rect x="486.0" y="140.0" width="42" height="300.0" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="507.0" y="135.0" text-anchor="middle" font-size="12">100%</text>
+<rect x="532.0" y="412.73" width="42" height="27.27" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="553.0" y="407.73" text-anchor="middle" font-size="12">9.09%</text>
+<text x="530.0" y="458" text-anchor="middle" font-size="12">Stray zero</text>
+<text x="530.0" y="472" text-anchor="middle" font-size="12">added at end</text>
+<rect x="612.0" y="406.67" width="42" height="33.33" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="633.0" y="401.67" text-anchor="middle" font-size="12">11.11%</text>
+<rect x="658.0" y="412.73" width="42" height="27.27" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="679.0" y="407.73" text-anchor="middle" font-size="12">9.09%</text>
+<text x="656.0" y="458" text-anchor="middle" font-size="12">Any other</text>
+<text x="656.0" y="472" text-anchor="middle" font-size="12">random error</text>
+<rect x="90" y="60" width="14" height="14" fill="#000" stroke="#000"/><text x="110" y="72">missed by casting out nines (mod 9)</text>
+<rect x="90" y="80" width="14" height="14" fill="#fff" stroke="#000" stroke-width="1.5"/><text x="110" y="92">missed by casting out elevens (mod 11)</text>
+<text x="380" y="488" text-anchor="middle" font-size="12">Elevens: add the digits from the right, alternately + and -, and compare the remainders after dividing by 11.</text>
+<text x="380" y="506" text-anchor="middle" font-size="12">Use both checks; neither catches a swap of two digits with one digit between them.</text>
+</svg>

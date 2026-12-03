@@ -1,0 +1,183 @@
+== S0. Re-run of original Vol 8 Ch 3 arithmetic (checks only) ==
+  11.8 reserve 0.4 x 50 t (t)                   20.00000
+  11.8 reserve per person (kg)                  100.00000
+  11.8 volume 20000/770 (m3)                    25.97403
+  11.8 shrink 3% of 20 t (t)                    0.60000
+  11.8 shrink value 0.6 t x 0.22 (Days)         132.00000
+  11.9 levy total, unrounded (Days)             742.50000
+  11.9 per household (Days)                     12.37500
+  11.9 share of 550 labour days                 0.02250
+  P4.6 value lent 100 x 0.236                   23.60000
+  P4.6 value received 120 x 0.20                24.00000
+  P4.6 real return                              0.01695
+  P4.8 imbalance share 150/1350                 0.11111
+  Note: s11.9 sums to 742.5 (412.5 + 210 + 30 + 30 + 60); the original rounds teacher to 412 and total to 742. No effect on the 12.4 Days per household.
+
+== S1. Which slips do casting-out checks catch? (exhaustive, 5-digit amounts 10000-99999) ==
+slip                                                     cases  missed by 9  missed by 11  miss 9 %  miss 11 %
+single-digit substitution                              3960000        72000             0     1.818      0.000
+adjacent transposition (digits differ)                  315000       315000             0   100.000      0.000
+jump transposition abc->cba (a!=c)                      234000       234000        234000   100.000    100.000
+digit inserted/deleted trailing zero (x10 or /10)        90000        90000          8181   100.000      9.090
+arbitrary total error |e|<=9999, e!=0: n=19998; divisible by 9: 2222 (11.11%), by 11: 1818 (9.09%), by 99: 202 (1.01%)
+single-digit pairs (a,b) with a-b divisible by 9: [(0, 9), (9, 0)]
+
+== S2. How many ledger lines must be audited to catch bad lines? (hypergeometric, exact) ==
+brute-force check N=10,k=2,n=3: 8/15 OK
+-- month of N=300 lines
+bad lines k (rate)    n for 90%   n for 95%   n for 99%   P(detect) with n=30   n=60
+    3 ( 1%)             161         189         235           0.272          0.489
+    6 ( 2%)              95         117         160           0.472          0.741
+   15 ( 5%)              42          54          78           0.802          0.968
+   30 (10%)              22          28          41           0.964          0.999
+-- month of N=600 lines
+bad lines k (rate)    n for 90%   n for 95%   n for 99%   P(detect) with n=30   n=60
+    6 ( 1%)             191         235         321           0.266          0.470
+   12 ( 2%)             104         132         190           0.463          0.721
+   30 ( 5%)              44          56          84           0.794          0.961
+   60 (10%)              22          28          43           0.961          0.999
+-- month of N=1200 lines
+bad lines k (rate)    n for 90%   n for 95%   n for 99%   P(detect) with n=30   n=60
+   12 ( 1%)             209         264         381           0.263          0.461
+   24 ( 2%)             109         140         208           0.459          0.712
+   60 ( 5%)              45          57          87           0.789          0.957
+  120 (10%)              22          29          43           0.959          0.998
+one bad line in 600: n for 95% = 570 (i.e. nearly the whole ledger: audit totals, not samples, for single errors)
+
+== S3. How much paper is a year of records, and how many copies survive? ==
+Ledger lines per year = households x trades per household per week x 52 (ASSUMPTION: trades/household/week)
+households  trades/wk   lines/yr   pages   sheets (2-sided)   per 10 yr (sheets)
+      30          1       1560      63         32             320
+      30          3       4680     188         94             940
+      30          5       7800     312        156            1560
+      60          1       3120     125         63             630
+      60          3       9360     375        188            1880
+      60          5      15600     624        312            3120
+     150          1       7800     312        156            1560
+     150          3      23400     936        468            4680
+     150          5      39000    1560        780            7800
+
+Survival of at least one copy: 1 - q^n (independent), q = chance one copy is lost in a decade
+q      n=1     n=2     n=3     n=4     copies for 99%   copies for 99.9%
+0.10  0.9000  0.9900  0.9990  0.9999          2                 3
+0.20  0.8000  0.9600  0.9920  0.9984          3                 5
+0.33  0.6667  0.8889  0.9630  0.9877          5                 7
+0.50  0.5000  0.7500  0.8750  0.9375          7                10
+
+Shared-site model: s sites, copies split evenly; each site is lost with prob u per decade (fire, flood, seizure),
+and each copy independently with prob q for other causes (damp, mice, misfiling). P(all lost) = prod over sites.
+q=0.10 per copy; copies per site c; sites s
+u      s=1,c=3     s=2,c=2     s=3,c=1    s=2,c=3
+0.05  0.94905   0.99646   0.99695   0.99740
+0.10  0.89910   0.98812   0.99314   0.98982
+0.20  0.79920   0.95674   0.97805   0.95968
+brute-force check s=2,c=2,u=0.1,q=0.1: 0.988119 OK
+
+== S4. Does a public reserve hold up over a run of years? (exact dynamic programme) ==
+Units of 0.1 x annual need. Bad year (prob p): shortfall 4 units (40%). Reserve pays shortfall as far as it goes.
+Good year: add r units of refill (extra buying), up to the cap. Start full. Shrinkage ignored (see s11.8: 3 %/yr).
+brute-force check over all 4096 twelve-year sequences: OK (two settings)
+P(at least one year the reserve cannot cover a 40% shortfall), p(bad year) = 0.10
+reserve cap (units; % of annual need)   refill/yr   10 years   20 years   30 years   50 years
+  4 ( 40% of need)                      1      0.199      0.390      0.535      0.730
+  4 ( 40% of need)                      2      0.134      0.265      0.376      0.551
+  6 ( 60% of need)                      1      0.139      0.279      0.397      0.579
+  6 ( 60% of need)                      2      0.084      0.171      0.249      0.384
+  8 ( 80% of need)                      1      0.041      0.108      0.171      0.282
+  8 ( 80% of need)                      2      0.019      0.045      0.070      0.119
+  8 ( 80% of need)                      4      0.008      0.017      0.027      0.046
+ 12 (120% of need)                      2      0.002      0.007      0.011      0.020
+same, p(bad year) = 0.05 and 0.20, reserve 8 units, refill 2/yr
+p=0.05: 10y 0.003  20y 0.006  30y 0.010
+p=0.10: 10y 0.019  20y 0.045  30y 0.070
+p=0.20: 10y 0.125  20y 0.270  30y 0.392
+chance of two bad years in a row somewhere in 20 years at p=0.10: 0.1612
+same in 10 years: 0.0803  in 30 years: 0.2350
+
+== S5. Seed loan: fixed repayment versus failure clauses (100 kg seed, 120 kg fixed repayment) ==
+yield (kg per kg sown)  harvest   fixed 120    original clause(<5: 15% of harvest)   min-rule: min(120, 15% of harvest)
+                                   kept (after)  repay  kept                         repay  kept
+     2.0                 200      120 ->    80     30.0 ->  170.0                   30.0 ->  170.0
+     3.0                 300      120 ->   180     45.0 ->  255.0                   45.0 ->  255.0
+     4.0                 400      120 ->   280     60.0 ->  340.0                   60.0 ->  340.0
+     4.9                 490      120 ->   370     73.5 ->  416.5                   73.5 ->  416.5
+     5.0                 500      120 ->   380    120.0 ->  380.0                   75.0 ->  425.0
+     6.0                 600      120 ->   480    120.0 ->  480.0                   90.0 ->  510.0
+     7.0                 700      120 ->   580    120.0 ->  580.0                  105.0 ->  595.0
+     8.0                 800      120 ->   680    120.0 ->  680.0                  120.0 ->  680.0
+    10.0                1000      120 ->   880    120.0 ->  880.0                  120.0 ->  880.0
+cliff in the original clause at yield 5: repayment jumps 73.5 -> 120 kg (yield 4.9 vs 5.0). Size of cliff: 46.5 kg
+borrower keeps 416.5 kg at yield 4.9 but only 380.0 kg at yield 5.0: a bigger harvest leaves the borrower worse off by 36.5 kg
+under the original clause the borrower only recovers the yield-4.9 position at harvest > 536.5 kg, i.e. yield 5.365
+min-rule is continuous: 15% of harvest equals 120 kg at harvest = 800 kg = yield 8.0
+Borrower must keep >= 100 kg seed to replant. Fixed repayment leaves less than 100 kg when harvest - 120 < 100, i.e. harvest < 220 kg = yield < 2.2
+Fixed repayment as share of harvest at yield 3: 0.400  at yield 8.3: 0.1446 (= 14.46%)
+Lender real return of a fixed 120 kg at harvest price 0.20 for 100 kg lent at 0.236:  0.0169
+Break-even surcharge (lender neither gains nor loses): 0.236/0.200 - 1 = 0.180
+if spring price is 0.08 above harvest price, break-even in-kind surcharge = 0.08; a 20% surcharge earns real 0.1111
+if spring price is 0.18 above harvest price, break-even in-kind surcharge = 0.18; a 20% surcharge earns real 0.0169
+if spring price is 0.27 above harvest price, break-even in-kind surcharge = 0.27; a 20% surcharge earns real -0.0551
+
+== S6. Capped write-down: years to clear when the cap is a share of CURRENT positive balances ==
+P0 = +420 Days positives (= -420 negatives), hopeless remainder D = 100 Days
+cap c    year-1 write-off   years if cap fixed at c*P0 (original)   years if cap recomputed each year   cleared at that year
+0.02          8.4             11.90 (12 whole years)                  14                          103.47
+0.05         21.0              4.76 (5 whole years)                   6                          111.26
+0.10         42.0              2.38 (3 whole years)                   3                          113.82
+exact continuous time for c=0.05: 5.302 years
+positives left after clearing at c=0.05: 308.74 Days
+levy on holder of +55 Days in year 1 (c=0.05): 2.75 ; in year 5: 2.240 (holder's balance also shrinks)
+balance of the +55 holder after 6 write-down rounds: 40.43
+
+== S7. Trade balance between settlements: when does the trigger fire? ==
+limit 200 kg wheat-equivalent, trigger at 75% = 150 kg; balance starts at 0, drifts d kg per caravan season against A
+drift d/season   seasons to trigger   seasons to limit   unspent headroom at trigger
+      10               15                   20              50 kg (balance then 150)
+      25                6                    8              50 kg (balance then 150)
+      40                4                    5              40 kg (balance then 160)
+      50                3                    4              50 kg (balance then 150)
+      75                2                    3              50 kg (balance then 150)
+P4.8 example: A sells 600, buys 750; A balance = -150 ; B balance = 150 ; sum = 0 (zero-sum check)
+trade turnover 1350; imbalance share = 0.1111
+settle 100 kg extra hides: new A balance = -50
+
+== S8. Inflation versus one-good shock: how many goods must move? ==
+Original rule: flag inflation if median price change > 5 %. Basket of n goods, k goods rise by 60 %, rest 0 %.
+n   k=1   k=2   k=3   k=4   k=5   k=6   (F = flagged as inflation by the median rule)
+4   .    F    F    F     -    - 
+5   .    .    F    F    F     - 
+6   .    .    F    F    F    F  
+8   .    .    .    F    F    F  
+With n=4 the median averages the two middle values: two goods up 60 % and two flat gives median 30 % and flags 'inflation' although half the basket did not move.
+Refinement: flag inflation only if at least 3/4 of goods rose by more than 5 % AND the spread (max change - min change) is under 20 points.
+Scenario 1 (bad harvest): changes 60,0,0,0 -> share up >5% = 0.25 -> relative shock
+Scenario 2 (credit): changes 12, 10, 15, 12.5 -> share up >5% = 1.00, spread = 5 points -> inflation
+Scenario 3 (two-good shock, wheat +60 and firewood +40, others 0): median = 20.0 (original rule flags); share up = 0.50 (refined rule: not inflation)
+basket base 23.0 S1 26.0 S2 26.1 index S1 113.0 S2 113.5
+Credit-to-trade ratio (P3.4.3): -84 Days outstanding over monthly trade of V Days: ratio r = 84/V. Half a month -> 0.5 ; a full month -> 1.0
+
+== S9. Unequal-arm balance: what swap-and-average absorbs ==
+arm ratio r = a/b. First weighing reads W*r, swapped weighing reads W/r.
+   r     single error %   arithmetic mean error %   geometric mean error %
+ 1.002       0.2000             0.00020              0.00000 (exact)
+ 1.005       0.5000             0.00124              0.00000 (exact)
+ 1.010       1.0000             0.00495              0.00000 (exact)
+ 1.020       2.0000             0.01961              0.00000 (exact)
+ 1.050       5.0000             0.11905              0.00000 (exact)
+ 1.100      10.0000             0.45455              0.00000 (exact)
+largest r (step 0.0001) with arithmetic-mean error <= 0.5 %: 1.1051
+single weighing passes the 0.5 % staple tolerance only if r <= 1.005
+worked: true 5.000 kg, r = 1.01: readings 5.050 and 4.9505 ; mean 5.00025 ; geometric 5.000
+
+== S10. Can one market-keeper keep the book on a market day? ==
+Assume each recorded sale takes t minutes (weigh/count, agree, write, witness-initial). Market of h households, each making m recorded sales that day.
+households h   m   sales    t=2 min    t=3 min    t=5 min    (hours for one keeper)
+      30       1     30      1.00       1.50       2.50
+      60       1     60      2.00       3.00       5.00
+      60       2    120      4.00       6.00      10.00
+     150       2    300     10.00      15.00      25.00
+Keepers needed to finish a 4-hour market day (ceil of hours/4), t=3 min:
+  h=60, m=1: 3.00 h of recording -> 1 keeper(s)
+  h=60, m=2: 6.00 h of recording -> 2 keeper(s)
+  h=150, m=2: 15.00 h of recording -> 4 keeper(s)
+  h=150, m=3: 22.50 h of recording -> 6 keeper(s)
