@@ -1,0 +1,137 @@
+== H1 reaping + binding person-days per hectare ==
+scythe novice      rate 0.15 ha/day: reap   6.67 + bind/stook  13.33 =  20.00 person-days/ha
+scythe practised   rate 0.60 ha/day: reap   1.67 + bind/stook   4.17 =   5.83 person-days/ha
+sickle             rate 0.06 ha/day: reap  16.67 + bind/stook   8.33 =  25.00 person-days/ha
+PASS novice scythe total: got 20.0000 want 20.0000 tol 0.01
+PASS practised scythe total: got 5.8333 want 5.8333 tol 0.01
+sickle only, V2 range 0.03-0.10 ha/day (reaping alone): 10.0 to 33.3 person-days/ha
+FAO [F2] sickle rice 100-200 man-hours/ha cutting+stooking at a 10 h day: 10 to 20 person-days/ha
+FAO [F2] at an 8 h day: 12.5 to 25.0 person-days/ha
+PASS FAO low at 10 h: got 10.0000 want 10.0000 tol 1e-09
+whetting 1 min after every 10 min cutting: net cutting fraction 0.909
+whetting 1 min after every 15 min cutting: net cutting fraction 0.938
+PASS whet fraction 12 min: got 0.9231 want 0.9231 tol 0.001
+== H2 threshing person-days per hectare (grain yield t/ha x 1000 / kg per person-day) ==
+yield t/ha | 30 kg/day | 100 kg/day | 250 kg/day
+   1.0     |    33.3 |    10.0 |     4.0
+   1.5     |    50.0 |    15.0 |     6.0
+   2.0     |    66.7 |    20.0 |     8.0
+PASS 1.5 t at 100 kg/day: got 15.0000 want 15.0000 tol 1e-09
+PASS 1.0 t at 30 kg/day: got 33.3333 want 33.3330 tol 0.001
+== H2b minutes per sheaf implied by a daily threshing rate (8 working hours) ==
+== H5 sheaf, stook, rick ==
+grain 150 g/m2, straw ratio 1.25, sheaf 2.5 kg: area per sheaf 7.41 m2, grain per sheaf 1.11 kg, sheaves/ha 1350
+PASS area per sheaf: got 7.4074 want 7.4070 tol 0.001
+PASS grain per sheaf: got 1.1111 want 1.1110 tol 0.001
+   30 kg grain/day =  27.0 sheaves/day =  17.8 min per sheaf (threshing + handling)
+  100 kg grain/day =  90.0 sheaves/day =   5.3 min per sheaf (threshing + handling)
+  250 kg grain/day = 225.0 sheaves/day =   2.1 min per sheaf (threshing + handling)
+PASS 30 kg/day min/sheaf: got 17.7778 want 17.7800 tol 0.01
+PASS 250 kg/day min/sheaf: got 2.1333 want 2.1330 tol 0.01
+stooks of 10 sheaves per ha: 135; total mass above stubble 3.37 t/ha, straw+chaff 1.87 t/ha
+PASS mass per ha: got 3.3750 want 3.3750 tol 0.001
+ 1 ha: sheaves   1350, mass   3.37 t, volume   42.2 m3 at 80 kg/m3 -> one rick wall 2.5 m + roof 2.0 m: diameter   4.1 m
+ 4 ha: sheaves   5400, mass  13.50 t, volume  168.7 m3 at 80 kg/m3 -> one rick wall 2.5 m + roof 2.0 m: diameter   8.2 m
+10 ha: sheaves  13500, mass  33.75 t, volume  421.9 m3 at 80 kg/m3 -> one rick wall 2.5 m + roof 2.0 m: diameter  13.0 m
+PASS rick volume check 4 ha: got 168.7500 want 168.7500 tol 0.01
+PASS 4 ha rick radius: got 4.1186 want 4.1186 tol 1e-09
+a 5 m diameter rick (wall 2.5 m, roof 2.0 m) holds 62.2 m3 = 4.97 t = 1990 sheaves; ricks per ha 0.68
+== H3 harvest labour vs food energy per hectare (harvest only; tillage and sowing excluded) ==
+low skill : reap+bind  20.0 + thresh  50.0 + winnow/sieve 4.0 =  74.0 person-days; grain energy =   1980 person-days of food; ratio  26.8
+mid       : reap+bind  12.0 + thresh  15.0 + winnow/sieve 3.0 =  30.0 person-days; grain energy =   1980 person-days of food; ratio  66.0
+high skill: reap+bind   5.8 + thresh   6.0 + winnow/sieve 2.0 =  13.8 person-days; grain energy =   1980 person-days of food; ratio 143.1
+PASS food person-days at 1.5 t: got 1980.0000 want 1980.0000 tol 0.01
+(mid row reap+bind uses 0.6 x novice scythe total, i.e. an in-between skill; ASSUMED blend)
+== H4 crew needed so that cutting is finished inside the ripeness window with 90 % confidence ==
+window W = 14 d, workable-day fraction p = 0.6, mean workable days 8.4
+area ha | novice scythe (0.15) | practised scythe (0.60) | sickle (0.06)  [reapers (days needed)]
+    1   |   2 ( 4 d) |   1 ( 2 d) |   3 ( 6 d)
+    4   |   5 ( 6 d) |   2 ( 4 d) |  12 ( 6 d)
+   10   |  12 ( 6 d) |   3 ( 6 d) |  28 ( 6 d)
+PASS binomial sums to 1: got 1.0000 want 1.0000 tol 1e-12
+PASS P(>=8 of 14 at 0.6), independent scipy.stats.binom.sf(7,14,0.6): got 0.6925 want 0.6925 tol 0.0001
+PASS P(>=7 of 14 at 0.6), scipy sf(6,14,0.6): got 0.8499 want 0.8499 tol 0.0001
+P(a single practised reaper gets 4 ha cut = 7 workable days of 14): 0.850
+binders to add: practised cradle 2.5 per reaper; novice 2; sickle 0.5 (ASSUMED)
+novice scythe     alone on 4 ha:  26.7 cutting days, mean delay 12.8 d, ASSUMED loss  6.4 % of grain
+practised scythe  alone on 4 ha:   6.7 cutting days, mean delay  2.8 d, ASSUMED loss  1.4 % of grain
+sickle            alone on 4 ha:  66.7 cutting days, mean delay 32.8 d, ASSUMED loss 16.4 % of grain
+== H6 unthreshed fraction after n passes, recovery per pass r (ASSUMED values) ==
+n | r=0.60 | r=0.80 | r=0.90
+1 |  40.00% |  20.00% |  10.00%
+2 |  16.00% |   4.00% |   1.00%
+3 |   6.40% |   0.80% |   0.10%
+4 |   2.56% |   0.16% |   0.01%
+5 |   1.02% |   0.03% |   0.00%
+r = 0.6: passes to <= 1 % left: 6; to <= 0.5 %: 6
+r = 0.8: passes to <= 1 % left: 3; to <= 0.5 %: 4
+r = 0.9: passes to <= 1 % left: 2; to <= 0.5 %: 3
+PASS r=0.8, n=3: got 0.0080 want 0.0080 tol 1e-12
+PASS passes r=0.8 to 1%: got 3.0000 want 3.0000 tol 0
+== H7 terminal velocity of cereal kernels and chaff [K Table 1] ==
+name | mass mg | air speed lifting 1 % | mean | 99 %
+wheat >2.8 mm            51.1   6.1   8.8   9.8
+wheat 2.2-2.5 mm         28.2   5.7   7.7   8.7
+wheat <2 mm              11.6   4.5   6.4   7.5
+chaff                    None   0.8   1.6   2.3
+wild oat Avena fatua    22.54   3.0   5.0   6.2
+Galium aparine           8.77   5.3   6.9   7.7
+Convolvulus arvensis    22.36   3.8   7.8   9.0
+Sinapis arvensis          1.9   4.4   6.0   6.9
+Chenopodium album        0.64   2.0   4.0   4.8
+Thlaspi arvense          1.27   2.7   4.2   5.2
+Rumex crispus            1.35   3.6   4.4   4.9
+Apera spica-venti        0.11   1.3   2.0   2.7
+Cd of equivalent sphere fitted to wheat >2.8 mm (51.1 mg, mean 8.8 m/s): 0.792 (rho_k 1350.0 ASSUMED)
+PASS calibration reproduces 8.8: got 8.8000 want 8.8000 tol 1e-09
+wheat 2.2-2.5 : predicted 7.97 m/s from mass alone, measured mean 7.7 (diff +0.27)
+wheat <2      : predicted 6.87 m/s from mass alone, measured mean 6.4 (diff +0.47)
+wild oat      : predicted 7.68 m/s from mass alone, measured mean 5.0 (diff +2.68)
+PASS wheat 28 mg pred: got 7.9699 want 7.7000 tol 0.4
+PASS wheat 11.6 mg pred: got 6.8731 want 6.4000 tol 0.6
+scaling v ~ m^(1/6) at fixed shape and density; wild oat (22.5 mg) measured 5.0 is far below that prediction because the awned husk is a poor, drag-heavy shape; do not predict terminal velocity from mass alone.
+clean air-speed window: 99 % of chaff lifted at 2.3 m/s; first 1 % of the SMALLEST wheat fraction lifted at 4.5 m/s; window 2.3-4.5 m/s (a fan or vertical blast, still air)
+PASS window width: got 2.2000 want 2.2000 tol 1e-09
+wild oat lifts at 3.0 (1 %) to 6.2 (99 %): overlaps the wheat range; air cannot take wild oats out of wheat without taking small wheat; use sieve and hand pick
+Galium, Convolvulus, Sinapis overlap wheat 1-99 % ranges: air cannot remove them (source states the same); [K] prints Galium mean as 66.9 in Table 1 but 6.9 in text and 5.3-7.7 range: treated as 6.9
+fraction LIFTED (lost to the chaff pile) at air speed v, three-point interpolation (approximate):
+v m/s | chaff | wild oat | wheat<2mm | wheat 2.2-2.5 | wheat>2.8
+ 2.0  |   78.0% |    0.7% |    0.4% |    0.4% |    0.3%
+ 2.5  |  100.0% |    0.8% |    0.6% |    0.4% |    0.4%
+ 3.0  |  100.0% |    1.0% |    0.7% |    0.5% |    0.5%
+ 3.5  |  100.0% |   13.2% |    0.8% |    0.6% |    0.6%
+ 4.0  |  100.0% |   25.5% |    0.9% |    0.7% |    0.7%
+ 4.5  |  100.0% |   37.8% |    1.0% |    0.8% |    0.7%
+ 5.0  |  100.0% |   50.0% |   13.9% |    0.9% |    0.8%
+ 6.0  |  100.0% |   90.8% |   39.7% |    8.3% |    1.0%
+PASS chaff at 2.3 is 99 %: got 0.9900 want 0.9900 tol 1e-09
+PASS wheat <2 at 4.5 is 1 %: got 0.0100 want 0.0100 tol 1e-09
+== H8 drop in a horizontal breeze: landing offset, quadratic drag, release at rest from height H ==
+PASS fall time vt=8.8 numeric vs closed form: got 0.5707 want 0.5707 tol 0.003
+PASS fall time vt=6.4 numeric vs closed form: got 0.5866 want 0.5866 tol 0.003
+PASS fall time vt=1.6 numeric vs closed form: got 1.0505 want 1.0506 tol 0.003
+terminal speeds used: wheat large 8.8, wheat small 6.4, chaff mean 1.6 (also chaff 99% 2.3 and 1% 0.8)
+wind 2 m/s, drop 1.5 m: wheat 8.8: 0.11 m (0.58 s); wheat small 6.4: 0.20 m (0.59 s); wild oat 5.0: 0.31 m (0.62 s); chaff 2.3: 1.13 m (0.84 s); chaff 1.6: 1.80 m (1.07 s); chaff 0.8: 3.77 m (1.95 s)
+wind 3 m/s, drop 1.5 m: wheat 8.8: 0.20 m (0.58 s); wheat small 6.4: 0.37 m (0.60 s); wild oat 5.0: 0.57 m (0.63 s); chaff 2.3: 1.83 m (0.85 s); chaff 1.6: 2.81 m (1.08 s); chaff 0.8: 5.71 m (1.96 s)
+wind 5 m/s, drop 1.5 m: wheat 8.8: 0.48 m (0.59 s); wheat small 6.4: 0.84 m (0.61 s); wild oat 5.0: 1.24 m (0.65 s); chaff 2.3: 3.37 m (0.87 s); chaff 1.6: 4.91 m (1.09 s); chaff 0.8: 9.61 m (1.96 s)
+wind 3 m/s: gap between wheat 8.8 and mean chaff = +2.61 m (chaff lands farther by 2.61 m)
+chaff(1.6) minus wheat(8.8) offset by wind: {2.0: 1.69, 3.0: 2.61, 5.0: 4.43}
+PASS zero wind zero drift: got 0.0000 want 0.0000 tol 1e-06
+drift of the light fraction rises with wind speed (asserted)
+drop 1.0 m, wind 3 m/s: chaff 1.88 m, wheat 0.13 m, separation 1.75 m
+drop 1.5 m, wind 3 m/s: chaff 2.81 m, wheat 0.20 m, separation 2.61 m
+drop 2.5 m, wind 3 m/s: chaff 4.68 m, wheat 0.37 m, separation 4.32 m
+== H9 losses (FAO [F2]: threshing 1-2 %, up to 4 % late; total traditional harvest+threshing 5-15 %) ==
+low : stage losses (0.02, 0.01, 0.01, 0.01) total  4.9 %; of 1500 kg gross: net 1426.3 kg, seed  285.3 kg, food 1141.1 kg = 4.13 person-years of energy
+mid : stage losses (0.04, 0.03, 0.02, 0.01) total  9.7 %; of 1500 kg gross: net 1355.2 kg, seed  271.0 kg, food 1084.1 kg = 3.92 person-years of energy
+high: stage losses (0.07, 0.04, 0.03, 0.01) total 14.3 %; of 1500 kg gross: net 1286.0 kg, seed  257.2 kg, food 1028.8 kg = 3.72 person-years of energy
+PASS mid total loss 9.65 %: got 0.0965 want 0.0965 tol 1e-09
+PASS mid net: got 1355.1754 want 1355.1750 tol 0.01
+each 1 % of 1.5 t = 15 kg = 19.8 person-days of food
+PASS 1 % = 19.8 days: got 19.8000 want 19.8000 tol 0.01
+== H10 community example: 8 ha cereals, yield 1.5 t/ha, mid skill ==
+person-days reap+bind 96, thresh 120, winnow 24, total 240
+PASS total pd: got 240.0000 want 240.0000 tol 1e-09
+reaping/binding crew of 20 works 4.8 days; threshing at 100 kg/day for 12 t is 120 person-days: 6 threshers need 20 dry days
+
+ALL PASS
