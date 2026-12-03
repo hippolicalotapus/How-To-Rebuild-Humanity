@@ -1,0 +1,41 @@
+Ch3 glossary entries (lines '- **term** - ...'): 726
+Ch3 table rows (index, key, materials, etc.): 588
+Chapter-code mentions in Ch3: 2278
+Ch3 words: 30066
+
+T1 clean samples needed (zero errors seen): n = ln(1-c)/ln(1-p)
+  p<0.10 c=0.90  n=22   (rule of three approx 3/p = 30)
+  p<0.10 c=0.95  n=29   (rule of three approx 3/p = 30)
+  p<0.05 c=0.90  n=45   (rule of three approx 3/p = 60)
+  p<0.05 c=0.95  n=59   (rule of three approx 3/p = 60)
+  p<0.02 c=0.90  n=114   (rule of three approx 3/p = 150)
+  p<0.02 c=0.95  n=149   (rule of three approx 3/p = 150)
+  p<0.01 c=0.90  n=230   (rule of three approx 3/p = 300)
+  p<0.01 c=0.95  n=299   (rule of three approx 3/p = 300)
+
+T2 residual miss rate with k independent checks, each catching q of errors
+  q=0.7  k=1 -> 0.300  k=2 -> 0.090  k=3 -> 0.027
+  q=0.8  k=1 -> 0.200  k=2 -> 0.040  k=3 -> 0.008
+  q=0.9  k=1 -> 0.100  k=2 -> 0.010  k=3 -> 0.001
+
+T3 Wilson 95 % interval for observed rates (this run's script outputs)
+  section label not found (ref check)            0/1458 = 0.0 %  [0.0, 0.3] %
+  tick-marked entries with no term-stem hit      13/221 = 5.9 %  [3.5, 9.8] %
+  unticked entries with no term-stem hit         43/327 = 13.1 %  [9.9, 17.2] %
+  confirmed wrong cited chapter (tourniquet)     1/221 = 0.5 %  [0.1, 2.5] %
+
+T4 hand sorting of N slips into 26 letter boxes then within-box insertion
+  N=  200 slips: avg 7.7 per box; linear-scan comparisons ~769; binary-search comparisons ~588
+  N=  500 slips: avg 19.2 per box; linear-scan comparisons ~4807; binary-search comparisons ~2132
+  N=  800 slips: avg 30.8 per box; linear-scan comparisons ~12307; binary-search comparisons ~3954
+  N= 1500 slips: avg 57.7 per box; linear-scan comparisons ~43269; binary-search comparisons ~8775
+  assumption: 3 s per comparison, 20 s to write a slip, 60 s to look up and verify a reference
+  N=  200: about 5.1 person-hours (write+verify 4.4 h, sort 0.6 h)
+  N=  500: about 15.1 person-hours (write+verify 11.1 h, sort 4.0 h)
+  N=  800: about 28.0 person-hours (write+verify 17.8 h, sort 10.3 h)
+  N= 1500: about 69.4 person-hours (write+verify 33.3 h, sort 36.1 h)
+
+T5 index pages: entries per column-page 60, two columns
+  N=500 -> 4.2 pages
+  N=800 -> 6.7 pages
+  N=1500 -> 12.5 pages

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="385" viewBox="0 0 700 385" font-family="sans-serif" font-size="12">
+<rect width="700" height="385" fill="#fff" stroke="#000"/>
+<text x="20" y="26" font-size="15" font-weight="bold">Plate A10-P07. Vol10 Ch3 reference checks (script results)</text>
+<text x="20" y="48">Panel A: 1,458 section references; bar length 600 px = 1,458</text>
+<rect x="40.0" y="60" width="562.6" height="26" fill="#555" stroke="#000"/>
+<rect x="602.6" y="60" width="37.0" height="26" fill="#bbb" stroke="#000"/>
+<rect x="639.6" y="60" width="2.0" height="26" fill="#000" stroke="#000"/>
+<text x="40" y="118">in named chapter: 1367 (93.8 %)</text>
+<text x="40" y="134">same volume, other span: 90 (6.2 %)</text>
+<text x="40" y="150">parse artefact: 1 (0.1 %)</text>
+<text x="20" y="190">Panel B: share of entry-reference pairs whose cited section contains the term stem</text>
+<text x="40" y="216">ticked (claimed checked), n=221</text>
+<rect x="230" y="204" width="376.5" height="22" fill="#555" stroke="#000"/>
+<rect x="606.5" y="204" width="23.5" height="22" fill="#fff" stroke="#000"/>
+<text x="240.0" y="219" fill="#fff" font-weight="bold">94.1 % hit</text>
+<text x="544.5" y="244">13 no-hit</text>
+<text x="40" y="272">not ticked, n=327</text>
+<rect x="230" y="260" width="347.4" height="22" fill="#555" stroke="#000"/>
+<rect x="577.4" y="260" width="52.6" height="22" fill="#fff" stroke="#000"/>
+<text x="240.0" y="275" fill="#fff" font-weight="bold">86.9 % hit</text>
+<text x="515.4" y="300">43 no-hit</text>
+<line x1="230" y1="316" x2="630" y2="316" stroke="#000"/>
+<text x="230" y="330">0</text><text x="620" y="330">100 %</text>
+<text x="20" y="363" font-size="11">Dark = term stem found in cited section. A no-hit is a flag for a person to read, not proof of error (spelling variants, e.g. graywater/greywater).</text>
+<text x="20" y="377" font-size="11">Source: review/calc/a10_ch3_glossary_xref_check.py and a10_ch3_term_in_section_check.py. Draft; no specialist review.</text>
+</svg>
