@@ -1,0 +1,28 @@
+T1 annual mean of monthly means (weighted): 2.44
+
+T2 cooling dT -> GDD5, HDD18, season length (days with daily mean>=5C, longest run), warmest daily mean
+dT=   0  GDD5=   1213 (100.0% of base)  HDD18=  5680 (+ 0.0%)  season=169 d  warmest= 16.2
+dT= 0.5  GDD5=   1130 ( 93.1% of base)  HDD18=  5862 (+ 3.2%)  season=165 d  warmest= 15.7
+dT=   1  GDD5=   1048 ( 86.4% of base)  HDD18=  6045 (+ 6.4%)  season=160 d  warmest= 15.2
+dT=   2  GDD5=    892 ( 73.6% of base)  HDD18=  6410 (+12.9%)  season=152 d  warmest= 14.2
+dT=   3  GDD5=    746 ( 61.4% of base)  HDD18=  6775 (+19.3%)  season=142 d  warmest= 13.2
+dT=   4  GDD5=    608 ( 50.1% of base)  HDD18=  7140 (+25.7%)  season=134 d  warmest= 12.2
+dT=   6  GDD5=    361 ( 29.7% of base)  HDD18=  7870 (+38.6%)  season=112 d  warmest= 10.2
+dT=   8  GDD5=    166 ( 13.7% of base)  HDD18=  8600 (+51.4%)  season= 83 d  warmest=  8.2
+
+T3 per-degree sensitivity (0->1 C): dGDD5 = 165 ; dSeason = 9 d; dHDD18 = 365
+hand bound: dHDD18 per C if every day below 18C = 365 (year length x 1 C); days above 18C in base: 0
+T4 assumed crop need 1000 GDD5: met up to dT = 1.3 C of cooling
+T4 assumed crop need 1200 GDD5: met up to dT = 0.0 C of cooling
+T4 assumed crop need 1400 GDD5: met up to dT = None C of cooling
+
+T5 store S=N*c*D/(e*(1-L)): N=100,c=2000,D=365,e=3400,L=0.10 -> 23856 kg;  D=730 -> 47712 kg;  per person per year: 239 kg
+T6 A mild: h=[0.8, 0.9] deficit-years=0.30; reserve for 100 people (loss 10%): 7157 kg
+T6 B 3-yr: h=[0.5, 0.4, 0.6, 0.9] deficit-years=1.60; reserve for 100 people (loss 10%): 38170 kg
+T6 C severe 5-yr: h=[0.3, 0.2, 0.3, 0.5, 0.7, 0.9] deficit-years=3.10; reserve for 100 people (loss 10%): 73954 kg
+
+T7 fuel scale: wood use ratio = HDD(dT)/HDD(0): [1.064, 1.129, 1.257]
+T8 one-harmonic season dT=0: Tm2=1.95 A=14.25 -> 157 d
+T8 one-harmonic season dT=1: Tm2=1.95 A=14.25 -> 149 d
+T8 one-harmonic season dT=2: Tm2=1.95 A=14.25 -> 140 d
+T8 one-harmonic season dT=4: Tm2=1.95 A=14.25 -> 122 d

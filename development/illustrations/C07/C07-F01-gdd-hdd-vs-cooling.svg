@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" font-family="sans-serif" font-size="12">
+<rect width="100%" height="100%" fill="white"/>
+<text x="380.0" y="24" text-anchor="middle" font-size="15" font-weight="bold">C07-F01 Edmonton Intl Airport: growing degree-days and heating need vs cooling</text>
+<text x="380.0" y="42" text-anchor="middle">Monthly 1991-2020 means shifted down by dT; GDD base 5 C (solid), HDD base 18 C (dashed). Not to scale for any other site.</text>
+<line x1="90.0" y1="60" x2="90.0" y2="390" stroke="#ccc"/><text x="90.0" y="408" text-anchor="middle">0</text>
+<line x1="163.75" y1="60" x2="163.75" y2="390" stroke="#ccc"/><text x="163.75" y="408" text-anchor="middle">1</text>
+<line x1="237.5" y1="60" x2="237.5" y2="390" stroke="#ccc"/><text x="237.5" y="408" text-anchor="middle">2</text>
+<line x1="311.25" y1="60" x2="311.25" y2="390" stroke="#ccc"/><text x="311.25" y="408" text-anchor="middle">3</text>
+<line x1="385.0" y1="60" x2="385.0" y2="390" stroke="#ccc"/><text x="385.0" y="408" text-anchor="middle">4</text>
+<line x1="458.75" y1="60" x2="458.75" y2="390" stroke="#ccc"/><text x="458.75" y="408" text-anchor="middle">5</text>
+<line x1="532.5" y1="60" x2="532.5" y2="390" stroke="#ccc"/><text x="532.5" y="408" text-anchor="middle">6</text>
+<line x1="606.25" y1="60" x2="606.25" y2="390" stroke="#ccc"/><text x="606.25" y="408" text-anchor="middle">7</text>
+<line x1="680.0" y1="60" x2="680.0" y2="390" stroke="#ccc"/><text x="680.0" y="408" text-anchor="middle">8</text>
+<line x1="90" y1="390.0" x2="680" y2="390.0" stroke="#ccc"/><text x="82" y="394.0" text-anchor="end">0</text>
+<line x1="90" y1="342.85714285714283" x2="680" y2="342.85714285714283" stroke="#ccc"/><text x="82" y="346.85714285714283" text-anchor="end">200</text>
+<line x1="90" y1="295.7142857142857" x2="680" y2="295.7142857142857" stroke="#ccc"/><text x="82" y="299.7142857142857" text-anchor="end">400</text>
+<line x1="90" y1="248.57142857142858" x2="680" y2="248.57142857142858" stroke="#ccc"/><text x="82" y="252.57142857142858" text-anchor="end">600</text>
+<line x1="90" y1="201.42857142857142" x2="680" y2="201.42857142857142" stroke="#ccc"/><text x="82" y="205.42857142857142" text-anchor="end">800</text>
+<line x1="90" y1="154.28571428571428" x2="680" y2="154.28571428571428" stroke="#ccc"/><text x="82" y="158.28571428571428" text-anchor="end">1000</text>
+<line x1="90" y1="107.14285714285717" x2="680" y2="107.14285714285717" stroke="#ccc"/><text x="82" y="111.14285714285717" text-anchor="end">1200</text>
+<line x1="90" y1="60.0" x2="680" y2="60.0" stroke="#ccc"/><text x="82" y="64.0" text-anchor="end">1400</text>
+<text x="688" y="394.0">5000</text>
+<text x="688" y="311.5">6000</text>
+<text x="688" y="229.0">7000</text>
+<text x="688" y="146.5">8000</text>
+<text x="688" y="64.0">9000</text>
+<rect x="90" y="60" width="590" height="330" fill="none" stroke="black"/>
+<polyline fill="none" stroke="black" stroke-width="2.5" points="90.0,104.0 126.9,123.7 163.8,142.9 200.6,161.5 237.5,179.6 274.4,197.2 311.2,214.3 348.1,230.8 385.0,246.8 421.9,262.2 458.8,277.1 495.6,291.4 532.5,305.0 569.4,317.7 606.2,329.5 643.1,340.6 680.0,350.8"/>
+<polyline fill="none" stroke="black" stroke-width="2" stroke-dasharray="7 4" points="90.0,333.9 126.9,318.9 163.8,303.8 200.6,288.8 237.5,273.7 274.4,258.7 311.2,243.6 348.1,228.5 385.0,213.5 421.9,198.4 458.8,183.4 495.6,168.3 532.5,153.3 569.4,138.2 606.2,123.1 643.1,108.1 680.0,93.0"/>
+<circle cx="90.0" cy="104.0" r="4" fill="white" stroke="black"/>
+<circle cx="163.8" cy="142.9" r="4" fill="white" stroke="black"/>
+<circle cx="237.5" cy="179.6" r="4" fill="white" stroke="black"/>
+<circle cx="311.2" cy="214.3" r="4" fill="white" stroke="black"/>
+<circle cx="385.0" cy="246.8" r="4" fill="white" stroke="black"/>
+<circle cx="458.8" cy="277.1" r="4" fill="white" stroke="black"/>
+<circle cx="532.5" cy="305.0" r="4" fill="white" stroke="black"/>
+<circle cx="606.2" cy="329.5" r="4" fill="white" stroke="black"/>
+<circle cx="680.0" cy="350.8" r="4" fill="white" stroke="black"/>
+<rect x="86.0" y="329.9" width="8" height="8" fill="black"/>
+<rect x="159.8" y="299.8" width="8" height="8" fill="black"/>
+<rect x="233.5" y="269.7" width="8" height="8" fill="black"/>
+<rect x="307.2" y="239.6" width="8" height="8" fill="black"/>
+<rect x="381.0" y="209.5" width="8" height="8" fill="black"/>
+<rect x="454.8" y="179.4" width="8" height="8" fill="black"/>
+<rect x="528.5" y="149.3" width="8" height="8" fill="black"/>
+<rect x="602.2" y="119.1" width="8" height="8" fill="black"/>
+<rect x="676.0" y="89.0" width="8" height="8" fill="black"/>
+<text x="380.0" y="434" text-anchor="middle">Cooling below the 1991-2020 normal, dT (degrees C)</text>
+<text transform="translate(24 235.0) rotate(-90)" text-anchor="middle">Growing degree-days, base 5 C (C-days per year)</text>
+<text transform="translate(746 235.0) rotate(90)" text-anchor="middle">Heating degree-days, base 18 C (C-days per year)</text>
+<text x="98" y="458">Solid line, circles: GDD5.  Dashed line, squares: HDD18.  Values: Table 2 of the chapter.</text>
+</svg>
