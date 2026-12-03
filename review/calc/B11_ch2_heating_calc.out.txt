@@ -1,0 +1,73 @@
+== T1 air volumetric heat capacity Wh/m3K: 0.335
+== T2 CO ppm<->mg/m3 at 25 C, 101.325 kPa: factor 28.01/24.45 = 1.1456
+   10 ppm = 11.5 mg/m3
+   25 ppm = 28.6 mg/m3
+   50 ppm = 57.3 mg/m3
+   WHO 15min 100 mg/m3 = 87.3 ppm
+   WHO 1h 35 mg/m3 = 30.6 ppm
+   WHO 8h 10 mg/m3 = 8.7 ppm
+   WHO 24h 4 mg/m3 = 3.5 ppm
+== T3 room 3x4x2.5 m = 30.0 m3, one exterior wall 10 m2 incl window 1.5 m2; other surfaces adjoin heated neighbours = 0 (ASSUMED, unrealistic if neighbours cold)
+  UA wall 12.75 UA window by option: {'win_single': 8.55, 'win_film': 4.5, 'win_film_blanket': 2.25}
+ dT(in-out) n(ach) window  Q_W  body_W(4p x 80)  net_need_W
+   23 0.5 win_single            605   320     285
+   23 0.5 win_film_blanket      461   320     141
+   23 1.0 win_single            721   320     401
+   23 1.0 win_film_blanket      576   320     256
+   17 0.5 win_single            448   320     128
+   17 0.5 win_film_blanket      340   320      20
+   17 1.0 win_single            533   320     213
+   17 1.0 win_film_blanket      426   320     106
+   33 0.5 win_single            869   320     549
+   33 0.5 win_film_blanket      661   320     341
+   33 1.0 win_single           1035   320     715
+   33 1.0 win_film_blanket      827   320     507
+   27 0.5 win_single            711   320     391
+   27 0.5 win_film_blanket      541   320     221
+   27 1.0 win_single            846   320     526
+   27 1.0 win_film_blanket      676   320     356
+   13 0.5 win_single            342   320      22
+   13 0.5 win_film_blanket      260   320     -60
+   13 1.0 win_single            408   320      88
+   13 1.0 win_film_blanket      326   320       6
+== T4 whole-flat comparison: 60 m2 flat, 3 exterior walls 30 m2 net, 6 m2 glazing single, n=1.0, V=150 m3, dT=23
+  UA 79.2 Q W 2977
+== T5 fuel: wood LHV ASSUMED 15 MJ/kg air-dry; stove eff ASSUMED 0.5,0.3 (open fire)
+  Q 500 W eff 0.5 ->   5.8 kg/day  (12h:  2.9)
+  Q 500 W eff 0.3 ->   9.6 kg/day  (12h:  4.8)
+  Q 1000 W eff 0.5 ->  11.5 kg/day  (12h:  5.8)
+  Q 1000 W eff 0.3 ->  19.2 kg/day  (12h:  9.6)
+  Q 1500 W eff 0.5 ->  17.3 kg/day  (12h:  8.6)
+  Q 1500 W eff 0.3 ->  28.8 kg/day  (12h: 14.4)
+  Q 2000 W eff 0.5 ->  23.0 kg/day  (12h: 11.5)
+  Q 2000 W eff 0.3 ->  38.4 kg/day  (12h: 19.2)
+== T6 stack draught Pa = g*h*rho0*T0*(1/Tout-1/Tflue), rho0=1.293 at 273.15 K
+  h 2 m out  -5C flue 100C ->  7.27 Pa
+  h 2 m out  -5C flue 200C -> 11.20 Pa
+  h 2 m out  10C flue 100C ->  5.90 Pa
+  h 2 m out  10C flue 200C ->  9.83 Pa
+  h 3 m out  -5C flue 100C -> 10.91 Pa
+  h 3 m out  -5C flue 200C -> 16.79 Pa
+  h 3 m out  10C flue 100C ->  8.85 Pa
+  h 3 m out  10C flue 200C -> 14.74 Pa
+  h 4 m out  -5C flue 100C -> 14.54 Pa
+  h 4 m out  -5C flue 200C -> 22.39 Pa
+  h 4 m out  10C flue 100C -> 11.81 Pa
+  h 4 m out  10C flue 200C -> 19.65 Pa
+  h 6 m out  -5C flue 100C -> 21.81 Pa
+  h 6 m out  -5C flue 200C -> 33.59 Pa
+  h 6 m out  10C flue 100C -> 17.71 Pa
+  h 6 m out  10C flue 200C -> 29.48 Pa
+== T7 hours of warmth per kg of wood in the one-room case: 1 kg at 15 MJ x 0.5 = 2083 Wh; at 1000 W = 2.08 h
+== T8 adjoining surfaces NOT heated: floor+ceiling 24 m2 + internal walls 2*(3+4)*2.5-... use 25 m2, U 1.5 ASSUMED (concrete/plaster), neighbour air at T_n
+  in 18 out -5 neighbours 2 win_single        envelope+vent   605 + adjoining  1176 =  1781 W; minus body 320 =  1461 W; wood kg/day at 0.5 eff  16.8
+  in 18 out -5 neighbours 2 win_film_blanket  envelope+vent   461 + adjoining  1176 =  1637 W; minus body 320 =  1317 W; wood kg/day at 0.5 eff  15.2
+  in 12 out -5 neighbours 2 win_single        envelope+vent   448 + adjoining   735 =  1183 W; minus body 320 =   863 W; wood kg/day at 0.5 eff   9.9
+  in 12 out -5 neighbours 2 win_film_blanket  envelope+vent   340 + adjoining   735 =  1075 W; minus body 320 =   755 W; wood kg/day at 0.5 eff   8.7
+  in 18 out -15 neighbours -5 win_single        envelope+vent   869 + adjoining  1690 =  2559 W; minus body 320 =  2239 W; wood kg/day at 0.5 eff  25.8
+  in 18 out -15 neighbours -5 win_film_blanket  envelope+vent   661 + adjoining  1690 =  2351 W; minus body 320 =  2031 W; wood kg/day at 0.5 eff  23.4
+  in 12 out -15 neighbours -5 win_single        envelope+vent   711 + adjoining  1250 =  1960 W; minus body 320 =  1640 W; wood kg/day at 0.5 eff  18.9
+  in 12 out -15 neighbours -5 win_film_blanket  envelope+vent   541 + adjoining  1250 =  1790 W; minus body 320 =  1470 W; wood kg/day at 0.5 eff  16.9
+  in 12 out -5 neighbours -5 win_single        envelope+vent   448 + adjoining  1250 =  1697 W; minus body 320 =  1377 W; wood kg/day at 0.5 eff  15.9
+  in 12 out -5 neighbours -5 win_film_blanket  envelope+vent   340 + adjoining  1250 =  1590 W; minus body 320 =  1270 W; wood kg/day at 0.5 eff  14.6
+== T9 CO build-up illustration (well-mixed): C(mg/m3) = E/(nV) per hour steady; E needed for 35 mg/m3 at n=0.5/h, V=30 m3: 525 mg/h. CO emission rates of stoves NOT given (unverified)
