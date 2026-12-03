@@ -1,0 +1,35 @@
+calibration: normal daily mean on 9 May = 8.59 C ; on 22 Sep = 8.83 C (both from interpolated curve)
+
+Table A: window and GDD (base 0 C) from start-proxy to end-proxy; GDD base 5 in same window
+dT | start | end | days | GDD0 | GDD5
+  0 | 9 May  | 23 Sep | 137 |   1840 |   1155
+0.5 | 12 May | 20 Sep | 131 |   1721 |   1066
+  1 | 14 May | 18 Sep | 127 |   1621 |    986
+1.5 | 16 May | 16 Sep | 123 |   1524 |    909
+  2 | 20 May | 13 Sep | 116 |   1404 |    824
+2.5 | 24 May | 9 Sep  | 108 |   1278 |    738
+  3 | 28 May | 6 Sep  | 101 |   1165 |    660
+  4 | 4 Jun  | 31 Aug |  88 |    957 |    517
+
+Table B: largest cooling (C, step 0.05) at which window GDD0 >= low end / high end of requirement range
+barley (maturity 8.9)    need 1269-1522: ok at low end up to dT=2.55; at high end up to dT=1.50
+wheat HRS (8.9)          need 1538-1665: ok at low end up to dT=1.35; at high end up to dT=0.75
+oat (8.9)                need 1483-1738: ok at low end up to dT=1.60; at high end up to dT=0.40
+flax (8.9)               need 1603-1801: ok at low end up to dT=1.05; at high end up to dT=0.15
+barley (dough 8.5)       need 1193-1438: ok at low end up to dT=2.85; at high end up to dT=1.85
+wheat (dough 8.5)        need 1434-1556: ok at low end up to dT=1.85; at high end up to dT=1.30
+
+Table C: GDD0 margin at dT=0 and 1 and 2 (window GDD0 minus requirement low/high)
+dT=0: window GDD0=1840 {'barley (maturity 8.9)': (571, 318), 'wheat HRS (8.9)': (302, 175), 'oat (8.9)': (357, 102), 'flax (8.9)': (237, 39), 'barley (dough 8.5)': (647, 402), 'wheat (dough 8.5)': (406, 284)}
+dT=1: window GDD0=1621 {'barley (maturity 8.9)': (352, 99), 'wheat HRS (8.9)': (83, -44), 'oat (8.9)': (138, -117), 'flax (8.9)': (18, -180), 'barley (dough 8.5)': (428, 183), 'wheat (dough 8.5)': (187, 65)}
+dT=2: window GDD0=1404 {'barley (maturity 8.9)': (135, -118), 'wheat HRS (8.9)': (-134, -261), 'oat (8.9)': (-79, -334), 'flax (8.9)': (-199, -397), 'barley (dough 8.5)': (211, -34), 'wheat (dough 8.5)': (-30, -152)}
+
+Unit check: base-5 identity within window: GDD0 - GDD5 = 5*days when all days>=5: {0: 0.0, 0.5: 0.0, 1: 0.0, 1.5: -0.0, 2: 0.0, 2.5: 0.0, 3: -0.0, 4: 0.0}
+
+Table D: window days minus Manitoba days-to-maturity (high end of range)
+dT=0: window 137 d; {'barley': (77, 47), 'oats': (52, 49), 'wheat': (47, 37), 'field peas': (47, 37), 'flax': (52, 37), 'potatoes': (27, -3)}
+dT=1: window 127 d; {'barley': (67, 37), 'oats': (42, 39), 'wheat': (37, 27), 'field peas': (37, 27), 'flax': (42, 27), 'potatoes': (17, -13)}
+dT=2: window 116 d; {'barley': (56, 26), 'oats': (31, 28), 'wheat': (26, 16), 'field peas': (26, 16), 'flax': (31, 16), 'potatoes': (6, -24)}
+dT=3: window 101 d; {'barley': (41, 11), 'oats': (16, 13), 'wheat': (11, 1), 'field peas': (11, 1), 'flax': (16, 1), 'potatoes': (-9, -39)}
+
+Hand check dT=0: mean window temperature = GDD0/days = 13.43 C (must lie between 8.6 and 16.2 )
