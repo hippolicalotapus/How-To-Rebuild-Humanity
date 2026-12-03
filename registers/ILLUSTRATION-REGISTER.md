@@ -32,3 +32,7 @@ B01-F01 ice section and measurement (development/illustrations/B01/B01-F01-ice-s
 | ID | Subject | File | Status |
 |---|---|---|---|
 | A07-F01 | Seconds pendulum rig (monochrome, not to scale) | development/illustrations/A07/A07-F01-seconds-pendulum.svg | Draft; XML well-formed; 87 mm swing figure checked; render and print proof pending |
+
+
+
+| A09-F01 | Natural draught: adit and upcast shaft (monochrome, not to scale) | development/illustrations/A09/A09-F01-natural-draught-adit-and-shaft-20261203T191826Z.svg | Draft; XML well-formed; not rendered or print-proofed |

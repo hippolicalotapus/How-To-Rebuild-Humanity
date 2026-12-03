@@ -29,3 +29,10 @@ Levels used: Draft · Source-supported · Calculation-checked · Specialist-revi
 | A10 Ch2 supplement: conversions, firewood budget, on-edge rule (development/A10/A10-ch2-20261203T192000Z-conversions-fuel-and-beam-rules-recheck.md) | Draft; arithmetic calculation-checked from exact unit definitions; no correction needed for Vol10 §1 values beyond C-A10-2; budget example uses assumed inputs | review/calc/a10_ch2_conversion_fuel_recheck.py, review/calc/a10_ch2_tables_and_worked_examples.py; Measurement Canada firewood page read 2026-12-03; Alberta NECB 2020 HDD PDF (base 15 C, no Red Deer) | NIST SP 811 text not opened; steam-table latent heat, thermal, density, melting values unverified; wood heat and woodlot yield need forestry source; lateral restraint spacing; paper walkthrough; specialist review; print proof |
 | B01 Ch1 ice load method (Gold P=Ah^2, Tables 1-2, adjustments) | Source-supported (secondary) + Calculation-checked | review/calc/B01_ice_load_calc.py reproduces 14 published table cells (IHSA Table 3, NWT Appx A) | Primary PDFs not read directly by author; Stefan constants and derate unverified; sea ice absent; no specialist review or field test |
 | A07 Ch1A standards chapter (development/A07/A07-ch1A-20261203T191710Z-standards-length-mass-volume-time.md) | Draft; calculation-checked by author; EoT partly source-supported | review/calc/A07_standards_calc.py, assertions pass; EoT vs sundials.co.uk (2026-12-03) within 0.31 min | WGS84 g, Tanaka water density, Antoine constants and EoT formula from memory; no independent re-run, physical test or metrology review |
+
+
+
+## A09 (added 2026-12-03)
+| Item | Level | Basis | Open |
+|---|---|---|---|
+| A09 Ch1A mine ventilation (development/A09/A09-ch1-20261203T191826Z-mine-ventilation-and-air-testing.md) | Draft; formulas calculation-checked by one script; OSHA atmosphere limits and one paper's Atkinson k values fetched | review/calc/a09_mine_ventilation_calc.py | Methane limits, original 22.3, Alberta OHS Code, field NVP, bellows test, specialist review |

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" font-family="sans-serif" font-size="12" fill="none" stroke="#000" stroke-width="2">
+<title>A09-F01 Natural draught: adit and upcast shaft (not to scale)</title>
+<path d="M20 220 L440 220 L440 120 L520 120 L520 220 L620 220" stroke-width="1"/>
+<path d="M20 290 L620 290" stroke-width="1"/>
+<path d="M60 250 L440 250 L440 120 L480 120 L480 250" />
+<line x1="60" y1="250" x2="60" y2="290" stroke-width="1"/>
+<path d="M60 262 L420 262" stroke-dasharray="6 4"/><path d="M410 255 L426 262 L410 269" fill="#000"/>
+<path d="M460 240 L460 130" stroke-dasharray="6 4"/><path d="M453 140 L460 124 L467 140" fill="#000"/>
+<text x="70" y="244" fill="#000" stroke="none">Adit: L = 200 m, A = 2.7 m2, Per = 6.6 m</text>
+<text x="490" y="190" fill="#000" stroke="none">Upcast shaft</text>
+<text x="490" y="205" fill="#000" stroke="none">H = 15 m (example)</text>
+<text x="30" y="276" fill="#000" stroke="none">Cold-season intake (low)</text>
+<text x="300" y="110" fill="#000" stroke="none">Warm air leaves at the top (winter)</text>
+<text x="20" y="310" fill="#000" stroke="none">NVP = g x H x (rho cold - rho warm); p = R x Q^2. Summer: flow reverses. Not to scale.</text>
+</svg>
