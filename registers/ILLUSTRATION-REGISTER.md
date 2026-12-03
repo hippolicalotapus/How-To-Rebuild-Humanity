@@ -32,6 +32,7 @@ B01-F01 ice section and measurement (development/illustrations/B01/B01-F01-ice-s
 | ID | Subject | File | Status |
 |---|---|---|---|
 | A07-F01 | Seconds pendulum rig (monochrome, not to scale) | development/illustrations/A07/A07-F01-seconds-pendulum.svg | Draft; XML well-formed; 87 mm swing figure checked; render and print proof pending |
+| A07-F02 | Right-triangle ratios and tree-height sighting (monochrome, not to scale) | development/illustrations/A07/A07-F02-right-triangle-sightings.svg | Draft; XML well-formed; worked values checked by A07_trig_calc.py; Panel 3 (inaccessible base) not drawn; render and print proof pending
 
 
 

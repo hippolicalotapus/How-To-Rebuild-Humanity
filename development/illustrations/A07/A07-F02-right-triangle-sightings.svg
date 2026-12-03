@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" font-family="serif" font-size="14">
+<title>A07-F02 Right triangle ratios and two field sightings (not to scale)</title>
+<rect x="0" y="0" width="720" height="400" fill="#fff" stroke="#000"/>
+<text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold">Figure A07-F02. Ratios of a right triangle, and two sightings (NOT TO SCALE)</text>
+<!-- Panel 1 triangle -->
+<text x="20" y="50" font-weight="bold">Panel 1. Definitions</text>
+<polygon points="40,230 240,230 240,100" fill="none" stroke="#000" stroke-width="2"/>
+<polyline points="228,230 228,218 240,218" fill="none" stroke="#000"/>
+<path d="M 85,230 A 45,45 0 0 0 78,213" fill="none" stroke="#000"/>
+<text x="95" y="224">θ</text>
+<text x="130" y="152" transform="rotate(-33 130 152)">hypotenuse c (1)</text>
+<text x="100" y="250">adjacent b (2)</text>
+<text x="248" y="170">opposite a (3)</text>
+<text x="20" y="285">sin θ = a/c   cos θ = b/c   tan θ = a/b</text>
+<text x="20" y="305">sin θ = cos(90° − θ)   sin²θ + cos²θ = 1</text>
+<text x="20" y="325">Parts: (1) longest side, facing the right angle</text>
+<text x="20" y="342">(2) side touching θ  (3) side facing θ</text>
+<!-- Panel 2 tree -->
+<text x="380" y="50" font-weight="bold">Panel 2. Tree height (Ex. 4.4)</text>
+<line x1="380" y1="230" x2="700" y2="230" stroke="#000" stroke-width="2"/>
+<line x1="660" y1="230" x2="660" y2="90" stroke="#000" stroke-width="4"/>
+<line x1="400" y1="190" x2="660" y2="190" stroke="#000" stroke-dasharray="6,4"/>
+<line x1="400" y1="190" x2="660" y2="100" stroke="#000"/>
+<line x1="400" y1="190" x2="400" y2="230" stroke="#000"/>
+<text x="404" y="212">eye 1.7 m</text>
+<text x="500" y="182">d = 15 m (level)</text>
+<path d="M 450,190 A 50,50 0 0 0 447,172" fill="none" stroke="#000"/>
+<text x="455" y="178">35°</text>
+<text x="668" y="150">h₁ = d tan 35°</text>
+<text x="668" y="166">= 10.50 m</text>
+<text x="380" y="262">Height = h₁ + eye height = 12.2 m</text>
+<text x="380" y="282">Error: 1° too large at 35° adds 0.40 m (3.8%)</text>
+<text x="380" y="302">Measure d on the level, to ±1% (0.15 m)</text>
+<text x="380" y="330">Inaccessible base (formula only, not drawn): H = D / (cot α₁ − cot α₂)</text>
+<text x="380" y="348">D = 30 m, α₁ = 30°, α₂ = 45° → H = 41.0 m above eye</text>
+<text x="380" y="372">Dimensions are worked-example values; drawing not to scale.</text>
+</svg>
