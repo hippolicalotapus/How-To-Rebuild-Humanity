@@ -1,0 +1,6 @@
+# A01 scheduled run — stove, chimney and carbon-monoxide safety
+UTC 2026-12-03T21:10Z.
+Written: development/A01/A01-ch3-20261203T210900Z-stove-chimney-and-carbon-monoxide-safety.md (20-element draft, four operating conditions, 12 tables, stove log form); review/calc/a01_stove_chimney_co_checks.py + .out.txt (all checks pass); review/calc/a01_ch4_make_figures.py; figures A01-F03, F04, F05 (XML valid, rendered and viewed; F05 labels touch curves); register rows (progress, verification, illustration, corrections C-A01-ST-1..3).
+Checked: arithmetic by script (draft 21.97 Pa at 4 m/-20 C/150 C; stoichiometric air 5.95 kg/kg; make-up opening about 60 cm2 at 3 kg/h; CO model; manometer; 3-2-10 geometry) and hand spot checks. Web-read (excerpts only): Health Canada CO guideline 25 ppm/1 h and 10 ppm/24 h; UL 2034 alarm times (second-hand); 3-2-10 rule via installer pages.
+Unverified: 12 Pa minimum draft, clearances, creosote 3 mm, CO and spill fractions (illustrative scenario), lambda, wood composition, Haldane M, COHb time course (deliberately not modelled), Alberta code/CSA B365 (unread). No physical test, no specialist or medical review. Originals not edited.
+Remaining A01: first aid and trauma, food procurement, navigation/90 days, threat assessment/72 h, ignition and light, pipe-fabrication figure, water integration. Not complete; task left enabled.

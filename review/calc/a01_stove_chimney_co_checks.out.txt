@@ -1,0 +1,122 @@
+== T1 draft constant and table (p = 101325 Pa) ==
+constant p*M*g/R = 3461.2 Pa*K/m
+PASS constant: got 3461.2 want 3462 +/-2
+PASS worked: H=4 m, To=-20, Ti=150 -> Pa: got 21.972 want 21.972 +/-1e-09
+worked example draft H=4 m, -20 C out, 150 C flue mean: 21.97 Pa
+Draft Pa, Ti=150 C, columns To = -30 -20 -10 0 +15 C
+H=3 m:   18.2    16.5    14.9    13.5    11.5
+H=4 m:   24.2    22.0    19.9    18.0    15.3
+H=5 m:   30.3    27.5    24.9    22.5    19.2
+H=6 m:   36.3    33.0    29.8    27.0    23.0
+H=8 m:   48.4    43.9    39.8    35.9    30.7
+Draft Pa at H=4 m, To=-20 C, by mean flue temp 60 90 120 150 200 250:
+  13.1    16.6    19.5    22.0    25.4    28.2
+Edmonton-elevation (668 m) p approx 93609 Pa; draft there H=4,-20,150: 20.30 Pa (92.4 % of sea level)
+cold-start reverse: flue at 0 C, outside -20 C, H=4: 4.00 Pa; flue at -20 gives 0.00
+house stack effect per metre of height difference, -30 C out / 20 C in: 2.43 Pa/m
+PASS house stack effect Pa/m: got 2.4279 want 2.43 +/-0.02
+
+== T2 combustion air and flue gas ==
+stoich O2 0.04307 kmol/kg dry; stoich air 0.2056 kmol = 5.95 kg per kg dry wood
+PASS stoich air kg/kg dry: got 5.9539 want 5.96 +/-0.05
+w=0.20; lambda=2.0 (assumed); mean flue 150 C. burn kg/h -> air kg/h, air m3/h at 20 C, flue m3/s
+1 kg/h:    9.5 kg/h     7.9 m3/h  0.0035 m3/s
+2 kg/h:   19.1 kg/h    15.8 m3/h  0.0070 m3/s
+3 kg/h:   28.6 kg/h    23.7 m3/h  0.0105 m3/s
+5 kg/h:   47.6 kg/h    39.6 m3/h  0.0175 m3/s
+PASS 3 kg/h room air m3/h: got 23.737 want 23.737 +/-1e-09
+3 kg/h consumes 23.7 m3/h = 0.59 room volumes per hour in a 40 m3 room
+lambda sensitivity at 3 kg/h (1.5, 2, 3, 4): air m3/h 17.8, 23.7, 35.6, 47.5
+
+Flue velocity m/s for 3 kg/h, flue 150 C, by diameter (mm) 100 125 150 200:
+  D=100 mm A=78.5 cm2 v=1.34 m/s
+  D=125 mm A=122.7 cm2 v=0.86 m/s
+  D=150 mm A=176.7 cm2 v=0.59 m/s
+  D=200 mm A=314.2 cm2 v=0.33 m/s
+
+Draft balance, H=4 m, To=-20 C, Ti=150 C, Ktot=3, f=0.03 (ASSUMED), draft - loss = margin Pa
+  D=100 b=1.5 kg/h: draft 21.97  loss  0.78  margin 21.19  v 0.67 m/s
+  D=100 b=3 kg/h: draft 21.97  loss  3.14  margin 18.84  v 1.34 m/s
+  D=100 b=5 kg/h: draft 21.97  loss  8.71  margin 13.26  v 2.23 m/s
+  D=125 b=1.5 kg/h: draft 21.97  loss  0.30  margin 21.67  v 0.43 m/s
+  D=125 b=3 kg/h: draft 21.97  loss  1.21  margin 20.76  v 0.86 m/s
+  D=125 b=5 kg/h: draft 21.97  loss  3.36  margin 18.61  v 1.43 m/s
+  D=150 b=1.5 kg/h: draft 21.97  loss  0.14  margin 21.83  v 0.30 m/s
+  D=150 b=3 kg/h: draft 21.97  loss  0.56  margin 21.41  v 0.59 m/s
+  D=150 b=5 kg/h: draft 21.97  loss  1.56  margin 20.41  v 0.99 m/s
+  D=200 b=1.5 kg/h: draft 21.97  loss  0.04  margin 21.93  v 0.17 m/s
+  D=200 b=3 kg/h: draft 21.97  loss  0.17  margin 21.80  v 0.33 m/s
+  D=200 b=5 kg/h: draft 21.97  loss  0.47  margin 21.50  v 0.56 m/s
+PASS balance D150 b3 margin positive: got 1 want 1 +/-0
+
+Warm-flue test: margin at D=150, b=3, H=4 vs flue temp (To=-20):
+  Ti=60: draft 13.13 loss  0.44 margin 12.69
+  Ti=90: draft 16.57 loss  0.48 margin 16.08
+  Ti=120: draft 19.48 loss  0.52 margin 18.95
+  Ti=150: draft 21.97 loss  0.56 margin 21.41
+  Ti=200: draft 25.43 loss  0.63 margin 24.80
+
+== T3 makeup air opening area ==
+dP=1 Pa, 3 kg/h burn (23.7 m3/h): open area 85 cm2
+dP=2 Pa, 3 kg/h burn (23.7 m3/h): open area 60 cm2
+dP=4 Pa, 3 kg/h burn (23.7 m3/h): open area 43 cm2
+2 Pa: equivalent round diameter 8.8 cm
+window cracked 2 cm x 90 cm wide = 180 cm2
+PASS open area 2 Pa: got 60.291 want 60.291 +/-1e-06
+
+== T4 chimney termination geometry (3-2-10, metric 0.9 / 0.6 / 3 m) ==
+Pipe passes roof at horizontal distance d (m) from the ridge, pitch 6:12; ridge height above penetration = d*0.5
+  d=0.5 m: ridge 0.25 m above penetration; pipe length above penetration >= 0.90 m
+  d=1.0 m: ridge 0.50 m above penetration; pipe length above penetration >= 1.10 m
+  d=2.0 m: ridge 1.00 m above penetration; pipe length above penetration >= 1.60 m
+  d=3.0 m: ridge 1.50 m above penetration; pipe length above penetration >= 2.10 m
+  d=4.0 m: ridge 2.00 m above penetration; pipe length above penetration >= 0.90 m
+  d=6.0 m: ridge 3.00 m above penetration; pipe length above penetration >= 0.90 m
+PASS d=2 need: got 1.6 want 1.6 +/-1e-12
+Imperial: 3 ft = 0.914 m, 2 ft = 0.610 m, 10 ft = 3.048 m (conversions exact via 0.3048)
+PASS 3 ft m: got 0.9144 want 0.9144 +/-0.0001
+
+== T5 CO in a room (single well-mixed zone) ==
+ILLUSTRATIVE scenario: 1 kg/h smouldering (lambda 1.2), flue gas 5.57 m3/h at 20 C-equivalent, CO 2 %, spill 5 % -> CO 5.6 L/h
+room 40 m3. ppm CO after 0.5 1 2 4 8 h
+  ACH 0.1:    67.9    132.5    252.5    459.2    767.0   steady  1392.8
+  ACH 0.2:    66.3    126.2    229.6    383.5    555.8   steady   696.4
+  ACH 0.5:    61.6    109.6    176.1    240.9    273.5   steady   278.6
+  ACH 1.0:    54.8     88.0    120.4    136.7    139.2   steady   139.3
+  ACH 2.0:    44.0     60.2     68.4     69.6     69.6   steady    69.6
+PASS steady state ach 0.5: got 278.57 want 278.57 +/-1e-09
+hours to reach 25 / 70 / 150 / 400 ppm:
+  ACH 0.1:  0.18   0.52   1.14   3.39
+  ACH 0.2:  0.18   0.53   1.21   4.27
+  ACH 0.5:  0.19   0.58   1.55  never
+  ACH 1.0:  0.20   0.70  never  never
+Haldane equilibrium COHb (M=220 ASSUMED, O2 20.9 %), upper bound reached only after many hours of constant exposure:
+    10 ppm ->   1.0 %
+    25 ppm ->   2.6 %
+    35 ppm ->   3.6 %
+    70 ppm ->   6.9 %
+   150 ppm ->  13.6 %
+   400 ppm ->  29.6 %
+   800 ppm ->  45.7 %
+PASS COHb eq 100 ppm: got 9.5238 want 9.5 +/-0.1
+
+ppm <-> mg/m3 at 25 C (CO 28.01 g/mol): 25 ppm = 28.6 mg/m3 (agrees with the Health Canada 28.6 mg/m3 at 25 C)
+
+== T6 improvised manometer (water U-tube) ==
+1 mm water column = 9.81 Pa
+PASS 1 mm water: got 9.8066 want 9.81 +/-0.01
+   4 Pa =  0.41 mm water; inclined tube 1:10 (sin=0.0995) reads    4.1 mm along the tube
+   8 Pa =  0.82 mm water; inclined tube 1:10 (sin=0.0995) reads    8.2 mm along the tube
+  12 Pa =  1.22 mm water; inclined tube 1:10 (sin=0.0995) reads   12.3 mm along the tube
+  20 Pa =  2.04 mm water; inclined tube 1:10 (sin=0.0995) reads   20.5 mm along the tube
+  30 Pa =  3.06 mm water; inclined tube 1:10 (sin=0.0995) reads   30.7 mm along the tube
+PASS 12 Pa in mm: got 1.2237 want 1.22 +/-0.01
+
+== T7 pipe cross-section ==
+  D=100 mm: A=78.5 cm2
+  D=125 mm: A=122.7 cm2
+  D=150 mm: A=176.7 cm2
+  D=175 mm: A=240.5 cm2
+  D=200 mm: A=314.2 cm2
+
+FAILS: 0
