@@ -38,3 +38,6 @@ Keep original files immutable. Record corrections in additive files until integr
 
 ## Next batch
 Populate exact occurrence mappings from the ten manuscripts, beginning with WATER-001 through WATER-004. Resolve source discrepancies before authoring dosing illustrations. The organized manuscript package is not yet synchronized to GitHub.
+
+## Status update — 2026-12-03
+WATER-003 and WATER-004 occurrence maps and independent checks: review/WATER-003-004-occurrence-map.md. Correction entries: registers/CORRECTION-REGISTER.md. WATER-003 changes from "Correction required" to "Source-checked, calculation-checked; corrections proposed (aged-bleach rule, stock design, drop calibration)"; WATER-004 is now "Source-checked; correction proposed (well shock dose below CDC target)". Audit W03's ~45 mg/L figure was not reproduced; both records retained. Alberta/Health Canada checks, specialist review and physical testing remain open. The archive is now inventoried: registers/ARCHIVE-INVENTORY.md.
