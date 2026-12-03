@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="sans-serif" font-size="12">
+<rect width="640" height="400" fill="#fff"/>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width="2"/></pattern></defs>
+<text x="320" y="24" text-anchor="middle" font-size="15" font-weight="bold">B05-F01 Monthly mean rainfall, Athens (NOA/IERSD), 1961-1990</text>
+<text x="320" y="42" text-anchor="middle">Dry-summer pattern; not to scale for any other site. Source row assignment unverified (see ch. s20)</text>
+<line x1="70" y1="300.0" x2="560" y2="300.0" stroke="#000" stroke-width="1.5"/>
+<text x="64" y="304.0" text-anchor="end">0</text>
+<line x1="70" y1="245.0" x2="560" y2="245.0" stroke="#000" stroke-width="0.4"/>
+<text x="64" y="249.0" text-anchor="end">20</text>
+<line x1="70" y1="190.0" x2="560" y2="190.0" stroke="#000" stroke-width="0.4"/>
+<text x="64" y="194.0" text-anchor="end">40</text>
+<line x1="70" y1="135.0" x2="560" y2="135.0" stroke="#000" stroke-width="0.4"/>
+<text x="64" y="139.0" text-anchor="end">60</text>
+<line x1="70" y1="80.0" x2="560" y2="80.0" stroke="#000" stroke-width="0.4"/>
+<text x="64" y="84.0" text-anchor="end">80</text>
+<text x="22" y="190.0" transform="rotate(-90 22 190.0)" text-anchor="middle">Mean precipitation (mm per month)</text>
+<rect x="78" y="177.35" width="32" height="122.65" fill="#000" stroke="#000"/>
+<text x="94.0" y="173.35" text-anchor="middle" font-size="10">44.6</text>
+<text x="94.0" y="316" text-anchor="middle">J</text>
+<rect x="118" y="167.175" width="32" height="132.825" fill="#000" stroke="#000"/>
+<text x="134.0" y="163.175" text-anchor="middle" font-size="10">48.3</text>
+<text x="134.0" y="316" text-anchor="middle">F</text>
+<rect x="158" y="182.85" width="32" height="117.15" fill="#000" stroke="#000"/>
+<text x="174.0" y="178.85" text-anchor="middle" font-size="10">42.6</text>
+<text x="174.0" y="316" text-anchor="middle">M</text>
+<rect x="198" y="222.45" width="32" height="77.55" fill="url(#hatch)" stroke="#000"/>
+<text x="214.0" y="218.45" text-anchor="middle" font-size="10">28.2</text>
+<text x="214.0" y="316" text-anchor="middle">A</text>
+<rect x="238" y="252.7" width="32" height="47.3" fill="url(#hatch)" stroke="#000"/>
+<text x="254.0" y="248.7" text-anchor="middle" font-size="10">17.2</text>
+<text x="254.0" y="316" text-anchor="middle">M</text>
+<rect x="278" y="273.325" width="32" height="26.675" fill="url(#hatch)" stroke="#000"/>
+<text x="294.0" y="269.325" text-anchor="middle" font-size="10">9.7</text>
+<text x="294.0" y="316" text-anchor="middle">J</text>
+<rect x="318" y="288.45" width="32" height="11.55" fill="url(#hatch)" stroke="#000"/>
+<text x="334.0" y="284.45" text-anchor="middle" font-size="10">4.2</text>
+<text x="334.0" y="316" text-anchor="middle">J</text>
+<rect x="358" y="287.35" width="32" height="12.649999999999999" fill="url(#hatch)" stroke="#000"/>
+<text x="374.0" y="283.35" text-anchor="middle" font-size="10">4.6</text>
+<text x="374.0" y="316" text-anchor="middle">A</text>
+<rect x="398" y="267.275" width="32" height="32.725" fill="url(#hatch)" stroke="#000"/>
+<text x="414.0" y="263.275" text-anchor="middle" font-size="10">11.9</text>
+<text x="414.0" y="316" text-anchor="middle">S</text>
+<rect x="438" y="168.825" width="32" height="131.175" fill="#000" stroke="#000"/>
+<text x="454.0" y="164.825" text-anchor="middle" font-size="10">47.7</text>
+<text x="454.0" y="316" text-anchor="middle">O</text>
+<rect x="478" y="160.85" width="32" height="139.15" fill="#000" stroke="#000"/>
+<text x="494.0" y="156.85" text-anchor="middle" font-size="10">50.6</text>
+<text x="494.0" y="316" text-anchor="middle">N</text>
+<rect x="518" y="116.85000000000002" width="32" height="183.14999999999998" fill="#000" stroke="#000"/>
+<text x="534.0" y="112.85000000000002" text-anchor="middle" font-size="10">66.6</text>
+<text x="534.0" y="316" text-anchor="middle">D</text>
+<rect x="70" y="340" width="14" height="12" fill="url(#hatch)" stroke="#000"/><text x="90" y="351">Apr-Sep (hatched): 75.8 mm = 20.1% of 376.2 mm annual</text>
+<rect x="70" y="360" width="14" height="12" fill="#000"/><text x="90" y="371">Oct-Mar (solid): 300.4 mm = 79.9% of annual</text>
+<text x="320" y="392" text-anchor="middle" font-size="10">1 mm on 1 m2 of roof = 1 litre before losses. Axis fixed 0-80 mm.</text>
+</svg>

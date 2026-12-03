@@ -41,3 +41,7 @@ B01-F01 ice section and measurement (development/illustrations/B01/B01-F01-ice-s
 | B06-F01 | Wet-bulb work bands: T vs RH with Tw isopleths 27, 29, 30.55 C (monochrome, fixed axes) | development/illustrations/B06/B06-F01-wetbulb-work-bands.svg | Draft; XML well-formed; rendered once in Chromium and checked for label overlap; not print-proofed |
 | B03-F01 | Wind chill versus wind speed at four air temperatures (monochrome line patterns, fixed axes) | development/illustrations/B03/B03-F01-wind-chill-chart-20261203T230000Z.svg | Draft; XML well-formed; plotted points checked against formula by script; not rendered visually; no print proof |
 | B07-F01 | Pit pond section with parts 1-8 (monochrome, not to scale) | development/illustrations/B07/B07-F01-pit-pond-section-and-loss.svg | Draft; XML well-formed; not rendered or print-proofed |
+## B05 (added 2026-12-03)
+| ID | Subject | File | Status |
+|---|---|---|---|
+| B05-F01 | Monthly rainfall bar chart, Athens NOA 1961-1990 (axis fixed 0-80 mm, dry months hatched, monochrome) | development/illustrations/B05/B05-F01-dry-summer-rainfall-pattern.svg | Draft; rendered and viewed once; data and Apr-Sep/Oct-Mar sums (75.8/300.4 mm) checked by script; print proof pending. Planned and not drawn: F02 roof/gutter/first-flush, F03 cistern section, F04 dip-stick geometry |
