@@ -16,3 +16,10 @@ Rules: originals stay immutable in the archive. Each entry is a proposed correct
 Not yet logged: W01 (altitude boil rule), W04 (chemical/fuel/radiological contamination limits), WATER-001, -002, -005, -006, MED, RESCUE, FIRE, FOOD, SHELTER, TOOL items from review/MASTER-TECHNICAL-REGISTER.md.
 | C-A01-SH-1 | Original Vol01 Ch2 section 4 advises sealing a small room but gives no minimum ventilation | Vol01 lines ~1200-1230 | Not stated | Add minimum-ventilation rule: four sleepers in 28.8 m3 need at least 0.57 ACH to stay under 5000 ppm CO2 (review/calc/a01_cold_refuge_checks.py) | Calculation only; Alberta CO2 limit from secondary source; no test | Proposed |
 | C-A03-1 | Vol 3 Ch 2 §2.13.2 home ORS | Vol03.md:1198–1201 | "6 level tsp sugar (~30 g)", "½ tsp salt (~2.5 g)" | Note ranges: sugar about 24–30 g, salt about 2.5–3 g depending on spoon; state that home mix has about 43–51 mmol/L sodium (below packet 75) and is an interim measure | review/calc/A03_rehydration_calc.py | Proposed; clinical review pending |
+
+
+## A02 (added 2026-12-03, draft-power chapter)
+| ID | Item | Location | Original | Proposed | Basis | Status |
+|---|---|---|---|---|---|---|
+| C-A02-1 | Sustained horse pull fraction | Vol02 Ch5 §5.18.3 (manuscripts/C02/v02-c05-livestock.md) | "about 10–15 % of its body weight for long periods" | State 10–12 % for a full working day (oxen, TechGuide 2G-210); allow higher only for short periods; mark horse-specific value for review | Tillers TechGuide 2G-210; pony endurance test 10.5 % over a ~7 h day (PMC5383625, secondary) | Proposed; animal-science review pending. Original text retained |
+| C-A02-2 | Ploughing area per day | Vol02 Ch2 §4.2 Method C | "a quarter to half a hectare per day" | No change to the range (calculation gives 0.29–0.55 ha for one 12-in bottom, 6 h); add condition that draft must be within team capacity | review/calc/a02_draft_power_checks.py T3 | Consistent; note proposed |

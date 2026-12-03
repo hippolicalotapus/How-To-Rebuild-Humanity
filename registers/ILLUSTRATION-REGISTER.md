@@ -16,3 +16,9 @@ Rule: no dosing illustration is finalised until its correction entry is approved
 
 | A01-F01 | Refuge heat budget plan (development/illustrations/A01/A01-F01-refuge-heat-budget.svg) | Produced 2026-12-03 as draft; original monochrome; XML well-formed; render check, print proof, rights review pending |
 | A03-F1 | ORS mixing card (monochrome, not to scale) | development/illustrations/A03/A03-fig1-ors-mixing-card.svg | Draft; no dimensions validated; render and print proof pending |
+
+## A02 (added 2026-12-03)
+| ID | Subject | File | Status |
+|---|---|---|---|
+| A02-P01 | Two-animal evener, unequal sharing | development/illustrations/A02/A02-P01-evener-20261203T190525Z.svg | Draft; arithmetic from script T6; rendered and viewed; no print proof |
+| A02-P02 | Furrow section and line of draft | development/illustrations/A02/A02-P02-furrow-line-of-draft-20261203T190525Z.svg | Draft; heights illustrative (script T7); rendered and viewed; no print proof |

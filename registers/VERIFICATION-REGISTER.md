@@ -12,3 +12,9 @@ Levels used: Draft · Source-supported · Calculation-checked · Specialist-revi
 | Illustrations T85-A/B, T86-A/B | Draft; arithmetic assertions passed (per their INDEX) | development/illustrations/A04-stage06-20261202T215725Z/INDEX.md | Render check, print proof, rights review, workshop tests |
 | A01 cold refuge heat budget and ventilation (development/A01/A01-stage01-20261203T190403Z-cold-refuge-heat-budget.md) | Source-supported inputs; calculation-checked | review/calc/a01_cold_refuge_checks.py all assertions pass; Health Canada CO/CO2, ASHRAE met and CO2 generation, AHFC R-values consulted 2026-12-03 | House surface R and f values are assumptions; sensible heat fraction, CO2 health effects, Alberta CO2 OEL (secondary source only), combustion guidance, field test, specialist review open |
 | A03 Ch1 rehydration chapter | Partially source-supported; calculation-checked | WHO/FCH/CAH/06.1 page and MSD Manual (accessed 2026-12-03) for Na 75, glucose 75, 245 mOsm/L; review/calc/A03_rehydration_calc.py (computed 244 mOsm/L; home recipe 156–190 mOsm/L, Na 43–51 mmol/L) | WHO monograph gram composition not fetched; Plan A/B/C classification table and doses not re-fetched; cereal ORS formulation, spoon masses, weight rule, stock level unverified; clinician review, print test pending |
+
+
+## A02 (added 2026-12-03)
+| Item | Level | Basis | Open |
+|---|---|---|---|
+| A02 draft power and ploughing chapter (development/A02/A02-ch-draft-power-and-ploughing-20261203T190525Z.md) | Draft; source-supported (Tillers TechGuide 2G-210, secondary of ASAE D497.1); calculation-checked | review/calc/a02_draft_power_checks.py, all assertions pass | Direct ASAE D497 reading, specialist (animal science/veterinary) review, welfare thresholds, feed figures, field test of draft meter, evener and hitch strength |
