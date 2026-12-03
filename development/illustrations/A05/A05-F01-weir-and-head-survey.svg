@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" font-family="sans-serif" font-size="12">
+<title>A05-F01 Weir, spillway depth H and head survey (not to scale)</title>
+<rect width="600" height="300" fill="#fff"/>
+<path d="M20 200 H240 V150 H300 L360 200 H580" fill="none" stroke="#000" stroke-width="3"/>
+<path d="M20 120 H300" stroke="#000" stroke-width="1.5" stroke-dasharray="8 4"/>
+<path d="M300 150 V105" stroke="#000"/><path d="M290 120 H300" stroke="#000"/>
+<text x="305" y="132">H (depth over crest)</text>
+<text x="40" y="110">1 pond surface</text>
+<text x="250" y="145">2 crest (level)</text>
+<text x="320" y="180">3 downstream face about 3:1</text>
+<path d="M400 200 H500 V235 H580" fill="none" stroke="#000" stroke-width="2"/>
+<text x="400" y="262">4 rock apron, length at least 2 x height</text>
+<path d="M120 120 V200" stroke="#000" stroke-width="1.5"/>
+<text x="125" y="165">5 gross head (pond to tailwater)</text>
+<path d="M560 195 V200" stroke="#000"/><text x="480" y="190">6 tailwater</text>
+<text x="20" y="290">Q = C x L x H^1.5 (C 1.45 planning). Net head = 0.925 x gross. Not to scale. Abutments 0.5 m above crest.</text>
+<text x="20" y="20">A05-F01 weir and head survey</text>
+</svg>
