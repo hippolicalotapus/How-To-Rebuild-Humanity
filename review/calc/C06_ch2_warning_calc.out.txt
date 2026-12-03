@@ -1,0 +1,80 @@
+== T1 warning period (days from Wikipedia table) -> hours; stats
+2008 TC3  0.837 d =  20.1 h =   1205 min
+2014 AA   0.867 d =  20.8 h =   1248 min
+2018 LA   0.354 d =   8.5 h =    510 min
+2019 MO   0.564 d =  13.5 h =    812 min
+2022 EB5  0.082 d =   2.0 h =    118 min
+2022 WJ1  0.149 d =   3.6 h =    215 min
+2023 CX1  0.279 d =   6.7 h =    402 min
+2024 BX1  0.114 d =   2.7 h =    164 min
+2024 RW1  0.455 d =  10.9 h =    655 min
+2024 UQ   0.074 d =   1.8 h =    107 min
+2024 XA1  0.431 d =  10.3 h =    621 min
+2026 JN4  0.230 d =   5.5 h =    331 min
+2026 RW1  0.307 d =   7.4 h =    442 min
+n 13 min 1.8 max 20.8 median 7.4 mean 8.8
+count <12 h: 10  <24 h: 13
+== T2 travel budget: distance = speed x time ; time to reach R
+km covered in T hours
+walk group w/ children (ASSUMED)     ['0.5h:1.5', '1h:3', '2h:6', '4h:12', '8h:24', '24h:72']
+walk adult (ASSUMED)                 ['0.5h:2.5', '1h:5', '2h:10', '4h:20', '8h:40', '24h:120']
+bicycle/cart (ASSUMED)               ['0.5h:5', '1h:10', '2h:20', '4h:40', '8h:80', '24h:240']
+vehicle in jam (ASSUMED)             ['0.5h:2.5', '1h:5', '2h:10', '4h:20', '8h:40', '24h:120']
+hours to cover R km
+walk group w/ children (ASSUMED)     ['2km:0.67', '5km:1.67', '10km:3.33', '20km:6.67', '50km:16.67']
+walk adult (ASSUMED)                 ['2km:0.40', '5km:1.00', '10km:2.00', '20km:4.00', '50km:10.00']
+bicycle/cart (ASSUMED)               ['2km:0.20', '5km:0.50', '10km:1.00', '20km:2.00', '50km:5.00']
+vehicle in jam (ASSUMED)             ['2km:0.40', '5km:1.00', '10km:2.00', '20km:4.00', '50km:10.00']
+== T3 evacuation radius R_evac = R_zone + U ; mobilisation delay t0
+example Rz=20 km, U=10 km, t0=1.5 h, walk 3 km/h: (30, 11.5)
+same, bicycle 10 km/h: (30, 4.5)
+== T4 apparent angular speed w = v sin(alpha)/d
+d=30 km perpendicular: 0.6200 rad/s = 35.52 deg/s ; over 3 s 106.6 deg
+d=60 km perpendicular: 0.3100 rad/s = 17.76 deg/s ; over 3 s 53.3 deg
+d=100 km perpendicular: 0.1860 rad/s = 10.66 deg/s ; over 3 s 32.0 deg
+d=200 km perpendicular: 0.0930 rad/s = 5.33 deg/s ; over 3 s 16.0 deg
+head-on (alpha=0) apparent motion = 0
+== T5 two-station fireball triangulation (flat plane, short baseline)
+true azimuths A 18.43, B 333.43
+recovered: (3.9999999999999987, 11.999999999999995, 12.649110640673513, 13.416407864998735)
+with +/-2 deg error in A (Az A+2): (4.269939655449352, 11.46012068910129)
+with -2 deg error in A: (3.7105251599012683, 12.578949680197455)
+with both +2: (4.490731265949053, 12.052704825562897)
+== T6 elevation angle -> height: h = d tan(e)
+e=10 d=12.65 km h=2.23 km
+e=20 d=12.65 km h=4.60 km
+e=30 d=12.65 km h=7.30 km
+e=45 d=12.65 km h=12.65 km
+e=60 d=12.65 km h=21.91 km
+height error for 2 deg at e=30 on d=12.65: 0.6010741348648239
+== T7 baseline geometry: crossing angle gamma at fireball point vs error (flat). Position error approx sigma_az*range/sin(gamma)
+15 deg crossing; 2 deg az error at 12 km range -> 1.62 km
+30 deg crossing; 2 deg az error at 12 km range -> 0.84 km
+60 deg crossing; 2 deg az error at 12 km range -> 0.48 km
+90 deg crossing; 2 deg az error at 12 km range -> 0.42 km
+== T8 delay-count timer: pendulum seconds. T=2*pi*sqrt(L/g); L for T=1 s
+T=1s L=0.2484 m
+T=2s L=0.9936 m
+string-pendulum 1 s half-period? 'seconds pendulum' has period 2 s: L=0.9936 m
+count 'one-thousand-N' ~ 1 s each: ASSUMED; unverified
+== T9 realistic example: A(0,0), B(40,0) km, ground point under fireball (30,60), burst height 25 km
+azA 26.57 azB 350.54 crossing 36.03 deg ; dA 67.08 dB 60.83 ; elevA 20.44 elevB 22.34
+recovered (29.999999999999986, 59.99999999999997) rangeA 67.08203932499366 rangeB 60.82762530298218
+height from A at recovered range: 24.99999999999999
+azA-2deg -> [29.31, 64.13] shift 4.18 km
+azA+2deg -> [30.62, 56.25] shift 3.8 km
+both az +2: [32.24, 59.22] shift 2.37
+height error from 2 deg elevation error: 2.7030900534118487
+== T10 hand-scale: angle = 2 atan(w/(2a)); arm length a=60 cm (ASSUMED, calibrate), widths w cm
+w=2 cm a=60: 1.91 deg ; a=70: 1.64 deg
+w=5 cm a=60: 4.77 deg ; a=70: 4.09 deg
+w=10 cm a=60: 9.53 deg ; a=70: 8.17 deg
+w=15 cm a=60: 14.25 deg ; a=70: 12.23 deg
+w=20 cm a=60: 18.92 deg ; a=70: 16.26 deg
+w=30 cm a=60: 28.07 deg ; a=70: 24.19 deg
+width for 10 deg at a=60: 10.498639623110881 cm ; for 1 deg: 1.0472241348910547
+== T11 decision-time check: flash-to-blast delay needs R km -> seconds = 2.94*R (c=0.34)
+10 29 s
+30 88 s
+60 176 s
+100 294 s
