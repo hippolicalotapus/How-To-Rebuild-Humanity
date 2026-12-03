@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 510" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="none" stroke="#000" stroke-width="1.5">
+<title>A04-F08 Pit firing section</title>
+<desc>Monochrome side section of a pit fire for pots: shallow pit, fuel bed, pots on sherds, fuel around and over the pots, sheet or sherd cover, 1 m approximate width. Draft, not to scale.</desc>
+<rect x="1" y="1" width="798" height="508" stroke-width="2"/>
+<text x="20" y="28" font-size="16" font-weight="bold" fill="#000" stroke="none">A04-F08  Pit firing for pots, side section (draft, not to scale)</text>
+<line x1="30" y1="170" x2="770" y2="170" stroke-width="2"/>
+<path d="M170 170 L190 290 L610 290 L630 170" stroke-width="2"/>
+<g stroke-width="1" stroke-dasharray="3 3"><line x1="30" y1="170" x2="170" y2="170"/></g>
+<path d="M200 285 L600 285" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="215" y="262" width="370" height="23" fill="#ccc"/>
+<g stroke-width="1.5">
+<path d="M250 262 q-18 -40 0 -80 h60 q18 40 0 80z"/><path d="M350 262 q-18 -40 0 -80 h60 q18 40 0 80z"/><path d="M450 262 q-18 -40 0 -80 h60 q18 40 0 80z"/>
+</g>
+<g fill="#aaa" stroke-width="1"><rect x="236" y="256" width="30" height="8"/><rect x="336" y="256" width="30" height="8"/><rect x="436" y="256" width="30" height="8"/></g>
+<path d="M205 165 L240 120 L560 120 L595 165" stroke-width="2"/>
+<path d="M210 160 L245 126 L555 126 L590 160" stroke-width="1" stroke-dasharray="5 3"/>
+<line x1="230" y1="115" x2="570" y2="115" stroke-width="3"/>
+<g stroke-width="1"><path d="M215 200 l15 -12 l12 14 z"/><path d="M335 205 l10 -14 l12 14 z"/><path d="M430 205 l12 -14 l10 14 z"/><path d="M560 200 l14 -12 l12 14 z"/></g>
+<line x1="170" y1="316" x2="630" y2="316"/><line x1="170" y1="310" x2="170" y2="322"/><line x1="630" y1="310" x2="630" y2="322"/>
+<line x1="700" y1="170" x2="700" y2="290"/><line x1="694" y1="170" x2="706" y2="170"/><line x1="694" y1="290" x2="706" y2="290"/>
+<g fill="#000" stroke="none">
+<text x="300" y="340">pit top width about 1.0 m, floor about 0.9 m</text>
+<text x="712" y="234">depth</text><text x="712" y="250">about 0.25 m</text><text x="712" y="266">(planning)</text>
+<text x="40" y="150">ground level</text>
+<text x="40" y="372">1  fuel bed 10 cm: dry wood, dung or sawdust</text>
+<text x="40" y="392">2  pots standing on sherd or brick rests</text>
+<text x="40" y="412">3  small dry wood stacked around and between</text>
+<text x="40" y="432">4  heavy wood stacked on top as a ring</text>
+<text x="40" y="452">5  cover: metal sheet, tiles or sherds (heat shield)</text>
+<text x="40" y="470">6  stone ring at windward side, bare soil all round</text>
+<text x="40" y="500">Pots must be fully dry and pre-warmed (chapter 10). Cool 8 to 12 h.</text>
+<text x="215" y="110">5</text><text x="108" y="190">6</text><rect x="125" y="176" width="32" height="14" fill="#aaa" stroke-width="1"/><text x="350" y="212">2</text><text x="225" y="278">1</text><text x="205" y="195">3</text><text x="590" y="150">4</text>
+</g>
+</svg>

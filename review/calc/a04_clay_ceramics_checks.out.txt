@@ -1,0 +1,63 @@
+PASS shrinkage bar 100 mm -> 93.5 mm dry+fired is 6.5 %: got 6.5, want 6.5 +/- 1e-09
+PASS drying 5 % + firing 4 % compound total %: got 8.8, want 8.8 +/- 1e-09
+  (adding gives 9.0; compounding gives 8.8; use the measured bar, not the sum)
+PASS 11 % linear -> volume loss % (source: ~30): got 29.503, want 29.5 +/- 0.05
+  linear % -> volume loss %: {4: 11.5, 6: 16.9, 8: 22.1, 10: 27.1, 12: 31.9, 15: 38.6}
+  s=6%: mould for 220x110x70 mm brick = 234.0 x 117.0 x 74.5 mm  (naive (1+s): 233.2)
+  s=8%: mould for 220x110x70 mm brick = 239.1 x 119.6 x 76.1 mm  (naive (1+s): 237.6)
+  s=10%: mould for 220x110x70 mm brick = 244.4 x 122.2 x 77.8 mm  (naive (1+s): 242.0)
+  s=12%: mould for 220x110x70 mm brick = 250.0 x 125.0 x 79.5 mm  (naive (1+s): 246.4)
+PASS mould length at 10 % for 220 mm: got 244.44, want 244.44 +/- 0.01
+PASS original mould 240 mm implies shrinkage %: got 8.3333, want 8.333 +/- 0.001
+PASS original mould 78 mm height implies %: got 10.256, want 10.256 +/- 0.001
+PASS original mould 120 mm width implies %: got 8.3333, want 8.333 +/- 0.001
+  clay 12 % + grog 0 % by dry mass -> body shrinkage est 12.0 %
+  clay 12 % + grog 10 % by dry mass -> body shrinkage est 10.8 %
+  clay 12 % + grog 20 % by dry mass -> body shrinkage est 9.6 %
+  clay 12 % + grog 25 % by dry mass -> body shrinkage est 9.0 %
+  clay 12 % + grog 30 % by dry mass -> body shrinkage est 8.4 %
+PASS 12 % clay + 25 % grog est shrinkage %: got 9, want 9 +/- 1e-09
+  300 mm dia x 400 mm high, 12 mm wall, fired: clay solid volume 5.06 L
+PASS pot clay solid volume L: got 5.0609, want 5.0609 +/- 0.001
+PASS pot inner capacity L: got 23.213, want 23.213 +/- 0.001
+  fired 8.6 kg, dry green 9.6 kg, plastic 12.3 kg, water to dry off 2.7 kg
+PASS fired mass kg: got 8.6035, want 8.6035 +/- 0.001
+PASS plastic clay needed kg: got 12.256, want 12.256 +/- 0.001
+PASS make wet diameter for 300 mm fired at 8 %: got 326.09, want 326.09 +/- 0.01
+PASS 10 mm wall 4 days -> 20 mm wall days: got 16, want 16 +/- 1e-09
+PASS 10 mm wall 4 days -> 15 mm wall days: got 9, want 9 +/- 1e-09
+  quartz fraction 20% x inversion 1% -> body volume change 0.20 % (linear ~0.07 %)
+  quartz fraction 20% x inversion 2% -> body volume change 0.40 % (linear ~0.13 %)
+  quartz fraction 30% x inversion 1% -> body volume change 0.30 % (linear ~0.10 %)
+  quartz fraction 30% x inversion 2% -> body volume change 0.60 % (linear ~0.20 %)
+  quartz fraction 40% x inversion 1% -> body volume change 0.40 % (linear ~0.13 %)
+  quartz fraction 40% x inversion 2% -> body volume change 0.80 % (linear ~0.27 %)
+PASS 30 % quartz x 2 % -> volume %: got 0.6, want 0.6 +/- 1e-09
+  20-pot batch: ware 122 MJ, residual water 9.0 MJ, no walls (pit)
+PASS ware heat 172.07 kg to 800 C MJ (hand: 154.86 x 0.785): got 121.57, want 121.56 +/- 0.05
+  pit/clamp eff 5%: fuel MJ 2611, dry wood 168 kg
+  pit/clamp eff 10%: fuel MJ 1306, dry wood 84 kg
+  pit/clamp eff 20%: fuel MJ 653, dry wood 42 kg
+PASS wood at 10 % eff kg: got 84.232, want 84.23 +/- 0.05
+  1000 bricks: ware 2151 MJ + water 141 MJ = 2292 MJ useful
+PASS brick useful heat GJ: got 2.2916, want 2.2916 +/- 0.001
+  original 3 t wood = 46 GJ -> implied overall efficiency 4.9 %
+  original 6 t wood = 93 GJ -> implied overall efficiency 2.5 %
+PASS 3 t wood implied efficiency %: got 4.9283, want 4.928 +/- 0.01
+PASS 6 t wood implied efficiency %: got 2.4641, want 2.4 +/- 0.2
+  updraft kiln 900 C: ware 137 MJ, water 9, walls 1075 MJ (half the wall mass at peak assumed)
+PASS wall heat MJ (hand: 2700 x 0.9 x 885 x 0.5 / 1000): got 1075.3, want 1075.3 +/- 0.01
+PASS ware 251 kg at 100 C/h kW into ware: got 4.3018, want 4.3017 +/- 0.001
+  at 10 % efficiency fuel burn rate kg wood/h: 10.0
+PASS wood kg/h at 100 C/h, 10 %: got 9.9912, want 9.99 +/- 0.01
+  ramp time from 15 C to 800 C at schedule rates: 11.2 h (plus holds)
+PASS ramp hours: got 11.183, want 11.183 +/- 0.05
+PASS example absorption %: got 13.659, want 13.659 +/- 0.001
+PASS example apparent porosity %: got 27.451, want 27.451 +/- 0.001
+PASS example bulk density g/cm3: got 2.0098, want 2.0098 +/- 0.001
+PASS brick 12 % cold soak: wet mass of 2.7 kg brick: got 3.024, want 3.024 +/- 1e-09
+  fixed points C: {'Zn': 419.5, 'Al': 660.3, 'Ag': 961.8, 'Cu': 1084.6}
+PASS Cu minus Al spacing: got 424.3, want 424.3 +/- 1e-09
+  1 m3 chamber, 300x400 pot gross vol 0.0283 m3 -> 10.6 pots at 30 % fill
+PASS pots per m3 at 30 %: got 10.61, want 10.6 +/- 0.1
+TOTAL FAILS: 0
