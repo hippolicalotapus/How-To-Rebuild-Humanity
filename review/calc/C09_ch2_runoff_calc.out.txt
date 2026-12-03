@@ -1,0 +1,50 @@
+N1 NEH examples 10-1, 10-2, 10-4 reproduced: S=3.51, Q=1.82; 0.65; 3.01; 2.36 in
+N2 SI form check: P=109.22 mm CN74 -> Q=46.22 mm (=1.820 in)
+
+Table CN1: runoff depth Q (mm) for rain P (rows) and CN (cols); '-' none; Ia=0.2S
+P mm | CN60 | CN70 | CN80 | CN90 | CN98
+  25 | - | 0.1 | 2.0 | 7.9 | 19.7
+  50 | 1.4 | 5.8 | 13.8 | 27.1 | 44.3
+  75 | 8.0 | 17.5 | 30.9 | 49.3 | 69.1
+ 100 | 18.6 | 32.7 | 50.5 | 72.6 | 94.0
+ 150 | 47.2 | 69.4 | 93.9 | 120.7 | 144.0
+S and Ia (mm): CN60 S=169.3 Ia=33.9; CN70 S=108.9 Ia=21.8; CN80 S=63.5 Ia=12.7; CN90 S=28.2 Ia=5.6; CN98 S=5.2 Ia=1.0
+
+Table TR1: rainfall P (mm) needed to produce runoff Q (inverse check by forward formula)
+Q mm | CN60 | CN70 | CN80 | CN90 | CN98
+   5 | 65.6 | 47.7 | 33.2 | 20.3 | 9.2
+  10 | 80.3 | 60.1 | 43.4 | 28.2 | 14.8
+  20 | 102.9 | 79.5 | 59.7 | 41.4 | 25.3
+  40 | 138.6 | 110.7 | 86.9 | 64.7 | 45.7
+
+V1 100 ha, CN80, P=75 mm: Q=30.85 mm; volume=30853 m3 (=Q*A*10)
+
+R1 C=0.35 i=50 mm/h A=40 ha: Q=1.944 m3/s
+Table RM1: Q m3/s for A=40 ha, rows C, cols i mm/h
+C | 20 | 40 | 60 | 80
+0.15 | 0.33 | 0.67 | 1.00 | 1.33
+0.35 | 0.78 | 1.56 | 2.33 | 3.11
+0.60 | 1.33 | 2.67 | 4.00 | 5.33
+0.90 | 2.00 | 4.00 | 6.00 | 8.00
+R2 weighted C: 30 ha x0.20 + 8 ha x0.35 + 2 ha x0.90 -> 0.265 over 40 ha; Q at 50 mm/h=1.472
+
+K1 L=2000 m S=0.02: Tc=30.6 min
+Table K2: Tc min; rows L m, cols S
+L | 0.005 | 0.01 | 0.02 | 0.05
+500 | 18.0 | 13.7 | 10.5 | 7.4
+1000 | 30.6 | 23.4 | 18.0 | 12.6
+2000 | 52.2 | 40.0 | 30.6 | 21.5
+5000 | 105.7 | 81.0 | 62.0 | 43.6
+K3 slope of path: drop 40 m over 2000 m -> S=0.020
+
+G1 straight can d=10 cm: 1 mm rain = 7.85 mL; 25 mm = 196.3 mL
+G2 funnel collector 20 cm, tube 6 cm: ratio=11.11; 1 mm rain = 11.11 mm in tube; tube 100 mm reads 9.0 mm rain
+G3 intensity: 22 mm in 30 min = 44.0 mm/h; 12 mm in 15 min = 48.0 mm/h
+
+M1 y=2: A=24.00 P=16.94 R=1.416 v=1.140 Q=27.35 T=16.0
+W1 kinematic wave celerity c=dQ/dA=(dQ/dy)/T=1.60 m/s vs v=1.14 -> ratio 1.40 (wide rectangle limit 5/3=1.67)
+W2 reach 5 km: time at v=1.14: 1.22 h; at c=1.60: 0.87 h
+W2 reach 12 km: time at v=1.14: 2.93 h; at c=1.60: 2.09 h
+W2 reach 30 km: time at v=1.14: 7.31 h; at c=1.60: 5.21 h
+
+CH1 chain: Tc=30.6 min; if rain is 25 mm in Tc -> i=49.0 mm/h; Q=1.91 m3/s
