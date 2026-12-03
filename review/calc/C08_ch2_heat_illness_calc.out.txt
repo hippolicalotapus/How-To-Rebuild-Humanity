@@ -1,0 +1,49 @@
+Table 1 wet-bulb (C): Stull | psychrometric | difference
+30  15.9/ 15.8   18.4/ 18.1   20.4/ 20.2   22.3/ 22.1   24.0/ 23.9   25.6/ 25.5   27.1/ 27.1   28.6/ 28.6
+35  19.3/ 19.0   22.1/ 21.6   24.5/ 24.0   26.6/ 26.2   28.5/ 28.2   30.3/ 30.1   31.9/ 31.8   33.5/ 33.5
+40  22.7/ 22.2   25.9/ 25.2   28.6/ 27.9   30.9/ 30.4   33.0/ 32.6   34.9/ 34.7   36.7/ 36.6   38.5/ 38.3
+45  26.1/ 25.4   29.7/ 28.8   32.6/ 31.9   35.2/ 34.6   37.5/ 37.0   39.6/ 39.3   41.5/ 41.3   43.4/ 43.2
+50  29.5/ 28.6   33.5/ 32.5   36.7/ 35.9   39.5/ 38.8   42.0/ 41.5   44.2/ 43.9   46.3/ 46.1   48.3/ 48.1
+RH columns 20,30,40,50,60,70,80,90 ; worst |Stull-psychro| = 0.98 K
+
+Stull-only wet-bulb table (rows T, cols RH)
+30 [12.7, 15.9, 18.4, 20.4, 22.3, 24.0, 25.6, 27.1, 28.6]
+32 [13.9, 17.3, 19.9, 22.1, 24.0, 25.8, 27.5, 29.0, 30.6]
+34 [15.0, 18.6, 21.4, 23.7, 25.7, 27.6, 29.3, 31.0, 32.6]
+36 [16.2, 20.0, 22.9, 25.3, 27.5, 29.4, 31.2, 32.9, 34.5]
+38 [17.4, 21.3, 24.4, 27.0, 29.2, 31.2, 33.0, 34.8, 36.5]
+40 [18.5, 22.7, 25.9, 28.6, 30.9, 33.0, 34.9, 36.7, 38.5]
+42 [19.7, 24.1, 27.4, 30.2, 32.6, 34.8, 36.8, 38.7, 40.4]
+44 [20.8, 25.4, 28.9, 31.8, 34.3, 36.6, 38.6, 40.6, 42.4]
+46 [22.0, 26.8, 30.4, 33.5, 36.1, 38.4, 40.5, 42.5, 44.4]
+48 [23.1, 28.1, 32.0, 35.1, 37.8, 40.2, 42.4, 44.4, 46.3]
+50 [24.3, 29.5, 33.5, 36.7, 39.5, 42.0, 44.2, 46.3, 48.3]
+
+Resting metabolic heat W: 104.8
+rest: 105 W  -> sweat that must evaporate 0.16 kg/h (if all heat lost by evaporation)
+light walk: 210 W  -> sweat that must evaporate 0.31 kg/h (if all heat lost by evaporation)
+moderate: 314 W  -> sweat that must evaporate 0.47 kg/h (if all heat lost by evaporation)
+cool 70 kg body by 1 K needs 243 kJ
+cool 70 kg body by 2 K needs 486 kJ
+cool 70 kg body by 3 K needs 729 kJ
+cooling rate 0.05 K/min -> 202 W removed
+cooling rate 0.1 K/min -> 405 W removed
+cooling rate 0.15 K/min -> 607 W removed
+cooling rate 0.2 K/min -> 810 W removed
+150 L bath, 10->15 C absorbs 3140 kJ
+body 41->38 C releases 729 kJ; bath rises by 1.16 K
+ice (0 C -> melts and warms to 10 C) to absorb same heat: 1.94 kg
+
+Occupants N, required airflow m3/h and ACH for dT=2 K and 3 K rise above supply; room 6x5x2.8 =84 m3
+N=5 Q=525 W dT=2: 784 m3/h = 9.3 ACH
+N=5 Q=525 W dT=3: 522 m3/h = 6.2 ACH
+N=10 Q=1050 W dT=2: 1567 m3/h = 18.7 ACH
+N=10 Q=1050 W dT=3: 1045 m3/h = 12.4 ACH
+N=20 Q=2100 W dT=2: 3134 m3/h = 37.3 ACH
+N=20 Q=2100 W dT=3: 2090 m3/h = 24.9 ACH
+N=30 Q=3150 W dT=2: 4701 m3/h = 56.0 ACH
+N=30 Q=3150 W dT=3: 3134 m3/h = 37.3 ACH
+air-only warm-up for N=20: 1.2 K/min (upper bound, ignores walls)
+with effective 5000 kJ/K mass, N=20 warms 1.51 K/h
+
+floor area at 3.5 m2/person (assumed from memory of Sphere guidance): [(20, 5), (30, 8), (60, 17)]

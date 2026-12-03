@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" font-family="sans-serif" font-size="12">
+<rect width="760" height="520" fill="#fff"/>
+<text x="380" y="22" text-anchor="middle" font-size="15" font-weight="bold">C08-F02 Wet-bulb temperature from air temperature at fixed relative humidity (Stull 2011 fit)</text>
+<line x1="70.0" y1="420" x2="70.0" y2="60" stroke="#bbb"/><text x="70.0" y="436" text-anchor="middle">28</text>
+<line x1="126.36363636363637" y1="420" x2="126.36363636363637" y2="60" stroke="#bbb"/><text x="126.36363636363637" y="436" text-anchor="middle">30</text>
+<line x1="182.72727272727275" y1="420" x2="182.72727272727275" y2="60" stroke="#bbb"/><text x="182.72727272727275" y="436" text-anchor="middle">32</text>
+<line x1="239.09090909090907" y1="420" x2="239.09090909090907" y2="60" stroke="#bbb"/><text x="239.09090909090907" y="436" text-anchor="middle">34</text>
+<line x1="295.4545454545455" y1="420" x2="295.4545454545455" y2="60" stroke="#bbb"/><text x="295.4545454545455" y="436" text-anchor="middle">36</text>
+<line x1="351.8181818181818" y1="420" x2="351.8181818181818" y2="60" stroke="#bbb"/><text x="351.8181818181818" y="436" text-anchor="middle">38</text>
+<line x1="408.18181818181813" y1="420" x2="408.18181818181813" y2="60" stroke="#bbb"/><text x="408.18181818181813" y="436" text-anchor="middle">40</text>
+<line x1="464.54545454545456" y1="420" x2="464.54545454545456" y2="60" stroke="#bbb"/><text x="464.54545454545456" y="436" text-anchor="middle">42</text>
+<line x1="520.909090909091" y1="420" x2="520.909090909091" y2="60" stroke="#bbb"/><text x="520.909090909091" y="436" text-anchor="middle">44</text>
+<line x1="577.2727272727273" y1="420" x2="577.2727272727273" y2="60" stroke="#bbb"/><text x="577.2727272727273" y="436" text-anchor="middle">46</text>
+<line x1="633.6363636363636" y1="420" x2="633.6363636363636" y2="60" stroke="#bbb"/><text x="633.6363636363636" y="436" text-anchor="middle">48</text>
+<line x1="690.0" y1="420" x2="690.0" y2="60" stroke="#bbb"/><text x="690.0" y="436" text-anchor="middle">50</text>
+<line x1="70" y1="420.0" x2="690" y2="420.0" stroke="#bbb"/><text x="62" y="424.0" text-anchor="end">10</text>
+<line x1="70" y1="360.0" x2="690" y2="360.0" stroke="#bbb"/><text x="62" y="364.0" text-anchor="end">15</text>
+<line x1="70" y1="300.0" x2="690" y2="300.0" stroke="#bbb"/><text x="62" y="304.0" text-anchor="end">20</text>
+<line x1="70" y1="240.0" x2="690" y2="240.0" stroke="#bbb"/><text x="62" y="244.0" text-anchor="end">25</text>
+<line x1="70" y1="180.0" x2="690" y2="180.0" stroke="#bbb"/><text x="62" y="184.0" text-anchor="end">30</text>
+<line x1="70" y1="120.0" x2="690" y2="120.0" stroke="#bbb"/><text x="62" y="124.0" text-anchor="end">35</text>
+<line x1="70" y1="60.0" x2="690" y2="60.0" stroke="#bbb"/><text x="62" y="64.0" text-anchor="end">40</text>
+<rect x="70" y="60" width="620" height="360" fill="none" stroke="#000"/>
+<text x="380.0" y="458" text-anchor="middle">Air (dry-bulb) temperature, degrees C</text>
+<text transform="translate(18,240.0) rotate(-90)" text-anchor="middle">Wet-bulb temperature, degrees C</text>
+<polyline points="70.0,365.5 84.1,361.4 98.2,357.4 112.3,353.3 126.4,349.2 140.5,345.1 154.5,341.0 168.6,336.9 182.7,332.9 196.8,328.8 210.9,324.7 225.0,320.6 239.1,316.5 253.2,312.5 267.3,308.4 281.4,304.3 295.5,300.2 309.5,296.1 323.6,292.0 337.7,288.0 351.8,283.9 365.9,279.8 380.0,275.7 394.1,271.6 408.2,267.6 422.3,263.5 436.4,259.4 450.5,255.3 464.5,251.2 478.6,247.1 492.7,243.1 506.8,239.0 520.9,234.9 535.0,230.8 549.1,226.7 563.2,222.7 577.3,218.6 591.4,214.5 605.5,210.4 619.5,206.3 633.6,202.2 647.7,198.2 661.8,194.1 675.9,190.0 690.0,185.9" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="2,4"/>
+<text x="686" y="180" text-anchor="end" font-weight="bold">RH 20%</text>
+<polyline points="70.0,314.1 84.1,309.2 98.2,304.4 112.3,299.5 126.4,294.6 140.5,289.7 154.5,284.9 168.6,280.0 182.7,275.1 196.8,270.2 210.9,265.3 225.0,260.5 239.1,255.6 253.2,250.7 267.3,245.8 281.4,241.0 295.5,236.1 309.5,231.2 323.6,226.3 337.7,221.4 351.8,216.6 365.9,211.7 380.0,206.8 394.1,201.9 408.2,197.1 422.3,192.2 436.4,187.3 450.5,182.4 464.5,177.5 478.6,172.7 492.7,167.8 506.8,162.9 520.9,158.0 535.0,153.2 549.1,148.3 563.2,143.4 577.3,138.5 591.4,133.6 605.5,128.8 619.5,123.9 633.6,119.0 647.7,114.1 661.8,109.3 675.9,104.4 690.0,99.5" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="6,3"/>
+<text x="686" y="93" text-anchor="end" font-weight="bold">RH 40%</text>
+<polyline points="70.0,273.6 84.1,268.2 98.2,262.8 112.3,257.4 126.4,252.1 140.5,246.7 154.5,241.3 168.6,235.9 182.7,230.5 196.8,225.1 210.9,219.7 225.0,214.3 239.1,208.9 253.2,203.5 267.3,198.1 281.4,192.7 295.5,187.4 309.5,182.0 323.6,176.6 337.7,171.2 351.8,165.8 365.9,160.4 380.0,155.0 394.1,149.6 408.2,144.2 422.3,138.8 436.4,133.4 450.5,128.1 464.5,122.7 478.6,117.3 492.7,111.9 506.8,106.5 520.9,101.1 535.0,95.7 549.1,90.3 563.2,84.9 577.3,79.5 591.4,74.1 605.5,68.8 619.5,63.4" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="10,3,2,3"/>
+<text x="616" y="57" text-anchor="end" font-weight="bold">RH 60%</text>
+<polyline points="70.0,237.5 84.1,231.7 98.2,226.0 112.3,220.2 126.4,214.4 140.5,208.7 154.5,202.9 168.6,197.2 182.7,191.4 196.8,185.6 210.9,179.9 225.0,174.1 239.1,168.4 253.2,162.6 267.3,156.8 281.4,151.1 295.5,145.3 309.5,139.6 323.6,133.8 337.7,128.0 351.8,122.3 365.9,116.5 380.0,110.8 394.1,105.0 408.2,99.2 422.3,93.5 436.4,87.7 450.5,82.0 464.5,76.2 478.6,70.4 492.7,64.7" fill="none" stroke="#000" stroke-width="2" stroke-dasharray=""/>
+<text x="489" y="59" text-anchor="end" font-weight="bold">RH 80%</text>
+<line x1="70" y1="120.0" x2="690" y2="120.0" stroke="#000" stroke-width="1.5" stroke-dasharray="1,3"/><text x="76" y="116.0" font-size="11">35 C: theoretical limit often quoted (not reached by any subject, Vecellio 2022)</text>
+<line x1="70" y1="173.39999999999998" x2="690" y2="173.39999999999998" stroke="#000" stroke-width="1.5" stroke-dasharray="1,3"/><text x="76" y="169.39999999999998" font-size="11">30.6 C: mean critical wet-bulb, humid trials at 36-40 C air (Vecellio 2022)</text>
+<text x="380" y="480" text-anchor="middle" font-size="11">Line styles: RH 20% fine dots, 40% dashes, 60% dash-dot, 80% solid. Read: find air temperature, go up to the RH line, read wet-bulb on the left.</text>
+<text x="380" y="498" text-anchor="middle" font-size="11">Stull fit stated valid RH 5-99%, air -20 to 50 C, error -1 to +0.65 C. Sea-level pressure. Scale: fixed axes as shown. Not a safety guarantee.</text>
+</svg>
