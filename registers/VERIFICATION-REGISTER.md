@@ -19,3 +19,8 @@ Levels used: Draft · Source-supported · Calculation-checked · Specialist-revi
 |---|---|---|---|
 | A02 draft power and ploughing chapter (development/A02/A02-ch-draft-power-and-ploughing-20261203T190525Z.md) | Draft; source-supported (Tillers TechGuide 2G-210, secondary of ASAE D497.1); calculation-checked | review/calc/a02_draft_power_checks.py, all assertions pass | Direct ASAE D497 reading, specialist (animal science/veterinary) review, welfare thresholds, feed figures, field test of draft meter, evener and hitch strength |
 | A05 Ch1A water power survey and sizing (development/A05/A05-ch1-20261203T210000Z-water-power-survey-and-sizing.md) | Calculation-checked by author; weir formula source-supported | review/calc/A05_water_power_calc.py; weir formula and C=(2/3)^1.5 sqrt(g) from ponce.sdsu.edu (2026-12-03) | Wheel efficiencies, 0.8 surface velocity factor, planning C 1.45, sharp-weir 1.84 unverified; no independent re-run, field test, dam-safety or hydrology review, print proof |
+
+## A06 (added 2026-12-03)
+| Item | Level | Basis | Open |
+|---|---|---|---|
+| A06 Ch1 beam sizing method and Vol 6 §7 re-check (development/A06/A06-ch1-20261203T210000Z-beam-sizing-recheck-and-method.md) | Draft; formulas calculation-checked; planning strengths assumed | review/calc/a06_beam_span_recheck.py; clear-wood comparison from OSU Extension quoting Wood Handbook 1999 (secondary, accessed 2026-12-03) | Primary USDA FPL values; local spruce/pine grading; Fv 0.5 MPa assumed; test-acceptance limits proposed; physical load test; engineer review; print proof |

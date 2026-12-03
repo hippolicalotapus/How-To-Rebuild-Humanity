@@ -23,3 +23,4 @@ Rule: no dosing illustration is finalised until its correction entry is approved
 | A02-P01 | Two-animal evener, unequal sharing | development/illustrations/A02/A02-P01-evener-20261203T190525Z.svg | Draft; arithmetic from script T6; rendered and viewed; no print proof |
 | A02-P02 | Furrow section and line of draft | development/illustrations/A02/A02-P02-furrow-line-of-draft-20261203T190525Z.svg | Draft; heights illustrative (script T7); rendered and viewed; no print proof |
 | A05-F01 | Weir, spillway depth and head survey (monochrome, not to scale) | development/illustrations/A05/A05-F01-weir-and-head-survey.svg | Draft; XML well-formed; no dimensions validated; render and print proof pending |
+| A06-P01 | Beam checks: load, span, section, midspan test load | development/illustrations/A06/A06-P01-beam-checks-20261203T210000Z.svg | Draft, not to scale, formulas only; rendered and viewed; no print proof |

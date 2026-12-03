@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="sans-serif" font-size="12">
+<title>A06-P01 Simply supported beam: load, section, midspan test load (not to scale)</title>
+<rect width="640" height="360" fill="#fff"/>
+<text x="20" y="22" font-size="14" font-weight="bold">A06-P01  Beam checks (NOT TO SCALE)</text>
+<g stroke="#000" stroke-width="2" fill="none"><rect x="60" y="120" width="360" height="24" fill="#ddd"/>
+<polygon points="80,144 60,170 100,170"/><polygon points="400,144 380,170 420,170"/></g>
+<g stroke="#000" stroke-width="1.5"><g id="a"><line x1="80" y1="70" x2="80" y2="118"/><polygon points="80,118 75,108 85,108" fill="#000"/></g>
+<use href="#a" x="50"/><use href="#a" x="100"/><use href="#a" x="150"/><use href="#a" x="200"/><use href="#a" x="250"/><use href="#a" x="300"/><use href="#a" x="340"/></g>
+<line x1="70" y1="66" x2="420" y2="66" stroke="#000"/>
+<text x="150" y="58">1 uniform load w = q x W (kN/m)</text>
+<text x="70" y="195">2 support, bearing 10 cm min.</text>
+<line x1="60" y1="215" x2="420" y2="215" stroke="#000" marker-start="url(#t)"/><text x="190" y="232">3 span L (m)</text>
+<line x1="240" y1="40" x2="240" y2="116" stroke="#000" stroke-width="3" stroke-dasharray="6 3"/><text x="248" y="40" font-size="11">P (test)</text><text x="440" y="100">4 midspan test load (dashed)</text><text x="440" y="116">P = 5W/8 gives the</text><text x="440" y="132">same sag as W</text>
+<g stroke="#000" stroke-width="2" fill="none"><rect x="470" y="262" width="60" height="80"/></g>
+<text x="440" y="254">5 section b x d</text>
+<text x="478" y="306" font-size="11">d (mm)</text><text x="485" y="356" font-size="11">b (mm)</text>
+<g font-size="11"><text x="20" y="262">Bending: f = M/S &lt;= Fb=5 MPa</text><text x="20" y="278">M = wL^2/8, S = b d^2/6</text>
+<text x="20" y="294">Sag: 5wL^4/(384EI) &lt;= L/240</text><text x="20" y="310">Shear: 1.5V/(bd) &lt;= Fv (assumed)</text>
+<text x="20" y="326">Working span = 0.8 x table span</text></g>
+</svg>
