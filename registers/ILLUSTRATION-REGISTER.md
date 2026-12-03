@@ -38,3 +38,4 @@ B01-F01 ice section and measurement (development/illustrations/B01/B01-F01-ice-s
 | A09-F01 | Natural draught: adit and upcast shaft (monochrome, not to scale) | development/illustrations/A09/A09-F01-natural-draught-adit-and-shaft-20261203T191826Z.svg | Draft; XML well-formed; not rendered or print-proofed |
 | B04-F01 | Dew point and a cold wall section (monochrome, not to scale) | development/illustrations/B04/B04-F01-dewpoint-wall-section.svg | Draft; XML well-formed; not rendered or print-proofed |
 | B02-F01 | Ice thickness measuring stick (monochrome, not to scale) | development/illustrations/B02/B02-F01-ice-measuring-stick.svg | Draft; original; not rendered/viewed; no print proof |
+| B06-F01 | Wet-bulb work bands: T vs RH with Tw isopleths 27, 29, 30.55 C (monochrome, fixed axes) | development/illustrations/B06/B06-F01-wetbulb-work-bands.svg | Draft; XML well-formed; rendered once in Chromium and checked for label overlap; not print-proofed |
