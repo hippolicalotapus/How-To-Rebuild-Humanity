@@ -1,0 +1,21 @@
+pairwise Levenshtein distance between repeat units (<=1 flagged):
+ assemble (L) vs lost beacon (S): distance 1  <-- one beat apart
+ help (SSS) vs flood (SSL): distance 1  <-- one beat apart
+ fire (LLL) vs strangers (LLS): distance 1  <-- one beat apart
+ fire (LLL) vs all clear (LLLL): distance 1  <-- one beat apart
+distance of all-clear candidates to every other code (min):
+ LLLL: min distance 1
+ LSLS: min distance 1
+ LSL: min distance 1
+ SLSL: min distance 1
+ LLSS: min distance 1
+ SSLL: min distance 1
+ LSSL: min distance 1
+ assemble: L lasts 1.5 s per repeat
+ help: SSS lasts 2.5 s per repeat
+ fire: LLL lasts 5.5 s per repeat
+ flood: SSL lasts 3.5 s per repeat
+ strangers: LLS lasts 4.5 s per repeat
+ lost beacon: S lasts 0.5 s per repeat
+ all clear: LLLL lasts 7.5 s per repeat
+figures written

@@ -1,0 +1,103 @@
+== T1 Days of food (Part 21.1) ==
+days = 2.93e+07/(100x2400) = 122.1; at 75% ration 162.8
+kcal needed for 335 d = 80.4 M; shortfall 51.1 M
+ration fraction = 122.1/335 = 36.4%
+shortfall in wheat-equiv (3,400 kcal/kg) = 15,029 kg; in deer (66,000 kcal) = 774
+50 deer = 3.30 M kcal = 13.8 days
+days of food by stores (M kcal) for 30 and 100 people at 2,400 and 2,260:
+ P=30 ration=2400:  5M->69d, 10M->139d, 20M->278d, 29.3M->407d, 50M->694d
+ P=30 ration=2260:  5M->74d, 10M->147d, 20M->295d, 29.3M->432d, 50M->737d
+ P=100 ration=2400:  5M->21d, 10M->42d, 20M->83d, 29.3M->122d, 50M->208d
+ P=100 ration=2260:  5M->22d, 10M->44d, 20M->88d, 29.3M->130d, 50M->221d
+== T2 Crop-loss ladder (Part 41.1 cross-check, reserve 80 d) ==
+annual need 87.6 M; reserve 80 d = 19.20 M (21.9% of year)
+300 people, 80 d reserve = 57.6 M kcal = 16,941 kg wheat-eq
+max loss covered at full ration = 21.9%
+ loss 10% -> sustainable ration 100% (2686 kcal/p/d)
+ loss 25% -> sustainable ration 97% (2326 kcal/p/d)
+ loss 50% -> sustainable ration 72% (1726 kcal/p/d)
+ loss 75% -> sustainable ration 47% (1126 kcal/p/d)
+== T3 Labour budget (Part 20.2/20.3) ==
+sum 4900; capacity 18.2 AE x 290 = 5278; share 92.8%
+ fields: 1300 = 26.5% of total
+ livestock: 450 = 9.2% of total
+ firewood: 400 = 8.2% of total
+ water: 250 = 5.1% of total
+ preservation: 650 = 13.3% of total
+ hunting: 250 = 5.1% of total
+ building: 550 = 11.2% of total
+ crafts: 350 = 7.1% of total
+ health/teach: 450 = 9.2% of total
+ governance: 250 = 5.1% of total
+82% of capacity = 4328; kitchen saving = 572 pd = 88% of the 650 pd preservation/cooking/milling line
+season shares sum 100 {'spring': 931, 'summer': 1421, 'autumn': 1372, 'winter': 1176}
+pd per cord: 400 pd / 15-20 cords = 20.0-26.7 pd per cord
+cropland per person: 11 ha/30 = 0.367 ha; 28 ha/100 = 0.280 ha; calorie crops 6.1/30 = 0.203 ha
+30 people x 2,260 x 365 = 24.7 M kcal; on 6.1 ha = 4.06 M kcal/ha = 1,193 kg/ha wheat-equiv
+births at 3.33%/yr: 30 -> 1.0; 150 -> 5.0; 600-900 -> 20-30
+== T4 Grain, garden and seed (Part 17.1, 32.1) ==
+250 kg x 3,400 = 850,000 kcal (89% of 950,000); 250/365 = 0.685 kg/d
+450,000 kcal / 180 d = 2500 kcal/d; 100 kg wheat = 340,000 kcal (Vol10 says ~330,000)
+garden: 684,000/0.85 = 804,706 before loss; net kcal per m2 = 720; area for 950,000 = 1319 m2; family of 4 = 0.53 ha
+250 kg cereal x 100 people = 25,000 kg; 14 ha x 1,500 = 21,000 kg; x 1,000 = 14,000 kg; area needed at 1,500 = 16.7 ha, at 1,000 = 25.0 ha, at 750 (bad yr, 50%) = 33.3 ha
+ seed cereal: 14 ha x 110 = 1,540 kg; at 80% germ x100/80 = 1,925; +10% resow = 2,118
+ seed peas: 5.4 ha x 180 = 972 kg; at 80% germ x100/80 = 1,215; +10% resow = 1,337
+ seed potato: 1.5 ha x 1500 = 2,250 kg; at 80% germ x100/80 = 2,812; +10% resow = 3,094
+area listed 20.9 of 28 ha; remainder 7.1 ha
+== T5 Winter wood (Part 17.3, 21.3) ==
+sum shares 100
+stack required on the 1st of each month (% of season total):
+ 1 Oct: 100%
+ 1 Nov: 92%
+ 1 Dec: 78%
+ 1 Jan: 59%
+ 1 Feb: 37%
+ 1 Mar: 20%
+ 1 Apr: 7%
+ Jan-1 rule in Vol10 triggers at <50%, but 59% is needed
+ 2 cords: Jan-1 need 1.18; half 1.00; shortfall at half 0.18 cords
+ 4 cords: Jan-1 need 2.36; half 2.00; shortfall at half 0.36 cords
+ 6 cords: Jan-1 need 3.54; half 3.00; shortfall at half 0.54 cords
+ 12 cords: Jan-1 need 7.08; half 6.00; shortfall at half 1.08 cords
+ 17.5 cords: Jan-1 need 10.32; half 8.75; shortfall at half 1.57 cords
+cord = 128 ft3 = 3.625 m3 stacked
+ 10 kg/d x 180 d = 1800 kg
+ 25 kg/d x 180 d = 4500 kg
+ implied winter-average kg/day per cord of 3 cords over 200 d at 1,100 kg/cord (UNVERIFIED density) = 16.5
+== T6 Spring team-days (Part 34) ==
+ 2026: short window 21 d, Sundays 3, workable at 60% = 10.8; long window 31 d, Sundays 5, workable = 15.6; no-Sunday-deduction long = 18.6
+ 2027: short window 21 d, Sundays 3, workable at 60% = 10.8; long window 31 d, Sundays 5, workable = 15.6; no-Sunday-deduction long = 18.6
+ 2028: short window 21 d, Sundays 3, workable at 60% = 10.8; long window 31 d, Sundays 4, workable = 16.2; no-Sunday-deduction long = 18.6
+stated windows 10.8 (used by Vol10 table) and 18.5; corrected long window with Sundays off, 26 d x 0.6 = 15.6
+ha  p   team-days  teams@10.8  teams@18.5(stated)  teams@15.6(corrected)
+ 28 0.3    32.2      2.98         1.74           2.06
+ 28 0.5    46.2      4.28         2.50           2.96
+ 28 0.7    60.2      5.57         3.25           3.86
+ 28 1.0    81.2      7.52         4.39           5.21
+ 11 0.3    12.6      1.17         0.68           0.81
+ 11 0.5    18.1      1.68         0.98           1.16
+ 11 0.7    23.6      2.19         1.28           1.52
+ 11 1.0    31.9      2.95         1.72           2.04
+Bad spring: 2 teams x 8 days = 16 team-days; area = 16/(0.4+2.5p):
+ p=0.3: 13.9 ha
+ p=0.5: 9.7 ha
+ p=0.7: 7.4 ha
+ p=1.0: 5.5 ha
+Horse feed: 1.3 ha cut land per horse (Vol10: 2 x 1.3 ha per team); oats 1,200 kg/team = 600 kg/horse; at 1,000 kg/ha = 0.6 ha -> 1.9 ha vs 2.4 stated
+== T7 Physical values (Part 17.2, 32.3) ==
+2.0 kPa = 204 kg/m2
+ wet sod 300 kg/m2 = 2.94 kPa; + 2.0 kPa snow = 4.94 kPa
+ wet sod 400 kg/m2 = 3.92 kPa; + 2.0 kPa snow = 5.92 kPa
+ wet sod 460 kg/m2 = 4.51 kPa; + 2.0 kPa snow = 6.51 kPa
+ wet sod 500 kg/m2 = 4.90 kPa; + 2.0 kPa snow = 6.90 kPa
+ snow rake: 200 kg/m2 over 0.6 m = 333 kg/m3; over 0.4 m = 500 kg/m3
+ lat 51 21 Dec: 7 h 55 min
+ lat 51 21 Jun: 16 h 33 min
+ lat 52 21 Dec: 7 h 44 min
+ lat 52 21 Jun: 16 h 44 min
+ lat 53.5 21 Dec: 7 h 28 min
+ lat 53.5 21 Jun: 17 h 2 min
+ lat 55 21 Dec: 7 h 10 min
+ lat 55 21 Jun: 17 h 22 min
+ solar tilt: winter = latitude+15 = 67 - 70
+ ice: stated 15/20/25-30/40 cm; ratios to 15 cm: [1.33, 1.83, 2.67]
