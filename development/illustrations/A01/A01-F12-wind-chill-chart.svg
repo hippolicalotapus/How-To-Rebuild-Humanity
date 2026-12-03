@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 545" width="900" height="545" font-family="Helvetica,Arial,sans-serif" font-size="13">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>A01-F12 Wind chill chart</title>
+<text x="450" y="26" font-size="15" text-anchor="middle" font-weight="bold">A01-F12  Wind chill (deg C) against air temperature, for four wind speeds</text>
+<rect x="90" y="60" width="720" height="380" fill="none" stroke="#000" stroke-width="1.5"/>
+<line x1="170.0" y1="60" x2="170.0" y2="440" stroke="#000" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="170.0" y="456" font-size="11" text-anchor="middle">-40</text>
+<line x1="330.0" y1="60" x2="330.0" y2="440" stroke="#000" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="330.0" y="456" font-size="11" text-anchor="middle">-30</text>
+<line x1="490.0" y1="60" x2="490.0" y2="440" stroke="#000" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="490.0" y="456" font-size="11" text-anchor="middle">-20</text>
+<line x1="650.0" y1="60" x2="650.0" y2="440" stroke="#000" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="650.0" y="456" font-size="11" text-anchor="middle">-10</text>
+<line x1="810.0" y1="60" x2="810.0" y2="440" stroke="#000" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="810.0" y="456" font-size="11" text-anchor="middle">0</text>
+<line x1="90" y1="385.7142857142857" x2="810" y2="385.7142857142857" stroke="#000" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="84" y="389.7142857142857" font-size="11" text-anchor="end">-60</text>
+<line x1="90" y1="331.42857142857144" x2="810" y2="331.42857142857144" stroke="#000" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="84" y="335.42857142857144" font-size="11" text-anchor="end">-50</text>
+<line x1="90" y1="277.1428571428571" x2="810" y2="277.1428571428571" stroke="#000" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="84" y="281.1428571428571" font-size="11" text-anchor="end">-40</text>
+<line x1="90" y1="222.85714285714286" x2="810" y2="222.85714285714286" stroke="#000" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="84" y="226.85714285714286" font-size="11" text-anchor="end">-30</text>
+<line x1="90" y1="168.57142857142856" x2="810" y2="168.57142857142856" stroke="#000" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="84" y="172.57142857142856" font-size="11" text-anchor="end">-20</text>
+<line x1="90" y1="114.28571428571428" x2="810" y2="114.28571428571428" stroke="#000" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="84" y="118.28571428571428" font-size="11" text-anchor="end">-10</text>
+<line x1="90" y1="60.0" x2="810" y2="60.0" stroke="#000" stroke-width="0.5" stroke-dasharray="2 4"/>
+<text x="84" y="64.0" font-size="11" text-anchor="end">0</text>
+<rect x="90" y="206.6" width="720" height="70.6" fill="#e6e6e6" opacity="0.8"/>
+<rect x="90" y="277.1" width="720" height="162.9" fill="#c8c8c8" opacity="0.8"/>
+<line x1="90" y1="206.57142857142858" x2="810" y2="206.57142857142858" stroke="#000" stroke-width="1.5" stroke-dasharray="8 4"/>
+<text x="96" y="201.57142857142858" font-size="11" text-anchor="start">-27: risk of frostbite and windburn rises (Health Canada)</text>
+<line x1="90" y1="277.1428571428571" x2="810" y2="277.1428571428571" stroke="#000" stroke-width="1.5" stroke-dasharray="8 4"/>
+<text x="96" y="272.1428571428571" font-size="11" text-anchor="start">-40: frostbite possible in about 5-10 minutes (band unverified)</text>
+<polyline points="90.0,369.8 170.0,337.4 250.0,305.0 330.0,272.5 410.0,240.1 490.0,207.7 570.0,175.3 650.0,142.8 730.0,110.4 810.0,78.0" fill="none" stroke="#000" stroke-width="2"/>
+<line x1="470" y1="74" x2="520" y2="74" stroke="#000" stroke-width="2"/><text x="528" y="78" font-size="11" text-anchor="start">10 km/h wind</text>
+<polyline points="90.0,396.7 170.0,362.5 250.0,328.2 330.0,294.0 410.0,259.7 490.0,225.5 570.0,191.2 650.0,157.0 730.0,122.7 810.0,88.5" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="10 3"/>
+<line x1="470" y1="92" x2="520" y2="92" stroke="#000" stroke-width="2" stroke-dasharray="10 3"/><text x="528" y="96" font-size="11" text-anchor="start">20 km/h wind</text>
+<polyline points="90.0,413.9 170.0,378.5 250.0,343.0 330.0,307.6 410.0,272.2 490.0,236.8 570.0,201.4 650.0,166.0 730.0,130.6 810.0,95.1" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="470" y1="110" x2="520" y2="110" stroke="#000" stroke-width="2" stroke-dasharray="3 3"/><text x="528" y="114" font-size="11" text-anchor="start">30 km/h wind</text>
+<polyline points="90.0,437.1 170.0,400.2 250.0,363.2 330.0,326.2 410.0,289.2 490.0,252.2 570.0,215.2 650.0,178.2 730.0,141.2 810.0,104.2" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="1 3"/>
+<line x1="470" y1="128" x2="520" y2="128" stroke="#000" stroke-width="2" stroke-dasharray="1 3"/><text x="528" y="132" font-size="11" text-anchor="start">50 km/h wind</text>
+<text x="450.0" y="478" font-size="12" text-anchor="middle">air temperature (deg C)</text>
+<text x="30" y="250.0" font-size="12" text-anchor="middle" transform="rotate(-90 30 250.0)">wind chill (deg C)</text>
+<text x="450" y="502" font-size="11" text-anchor="middle">Formula: 13.12 + 0.6215 Ta - 11.37 V^0.16 + 0.3965 Ta V^0.16 (V in km/h); matches the NWS imperial form to 0.05 deg C. Valid for wind above about 5 km/h.</text>
+<text x="450" y="520" font-size="11" text-anchor="middle">Example: -20 C with a 30 km/h wind feels like -32.6. Exposed skin only; wind chill does not cool objects below the air temperature. Not specialist-reviewed.</text>
+</svg>
