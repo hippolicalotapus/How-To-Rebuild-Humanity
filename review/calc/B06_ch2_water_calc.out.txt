@@ -1,0 +1,30 @@
+Yield table (L) C=0.8; rows plan area m2, cols rain mm
+10 [40, 80, 160, 400, 800]
+20 [80, 160, 320, 800, 1600]
+30 [120, 240, 480, 1200, 2400]
+40 [160, 320, 640, 1600, 3200]
+annual 30m2 2000mm C.8: 48000.0
+per day: 131.5068493150685
+first flush 20 m2: 4.0 L
+first flush 30 m2: 6.0 L
+first flush 50 m2: 10.0 L
+demand 6 5 30 L/d; 7-day store 210 ; 14-day 420
+demand 6 10 60 L/d; 7-day store 420 ; 14-day 840
+demand 6 15 90 L/d; 7-day store 630 ; 14-day 1260
+barrel D 0.58 H 0.88 L 233
+barrel D 0.6 H 0.9 L 254
+storm Q L/s 0.667
+half-pipe d=0.1 S=0.01 n=0.012: Q_full=2.80 L/s V=0.71 m/s; use 50% -> 1.40
+half-pipe d=0.1 S=0.01 n=0.02: Q_full=1.68 L/s V=0.43 m/s; use 50% -> 0.84
+half-pipe d=0.1 S=0.02 n=0.012: Q_full=3.96 L/s V=1.01 m/s; use 50% -> 1.98
+half-pipe d=0.1 S=0.02 n=0.02: Q_full=2.37 L/s V=0.60 m/s; use 50% -> 1.19
+half-pipe d=0.12 S=0.01 n=0.012: Q_full=4.55 L/s V=0.80 m/s; use 50% -> 2.27
+half-pipe d=0.12 S=0.01 n=0.02: Q_full=2.73 L/s V=0.48 m/s; use 50% -> 1.36
+half-pipe d=0.12 S=0.02 n=0.012: Q_full=6.43 L/s V=1.14 m/s; use 50% -> 3.22
+half-pipe d=0.12 S=0.02 n=0.02: Q_full=3.86 L/s V=0.68 m/s; use 50% -> 1.93
+half-pipe d=0.15 S=0.01 n=0.012: Q_full=8.25 L/s V=0.93 m/s; use 50% -> 4.12
+half-pipe d=0.15 S=0.01 n=0.02: Q_full=4.95 L/s V=0.56 m/s; use 50% -> 2.47
+half-pipe d=0.15 S=0.02 n=0.012: Q_full=11.67 L/s V=1.32 m/s; use 50% -> 5.83
+half-pipe d=0.15 S=0.02 n=0.02: Q_full=7.00 L/s V=0.79 m/s; use 50% -> 3.50
+max roof m2: 61
+kJ 3014 ; dry wood 15 MJ/kg, 10% eff -> 2.01 kg
