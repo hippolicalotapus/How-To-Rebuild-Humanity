@@ -1,0 +1,138 @@
+=== 1. Irrigation volume per wound (source range 50-100 mL/cm, min 250-500 mL, >=1000 mL if contaminated) ===
+length_cm | clean low(50/cm) | clean high(100/cm) | with 250 mL floor | contaminated (>=1000 mL)
+   1      |     50 mL        |    100 mL          |    250-   500 mL    |   1000 mL
+   2      |    100 mL        |    200 mL          |    250-   500 mL    |   1000 mL
+   5      |    250 mL        |    500 mL          |    250-   500 mL    |   1000 mL
+  10      |    500 mL        |   1000 mL          |    500-  1000 mL    |   1000 mL
+  20      |   1000 mL        |   2000 mL          |   1000-  2000 mL    |   2000 mL
+  CHECK 5 cm clean high = 500 mL                                   got 500.0000 want 500.0000 tol 0.0000 ok
+
+Time to irrigate at a hand rate (assumed 10 mL/s with a 60 mL syringe refilling; 60 mL per 6 s)
+    250 mL:   5 syringe fills of 60 mL, about 0.4 min at 10 mL/s
+    500 mL:   9 syringe fills of 60 mL, about 0.8 min at 10 mL/s
+   1000 mL:  17 syringe fills of 60 mL, about 1.7 min at 10 mL/s
+   3000 mL:  50 syringe fills of 60 mL, about 5.0 min at 10 mL/s
+   5000 mL:  84 syringe fills of 60 mL, about 8.3 min at 10 mL/s
+
+=== 2. Syringe pressure P = F / A (static, upper bound of the jet pressure) ===
+Barrel inner diameters are ASSUMED typical values; measure your own barrel with a ruler.
+barrel(ID mm) area cm2 | F= 5 N | F=10 N | F=20 N | F=30 N  (psi)
+  10 mL  14.5 mm   1.65    |   4.4 psi |   8.8 psi |  17.6 psi |  26.3 psi
+  20 mL  19.1 mm   2.87    |   2.5 psi |   5.1 psi |  10.1 psi |  15.2 psi
+  35 mL  23.5 mm   4.34    |   1.7 psi |   3.3 psi |   6.7 psi |  10.0 psi
+  60 mL  26.7 mm   5.60    |   1.3 psi |   2.6 psi |   5.2 psi |   7.8 psi
+  CHECK 60 mL @ 10 N, kPa                                          got 17.8603 want 17.8600 tol 0.0500 ok
+  Force needed for 5 psi and 8 psi on each barrel (N): F = P*A
+  10 mL  5 psi:   5.7 N   8 psi:   9.1 N
+  20 mL  5 psi:   9.9 N   8 psi:  15.8 N
+  35 mL  5 psi:  15.0 N   8 psi:  23.9 N
+  60 mL  5 psi:  19.3 N   8 psi:  30.9 N
+  Rule: a SMALL barrel gives more pressure for the same thumb force; a LARGE barrel gives more volume per stroke.
+
+=== 3. Jet range test: pressure inferred from where the stream lands ===
+Orifice at height h above a flat floor, horizontal jet. Ideal (Torricelli): v = sqrt(2P/rho); range x = v*sqrt(2h/g) = sqrt(4 h P/(rho g)).
+Inverse: P = rho*g*x^2/(4h). Real jets lose speed (velocity coefficient < 1), so the inferred P is a LOWER BOUND.
+h = 1.00 m: range x (m) for pressure:
+   1 psi (6.9 kPa): x = 1.68 m
+   2 psi (13.8 kPa): x = 2.37 m
+   3 psi (20.7 kPa): x = 2.90 m
+   5 psi (34.5 kPa): x = 3.75 m
+   8 psi (55.2 kPa): x = 4.74 m
+  10 psi (68.9 kPa): x = 5.30 m
+  15 psi (103.4 kPa): x = 6.49 m
+  CHECK 5 psi range at h=1 m                                       got 3.7499 want 3.7500 tol 0.0100 ok
+  CHECK 8 psi range at h=1 m                                       got 4.7432 want 4.7400 tol 0.0100 ok
+  Example: stream lands 1.50 m away from a hole 1.00 m high: P >= 5.52 kPa = 0.80 psi (too weak for irrigation)
+  Range at h = 0.5 m (hole at table-edge height) for pressure:
+   5 psi: x = 2.65 m
+   8 psi: x = 3.35 m
+
+=== 4. Squeeze-bottle orifice flow: Q = Cd * A * sqrt(2 dP / rho), Cd = 0.6 ASSUMED ===
+hole dia | dP=2 psi | dP=5 psi | dP=8 psi (mL/s per hole) ; time for 500 mL with ONE hole at 5 psi
+  1.0 mm  |    2.5   |    3.9   |    4.9   ; 500 mL in 128 s
+  1.5 mm  |    5.6   |    8.8   |   11.1   ; 500 mL in 57 s
+  2.0 mm  |    9.9   |   15.7   |   19.8   ; 500 mL in 32 s
+  3.0 mm  |   22.3   |   35.2   |   44.5   ; 500 mL in 14 s
+  CHECK 1.5 mm hole at 5 psi, mL/s                                 got 8.8041 want 8.8300 tol 0.0500 ok
+  Meaning: a 1.5 mm hole at 5 psi gives about 8.8 mL/s, so 1 L takes about 1.9 min of steady squeezing; more holes lower the pressure you can hold.
+
+=== 5. Steam sterilising: saturation temperature vs gauge pressure at altitude ===
+  CHECK IF97 psat(100 C) kPa (101.42 table)                        got 101.4180 want 101.4200 tol 0.0500 ok
+  CHECK IF97 psat(121 C) kPa (about 204.9)                         got 205.0389 want 204.9000 tol 0.5000 ok
+  CHECK Antoine vs IF97 at 121 C, kPa                              got 204.2661 want 205.0389 tol 1.0000 ok
+  CHECK Antoine vs IF97 at 115 C, kPa                              got 168.8482 want 169.1770 tol 1.0000 ok
+  psat(121 C) = 205.04 kPa absolute; Antoine cross-check 204.27 kPa
+  Elevations are approximate and ASSUMED from memory; use your own known elevation.
+  site | p_atm kPa | boiling point C | gauge needed for 121 C: kPa / psi | extra over sea-level 15 psi-ish
+  sea level              101.33    99.97 C    103.7 kPa = 15.04 psi   +0.00 psi
+  Edmonton about 668 m    93.55    97.75 C    111.5 kPa = 16.17 psi   +1.13 psi
+  Lethbridge about 929 m  90.65    96.89 C    114.4 kPa = 16.59 psi   +1.55 psi
+  Calgary about 1045 m    89.39    96.50 C    115.7 kPa = 16.77 psi   +1.73 psi
+  Banff about 1383 m      85.78    95.37 C    119.3 kPa = 17.30 psi   +2.26 psi
+  sea-level gauge for 121 C = 103.7 kPa = 15.04 psi
+  Weighted-gauge canner set to a fixed 15 psi gauge (103.4 kPa) reaches, at each site:
+   sea level              abs 204.7 kPa -> 120.95 C
+   Edmonton about 668 m   abs 197.0 kPa -> 119.73 C
+   Lethbridge about 929 m abs 194.1 kPa -> 119.26 C
+   Calgary about 1045 m   abs 192.8 kPa -> 119.06 C
+   Banff about 1383 m     abs 189.2 kPa -> 118.47 C
+  Electric multicooker at about 70 kPa gauge (original text figure), sea level / Edmonton:
+   sea level              -> 115.39 C
+   Edmonton about 668 m   -> 113.97 C
+  Pressure-cooker gauge reading needed for several target temperatures at Edmonton (668 m):
+   115 C: 75.6 kPa gauge = 10.97 psi
+   118 C: 92.9 kPa gauge = 13.47 psi
+   121 C: 111.5 kPa gauge = 16.17 psi
+   124 C: 131.6 kPa gauge = 19.09 psi
+  CHECK Edmonton extra psi over sea level (original says +1.5-2 at 650-900 m) got 1.1272 want 1.2000 tol 0.2000 ok
+
+=== 6. Salt water for soaks and rinses ===
+0.9 % w/v 'normal saline' = 9 g per litre. Mass of one LEVEL teaspoon of table salt ASSUMED 5-6 g (measure it; see chapter).
+ tsp = 5.0 g: 1 tsp per 500 mL = 1.00 % (10.0 g/L); tsp per litre for 9 g = 1.80
+ tsp = 6.0 g: 1 tsp per 500 mL = 1.20 % (12.0 g/L); tsp per litre for 9 g = 1.50
+  CHECK 1 tsp(5 g)/500 mL in percent                               got 1.0000 want 1.0000 tol 0.0010 ok
+  CHECK 1 tsp(6 g)/500 mL in percent                               got 1.2000 want 1.2000 tol 0.0010 ok
+ Original soak recipe (1 level tsp per 500 mL) is about 1.0-1.2 %, i.e. 11-33 % stronger than 0.9 %: fine for soaking, no change proposed.
+
+=== 7. Mixing hot and cold water to a soak temperature: f_hot = (Tt - Tc)/(Th - Tc) ===
+  hot 90 C, cold 10 C: 38 C: 35% hot; 40 C: 38% hot; 42 C: 40% hot; 45 C: 44% hot
+  hot 90 C, cold 5 C: 38 C: 39% hot; 40 C: 41% hot; 42 C: 44% hot; 45 C: 47% hot
+  hot 70 C, cold 10 C: 38 C: 47% hot; 40 C: 50% hot; 42 C: 53% hot; 45 C: 58% hot
+  hot 60 C, cold 10 C: 38 C: 56% hot; 40 C: 60% hot; 42 C: 64% hot; 45 C: 70% hot
+  CHECK 90/10 to 42 C hot fraction                                 got 0.4000 want 0.4000 tol 0.0000 ok
+  Example: 2 L soak at 42 C from 90 C and 10 C water: 0.80 L hot + 1.20 L cold.
+
+=== 8. Counting pulse and breaths: resolution and a string pendulum timer ===
+  count over 15 s: one miscount =  4 per minute; resolution  4 per minute
+  count over 30 s: one miscount =  2 per minute; resolution  2 per minute
+  count over 60 s: one miscount =  1 per minute; resolution  1 per minute
+  Pendulum (small swings): T = 2*pi*sqrt(L/g). For a 2.00 s full period (out and back), L = 0.994 m; for 1.00 s, L = 0.248 m.
+  CHECK L for 2 s                                                  got 0.9936 want 0.9936 tol 0.0010 ok
+  With L = 0.994 m, 30 full swings = 60 s. Length is from the pivot to the middle of the weight. Error: 1 cm in L changes T by 0.50 % (0.30 s per minute).
+  Respiratory-rate screens (sourced): adult >= 22/min (qSOFA); child fast breathing >= 60 (<2 months), >= 50 (2-11 months), >= 40 (12-59 months) per min (WHO IMCI)
+  Counting breaths for a full 60 s: adult at 22/min = 22 breaths; child 12-59 months at 40/min = 40 breaths; a 30 s count gives half, doubled, resolution 2/min
+
+=== 9. Spread-of-redness rate from two marks ===
+  Example: edge marked at 0 cm at 08:00; at 12:00 the edge is 1.5 cm beyond the mark. Rate = 0.38 cm/h = 9.0 cm/day.
+  Decision in chapter: ANY advance beyond the ink line over a check interval is escalation, not a threshold rate (the rate is only for the record).
+
+=== 10. Supply budget for a wound-care group (formulas with a worked example) ===
+  6 patients, 1.5 changes/day average, 10 days, 2 pad pieces + 1 outer wrap per change:
+   piece-uses over 10 days = 270 (6 x 1.5 x 10 x 3)
+   pieces used per day = 27.0; with a 24 h wash-dry cycle hold at least 2 x 27 = 54 pieces (one day in use, one day drying)
+   irrigation water per day = 6.75 L (6 x 1.5 x 0.75); soak water if 2 patients soak 3 times a day at 2 L = 12 L; total 18.8 L/day clean water
+   energy to heat 10 L from 5 C to 100 C = 3.98 MJ at 100% efficiency (4.186 kJ/kg/K)
+   wood at 14.3 MJ/kg (A01 net heat at 20 % moisture), stove efficiency 10 % -> 2.78 kg of wood
+   wood at 14.3 MJ/kg (A01 net heat at 20 % moisture), stove efficiency 20 % -> 1.39 kg of wood
+   wood at 14.3 MJ/kg (A01 net heat at 20 % moisture), stove efficiency 30 % -> 0.93 kg of wood
+  CHECK 10 L 5->100 C energy MJ                                    got 3.9767 want 3.9770 tol 0.0020 ok
+
+=== 11. Tetanus immune globulin dose (Canadian Immunization Guide) ===
+  TIg 250 units IM for age >= 7 y. Under 7 y: 4 units/kg, or the whole 250 unit dose. Dose per kg check:
+   10 kg child: 4 u/kg =  40 u (whole vial 250 u is 6.2x)
+   15 kg child: 4 u/kg =  60 u (whole vial 250 u is 4.2x)
+   20 kg child: 4 u/kg =  80 u (whole vial 250 u is 3.1x)
+   25 kg child: 4 u/kg = 100 u (whole vial 250 u is 2.5x)
+
+FAILED CHECKS: 0
+figures written to development/illustrations/A03
