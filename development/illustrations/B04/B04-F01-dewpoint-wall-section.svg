@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" font-family="sans-serif" font-size="13">
+<title>B04-F01 Dew point and a cold wall (not to scale)</title>
+<rect width="600" height="340" fill="#fff"/>
+<rect x="60" y="60" width="90" height="200" fill="none" stroke="#000" stroke-width="2"/>
+<g stroke="#000" stroke-width="1"><path d="M60 80l90 -20M60 120l90 -40M60 160l90 -60M60 200l90 -80M60 240l90 -100M60 260l90 -100M100 260l50 -60M140 260l10 -20"/></g>
+<text x="105" y="285" text-anchor="middle">1 wall</text>
+<text x="105" y="50" text-anchor="middle">outside 8 C</text>
+<text x="400" y="50" text-anchor="middle">inside air 20 C, 60% RH</text>
+<rect x="150" y="60" width="400" height="200" fill="none" stroke="#000" stroke-dasharray="6 4"/>
+<line x1="150" y1="120" x2="550" y2="120" stroke="#000" stroke-width="2"/>
+<text x="560" y="124">2 air 20 C</text>
+<line x1="150" y1="180" x2="550" y2="180" stroke="#000" stroke-width="2" stroke-dasharray="14 4"/>
+<text x="560" y="184">3 Td 12.0 C</text>
+<circle cx="155" cy="220" r="5" fill="#000"/><text x="170" y="224">4 wall surface 10 C: below Td, 114% RH, water forms</text>
+<circle cx="155" cy="150" r="5" fill="none" stroke="#000" stroke-width="2"/><text x="170" y="154">5 surface 16 C: 77% RH, mould threshold ~78%</text>
+<text x="170" y="310">6 rule: surface T above Td and RH below 78% = dry. Values from calc/B04_humidity_calc.py</text>
+<text x="170" y="326">Not to scale. Dimensions are example temperatures only.</text>
+</svg>

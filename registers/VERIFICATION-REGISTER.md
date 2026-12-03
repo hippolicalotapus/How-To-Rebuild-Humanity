@@ -36,3 +36,4 @@ Levels used: Draft · Source-supported · Calculation-checked · Specialist-revi
 | Item | Level | Basis | Open |
 |---|---|---|---|
 | A09 Ch1A mine ventilation (development/A09/A09-ch1-20261203T191826Z-mine-ventilation-and-air-testing.md) | Draft; formulas calculation-checked by one script; OSHA atmosphere limits and one paper's Atkinson k values fetched | review/calc/a09_mine_ventilation_calc.py | Methane limits, original 22.3, Alberta OHS Code, field NVP, bellows test, specialist review |
+| B04 Ch1 humid air (development/B04/B04-ch1-20261204T000000Z-humid-air-dewpoint-drying-mould.md) | Draft; formulas calculation-checked by one script; sources are search excerpts only | review/calc/B04_humidity_calc.py | Open original Magnus paper and FPL EMC data; basis of 20% wood limits; mould health; latent heat; stove efficiency; dew-point glass and wet-dry test; specialist review |

@@ -36,3 +36,4 @@ B01-F01 ice section and measurement (development/illustrations/B01/B01-F01-ice-s
 
 
 | A09-F01 | Natural draught: adit and upcast shaft (monochrome, not to scale) | development/illustrations/A09/A09-F01-natural-draught-adit-and-shaft-20261203T191826Z.svg | Draft; XML well-formed; not rendered or print-proofed |
+| B04-F01 | Dew point and a cold wall section (monochrome, not to scale) | development/illustrations/B04/B04-F01-dewpoint-wall-section.svg | Draft; XML well-formed; not rendered or print-proofed |
