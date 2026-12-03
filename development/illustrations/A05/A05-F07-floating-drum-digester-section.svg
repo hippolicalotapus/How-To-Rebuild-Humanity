@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 730" font-family="sans-serif" font-size="12">
+<title>A05-F07 Floating-drum digester, section, with dimensions and numbered parts</title>
+<rect width="760" height="730" fill="#fff"/>
+<text x="20" y="24" font-size="14">A05-F07 Floating-drum digester and gas line (section, not to scale)</text>
+<path d="M20 150 H740" stroke="#000" stroke-width="1.5" stroke-dasharray="10 4"/><text x="24" y="144">ground</text>
+<rect x="200" y="140" width="300" height="300" fill="none" stroke="#000" stroke-width="3"/>
+<rect x="160" y="150" width="40" height="300" fill="#000" fill-opacity="0.10" stroke="#000" stroke-dasharray="5 3"/>
+<rect x="500" y="150" width="40" height="300" fill="#000" fill-opacity="0.10" stroke="#000" stroke-dasharray="5 3"/>
+<rect x="200" y="440" width="300" height="26" fill="#000" fill-opacity="0.10" stroke="#000" stroke-dasharray="5 3"/>
+<path d="M200 215 H500" stroke="#000" stroke-width="1.5"/><path d="M204 223 H496" stroke="#000" stroke-width="0.8" stroke-dasharray="3 3"/>
+<rect x="260" y="80" width="180" height="175" fill="#fff" fill-opacity="0.9" stroke="#000" stroke-width="3"/>
+<path d="M280 80 V70 H420 V80" fill="none" stroke="#000" stroke-width="2"/>
+<path d="M350 66 V330" stroke="#000" stroke-width="5"/>
+<path d="M350 330 V440" stroke="#000" stroke-width="3"/>
+<path d="M120 100 L240 160 L240 330" fill="none" stroke="#000" stroke-width="10"/>
+<path d="M460 330 V190 H640 V230" fill="none" stroke="#000" stroke-width="10"/>
+<path d="M600 230 H680 V270 H600 Z" fill="none" stroke="#000" stroke-width="2"/><text x="598" y="288">outlet tank (overflow)</text>
+<path d="M410 70 V50 H640 V440" fill="none" stroke="#000" stroke-width="4"/>
+<circle cx="600" cy="50" r="7" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="620" y="380" width="40" height="60" fill="none" stroke="#000" stroke-width="2"/><text x="624" y="462">water trap</text>
+<text x="500" y="44">valve</text>
+<circle cx="330" cy="120" r="11" fill="#fff" stroke="#000" stroke-width="1.5"/><text x="326" y="124">1</text>
+<circle cx="380" cy="100" r="11" fill="#fff" stroke="#000" stroke-width="1.5"/><text x="376" y="104">2</text>
+<circle cx="100" cy="120" r="11" fill="#fff" stroke="#000" stroke-width="1.5"/><text x="96" y="124">3</text>
+<circle cx="230" cy="300" r="11" fill="#fff" stroke="#000" stroke-width="1.5"/><text x="226" y="304">4</text>
+<circle cx="560" cy="190" r="11" fill="#fff" stroke="#000" stroke-width="1.5"/><text x="556" y="194">5</text>
+<circle cx="640" cy="40" r="11" fill="#fff" stroke="#000" stroke-width="1.5"/><text x="636" y="44">6</text>
+<circle cx="650" cy="340" r="11" fill="#fff" stroke="#000" stroke-width="1.5"/><text x="646" y="344">7</text>
+<circle cx="275" cy="365" r="11" fill="#fff" stroke="#000" stroke-width="1.5"/><text x="271" y="369">8</text>
+<circle cx="150" cy="280" r="11" fill="#fff" stroke="#000" stroke-width="1.5"/><text x="146" y="284">9</text>
+<circle cx="275" cy="205" r="11" fill="#fff" stroke="#000" stroke-width="1.5"/><text x="271" y="209">10</text>
+<path d="M200 476 H500" stroke="#000"/><path d="M200 470 V482 M500 470 V482" stroke="#000"/><text x="280.0" y="494">tank D 2.0 m (example)</text>
+<path d="M130 140 V440" stroke="#000"/><path d="M124 140 H136 M124 440 H136" stroke="#000"/><text transform="translate(120,350.0) rotate(-90)">tank H 2.0 m</text>
+<path d="M260 62 H440" stroke="#000"/><text x="280" y="58">drum D 1.0-1.2 m</text>
+<text x="20" y="525" font-size="11">1 gas drum (holder), inverted steel, 1.0-2.0 mm sheet</text>
+<text x="20" y="541" font-size="11">2 guide pole through the drum</text>
+<text x="20" y="557" font-size="11">3 inlet pipe, 150 mm: dips below the slurry level so gas cannot escape</text>
+<text x="20" y="573" font-size="11">4 dividing wall: slurry circulates under it</text>
+<text x="20" y="589" font-size="11">5 outlet pipe, level a little lower than the inlet, to the overflow tank</text>
+<text x="20" y="605" font-size="11">6 gas valve at the digester</text>
+<text x="20" y="621" font-size="11">7 water trap at the lowest point of the gas line, below frost depth</text>
+<text x="20" y="637" font-size="11">8 slurry     9 insulation bank, 0.3 m dry straw or sawdust</text>
+<text x="20" y="653" font-size="11">10 slurry level; the drum skirt dips below it (the water seal)</text>
+<text x="20" y="669" font-size="11">Holder pressure p = drum mass x 9.81 / drum area (chapter Section 9.6). 100 Pa = 1.02 cm of water.</text>
+<text x="20" y="685" font-size="11">The 200 L drum holds 0.22 m3 (3 h of 1.75 m3/day); the store needs about 0.95 m3.</text>
+<text x="20" y="701" font-size="11">Source: review/calc/A05_biogas_calc.py section 6. Draft, not to scale. No digester was built or tested.</text>
+</svg>

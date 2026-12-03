@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 490" font-family="sans-serif" font-size="12">
+<title>A05-F08 Monthly mean temperature of a fed, insulated, buried digester against free heat gain</title>
+<rect width="760" height="490" fill="#fff"/>
+<text x="20" y="24" font-size="14">A05-F08 Digester temperature through the year, central Alberta (Red Deer A normals)</text>
+<text x="20" y="42">6.3 m3 buried tank, 0.30 m straw, fed 100 kg/day; lines = constant free heat gain G in watts</text>
+<path d="M80 380.0 H730" stroke="#ccc" stroke-width="0.7"/><text x="46" y="384.0">-5</text>
+<path d="M80 328.3333333333333 H730" stroke="#ccc" stroke-width="0.7"/><text x="46" y="332.3333333333333">5</text>
+<path d="M80 276.6666666666667 H730" stroke="#ccc" stroke-width="0.7"/><text x="46" y="280.6666666666667">15</text>
+<path d="M80 225.0 H730" stroke="#ccc" stroke-width="0.7"/><text x="46" y="229.0">25</text>
+<path d="M80 173.33333333333334 H730" stroke="#ccc" stroke-width="0.7"/><text x="46" y="177.33333333333334">35</text>
+<path d="M80 121.66666666666669 H730" stroke="#ccc" stroke-width="0.7"/><text x="46" y="125.66666666666669">45</text>
+<path d="M80 70.0 H730" stroke="#ccc" stroke-width="0.7"/><text x="46" y="74.0">55</text>
+<text x="97.08333333333333" y="396">Jan</text>
+<text x="151.25" y="396">Feb</text>
+<text x="205.41666666666666" y="396">Mar</text>
+<text x="259.58333333333337" y="396">Apr</text>
+<text x="313.75" y="396">May</text>
+<text x="367.9166666666667" y="396">Jun</text>
+<text x="422.0833333333333" y="396">Jul</text>
+<text x="476.25" y="396">Aug</text>
+<text x="530.4166666666667" y="396">Sep</text>
+<text x="584.5833333333334" y="396">Oct</text>
+<text x="638.75" y="396">Nov</text>
+<text x="692.9166666666666" y="396">Dec</text>
+<rect x="80" y="70" width="650" height="310" fill="none" stroke="#000" stroke-width="1.5"/>
+<path d="M80 173.33333333333334 H730" stroke="#000" stroke-width="1.5" stroke-dasharray="8 4"/><text x="86" y="188.33333333333334">35 C design temperature</text>
+<path d="M80 276.6666666666667 H730" stroke="#000" stroke-width="1.5" stroke-dasharray="2 4"/><text x="86" y="271.6666666666667">15 C: gas nearly stops below this</text>
+<polyline points="107.1,345.9 161.2,353.0 215.4,356.7 269.6,353.2 323.8,339.3 377.9,320.6 432.1,303.1 486.2,291.9 540.4,292.0 594.6,304.1 648.8,321.1 702.9,335.3" fill="none" stroke="#000" stroke-width="2.2"/>
+<text x="86" y="361.87821477122156">G = 0 W</text>
+<polyline points="107.1,283.8 161.2,290.9 215.4,294.7 269.6,291.1 323.8,277.2 377.9,258.6 432.1,241.0 486.2,229.8 540.4,229.9 594.6,242.1 648.8,259.0 702.9,273.3" fill="none" stroke="#000" stroke-width="2.2" stroke-dasharray="10 3"/>
+<text x="86" y="299.8207817597752">G = 100 W</text>
+<polyline points="107.1,221.8 161.2,228.9 215.4,232.6 269.6,229.0 323.8,215.1 377.9,196.5 432.1,179.0 486.2,167.8 540.4,167.9 594.6,180.0 648.8,196.9 702.9,211.2" fill="none" stroke="#000" stroke-width="2.2" stroke-dasharray="4 3"/>
+<text x="86" y="237.76334874832872">G = 200 W</text>
+<polyline points="107.1,159.7 161.2,166.8 215.4,170.6 269.6,167.0 323.8,153.1 377.9,134.5 432.1,116.9 486.2,105.7 540.4,105.8 594.6,117.9 648.8,134.9 702.9,149.1" fill="none" stroke="#000" stroke-width="2.2" stroke-dasharray="1 3"/>
+<text x="86" y="154.70591573688233">G = 300 W</text>
+<text x="345.0" y="416">month (monthly means of a daily simulation)</text>
+<text transform="translate(24,285.0) rotate(-90)">digester temperature, deg C</text>
+<text x="80" y="440">The 300 W line is above 35 C all year: it shows over-heating, not a design.</text>
+<text x="80" y="456">Source: review/calc/A05_biogas_calc.py section 5. Assumed: straw k 0.06, ground damping,</text>
+<text x="80" y="470">2 K snow offset, no heat from the microbes, feed no colder than 0 C. Not measured. Draft.</text>
+</svg>

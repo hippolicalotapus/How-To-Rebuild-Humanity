@@ -1,0 +1,192 @@
+== 1. Energy in the gas ==
+CH4 55 % -> 19.7 MJ/m3
+CH4 60 % -> 21.5 MJ/m3
+CH4 65 % -> 23.3 MJ/m3
+PASS  60 % methane gives 20-25 MJ/m3 (original range)
+Ratio to natural gas (~38 MJ/m3 assumed): 0.57 (original: about 3/5)
+PASS  ratio near 0.6
+1 m3 gas = 5.97 kWh gross
+
+== 2. Manure to gas: cross-check of the original per-kg figures ==
+VS per kg fresh cattle manure = 0.12*0.85 = 0.102 kg (ASSUMED)
+Original 0.025 m3 gas per kg fresh -> 0.25 m3 per kg VS fed
+Original 0.04 m3 gas per kg fresh -> 0.39 m3 per kg VS fed
+PASS  implied specific yield 0.2-0.4 m3/kg VS (typical literature order)
+40 kg manure + 40 L water: slurry solids 6.0 % (original: 6-10 %)
+50 kg manure + 50 L water: slurry solids 6.0 % (original: 6-10 %)
+60 kg manure + 60 L water: slurry solids 6.0 % (original: 6-10 %)
+PASS  1:1 mix gives about 6 % solids
+Gas from 40-60 kg/day at 0.025-0.04:
+  40 kg: 1.00 to 1.60 m3/day
+  50 kg: 1.25 to 2.00 m3/day
+  60 kg: 1.50 to 2.40 m3/day
+PASS  50 kg/day cattle manure supplies 1.5-2 m3/day at the mid yield 0.03-0.04
+
+== 3. Cooking demand ==
+Gas need: 5*0.3 = 1.50 m3/day (original 1.5-2); design value used below = midpoint
+Gross 37.6 MJ/day; useful at 55%: 20.7 MJ/day = 4.13 MJ per person-day
+  wood displaced at cooking efficiency 10%: 14.5 kg/day air-dry wood
+  wood displaced at cooking efficiency 15%: 9.6 kg/day air-dry wood
+  wood displaced at cooking efficiency 25%: 5.8 kg/day air-dry wood
+
+== 4. Digester volume ==
+HRT 40 d: liquid 4.0 m3; with 20 % gas headspace (tube: one third) 4.8 / 6.0 m3
+HRT 60 d: liquid 6.0 m3; with 20 % gas headspace (tube: one third) 7.2 / 9.0 m3
+HRT 90 d: liquid 9.0 m3; with 20 % gas headspace (tube: one third) 10.8 / 13.5 m3
+PASS  40-60 d at 100 L/day = 4-6 m3 (original 4-7)
+PASS  60-90 d at 100 L/day = 6-9 m3 (original 5-10)
+Rate-limited scaling, original rule (rate halves per 10 C), reference 35 C, V35 = 4.0 m3:
+  35 C: relative rate 1.00, liquid volume for the same gas 4.0 m3
+  30 C: relative rate 0.71, liquid volume for the same gas 5.7 m3
+  25 C: relative rate 0.50, liquid volume for the same gas 8.0 m3
+  20 C: relative rate 0.35, liquid volume for the same gas 11.3 m3
+  15 C: relative rate 0.25, liquid volume for the same gas 16.0 m3
+  original 'cool' volume 5.0 m3 <-> T = 31.8 C under that rule
+  original 'cool' volume 7.5 m3 <-> T = 25.9 C under that rule
+  original 'cool' volume 10.0 m3 <-> T = 21.8 C under that rule
+PASS  original 5-10 m3 'cool' volumes imply about 22-33 C, not 15 C
+
+== 5. Heat budget through the Alberta year (Red Deer A 1991-2020 normals) ==
+Monthly mean air: [-11.6, -9.8, -4.6, 3.6, 9.7, 13.7, 16.2, 15.2, 10.4, 3.5, -4.7, -10.3]  annual mean: 2.61 (source page: 2.6)
+PASS  annual mean of the months is near the stated 2.6
+Area 18.8 m2, volume 6.28 m3, U 0.196 W/m2K, UA 3.70 W/K, thermal mass 25.1 MJ/K, time constant 79 days
+Annual-wave damping 1/sqrt(1+(w tau)^2) = 0.59, lag 54 days
+Damping depth 2.24 m; ground at 1.5 m: amplitude 7.1 K, lag 39 d, mean 4.6 C (snow offset 2.0 K assumed)
+Feed conductance 4.63 W/K (100 kg/day x 4.0 kJ/kg K) against wall UA 3.70 W/K: feed heat is 56% of the total
+Time constant with daily feeding 35 days
+Passive digester temperature, monthly mean C, by constant free heat gain G (cover, compost jacket; ASSUMED):
+G (W) |   Jan   Feb   Mar   Apr   May   Jun   Jul   Aug   Sep   Oct   Nov   Dec | months >=15 C | annual gas index (x365 d, fraction of full)
+    0 |   1.6   0.2  -0.5   0.2   2.9   6.5   9.9  12.1  12.0   9.7   6.4   3.6 |  0            | 0.00
+  100 |  13.6  12.2  11.5  12.2  14.9  18.5  21.9  24.1  24.0  21.7  18.4  15.7 |  7            | 0.22
+  200 |  25.6  24.2  23.5  24.2  26.9  30.5  33.9  36.1  36.1  33.7  30.4  27.7 | 12            | 0.70
+  300 |  37.6  36.3  35.5  36.2  38.9  42.5  45.9  48.1  48.1  45.7  42.4  39.7 | 12            | 1.00
+PASS  buried insulated tank fed daily with no free heat never reaches 15 C
+PASS  more free heat never lowers any month
+
+Heat needed to hold 35 C (W, monthly mean), by month:
+month  T_env  wall W  feed W  total W  total MJ/day  share of gross gas
+  Jan   -0.8     132     162      294        25.4          68%
+  Feb   -2.4     138     162      300        25.9          69%
+  Mar   -2.2     137     162      299        25.9          69%
+  Apr   -0.2     130     145      275        23.8          63%
+  May    3.1     118     117      235        20.3          54%
+  Jun    6.8     104      99      203        17.5          47%
+  Jul    9.9      93      87      180        15.5          41%
+  Aug   11.6      87      92      178        15.4          41%
+  Sep   11.3      87     114      201        17.4          46%
+  Oct    9.3      95     146      241        20.8          55%
+  Nov    6.0     107     162      269        23.3          62%
+  Dec    2.3     121     162      283        24.4          65%
+January: heating with the digester's own gas at 80% takes 85% of the gas
+January: heating with wood at 70 %: 2.5 kg/day; gas displaces 9.6 kg/day of cooking wood (at 15% cooking efficiency)
+   net wood saved at cooking efficiency 10%: +11.9 kg/day
+   net wood saved at cooking efficiency 15%: +7.1 kg/day
+   net wood saved at cooking efficiency 25%: +3.2 kg/day
+PASS  own-gas winter heating takes more than half the gas
+Insulated tank at 30 C, surroundings 0 C, no heating, no biology: 55 days to fall to 15 C
+Feed heat alone at 0 C feed: 162 W = 14.0 MJ/day
+
+== 6. Gas storage and holder pressure ==
+  one 3 h window (17:00-20:00): store needed 1.53 m3 at 1.75 m3/day (21.0 h of production)
+  two windows 1.5 h (06:30-08:00, 17:00-18:30), 40/60: store needed 0.94 m3 at 1.75 m3/day (12.9 h of production)
+  three 1 h windows (07,12,18), equal: store needed 0.87 m3 at 1.75 m3/day (12.0 h of production)
+Half a day's production (original Section 8.2) = 0.88 m3
+PASS  two-window store is within 20 % of the original 'half a day'
+PASS  one long window needs more than half a day's gas
+200 L drum: inside volume 0.224 m3 (nominal 0.208); mass 18.0 kg (ASSUMED) -> p = 692 Pa = 7.1 cm water
+  that is 3.1 h of production at 1.75 m3/day; it covers 24% of the two-window store
+PASS  200 L drum holds under a quarter of a day at 1.75 m3/day
+Floating drum sized for the store (round up), sheet thickness t, p = m g / A:
+  V 1.0 m3: D 1.00 m, H 1.27 m, 1.0 mm steel: mass 38 kg, p = 469 Pa = 4.8 cm water
+  V 1.0 m3: D 1.00 m, H 1.27 m, 1.5 mm steel: mass 56 kg, p = 704 Pa = 7.2 cm water
+  V 1.0 m3: D 1.00 m, H 1.27 m, 2.0 mm steel: mass 75 kg, p = 938 Pa = 9.6 cm water
+  V 1.5 m3: D 1.20 m, H 1.33 m, 1.0 mm steel: mass 48 kg, p = 417 Pa = 4.3 cm water
+  V 1.5 m3: D 1.20 m, H 1.33 m, 1.5 mm steel: mass 72 kg, p = 626 Pa = 6.4 cm water
+  V 1.5 m3: D 1.20 m, H 1.33 m, 2.0 mm steel: mass 96 kg, p = 835 Pa = 8.5 cm water
+Water height equal to 692 Pa: 7.1 cm (ring or slurry surface must be at least this deep outside the drum)
+
+== 7. Gas pipe pressure loss (low pressure; incompressible) ==
+Biogas density 1.155 kg/m3 -> specific gravity 0.94 (air 1; CO2 alone 1.52)
+PASS  60/40 biogas is slightly lighter than air
+One burner 0.6 m3/h = 3.58 kW gross
+Inside dia mm | length m | v m/s | Re | loss Pa (K=3 for fittings)
+     6 |  15 |  5.89 |  3267 | 2156.55
+     6 |  30 |  5.89 |  3267 | 4252.90
+     8 |  15 |  3.32 |  2451 | 553.62
+     8 |  30 |  3.32 |  2451 | 1088.19
+    12 |  15 |  1.47 |  1634 |  65.16
+    12 |  30 |  1.47 |  1634 | 126.57
+    15 |  15 |  0.94 |  1307 |  26.69
+    15 |  30 |  0.94 |  1307 |  51.84
+    20 |  15 |  0.53 |   980 |   8.45
+    20 |  30 |  0.53 |   980 |  16.40
+PASS  12 mm x 15 m loses under 15 % of the holder pressure at 0.6 m3/h
+PASS  8 mm x 15 m loses most of the holder pressure
+PASS  6 mm x 30 m loses more than 12 mm x 30 m
+Loss in 12 mm x 15 m as share of 692 Pa holder pressure: 9.4%
+Three burners at once (1.8 m3/h) in 12 mm x 15 m: 566.6 Pa
+
+== 8. Burner jet: why a propane burner will not do ==
+Biogas 0.6 m3/h at 500 Pa at the burner: jet 3.00 mm, velocity 29.4 m/s
+Propane for the same 3.58 kW at 2740 Pa: 0.147 m3/h, jet 1.10 mm
+A 1.10 mm propane jet on biogas at 500 Pa passes 0.080 m3/h = 0.48 kW, 13% of the need
+PASS  unmodified propane jet gives under 20 % of the biogas need
+Jet area ratio biogas/propane = 7.5
+Wobbe index (LHV basis here) biogas 22.1 MJ/m3; natural gas (38 MJ/m3, SG 0.6, assumed) 49.1; ratio 0.45
+Stoichiometric air for 60 % methane: 5.7 m3 air per m3 gas (methane alone 9.5)
+Jet momentum rate: 5.7 mN; little air is drawn in at this pressure, so expect a partly premixed flame
+
+== 9. Leaks, flammability and the room ==
+Room 30 m3, 0.5 air changes/h (15.0 m3/h): steady leak that reaches 25 % of LEL: 225 L/h
+Room 30 m3, 0.25 air changes/h (7.5 m3/h): steady leak that reaches 25 % of LEL: 112 L/h
+Gas needed to reach the LEL in a closed 30 m3 room, well mixed: 1.8 m3; whole 1.0 m3 holder released: 3.3%
+Leak of 1 % of burner flow (6 L/h) in same room at 0.5 ach: 0.040% gas in air
+PASS  a full 1 m3 holder in a 30 m3 closed room is below LEL when mixed
+Pooling can exceed the mean: LEL reached locally by far smaller volumes. Keep the holder and the gas line outdoors.
+
+== 10. Hydrogen sulphide ==
+Raw H2S, ppm | room H2S at 1 % gas in air, ppm | at LEL 6 % gas, ppm | burn SO2 in a 30 m3 room at 0.5 ach, ppm
+    200 |    2.0 |   12.0 |    8.0
+    500 |    5.0 |   30.0 |   20.0
+   1000 |   10.0 |   60.0 |   40.0
+   2000 |   20.0 |  120.0 |   80.0
+   5000 |   50.0 |  300.0 |  200.0
+OSHA hazards table (page read 2026-12-03): odour fatigue 100-150 ppm, 20 ppm possible fatigue/headache, 500-700 ppm collapse in 5 min, 700-1000 knockdown; NIOSH IDLH 100 ppm.
+PASS  at 1000 ppm raw gas, a room at LEL holds H2S above 20 ppm
+Fe2O3 + 3 H2S -> Fe2S3 + 3 H2O: theoretical 0.640 g H2S per g Fe2O3
+Filter life per kg rusty steel wool (oxide share 30 %, practical 30 % of theory, ASSUMED), gas 1.75 m3/day:
+    200 ppm: 0.50 g H2S/day; capacity 58 g -> 114 days
+    500 ppm: 1.26 g H2S/day; capacity 58 g -> 46 days
+   1000 ppm: 2.52 g H2S/day; capacity 58 g -> 23 days
+   2000 ppm: 5.04 g H2S/day; capacity 58 g -> 11 days
+
+== 11. Water in the gas ==
+  saturated vapour at 35 C: 39.4 g/m3 gas-space
+  saturated vapour at 20 C: 17.2 g/m3 gas-space
+  saturated vapour at 5 C: 6.7 g/m3 gas-space
+Gas leaving at 35 C and cooled to 5 C in the line drops 57 g water/day (33 g per m3). The trap must be at the low point and below frost.
+PASS  condensate at 5 C is about 30 g/m3
+
+== 12. Fixed dome, tube and structural loads ==
+Dome base r 1.25 m, rise 0.55 m (sphere radius 1.70 m): cap 1.44 m3; cylinder 0.9 m: 4.42 m3; total 5.9 m3; cap share 25%
+Dome base r 1.25 m, rise 0.55 m (sphere radius 1.70 m): cap 1.44 m3; cylinder 1.2 m: 5.89 m3; total 7.3 m3; cap share 20%
+Gas pressure in a fixed dome = slurry height difference; uplift on the dome footprint:
+  50 cm water: p 4.9 kPa; uplift on 4.9 m2 = 24 kN (2454 kgf); earth cover that balances it at 1800 kg/m3: 0.28 m
+  100 cm water: p 9.8 kPa; uplift on 4.9 m2 = 48 kN (4909 kgf); earth cover that balances it at 1800 kg/m3: 0.56 m
+  600 mm manhole plug at 1.0 m water: force 2774 N (283 kgf)
+PASS  1 m of gas head needs about 0.55 m of earth to balance
+Tube: flat width 1.4 m -> circumference 2.8 m, round radius 0.45 m, area 0.62 m2; length 9.0 m -> 5.6 m3 total; two-thirds liquid 3.7 m3 (original 'fill to about two-thirds')
+Tube liquid at 100 L/day: retention 37 days
+Relief jar at 15 cm water = 1472 Pa; film tension T = p r = 656 N/m; stress in 0.4 mm of film 1.64 MPa (poly yield order 8-12 MPa, ASSUMED; weakens with sun and cuts)
+Tube range from the original (flat width 1.2-1.5 m, length 8-10 m), two-thirds liquid:
+  1.2 m x 8 m: total 3.7 m3, liquid 2.4 m3, retention at 100 L/day 24 d, gas space 1.2 m3
+  1.2 m x 10 m: total 4.6 m3, liquid 3.1 m3, retention at 100 L/day 31 d, gas space 1.5 m3
+  1.5 m x 8 m: total 5.7 m3, liquid 3.8 m3, retention at 100 L/day 38 d, gas space 1.9 m3
+  1.5 m x 10 m: total 7.2 m3, liquid 4.8 m3, retention at 100 L/day 48 d, gas space 2.4 m3
+PASS  tube holds about two-thirds of 6 m3 at 9 m, 1.4 m flat
+
+== 13. Digestate store ==
+100 kg/day of slurry for a 60-day hold needs 6.0 m3 of separate store; year's output 36.5 m3
+PASS  a year's slurry is 36.5 m3
+
+Summary: ALL PASS
