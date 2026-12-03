@@ -1,0 +1,60 @@
+1 bu = 27.2155 kg; 1 bu/ac = 67.251 kg/ha
+Wheat 51.8 bu/ac = 3484 kg/ha; pea 41.7 bu/ac = 2804 kg/ha
+Need 730,000 kcal/yr = 214.7 kg grain; with 10% store loss 238.6 kg
+seed rate wheat 250 pl/m2 TKW38 germ 0.95 surv0.8: 125 kg/ha
+seed rate wheat 250 pl/m2 TKW38 germ 0.90 surv0.8: 132 kg/ha
+seed rate wheat 250 pl/m2 TKW38 germ 0.80 surv0.8: 148 kg/ha
+seed rate wheat 250 pl/m2 TKW38 germ 0.70 surv0.8: 170 kg/ha
+seed rate wheat 250 pl/m2 TKW38 germ 0.60 surv0.8: 198 kg/ha
+base seed rate 131.9
+yield   3484 kg/ha: net   3352; cropped ha/person 0.071; seed share  3.8%; in 1:1 rotation 0.142; in 2:1 (wheat,wheat,pea) wheat 2/3 0.107
+yield   2500 kg/ha: net   2368; cropped ha/person 0.101; seed share  5.3%; in 1:1 rotation 0.201; in 2:1 (wheat,wheat,pea) wheat 2/3 0.151
+yield   2000 kg/ha: net   1868; cropped ha/person 0.128; seed share  6.6%; in 1:1 rotation 0.255; in 2:1 (wheat,wheat,pea) wheat 2/3 0.192
+yield   1500 kg/ha: net   1368; cropped ha/person 0.174; seed share  8.8%; in 1:1 rotation 0.349; in 2:1 (wheat,wheat,pea) wheat 2/3 0.262
+yield   1000 kg/ha: net    868; cropped ha/person 0.275; seed share 13.2%; in 1:1 rotation 0.550; in 2:1 (wheat,wheat,pea) wheat 2/3 0.412
+yield    600 kg/ha: net    468; cropped ha/person 0.510; seed share 22.0%; in 1:1 rotation 1.019; in 2:1 (wheat,wheat,pea) wheat 2/3 0.765
+seed return ratio at 3484: 26.4:1
+seed return ratio at 2000: 15.2:1
+seed return ratio at 1000: 7.6:1
+seed return ratio at 600: 4.5:1
+
+Continuous wheat: mean wheat yield kg/ha by decade, and S at end of year 10/20/30
+  yrs  1-10: mean wheat   1877 kg/ha ( 54%)  S(end)=  3791
+  yrs 11-20: mean wheat   1581 kg/ha ( 45%)  S(end)=  3194
+  yrs 21-30: mean wheat   1332 kg/ha ( 38%)  S(end)=  2690
+
+Wheat-pea 1:1: mean wheat yield kg/ha by decade, and S at end of year 10/20/30
+  yrs  1-10: mean wheat   2389 kg/ha ( 69%)  S(end)=  3825
+  yrs 11-20: mean wheat   2231 kg/ha ( 64%)  S(end)=  3268
+  yrs 21-30: mean wheat   1998 kg/ha ( 57%)  S(end)=  2806
+
+Wheat-wheat-pea: mean wheat yield kg/ha by decade, and S at end of year 10/20/30
+  yrs  1-10: mean wheat   2151 kg/ha ( 62%)  S(end)=  3814
+  yrs 11-20: mean wheat   1854 kg/ha ( 53%)  S(end)=  3240
+  yrs 21-30: mean wheat   1666 kg/ha ( 48%)  S(end)=  2768
+
+Wheat-pea with 30 kg N/ha/yr manure: mean wheat yield kg/ha by decade, and S at end of year 10/20/30
+  yrs  1-10: mean wheat   2980 kg/ha ( 86%)  S(end)=  3980
+  yrs 11-20: mean wheat   2887 kg/ha ( 83%)  S(end)=  3552
+  yrs 21-30: mean wheat   2708 kg/ha ( 78%)  S(end)=  3196
+
+Year-1 N-limited wheat yield (kg/ha) vs m x r (S0=4500)
+0.01 [675, 1012, 1350]
+0.02 [1350, 2025, 2700]
+0.03 [2025, 3038, 3484]
+
+Manure N needed 30 kg N/ha over 1 ha: 30 kg N; at 5 kg N per tonne fresh manure [A] -> 6.0 t/ha
+seed reserve for 0.5 ha: 66 kg wheat (one sowing, germ 0.90)
+seed reserve for 1 ha: 132 kg wheat (one sowing, germ 0.90)
+seed reserve for 2 ha: 264 kg wheat (one sowing, germ 0.90)
+seed reserve for 5 ha: 660 kg wheat (one sowing, germ 0.90)
+pea grain N removal kg/ha: 98.2 ; wheat grain N removal: 69.7
+pea total uptake: 130.9 ; fixed at 80%: 104.7
+source pea 2000 lb/A seed -> 30 lb N/A residue, 15 available: 33.6 16.8
+
+Persons fed per ha of 1:1 wheat-pea rotation land (energy only, 2000 kcal/d, 10% loss):
+  N-sufficient                     wheat  3484 pea  2804: 12.48 persons/ha -> 0.080 ha/person; family of 5:  0.40 ha
+  N-limited yrs1-10                wheat  2389 pea  2804: 10.19 persons/ha -> 0.098 ha/person; family of 5:  0.49 ha
+  yrs21-30                         wheat  1998 pea  2804:  9.37 persons/ha -> 0.107 ha/person; family of 5:  0.53 ha
+  both crops 60% of Alberta avg    wheat  2090 pea  1683:  7.21 persons/ha -> 0.139 ha/person; family of 5:  0.69 ha
+  both 35%                         wheat  1219 pea   982:  3.92 persons/ha -> 0.255 ha/person; family of 5:  1.28 ha
