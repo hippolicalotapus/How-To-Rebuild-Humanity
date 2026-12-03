@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" font-family="sans-serif" font-size="14">
+<title>ORS mixing card, not to scale</title>
+<rect x="5" y="5" width="590" height="410" fill="none" stroke="#000" stroke-width="2"/>
+<text x="300" y="32" text-anchor="middle" font-size="18" font-weight="bold">MIX 1 LITRE OF REHYDRATION DRINK</text>
+<path d="M120 90 L120 360 Q120 375 135 375 L225 375 Q240 375 240 360 L240 90 L225 70 L135 70 Z" fill="none" stroke="#000" stroke-width="3"/>
+<line x1="120" y1="130" x2="240" y2="130" stroke="#000" stroke-width="3" stroke-dasharray="8 4"/>
+<text x="250" y="135">1 L mark (part 1)</text>
+<text x="180" y="400" text-anchor="middle">Bottle (part 2), not to scale</text>
+<g stroke="#000" fill="none" stroke-width="2"><ellipse cx="380" cy="120" rx="18" ry="10"/><line x1="398" y1="120" x2="450" y2="120"/></g>
+<text x="330" y="160">Part 3: SUGAR, 6 level teaspoons</text>
+<g fill="#000"><rect x="330" y="170" width="14" height="14"/><rect x="350" y="170" width="14" height="14"/><rect x="370" y="170" width="14" height="14"/><rect x="390" y="170" width="14" height="14"/><rect x="410" y="170" width="14" height="14"/><rect x="430" y="170" width="14" height="14"/></g>
+<text x="330" y="225">Part 4: SALT, 1/2 level teaspoon</text>
+<rect x="330" y="235" width="14" height="14" fill="none" stroke="#000" stroke-width="2"/>
+<text x="330" y="285">Part 5: water boiled 1 min, cooled</text>
+<text x="330" y="320">Part 6: taste = less salty than tears</text>
+<text x="330" y="355">Use within 24 h. Level, never heaped.</text>
+</svg>

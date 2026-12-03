@@ -15,3 +15,4 @@ Planned, not produced:
 Rule: no dosing illustration is finalised until its correction entry is approved.
 
 | A01-F01 | Refuge heat budget plan (development/illustrations/A01/A01-F01-refuge-heat-budget.svg) | Produced 2026-12-03 as draft; original monochrome; XML well-formed; render check, print proof, rights review pending |
+| A03-F1 | ORS mixing card (monochrome, not to scale) | development/illustrations/A03/A03-fig1-ors-mixing-card.svg | Draft; no dimensions validated; render and print proof pending |
