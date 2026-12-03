@@ -1,0 +1,48 @@
+T1 load kPa = rho*g*h/1000 ; kg/m2 = rho*h
+h_mm  kg/m2 at rho [400, 700, 1000, 1300, 1600] | kPa
+10 [4.0, 7.0, 10.0, 13.0, 16.0] [0.04, 0.07, 0.1, 0.13, 0.16]
+25 [10.0, 17.5, 25.0, 32.5, 40.0] [0.1, 0.17, 0.25, 0.32, 0.39]
+50 [20.0, 35.0, 50.0, 65.0, 80.0] [0.2, 0.34, 0.49, 0.64, 0.78]
+100 [40.0, 70.0, 100.0, 130.0, 160.0] [0.39, 0.69, 0.98, 1.27, 1.57]
+150 [60.0, 105.0, 150.0, 195.0, 240.0] [0.59, 1.03, 1.47, 1.91, 2.35]
+200 [80.0, 140.0, 200.0, 260.0, 320.0] [0.78, 1.37, 1.96, 2.55, 3.14]
+300 [120.0, 210.0, 300.0, 390.0, 480.0] [1.18, 2.06, 2.94, 3.82, 4.71]
+
+T2 wet densities 800..2000, kPa
+10 [0.08, 0.12, 0.15, 0.18, 0.2]
+25 [0.2, 0.29, 0.37, 0.44, 0.49]
+50 [0.39, 0.59, 0.74, 0.88, 0.98]
+100 [0.78, 1.18, 1.47, 1.77, 1.96]
+150 [1.18, 1.77, 2.21, 2.65, 2.94]
+200 [1.57, 2.35, 2.94, 3.53, 3.92]
+300 [2.35, 3.53, 4.41, 5.3, 5.88]
+
+T3 thickness (mm) that reaches a target load P: h=P/(rho g)
+1000 Pa {400: 255, 700: 146, 1000: 102, 1300: 78, 1600: 64, 1500: 68, 1800: 57, 2000: 51}
+2000 Pa {400: 510, 700: 291, 1000: 204, 1300: 157, 1600: 127, 1500: 136, 1800: 113, 2000: 102}
+3000 Pa {400: 765, 700: 437, 1000: 306, 1300: 235, 1600: 191, 1500: 204, 1800: 170, 2000: 153}
+7500 Pa {400: 1912, 700: 1093, 1000: 765, 1300: 588, 1600: 478, 1500: 510, 1800: 425, 2000: 382}
+
+W1 worked: dry 1000 kg/m3, 100 mm -> 0.981 kPa; wetted to 1800 -> 1.765 kPa; ratio 1.8
+W2 tray: ash 0.80 kg caught on 0.25 m2 -> 3.2 kg/m2 = 0.0314 kPa
+W3 deposition 20 mm/h, rho 1000: time to 2 kPa = 10.2 h; rho 1500 wet: 6.8 h
+W4 Pinatubo/Castillejos: 200 mm x ~1500 kg/m3 = 2.94 kPa (paper says about 3 kPa)
+W5 Spence mean-resistance classes 2 and 7 kPa -> thickness at 1000: 204 714 mm
+
+S Stokes settling v=(rp-rw) g d^2/(18 mu); rp 2600 ASSUMED, mu 1.0e-3 Pa s, rw 1000
+50 um v=2.179e-03 m/s = 7.845 m/h ; time to fall 0.5 m = 0.0637 h ; Re=1.09e-01
+20 um v=3.487e-04 m/s = 1.255 m/h ; time to fall 0.5 m = 0.398 h ; Re=6.97e-03
+10 um v=8.717e-05 m/s = 0.3138 m/h ; time to fall 0.5 m = 1.59 h ; Re=8.72e-04
+5 um v=2.179e-05 m/s = 0.07845 m/h ; time to fall 0.5 m = 6.37 h ; Re=1.09e-04
+2 um v=3.487e-06 m/s = 0.01255 m/h ; time to fall 0.5 m = 39.8 h ; Re=6.97e-06
+1 um v=8.717e-07 m/s = 0.003138 m/h ; time to fall 0.5 m = 159 h ; Re=8.72e-07
+
+L Clearing labour: roof 80 m2 plan, 100 mm, rho 1000
+volume m3 8.0 mass kg 8000.0 mass if wet 1800: 14400.0
+rate m3/person-h 0.5 -> person-hours 16.0
+rate m3/person-h 1.0 -> person-hours 8.0
+rate m3/person-h 2.0 -> person-hours 4.0
+slope-length: pitched roof 30deg, plan 80 m2 -> sloped area 92.4
+heap: 8 m3 ash piled bulk 1.3x? (ASSUMED)  10.4 m3
+
+M Mask: N95 disposable 8 h label; none computed
