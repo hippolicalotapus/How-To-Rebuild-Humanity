@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 460" font-family="sans-serif" font-size="12">
+<title>B04-F02 Roof catchment, first flush and cistern (schematic, not to scale)</title>
+<rect width="780" height="460" fill="#fff"/>
+<text x="390" y="20" text-anchor="middle" font-size="14" font-weight="bold">B04-F02 Roof catchment schematic (NOT TO SCALE)</text>
+<!-- rain arrows -->
+<g stroke="#000" stroke-width="1.5"><path d="M60 40l-12 24M100 40l-12 24M140 40l-12 24M180 40l-12 24M220 40l-12 24"/></g>
+<!-- roof -->
+<path d="M30 140L130 80L250 140" fill="none" stroke="#000" stroke-width="3"/>
+<text x="130" y="72" text-anchor="middle">1 roof</text>
+<line x1="30" y1="160" x2="250" y2="160" stroke="#000" stroke-width="1"/>
+<text x="140" y="178" text-anchor="middle">W = plan width</text><text x="140" y="192" text-anchor="middle">(measure level, not along slope)</text>
+<!-- wall -->
+<rect x="40" y="145" width="12" height="180" fill="none" stroke="#000" stroke-width="2"/>
+<rect x="228" y="145" width="12" height="180" fill="none" stroke="#000" stroke-width="2"/>
+<!-- gutter -->
+<path d="M250 138l14 0l0 14l-24 0z" fill="none" stroke="#000" stroke-width="2"/>
+<text x="290" y="132">2 gutter + leaf screen</text>
+<!-- downpipe -->
+<line x1="262" y1="152" x2="262" y2="230" stroke="#000" stroke-width="3"/>
+<text x="272" y="200">3 downpipe</text>
+<!-- T to standpipe and branch to tank -->
+<line x1="262" y1="230" x2="262" y2="250" stroke="#000" stroke-width="3"/>
+<rect x="296" y="230" width="22" height="120" fill="none" stroke="#000" stroke-width="2"/>
+<line x1="262" y1="240" x2="296" y2="240" stroke="#000" stroke-width="2"/>
+<text x="326" y="300">4 first-flush</text>
+<text x="326" y="314">standpipe</text><text x="326" y="328">(vol = A x d)</text>
+<circle cx="307" cy="248" r="6" fill="none" stroke="#000"/>
+<text x="326" y="236">5 float</text>
+<rect x="294" y="350" width="26" height="8" fill="#000"/>
+<text x="326" y="362">6 drain cap</text>
+<!-- feed to tank -->
+<path d="M262 250L262 270L425 270L425 300" fill="none" stroke="#000" stroke-width="3" stroke-dasharray="10 4"/>
+<text x="440" y="262">to tank (after diversion)</text>
+<!-- cistern -->
+<rect x="420" y="300" width="130" height="110" fill="none" stroke="#000" stroke-width="3"/>
+<line x1="420" y1="330" x2="550" y2="330" stroke="#000" stroke-dasharray="3 3"/>
+<rect x="440" y="296" width="30" height="8" fill="#fff" stroke="#000"/>
+<text x="570" y="300">7 screened inlet / lid</text>
+<text x="570" y="318">8 cistern (dark, closed)</text>
+<path d="M550 345l15 0" fill="none" stroke="#000" stroke-width="2"/>
+<text x="570" y="349">9 overflow, screened, to drain</text>
+<line x1="550" y1="385" x2="568" y2="385" stroke="#000" stroke-width="3"/>
+<text x="574" y="389">10 tap, 0.1 m above floor</text>
+<circle cx="485" cy="410" r="4" fill="#000"/>
+<text x="495" y="428">11 drain valve (low point)</text>
+<line x1="400" y1="412" x2="570" y2="412" stroke="#000" stroke-width="2"/>
+<text x="300" y="428">12 firm level base</text>
+<!-- legend -->
+<g font-size="11"><text x="40" y="390">Planning values (not tested designs):</text>
+<text x="40" y="405">d = 0.41-0.82 L/m2 (2 L/m2 after long dry spell)</text>
+<text x="40" y="420">Example: roof 24 m2 -> diverter 9.8-19.7 L</text>
+<text x="40" y="435">100 mm bore pipe = 7.85 L per m of length</text></g>
+</svg>
