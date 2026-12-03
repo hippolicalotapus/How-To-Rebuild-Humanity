@@ -110,7 +110,7 @@ Strain oil through cloth, store in sealed jar in a cold shed; oil darkens and th
 Burns, fire from oil, flying scale, carbon monoxide, cut hazard when filing sharp edges, cracked tool fragments. Oil fires: lid or dry sand, never water (Vol04 §4.4). Specialist review required before any use beyond hand tools.
 
 ## 16. Illustrations
-Planned, not drawn: A04-F02 quench vessel with oil-level mark and bath-rise table; A04-F03 tempering plate heat gradient.
+Figure A04-F02 (quench vessel, oil-level mark, bath-rise table) and Figure A04-F03 (tempering plate, schematic heat gradient and colour bands) drawn 2026-12-03 (X2), monochrome SVG, draft: development/illustrations/A04/A04-F02-quench-vessel-and-bath-rise-20261203T224142Z.svg and A04-F03-tempering-plate-heat-gradient-20261203T224142Z.svg.
 
 ## 17. Sources and verification status
 Consulted 2026-12-03: EngineeringToolbox specific heat of metals (carbon steel 0.49 kJ/kg·K) and tempering table; Thermal Processing, "Revisiting the 1:1 Rule for oil quenchants"; FAO T0269E energy values (air-dry wood only); Cambridge Univ. Materials Science, "Oxide on steel and tempering colours". Searches for charcoal heating value, oil flash points and the Curie/non-magnetic temperature could not be completed (page fetches were denied during this unattended run): those inputs are UNVERIFIED. Calculation-checked by script (all assertions pass; three initial expected values were corrected after hand recomputation). Not field-tested, not specialist-reviewed, not print-proofed.
