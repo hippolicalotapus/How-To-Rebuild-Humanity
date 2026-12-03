@@ -28,3 +28,7 @@ Rule: no dosing illustration is finalised until its correction entry is approved
 | A10-P01 | Plank on edge versus flat: strength ratio d/b and stiffness ratio (d/b)^2 plotted 1-8 (monochrome, fixed axes) | development/illustrations/A10/A10-P01-plank-edge-vs-flat-20261203T192000Z.svg | Draft; XML well-formed; rendered and viewed 2026-12-03; plotted from formulas; no print proof |
 
 B01-F01 ice section and measurement (development/illustrations/B01/B01-F01-ice-section-and-measurement.svg): original monochrome SVG, not to scale, rendered and viewed 2026-12-03; draft, no print proof, rights: original.
+## A07 (added 2026-12-03)
+| ID | Subject | File | Status |
+|---|---|---|---|
+| A07-F01 | Seconds pendulum rig (monochrome, not to scale) | development/illustrations/A07/A07-F01-seconds-pendulum.svg | Draft; XML well-formed; 87 mm swing figure checked; render and print proof pending |

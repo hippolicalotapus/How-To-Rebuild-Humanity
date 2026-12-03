@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" width="400" height="520" font-family="sans-serif" font-size="12">
+<title>A07-F01 Seconds pendulum rig (not to scale)</title>
+<rect x="0" y="0" width="400" height="520" fill="#fff"/>
+<line x1="60" y1="40" x2="260" y2="40" stroke="#000" stroke-width="6"/>
+<text x="64" y="28">1 beam (rigid)</text>
+<path d="M160 40 l-6 10 h12 z" fill="#000"/>
+<text x="172" y="62">2 pivot edge</text>
+<line x1="160" y1="50" x2="160" y2="420" stroke="#000" stroke-dasharray="6 4"/>
+<text x="166" y="250">3 plumb line</text>
+<line x1="160" y1="50" x2="245" y2="410" stroke="#000" stroke-width="1.5"/>
+<text x="206" y="220">4 cord</text>
+<circle cx="245" cy="420" r="16" fill="#888" stroke="#000" stroke-width="2"/>
+<text x="268" y="425">5 bob (centre of mass)</text>
+<path d="M160 120 A70 70 0 0 1 177 117" fill="none" stroke="#000"/>
+<text x="120" y="135">≤ 5°</text>
+<line x1="40" y1="50" x2="40" y2="420" stroke="#000"/>
+<line x1="34" y1="50" x2="46" y2="50" stroke="#000"/><line x1="34" y1="420" x2="46" y2="420" stroke="#000"/>
+<text x="8" y="240" transform="rotate(-90 12 240)">6 L = 0.994 m (at 53° N)</text>
+<line x1="160" y1="450" x2="245" y2="450" stroke="#000"/><text x="165" y="470">7 max swing = L sin 5° = 87 mm</text>
+<text x="20" y="505">Not to scale. L from pivot edge to bob centre. Table 2, Table 4 apply.</text>
+</svg>
