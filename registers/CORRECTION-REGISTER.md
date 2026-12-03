@@ -14,3 +14,4 @@ Rules: originals stay immutable in the archive. Each entry is a proposed correct
 | C-W03-AUD | Audit W03 finding not reproduced | review/V01-technical-audit-001.md W03 | ~45 mg/L vs 5 mg/L | Retain audit text; add pointer to review/WATER-003-004-occurrence-map.md; resolve with audit author | Recalculation gives 4.55–4.90 mg/L | Open |
 
 Not yet logged: W01 (altitude boil rule), W04 (chemical/fuel/radiological contamination limits), WATER-001, -002, -005, -006, MED, RESCUE, FIRE, FOOD, SHELTER, TOOL items from review/MASTER-TECHNICAL-REGISTER.md.
+| C-A01-SH-1 | Original Vol01 Ch2 section 4 advises sealing a small room but gives no minimum ventilation | Vol01 lines ~1200-1230 | Not stated | Add minimum-ventilation rule: four sleepers in 28.8 m3 need at least 0.57 ACH to stay under 5000 ppm CO2 (review/calc/a01_cold_refuge_checks.py) | Calculation only; Alberta CO2 limit from secondary source; no test | Proposed |

@@ -13,3 +13,5 @@ Planned, not produced:
 | W-04 | Well cross-section and contamination pathways | C-W04-1 |
 
 Rule: no dosing illustration is finalised until its correction entry is approved.
+
+| A01-F01 | Refuge heat budget plan (development/illustrations/A01/A01-F01-refuge-heat-budget.svg) | Produced 2026-12-03 as draft; original monochrome; XML well-formed; render check, print proof, rights review pending |

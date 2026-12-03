@@ -10,3 +10,4 @@ Levels used: Draft · Source-supported · Calculation-checked · Specialist-revi
 | WATER-001, -002, -005, -006 | Open | Prior audit W01, W04 only | Not re-checked this session |
 | Other MASTER-TECHNICAL-REGISTER items | Open | None | All |
 | Illustrations T85-A/B, T86-A/B | Draft; arithmetic assertions passed (per their INDEX) | development/illustrations/A04-stage06-20261202T215725Z/INDEX.md | Render check, print proof, rights review, workshop tests |
+| A01 cold refuge heat budget and ventilation (development/A01/A01-stage01-20261203T190403Z-cold-refuge-heat-budget.md) | Source-supported inputs; calculation-checked | review/calc/a01_cold_refuge_checks.py all assertions pass; Health Canada CO/CO2, ASHRAE met and CO2 generation, AHFC R-values consulted 2026-12-03 | House surface R and f values are assumptions; sensible heat fraction, CO2 health effects, Alberta CO2 OEL (secondary source only), combustion guidance, field test, specialist review open |
