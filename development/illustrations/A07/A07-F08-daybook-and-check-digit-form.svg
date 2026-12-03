@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="470" viewBox="0 0 680 470" font-family="sans-serif" font-size="12">
+<rect width="100%" height="100%" fill="white"/>
+<text x="340" y="22" text-anchor="middle" font-size="15" font-weight="bold">F08  Daybook page with carried balance and entry numbers with a check digit</text>
+<text x="340" y="40" text-anchor="middle">Not to scale. Fill in with ink; strike through, never erase. Units on every line.</text>
+<rect x="20" y="56" width="570" height="250" fill="none" stroke="black" stroke-width="1.5"/>
+<text x="50.0" y="74" text-anchor="middle" font-weight="bold">Entry no.</text>
+<line x1="20" y1="56" x2="20" y2="306" stroke="black"/>
+<text x="110.0" y="74" text-anchor="middle" font-weight="bold">Date</text>
+<line x1="80" y1="56" x2="80" y2="306" stroke="black"/>
+<text x="215.0" y="74" text-anchor="middle" font-weight="bold">What</text>
+<line x1="140" y1="56" x2="140" y2="306" stroke="black"/>
+<text x="340.0" y="74" text-anchor="middle" font-weight="bold">From / to</text>
+<line x1="290" y1="56" x2="290" y2="306" stroke="black"/>
+<text x="422.5" y="74" text-anchor="middle" font-weight="bold">In</text>
+<line x1="390" y1="56" x2="390" y2="306" stroke="black"/>
+<text x="487.5" y="74" text-anchor="middle" font-weight="bold">Out</text>
+<line x1="455" y1="56" x2="455" y2="306" stroke="black"/>
+<text x="555.0" y="74" text-anchor="middle" font-weight="bold">Balance</text>
+<line x1="520" y1="56" x2="520" y2="306" stroke="black"/>
+<line x1="20" y1="82" x2="590" y2="82" stroke="black"/>
+<text x="24" y="100">4103-3</text>
+<text x="84" y="100">12</text>
+<text x="144" y="100">Barley seed</text>
+<text x="294" y="100">M. Lee</text>
+<text x="394" y="100">20 kg</text>
+<text x="459" y="100"></text>
+<text x="524" y="100">20 kg</text>
+<line x1="20" y1="108" x2="590" y2="108" stroke="#999"/>
+<text x="24" y="124">4104-1</text>
+<text x="84" y="124">15</text>
+<text x="144" y="124">Barley sown</text>
+<text x="294" y="124">field 2</text>
+<text x="394" y="124"></text>
+<text x="459" y="124">15 kg</text>
+<text x="524" y="124">5 kg</text>
+<line x1="20" y1="132" x2="590" y2="132" stroke="#999"/>
+<text x="24" y="148">4105-X</text>
+<text x="84" y="148">40</text>
+<text x="144" y="148">Flour</text>
+<text x="294" y="148">J. Ng</text>
+<text x="394" y="148"></text>
+<text x="459" y="148">5 kg</text>
+<text x="524" y="148">0 kg</text>
+<line x1="20" y1="156" x2="590" y2="156" stroke="#999"/>
+<line x1="20" y1="180" x2="590" y2="180" stroke="#999"/>
+<line x1="20" y1="204" x2="590" y2="204" stroke="#999"/>
+<line x1="20" y1="228" x2="590" y2="228" stroke="#999"/>
+<line x1="20" y1="252" x2="590" y2="252" stroke="#999"/>
+<line x1="20" y1="276" x2="590" y2="276" stroke="#999"/>
+<line x1="20" y1="300" x2="590" y2="300" stroke="#999"/>
+<text x="24" y="330" >Month end: opening + in - out = closing.   Opening ____   In ____   Out ____   Closing ____   Last balance ____   Match? Y / N</text>
+<rect x="20" y="346" width="640" height="110" fill="none" stroke="black"/>
+<text x="30" y="368">Entry-number check digit (weights 5, 4, 3, 2 from the left for a 4-digit number):</text>
+<text x="30" y="386">Example 4103: 4x5 + 1x4 + 0x3 + 3x2 = 30.  30 mod 11 = 8.  Check = 11 - 8 = 3.  Write 4103-3.</text>
+<text x="30" y="404">If the check works out to 10, write X.  If the sum is a multiple of 11, the check is 0.</text>
+<text x="30" y="422">To test a written number 41033: weights 5, 4, 3, 2, 1 (check digit weight 1) must total a multiple of 11 (33).</text>
+<text x="30" y="440">Catches every single wrong digit and every swapped pair (measured on all 4-digit numbers, script T9).</text>
+</svg>

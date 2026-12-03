@@ -1,0 +1,154 @@
+
+=== T1 primer decodability audit ===
+  page  1: graphemes taught  3, irregular words  0, not yet decodable: ['cat']
+  page  2: graphemes taught  6, irregular words  0, not yet decodable: []
+  page  3: graphemes taught  8, irregular words  1, not yet decodable: []
+  page  4: graphemes taught 12, irregular words  3, not yet decodable: []
+  page  5: graphemes taught 15, irregular words  4, not yet decodable: []
+  page  6: graphemes taught 19, irregular words  7, not yet decodable: []
+  page  7: graphemes taught 25, irregular words 10, not yet decodable: []
+  page  8: graphemes taught 28, irregular words 12, not yet decodable: []
+  page  9: graphemes taught 30, irregular words 14, not yet decodable: []
+  page 10: graphemes taught 32, irregular words 17, not yet decodable: []
+  page 11: graphemes taught 34, irregular words 19, not yet decodable: []
+  page 12: graphemes taught 36, irregular words 19, not yet decodable: []
+  page 13: graphemes taught 36, irregular words 19, not yet decodable: []
+  page 14: graphemes taught 36, irregular words 19, not yet decodable: []
+  violations: [(1, 'cat')]
+  total irregular words taught on pages (excluding 'a'): 19
+  in original 21-word list but not in primer: ['his', 'me'] ; in primer but not in list: ['my']
+  'has' is spelled with taught letters but says /haz/ (z-sound); treat as irregular word
+
+=== T2 decodable word bank by page (author's list, ASSUMED regular pronunciation) ===
+  author list size: 242
+  after page  1:   2 words buildable from author list
+  after page  2:  29 words buildable from author list
+  after page  3:  38 words buildable from author list
+  after page  4:  73 words buildable from author list
+  after page  5: 123 words buildable from author list
+  after page  6: 214 words buildable from author list
+  after page  7: 242 words buildable from author list
+  after page  8: 242 words buildable from author list
+  after page  9: 242 words buildable from author list
+  after page 10: 242 words buildable from author list
+  after page 11: 242 words buildable from author list
+  after page 12: 242 words buildable from author list
+  (word list is the author's own, not a corpus; counts show growth, not coverage of English)
+
+=== T3 error allowance versus accuracy ===
+  level 1: 10 words; 2 errors = 80.0% accurate; 95% rule allows 0 error(s); 90% rule allows 1
+  level 2: 20 words; 2 errors = 90.0% accurate; 95% rule allows 1 error(s); 90% rule allows 2
+  level 3: 25 words; 2 errors = 92.0% accurate; 95% rule allows 1 error(s); 90% rule allows 2
+  level 4: 33 words; 2 errors = 93.9% accurate; 95% rule allows 1 error(s); 90% rule allows 3
+  dictation 6 words: 2 errors = 67% correct
+  dictation 7 words: 2 errors = 71% correct
+  dictation 8 words: 2 errors = 75% correct
+  rule proposed: pass if errors <= 5% of words; short texts (<20 words) need a text of at least 20 words
+
+=== T4 placement test: 10 letters shown from 26 (hypergeometric) ===
+  knows  8/26: P(>=8/10) = 0.000  P(>=9/10)= 0.000
+  knows 13/26: P(>=8/10) = 0.021  P(>=9/10)= 0.002
+  knows 17/26: P(>=8/10) = 0.210  P(>=9/10)= 0.045
+  knows 20/26: P(>=8/10) = 0.580  P(>=9/10)= 0.225
+  knows 23/26: P(>=8/10) = 0.954  P(>=9/10)= 0.677
+  knows 26/26: P(>=8/10) = 1.000  P(>=9/10)= 1.000
+  with 13 shown:
+  knows  8/26: P(>=11/13) = 0.000
+  knows 13/26: P(>=11/13) = 0.001
+  knows 17/26: P(>=11/13) = 0.048
+  knows 20/26: P(>=11/13) = 0.322
+  knows 23/26: P(>=11/13) = 0.890
+  knows 26/26: P(>=11/13) = 1.000
+  K=20: mean score 7.69, sd 1.07
+
+=== T5 contact hours and monitors ===
+  Nov-Mar: 151 days, 107.9 school days at 5/7, 3.5 h/day = 378 h
+  Apr-May: 61 days, 43.6 school days at 5/7, 1.0 h/day = 44 h
+  Jun-Aug: 92 days, 65.7 school days at 5/7, 0.5 h/day = 33 h
+  Sep-Oct: 61 days, 43.6 school days at 5/7, 1.0 h/day = 44 h
+  total 497 h per year (ASSUMED 5 school days a week, no holidays)
+  reading plan 12 wk: 20-40 h; numeracy 8 wk at 20 min: 13.3 h; together 33-53 h
+  Monitor model, 15 learners, 3 groups of 5, 45 min reading block:
+   teacher alone: each group has teacher 15 min; 30 min seat-work
+   2 monitors + teacher: each group has a led lesson 45 min; teacher spends 45 min circulating (15 min a group)
+   monitor cost: 2 learners x 45 min = 90 min of their own lessons a day = 25% of a 3 h school day each
+  monitor time lost per monitor per day: 25.0 % of 3 h
+
+=== T6 teacher continuity (independent loss + common shock, ASSUMED) ===
+  annual loss 0.03: P(all {1,2,3} teachers gone within 10 y, no replacement) = 0.263 0.069 0.018
+  annual loss 0.05: P(all {1,2,3} teachers gone within 10 y, no replacement) = 0.401 0.161 0.065
+  annual loss 0.10: P(all {1,2,3} teachers gone within 10 y, no replacement) = 0.651 0.424 0.276
+  annual loss 0.15: P(all {1,2,3} teachers gone within 10 y, no replacement) = 0.803 0.645 0.518
+  p=0.05 shock/yr=0.00, train 1 new teacher/yr w.p. 0.5 up to 3: P(school loses all teachers in 20 y) k0=1,2,3: 0.124 0.034 0.022
+  p=0.05 shock/yr=0.03, train 1 new teacher/yr w.p. 0.5 up to 3: P(school loses all teachers in 20 y) k0=1,2,3: 0.230 0.139 0.120
+  p=0.10 shock/yr=0.00, train 1 new teacher/yr w.p. 0.5 up to 3: P(school loses all teachers in 20 y) k0=1,2,3: 0.316 0.178 0.145
+  p=0.10 shock/yr=0.03, train 1 new teacher/yr w.p. 0.5 up to 3: P(school loses all teachers in 20 y) k0=1,2,3: 0.405 0.279 0.247
+
+=== T7 copy-error model (ASSUMED rates) ===
+  e=1e-03 read-backs 0 catch 0.0: residual 1.0e-03/char, 1.800/page, 540/300-page book, P(page clean) 0.165
+  e=1e-03 read-backs 1 catch 0.7: residual 3.0e-04/char, 0.540/page, 162/300-page book, P(page clean) 0.583
+  e=1e-03 read-backs 2 catch 0.7: residual 9.0e-05/char, 0.162/page, 49/300-page book, P(page clean) 0.850
+  e=3e-04 read-backs 0 catch 0.0: residual 3.0e-04/char, 0.540/page, 162/300-page book, P(page clean) 0.583
+  e=3e-04 read-backs 1 catch 0.7: residual 9.0e-05/char, 0.162/page, 49/300-page book, P(page clean) 0.850
+  e=3e-04 read-backs 2 catch 0.7: residual 2.7e-05/char, 0.049/page, 15/300-page book, P(page clean) 0.953
+  e=1e-04 read-backs 0 catch 0.0: residual 1.0e-04/char, 0.180/page, 54/300-page book, P(page clean) 0.835
+  e=1e-04 read-backs 1 catch 0.7: residual 3.0e-05/char, 0.054/page, 16/300-page book, P(page clean) 0.947
+  e=1e-04 read-backs 2 catch 0.7: residual 9.0e-06/char, 0.016/page, 5/300-page book, P(page clean) 0.984
+  MC check P(page clean) at e=3e-4,r=2: 0.95345 formula 0.9525614533480091
+  generations: expected errors in 300-page book after g copies, e=3e-4, 2 read-backs q=0.7:
+   recopy every 50 y over 1000 y: g=20, errors ~292
+   recopy every 75 y over 1000 y: g=13, errors ~190
+   recopy every 100 y over 1000 y: g=10, errors ~146
+  one dose number, per-copy error 0.001: survives g=10 copies unchanged 0.990; g=20 0.980
+  one dose number, per-copy error 0.01: survives g=10 copies unchanged 0.904; g=20 0.818
+
+=== T8 copy throughput ===
+  2 pages/day/scribe, 1 scribe(s): 300 pages in 150 working days (+ proofreading, ASSUMED +33% -> 200)
+  2 pages/day/scribe, 2 scribe(s): 300 pages in 75 working days (+ proofreading, ASSUMED +33% -> 100)
+  2 pages/day/scribe, 3 scribe(s): 300 pages in 50 working days (+ proofreading, ASSUMED +33% -> 67)
+  3 pages/day/scribe, 1 scribe(s): 300 pages in 100 working days (+ proofreading, ASSUMED +33% -> 133)
+  3 pages/day/scribe, 2 scribe(s): 300 pages in 50 working days (+ proofreading, ASSUMED +33% -> 67)
+  3 pages/day/scribe, 3 scribe(s): 300 pages in 33 working days (+ proofreading, ASSUMED +33% -> 44)
+  4 pages/day/scribe, 1 scribe(s): 300 pages in 75 working days (+ proofreading, ASSUMED +33% -> 100)
+  4 pages/day/scribe, 2 scribe(s): 300 pages in 38 working days (+ proofreading, ASSUMED +33% -> 50)
+  4 pages/day/scribe, 3 scribe(s): 300 pages in 25 working days (+ proofreading, ASSUMED +33% -> 33)
+
+=== T9 mod-11 check digit, exhaustive ===
+  3 data digits: 1000 numbers, check=X for 91 (0.0910); substitutions 27000 missed 0; transpositions (any two positions) 5427 missed 0
+  4 data digits: 10000 numbers, check=X for 909 (0.0909); substitutions 360000 missed 0; transpositions (any two positions) 90364 missed 0
+  5 data digits: 100000 numbers, check=X for 9091 (0.0909); substitutions 4500000 missed 0; transpositions (any two positions) 1354545 missed 0
+  sum mod 9 (nines): transpositions missed 86000/90000 = 95.6%
+  weights 1,3 mod 10: transpositions missed 42000/90000 = 46.7%
+  worked example: 4103 -> weights 5,4,3,2: 20+4+0+6=30; 30 mod 11 = 8; check = 11-8 = 3; full 41033
+  41033 weights 5,4,3,2,1 total 33 mod 11 = 0
+  check digits 4103-> 3 4104-> 1 4105-> 10 (10 = X)
+
+=== T10 archive: copies, places, common cause (ASSUMED L, beta) ===
+  per-copy loss over period L=0.2: same room                            (beta 0.9): P(all lost) k=1..5: 0.196 0.180 0.180 0.180 0.180
+  per-copy loss over period L=0.2: separate buildings, one settlement   (beta 0.3): P(all lost) k=1..5: 0.192 0.078 0.063 0.060 0.060
+  per-copy loss over period L=0.2: separate settlements                 (beta 0.05): P(all lost) k=1..5: 0.198 0.046 0.017 0.011 0.010
+  per-copy loss over period L=0.4: same room                            (beta 0.9): P(all lost) k=1..5: 0.386 0.361 0.360 0.360 0.360
+  per-copy loss over period L=0.4: separate buildings, one settlement   (beta 0.3): P(all lost) k=1..5: 0.366 0.189 0.139 0.125 0.122
+  per-copy loss over period L=0.4: separate settlements                 (beta 0.05): P(all lost) k=1..5: 0.392 0.162 0.074 0.040 0.028
+
+=== T11 paper for a 300-page book (ASSUMED gsm, yield) ===
+  100 g/m2, yield 0.5: 75 sheets 20x30 cm folded once, dry paper 450 g, rag 900 g
+  100 g/m2, yield 0.8: 75 sheets 20x30 cm folded once, dry paper 450 g, rag 562 g
+  150 g/m2, yield 0.5: 75 sheets 20x30 cm folded once, dry paper 675 g, rag 1350 g
+  150 g/m2, yield 0.8: 75 sheets 20x30 cm folded once, dry paper 675 g, rag 844 g
+  vat days at 10-20 sheets/day: 3.75 to 7.5
+  parchment: area of leaf 15x20 cm = 0.03 m2; 150 leaves = 4.5 m2 before trimming loss
+
+=== T12 shelf load and sag (ASSUMED E, book mass) ===
+  book thickness 4.8 cm; mass 0.9 kg; books per metre 21; load 19 kg/m
+  pine board 250x25 mm, span 0.9 m, E 7 GPa: sag 0.7 mm; L/1291
+  pine board 250x25 mm, span 0.9 m, E 9 GPa: sag 0.5 mm; L/1660
+  pine board 250x25 mm, span 0.9 m, E 12 GPa: sag 0.4 mm; L/2214
+  rule used: sag below span/300 for a shelf (ASSUMED rule of thumb)
+
+=== T13 exercise answers of Ch6A section 12 ===
+  ex4 slips 17.999999999999996
+  ex6 sum 61 6
+  recopy slips per 10 pages per copy: 0.4859999999999999
+
+PASS 90 FAIL 0
