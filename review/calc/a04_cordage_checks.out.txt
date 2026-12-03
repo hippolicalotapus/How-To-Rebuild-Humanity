@@ -1,0 +1,159 @@
+== 1 Manila 3-strand benchmark (Engineering ToolBox table) ==
+ d_mm  MBS_kN  nominal_MPa  kg/m  rope_density  fill_vs_circle  fibre_stress_MPa
+   5      1.8      91.7     0.020      1019      0.679          135.0
+   6      2.4      84.9     0.027       955      0.637          133.3
+   8      4.0      79.6     0.039       776      0.517          153.8
+  10      5.4      68.8     0.056       713      0.475          144.6
+  11      7.0      73.7     0.072       758      0.505          145.8
+  12     10.6      93.7     0.104       920      0.613          152.9
+  14     13.8      89.6     0.143       929      0.619          144.8
+  16     17.6      87.5     0.189       940      0.627          139.7
+  18     21.6      84.9     0.237       931      0.621          136.7
+  20     26.0      82.8     0.277       882      0.588          140.8
+  22     30.8      81.0     0.318       837      0.558          145.3
+  24     36.0      79.6     0.382       844      0.563          141.4
+  26     42.0      79.1     0.443       834      0.556          142.2
+  28     48.0      78.0     0.510       828      0.552          141.2
+  30     54.0      76.4     0.591       836      0.557          137.1
+  32     60.1      74.7     0.679       844      0.563          132.8
+  36     74.1      72.8     0.848       833      0.555          131.1
+  40     90.1      71.7     1.060       844      0.562          127.5
+  44    110.0      72.3     1.260       829      0.552          131.0
+  48    120.0      66.3     1.520       840      0.560          118.4
+PASS exponent of break load vs diameter (two routes): got 1.915, want 1.915 +/- 1e-09
+   fitted exponent n = 1.915 (strength ~ d^n; ideal 2.0)
+PASS exponent between 1.8 and 2.2: got 1.915, want 2 +/- 0.2
+PASS 12 mm nominal stress MPa: got 93.725, want 93.72 +/- 0.01
+PASS 12 mm rope density kg/m3: got 919.56, want 919.6 +/- 0.2
+PASS 12 mm fill fraction: got 0.61304, want 0.6131 +/- 0.0005
+PASS 12 mm fibre stress MPa (nominal / fill): got 152.88, want 152.9 +/- 0.2
+PASS fibre-stress ratio to 500 MPa single fibre: got 0.30575, want 0.3058 +/- 0.001
+PASS 6 mm: 2.4 kN is kgf: got 244.73, want 244.7 +/- 0.1
+PASS safe load at factor 12: 12 mm: got 0.88333, want 0.883 +/- 0.001
+PASS original 1/5 rule vs table 1/12: ratio: got 2.4, want 2.4 +/- 1e-09
+PASS 3 mm at manila quality, by d^2 from 6 mm (kN): got 0.6, want 0.6 +/- 1e-09
+PASS 3 mm at manila quality in kgf: got 61.183, want 61.18 +/- 0.02
+   hand-made cord at 40-100 pct of manila quality, 3 mm: 24 - 61 kgf
+
+== 2 Twist geometry: surface helix angle, turns per metre, fibre length, ideal strength factor ==
+ angle  cos^2(a)  1/cos(a)   turns/m at d=3mm   d=6mm   d=12mm
+  10    0.970     1.015          18.7           9.4     4.7
+  15    0.933     1.035          28.4          14.2     7.1
+  20    0.883     1.064          38.6          19.3     9.7
+  25    0.821     1.103          49.5          24.7    12.4
+  30    0.750     1.155          61.3          30.6    15.3
+  35    0.671     1.221          74.3          37.1    18.6
+  40    0.587     1.305          89.0          44.5    22.3
+PASS cos^2 25 deg: got 0.82139, want 0.8214 +/- 0.0001
+PASS 1-cos^2 identity at 30 deg: got 0.75, want 0.75 +/- 1e-12
+PASS turns/m for d=3 mm at 25 deg: got 49.477, want 49.48 +/- 0.01
+PASS turns per 10 cm for d=3 mm at 25 deg: got 4.9477, want 4.948 +/- 0.001
+PASS angle from counted turns: 5 turns per 10 cm, d=3 mm: got 25.232, want 25.2 +/- 0.05
+PASS pitch (mm) of 25 deg helix at 3 mm: got 20.212, want 20.21 +/- 0.01
+PASS surface fibre length per cord length at 25 deg: got 1.1034, want 1.1034 +/- 0.001
+
+== 3 Three-strand laid rope: geometry of touching round strands ==
+PASS D / strand diameter: got 2.1547, want 2.1547 +/- 0.0001
+PASS D from first principles (equilateral triangle of centres): got 2.1547, want 2.1547 +/- 1e-12
+PASS strand area / circumscribed circle: got 0.64617, want 0.6462 +/- 0.001
+ lay pitch P = k D;   strand length / rope length   (strand-axis helix radius R = ds/sqrt3)
+  k=3:  strand/rope length 1.1467, strand-axis angle 29.3 deg
+  k=4:  strand/rope length 1.0850, strand-axis angle 22.8 deg
+  k=5:  strand/rope length 1.0552, strand-axis angle 18.6 deg
+  k=6:  strand/rope length 1.0386, strand-axis angle 15.7 deg
+PASS strand/rope length at P=4D: got 1.085, want 1.0851 +/- 0.0005
+PASS hand: 2 pi R: got 3.6276, want 3.6276 +/- 0.001
+PASS hand: P at 4D: got 8.6188, want 8.6188 +/- 0.001
+   20 m rope: strands in the walk before laying, lay take-up only 21.70 m; with strand twist (25 deg) as well 23.95 m
+PASS 20 m rope, strand length incl. twist take-up: got 23.946, want 23.94 +/- 0.02
+   plan 25 % extra: 25.0 m of strand per 20 m rope; measure and correct after the first rope
+
+== 4 Fibre mass per metre, plant area ==
+  d=3 mm, fill 0.6: 6.36 g/m;  100 m = 0.64 kg;  fill 0.45: 4.77 g/m
+  d=6 mm, fill 0.6: 25.45 g/m;  100 m = 2.54 kg;  fill 0.45: 19.09 g/m
+  d=12 mm, fill 0.6: 101.79 g/m;  100 m = 10.18 kg;  fill 0.45: 76.34 g/m
+PASS 6 mm cord g/m at fill 0.6: got 25.447, want 25.45 +/- 0.01
+PASS manila table 6 mm g/m vs model: got 27, want 25.447 +/- 2.0
+PASS 12 mm cord g/m at fill 0.6: got 101.79, want 101.8 +/- 0.05
+PASS long-fibre fraction from the 2024 crop figures: got 0.19697, want 0.197 +/- 0.0005
+PASS straw for 100 m of 6 mm cord at long-fibre share (kg): got 12.919, want 12.92 +/- 0.02
+PASS plot area for that straw at 6.6 t/ha (m2): got 19.575, want 19.58 +/- 0.05
+PASS hand: 2.545 kg / 0.19697: got 12.921, want 12.92 +/- 0.02
+PASS per 1 km of 6 mm cord: m2 of fibre flax: got 195.75, want 195.8 +/- 0.5
+PASS per ha: metres of 6 mm cord at 1.3 t fibre: got 51087, want 51080 +/- 100
+
+== 5 Capstan, post turns and the trucker's hitch ==
+ holding ratio exp(mu*2*pi*turns):
+  turns:    0.5     1       1.5     2       3
+  mu=0.15      1.6      2.6      4.1      6.6     16.9
+  mu=0.25      2.2      4.8     10.6     23.1    111.3
+  mu=0.35      3.0      9.0     27.1     81.3    733.1
+PASS ratio 1 turn mu=.25: got 4.8105, want 4.81 +/- 0.005
+PASS ratio 2 turns mu=.25: got 23.141, want 23.14 +/- 0.01
+PASS 2 turns equals 1 turn squared: got 23.141, want 23.141 +/- 1e-09
+PASS turns to lower 100 kg with 15 kg hold (mu .25): got 1.2077, want 1.208 +/- 0.002
+PASS tension at post side check (hold * ratio = load): got 980.67, want 980.66 +/- 1e-06
+PASS heat at the post, W (load - hold) x speed, 100 kg 0.5 m/s: got 416.78, want 416.3 +/- 0.5
+  trucker's hitch model: mu=0.00 per 180-degree bend factor 1.000, mechanical advantage 3.00
+  trucker's hitch model: mu=0.15 per 180-degree bend factor 0.624, mechanical advantage 2.01
+  trucker's hitch model: mu=0.20 per 180-degree bend factor 0.533, mechanical advantage 1.82
+  trucker's hitch model: mu=0.30 per 180-degree bend factor 0.390, mechanical advantage 1.54
+PASS hitch MA at mu=0 equals 3: got 3, want 3 +/- 0
+PASS hitch MA at mu=.2: got 1.8181, want 1.8181 +/- 0.001
+PASS hitch MA at mu=.3: got 1.5415, want 1.5415 +/- 0.001
+
+== 6 Knots, safety factors and a test sample (sample values INVENTED) ==
+PASS mean: got 102, want 102 +/- 1e-09
+PASS sample SD (hand: squares 36+36+225+256+1=554, /4, root): got 11.769, want 11.769 +/- 1e-09
+PASS sample SD value: got 11.769, want 11.769 +/- 0.001
+PASS CV %: got 11.538, want 11.54 +/- 0.01
+PASS min: got 87, want 87 +/- 0
+PASS working (1/5) of min: got 17.4, want 17.4 +/- 1e-09
+PASS working (1/5) of mean: got 20.4, want 20.4 +/- 1e-09
+PASS people-rated (1/10) of min: got 8.7, want 8.7 +/- 1e-09
+PASS retire threshold half of reference mean: got 51, want 51 +/- 1e-09
+PASS knot 0.5 then 1/5 of min: got 8.7, want 8.7 +/- 1e-09
+PASS knot 0.5 and 1/5 equals 1/10 of min: got 8.7, want 8.7 +/- 1e-09
+PASS knot 0.63 (bowline in synthetic) with 1/5 of min: got 10.962, want 10.962 +/- 0.001
+PASS 6 mm sample vs manila 6 mm (kgf ratio): got 0.41678, want 0.4168 +/- 0.0005
+PASS standard error of mean n=5: got 5.2631, want 5.263 +/- 0.001
+   single-fibre CV 39-77 % (Romanian samples) versus 12 % in the invented rope sample: averaging over many fibres; real value to be measured
+   stored energy at break, 12 mm manila-quality, 10 m, 8 % extension (assumed): 4.24 kJ = a 42 kg mass dropped 10.3 m
+PASS stored energy at break kJ: got 4.24, want 4.24 +/- 0.01
+PASS lever ratio: got 10, want 10 +/- 1e-09
+PASS water mass for 2 kN rope force (kg): got 20.394, want 20.39 +/- 0.01
+PASS pivot bending moment N m: got 500, want 500 +/- 1e-09
+PASS section modulus mm3 of 50 x 100 on edge: got 83333, want 83333 +/- 0.1
+PASS bending stress MPa: got 6, want 6 +/- 0.01
+PASS margin vs 40 MPa assumed: got 6.6667, want 6.67 +/- 0.01
+PASS water litres per kgf step: 1 L through 10:1 gives kgf: got 10, want 10 +/- 1e-09
+
+== 7 Yarn count, spinning hours, cloth areal mass ==
+PASS length per kg at 400 tex (m): got 2500, want 2500 +/- 1e-09
+PASS tex from length: 1 kg over 2500 m: got 400, want 400 +/- 1e-09
+ hours per kg of yarn at speed (m/min), 100 % of time spinning:
+   tex    m/kg    0.5 m/min   1 m/min   2 m/min   4 m/min
+   100    10000     333.3     166.7      83.3      41.7
+   200     5000     166.7      83.3      41.7      20.8
+   400     2500      83.3      41.7      20.8      10.4
+   800     1250      41.7      20.8      10.4       5.2
+PASS 400 tex at 1 m/min hours per kg: got 41.667, want 41.67 +/- 0.01
+PASS 400 tex at 2.08 m/min is 20 h: got 2.0833, want 2.083 +/- 0.001
+PASS 400 tex at 0.417 m/min is 100 h: got 0.41667, want 0.4167 +/- 0.001
+PASS areal mass e=p=3/cm tex 400 takeup 10 %: got 264, want 264 +/- 1e-09
+PASS areal mass e=p=4/cm tex 570 takeup 10 %: got 501.6, want 501.6 +/- 1e-09
+PASS tex for 500 g/m2 at 4+4 /cm: got 568.18, want 568.2 +/- 0.1
+PASS yarn for 1 x 2 m (2 m2) at 500 g/m2: got 1.0032, want 1.003 +/- 0.001
+PASS with 15 % loom and cut waste (kg): got 1.1537, want 1.154 +/- 0.001
+PASS length of yarn at 570 tex for 1.154 kg (m): got 2024.6, want 2024.6 +/- 0.5
+PASS hours at 1 m/min for that: got 33.743, want 33.74 +/- 0.01
+   greasy fleece for 1.154 kg yarn at clean yield 0.50 and 10 % card/spin loss: 2.54 kg
+   greasy fleece for 1.154 kg yarn at clean yield 0.65 and 10 % card/spin loss: 1.95 kg
+PASS greasy fleece at 0.65 yield: got 1.9529, want 1.953 +/- 0.001
+PASS greasy fleece at 0.50 yield: got 2.5388, want 2.539 +/- 0.001
+PASS warp ends across 1 m at 4/cm: got 400, want 400 +/- 0
+PASS warp length per end for 2 m cloth with 10 % take-up plus 0.4 m loom waste: got 2.6, want 2.6 +/- 1e-09
+PASS warp yarn for 1 m wide, 2 m cloth (kg, 570 tex): got 0.5928, want 0.5928 +/- 0.001
+PASS weft yarn for 2 m cloth, 1 m wide (kg): got 0.5016, want 0.5016 +/- 0.001
+
+TOTAL FAILS: 0
