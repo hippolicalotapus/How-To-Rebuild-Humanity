@@ -1,0 +1,127 @@
+== 1. Roof geometry (Vol6 s3.1, s3.4)
+  6:12 pitch = 26.6 deg; slope factor 1/cos = 1.1180
+  check ok: slope factor 1.118
+  rafter length (2.5 m half-span + 0.35 m overhang) = 3.19 m
+  check ok: rafter ~3.2 m
+  pairs at 600 mm over 6 m = 11
+  check ok: 11 pairs
+  roof surface (no gable overhang) = 38.2 m2; with 0.3 m gable overhang = 42.1 m2
+  check ok: about 40 m2 sheathing
+  rise at ridge over 2.5 m run = 1.250 m
+
+== 2. Rafter check, load measured on horizontal projection: w_h = (S + D/cos) * spacing; M = w_h Lh^2/8 for any pitch
+  Original s3.3 table check: Ss 2.0 kPa plus D 0.5 kPa (50 kg/m2 on slope), Cb 1.0. Bending span, deflection span (L/180)
+  50x150 @400: w_h 1.02 kN/m  bending 2.71 m  defl L/180 3.04 m  original 2.7 m  ratio orig/bending 1.00
+  check ok: 50x150@0.4 original span within 3% of bending span
+  50x150 @600: w_h 1.54 kN/m  bending 2.21 m  defl L/180 2.66 m  original 2.2 m  ratio orig/bending 1.00
+  check ok: 50x150@0.6 original span within 3% of bending span
+  50x200 @400: w_h 1.02 kN/m  bending 3.61 m  defl L/180 4.06 m  original 3.5 m  ratio orig/bending 0.97
+  check ok: 50x200@0.4 original span within 3% of bending span
+  50x200 @600: w_h 1.54 kN/m  bending 2.95 m  defl L/180 3.54 m  original 2.9 m  ratio orig/bending 0.98
+  check ok: 50x200@0.6 original span within 3% of bending span
+  50x250 @400: w_h 1.02 kN/m  bending 4.51 m  defl L/180 5.07 m  original 4.4 m  ratio orig/bending 0.98
+  check ok: 50x250@0.4 original span within 3% of bending span
+  50x250 @600: w_h 1.54 kN/m  bending 3.68 m  defl L/180 4.43 m  original 3.6 m  ratio orig/bending 0.98
+  check ok: 50x250@0.6 original span within 3% of bending span
+  Same with Ss 2.5 kPa (top of original 1.5-2.5 range)
+  50x150 @400: bending 2.48 m   original 2.7 m   original/bending 1.09
+  50x150 @600: bending 2.02 m   original 2.2 m   original/bending 1.09
+  50x200 @400: bending 3.30 m   original 3.5 m   original/bending 1.06
+  50x200 @600: bending 2.70 m   original 2.9 m   original/bending 1.08
+  50x250 @400: bending 4.13 m   original 4.4 m   original/bending 1.07
+  50x250 @600: bending 3.37 m   original 3.6 m   original/bending 1.07
+  Fraction of allowable stress used at the original span (stress ~ L^2): ratio^2 at Ss 2.0
+  50x150 @400: f/Fb = 0.99
+  50x150 @600: f/Fb = 0.99
+  50x200 @400: f/Fb = 0.94
+  50x200 @600: f/Fb = 0.97
+  50x250 @400: f/Fb = 0.95
+  50x250 @600: f/Fb = 0.96
+  Round poles at 600 mm: required top diameter (mm) for the original 2.5 m and 3.5 m spans
+  span 2.5 m: needed D = 135 mm (original says 140 mm top) ; at 80% rule span/0.8: D = 156 mm
+  span 3.5 m: needed D = 169 mm (original says 180 mm top) ; at 80% rule span/0.8: D = 196 mm
+  pole check: 140 mm round, bending span 2.65 m; 180 mm 3.86 m
+  Original deflection test L/180 over 2.7 m = 15.0 mm
+  check ok: 15 mm
+  Rafter bending span, aspen cut by one third: 50x200@400 -> 2.41 m
+
+== 3. Rafter thrust and ceiling-tie force (pair, no ridge beam): V = w a, H = w a^2/(2 h), a = half span, h = rise
+  half-span 2.5 m, spacing 0.6 m: w 1.54 kN/m, V 3.84 kN, tie tension H 3.84 kN (391 kgf); per metre of wall H/sp = 6.40 kN/m
+  check ok: H formula
+  half-span 2.5 m, spacing 0.4 m: w 1.02 kN/m, V 2.56 kN, tie tension H 2.56 kN (261 kgf); per metre of wall H/sp = 6.40 kN/m
+  check ok: H formula
+  half-span 3.0 m, spacing 0.6 m: w 1.54 kN/m, V 4.61 kN, tie tension H 4.61 kN (470 kgf); per metre of wall H/sp = 7.68 kN/m
+  check ok: H formula
+  H is independent of rise only through a/rise: 6:12 gives H = w a (since rise = a/2). Steeper pitch, smaller H:
+  3:12  H 7.55 kN
+  6:12  H 3.84 kN
+  9:12  H 2.62 kN
+  12:12  H 2.03 kN
+
+  Wall without ties: rafter pair spacing 0.6 m gives H/m = 6.40 kN/m acting at wall top, h = 2.4 m
+  45 cm cob, light roof reaction R=5.3: N 23.7 kN/m, M at base 15.4 kN.m/m, e = 0.65 m vs kern B/6 with B=0.60: 0.10 m; vs wall half-thickness 0.225 m
+  check ok: untied wall: thrust puts resultant outside footing kern
+  check ok: resultant even outside the wall thickness: overturning
+  Wall WITH the tie: H is resisted within the roof; wall gets only vertical N (Ch2).
+  Tie capacity: joist 38x184 net after lap/notch (assume 60% of area): tension allow 2.0 MPa (ASSUMED) -> 8.4 kN versus H 3.84 kN: member is not the limit; the end CONNECTION is.
+  Peg shear (assumed 20 mm oak peg, double shear, 8 MPa ASSUMED): capacity per peg = 5.03 kN; pegs for H at factor 2: 1.5 (round up; at least 3 recommended; proof test)
+
+== 4. Ceiling joists carrying ceiling + fill (Vol6 s3.3: 50x200 @400-600 'about 5 m' with 60 kg/m2 fill)
+  fill 61 kg/m2 (0.6 kPa), spacing 0.4: q 1.05 kPa  bending 5.63 m  L/240 5.34 m  L/360 4.67 m  shear 15.87 m
+  fill 61 kg/m2 (0.6 kPa), spacing 0.6: q 1.05 kPa  bending 4.60 m  L/240 4.67 m  L/360 4.08 m  shear 10.58 m
+  fill 122 kg/m2 (1.2 kPa), spacing 0.4: q 1.65 kPa  bending 4.49 m  L/240 4.59 m  L/360 4.01 m  shear 10.10 m
+  fill 122 kg/m2 (1.2 kPa), spacing 0.6: q 1.65 kPa  bending 3.67 m  L/240 4.01 m  L/360 3.51 m  shear 6.73 m
+  Fill needing depth: 40 cm shavings 40-60 kg/m2 (Vol6); ceiling joist 200 mm holds 20 cm; cross layer needed (s3.9).
+  Min joist depth for 5 m at 400 mm, q=1.05 kPa+0 (bending): d = 177.0 mm; for L/240: 187.0 mm
+
+== 5. Raised heel: space under rafters, fill depth and R along the eaves strip (Vol6 s3.9)
+  distance in from wall (cm) where 45 cm clear height is reached with 10 cm heel: 70.0
+  check ok: original 70 cm
+  Full-depth: 40 cm at R 2.0/in = R-31 (+1) -> U 0.175 W/m2K
+  heel 10 cm: mean U over outer 70 cm strip = 0.392 W/m2K (2.2x full); extra loss on 2 x 6 m x 0.7 m = 88 W at dT 48 K
+  heel 25 cm: mean U over outer 70 cm strip = 0.212 W/m2K (1.2x full); extra loss on 2 x 6 m x 0.7 m = 15 W at dT 48 K
+  heel 30 cm: mean U over outer 70 cm strip = 0.193 W/m2K (1.1x full); extra loss on 2 x 6 m x 0.7 m = 8 W at dT 48 K
+  heel 45 cm: mean U over outer 70 cm strip = 0.175 W/m2K (1.0x full); extra loss on 2 x 6 m x 0.7 m = 0 W at dT 48 K
+  check ok: taller heel gives smaller loss
+  Loss of whole ceiling at full depth (30 m2, R-50 original) =  164 W (original table: 165 W)
+
+== 6. Wind uplift on the roof (planning): q = 0.5 rho v^2, suction p = q Cp (Cp ASSUMED), dead load resists
+  v 100 km/h = 27.8 m/s: q 463 Pa; suction coeff 1.0: p 0.46 kPa
+  v 100 km/h = 27.8 m/s: q 463 Pa; suction coeff 1.5: p 0.69 kPa
+  v 130 km/h = 36.1 m/s: q 782 Pa; suction coeff 1.0: p 0.78 kPa
+  v 130 km/h = 36.1 m/s: q 782 Pa; suction coeff 1.5: p 1.17 kPa
+  roof D 0.5 kPa, Cp 1.0, 100 km/h: net uplift 0.16 kPa; per rafter (trib 1.91 m2) 0.31 kN (32 kgf)
+  roof D 0.5 kPa, Cp 1.5, 100 km/h: net uplift 0.39 kPa; per rafter (trib 1.91 m2) 0.75 kN (77 kgf)
+  roof D 0.3 kPa, Cp 1.0, 100 km/h: net uplift 0.28 kPa; per rafter (trib 1.91 m2) 0.54 kN (55 kgf)
+  roof D 0.3 kPa, Cp 1.5, 100 km/h: net uplift 0.51 kPa; per rafter (trib 1.91 m2) 0.98 kN (100 kgf)
+  Overhang soffit adds: suction 1.5 q on 0.35 m overhang, per rafter (0.6 m): 0.15 kN (100 km/h)
+  100 km/h, Cp 1.5, D 0.5: per rafter uplift 0.75 kN (77 kgf); per metre of eave wall (rafters at 0.6 m) 1.26 kN/m
+  130 km/h, Cp 1.5, D 0.5: per rafter uplift 1.67 kN (170 kgf); per metre of eave wall (rafters at 0.6 m) 2.78 kN/m
+
+== 7. Sod roof poles (Vol6 s3.2.4: sod 150-250 dry, 300+ wet kg/m2, spans under 2.5 m)
+  sod 250 kg/m2 + snow 2.0 kPa, pole spacing 0.3 m, span 2.5 m: load 4.74 kPa, w 1.42 kN/m, min top dia 131 mm; with 80% rule 152 mm
+  sod 250 kg/m2 + snow 2.0 kPa, pole spacing 0.5 m, span 2.5 m: load 4.74 kPa, w 2.37 kN/m, min top dia 156 mm; with 80% rule 181 mm
+  sod 350 kg/m2 + snow 2.0 kPa, pole spacing 0.3 m, span 2.5 m: load 5.84 kPa, w 1.75 kN/m, min top dia 141 mm; with 80% rule 163 mm
+  sod 350 kg/m2 + snow 2.0 kPa, pole spacing 0.5 m, span 2.5 m: load 5.84 kPa, w 2.92 kN/m, min top dia 167 mm; with 80% rule 194 mm
+  sod 450 kg/m2 + snow 2.0 kPa, pole spacing 0.3 m, span 2.5 m: load 6.93 kPa, w 2.08 kN/m, min top dia 149 mm; with 80% rule 173 mm
+  sod 450 kg/m2 + snow 2.0 kPa, pole spacing 0.5 m, span 2.5 m: load 6.93 kPa, w 3.47 kN/m, min top dia 177 mm; with 80% rule 205 mm
+
+== 8. Sleeping-loft floor joists 50x200 @400, load 2.0 kPa + 0.5 dead (Vol6 s3.10: up to about 3 m)
+  bending 3.65 m, L/240 4.00 m, shear 6.67 m; 80% rule 2.92 m
+  check ok: 3 m below bending limit
+  check ok: but 3 m is more than 80% of bending span (marginal)
+
+== 9. Re-check of Vol6 s2.2 / 2.3 heat budget
+  walls 668, ceiling 164, floor 150, windows 274, door 154, air 588, total 1997 W
+  check ok: total ~2,000 W
+  Gross wall area 22 m x 2.4 = 52.8 less openings 2 + 1.6 = 49.199999999999996 (original 49)
+  air leakage share: 29 %
+  rho*cp/3600 = 0.335 Wh/m3K (original 0.34)
+  UA with floor at its own dT 13 K: 50.0 W/K ; original quoted 2000/48 = 41.6 W/K
+  original 41.7 W/K: 5192 kWh/yr, 2163 kg dry wood at 4 kWh/kg x 0.6 = 2.16 t
+  floor at own dT (50.0 W/K): 6242 kWh/yr, 2601 kg dry wood at 4 kWh/kg x 0.6 = 2.60 t
+  Saving checks: halve leakage 294 W; shutters R-4 on 2 m2 183 W; walls R-20->R-30 223 W; ceiling R-30->R-50 109 W
+  Ceiling R-30 -> R-50 vs original 105 W: arithmetic gives 109 W
+  Window vs wall per area: 10.0 x (original 'about ten times')
+
+ALL CHECKS PASSED
