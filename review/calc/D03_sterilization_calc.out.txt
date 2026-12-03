@@ -1,0 +1,80 @@
+IF97 check p_sat(300 K)=0.00353658941 MPa vs 0.00353658941
+IF97 check p_sat(500 K)=2.63889776 MPa vs 2.63889776
+IF97 check p_sat(600 K)=12.3443146 MPa vs 12.3443146
+check T_sat(101.325 kPa)=99.97 C vs table 99.97 -> diff +0.00
+check T_sat(200.000 kPa)=120.21 C vs table 120.21 -> diff +0.00
+check T_sat(300.000 kPa)=133.53 C vs table 133.52 -> diff +0.01
+
+T1 altitude -> ambient pressure, open-pot boiling point, gauge needed for 121.1 C
+Psat(121.1 C)=205.7 kPa abs
+h=   0 m Patm= 101.3 kPa boil=100.0 C  gauge needed=104.4 kPa = 15.1 psi
+h= 300 m Patm=  97.8 kPa boil= 99.0 C  gauge needed=107.9 kPa = 15.7 psi
+h= 650 m Patm=  93.8 kPa boil= 97.8 C  gauge needed=111.9 kPa = 16.2 psi
+h=1000 m Patm=  89.9 kPa boil= 96.6 C  gauge needed=115.8 kPa = 16.8 psi
+h=1050 m Patm=  89.3 kPa boil= 96.5 C  gauge needed=116.4 kPa = 16.9 psi
+h=1500 m Patm=  84.6 kPa boil= 95.0 C  gauge needed=121.1 kPa = 17.6 psi
+h=2000 m Patm=  79.5 kPa boil= 93.3 C  gauge needed=126.2 kPa = 18.3 psi
+h=3000 m Patm=  70.1 kPa boil= 90.0 C  gauge needed=135.6 kPa = 19.7 psi
+
+T2 fixed-weight cooker: regulator set for 15 psi gauge = 103.4 kPa
+h=   0 m abs= 204.7 kPa T=121.0 C L=0.967  hold for F0=15:  15.5 min; F0=30:  31.0 min
+h= 650 m abs= 197.2 kPa T=119.8 C L=0.735  hold for F0=15:  20.4 min; F0=30:  40.8 min
+h=1050 m abs= 192.8 kPa T=119.0 C L=0.624  hold for F0=15:  24.1 min; F0=30:  48.1 min
+h=1500 m abs= 188.0 kPa T=118.3 C L=0.520  hold for F0=15:  28.8 min; F0=30:  57.7 min
+h=2000 m abs= 182.9 kPa T=117.4 C L=0.428  hold for F0=15:  35.1 min; F0=30:  70.1 min
+h=3000 m abs= 173.5 kPa T=115.8 C L=0.294  hold for F0=15:  51.1 min; F0=30: 102.1 min
+
+T3 lethal rate L=10^((T-121.1)/10)
+T= 100.0 L=   0.00776  minutes needed for F0=15:   1932.37
+T= 105.0 L=   0.02455  minutes needed for F0=15:    611.07
+T= 110.0 L=   0.07762  minutes needed for F0=15:    193.24
+T= 115.0 L=   0.24547  minutes needed for F0=15:     61.11
+T= 118.0 L=   0.48978  minutes needed for F0=15:     30.63
+T= 120.0 L=   0.77625  minutes needed for F0=15:     19.32
+T= 121.1 L=   1.00000  minutes needed for F0=15:     15.00
+T= 123.0 L=   1.54882  minutes needed for F0=15:      9.68
+T= 125.0 L=   2.45471  minutes needed for F0=15:      6.11
+T= 130.0 L=   7.76247  minutes needed for F0=15:      1.93
+T= 132.0 L=  12.30269  minutes needed for F0=15:      1.22
+T= 134.0 L=  19.49845  minutes needed for F0=15:      0.77
+
+W1 boiling water 100 C: F0=15 needs 1932 min = 32.2 h; 30 needs 64.4 h
+W1b open pot at 650 m: boil 97.8 C
+
+T4 log reductions N=F0/D121 ; D121 1.5, 2.5, 3.0 (sources: 1.5-3.0)
+D=1.5: F0=15 -> 10.0 logs; F0=30 -> 20.0 logs; minutes for 12 logs = 18.0
+D=2.5: F0=15 -> 6.0 logs; F0=30 -> 12.0 logs; minutes for 12 logs = 30.0
+D=3.0: F0=15 -> 5.0 logs; F0=30 -> 10.0 logs; minutes for 12 logs = 36.0
+
+T5 CDC dry heat pairs: implied z between neighbours (empirical, not one z)
+170 C 60 min -> 160 C 120 min: time ratio 2.000, z=33.2 C
+160 C 120 min -> 150 C 150 min: time ratio 1.250, z=103.2 C
+
+W2 heat-up lag, Newtonian: T=Ts-(Ts-T0)exp(-t/tau) ; Ts=121.1, T0=20, tau=8 min ASSUMED
+t= 0 min T=20.0
+t= 5 min T=67.0
+t=10 min T=92.1
+t=15 min T=105.6
+t=20 min T=112.8
+t=25 min T=116.7
+t=30 min T=118.7
+t=40 min T=120.4
+time to within 0.5 C of steam temperature: 42.5 min (analytic 42.5)
+F0 accumulated in first 30 min of ramp (trapezoid, 0.5 min step): 4.05
+Hold needed after 30 min at 121.1 for total F0=15 would be 11.0 min
+
+T6 worked F0 table from logged readings (every 2 min, C): example log
+F0 (trapezoid, 2 min) for example log = 24.00 min (readings 19)
+
+T7 dead-weight regulator: m = P_gauge*A/g ; P=15 psi
+orifice d=2 mm A=3.142 mm2 force=0.325 N mass=33.1 g
+orifice d=3 mm A=7.069 mm2 force=0.731 N mass=74.5 g
+orifice d=4 mm A=12.566 mm2 force=1.300 N mass=132.5 g
+orifice d=5 mm A=19.635 mm2 force=2.031 N mass=207.1 g
+same, 10 psi (68.9 kPa) d=3 mm: 49.7 g
+
+W3 energy to bring 5 L water + 1.5 kg steel pot from 20 to 121 C (latent to make steam ignored except 0.15 kg)
+Q = 2520 kJ
+wood 15 MJ/kg ASSUMED, stove eff 10% -> 1.68 kg wood heat-up (plus holding losses not included)
+wood 15 MJ/kg ASSUMED, stove eff 20% -> 0.84 kg wood heat-up (plus holding losses not included)
+wood 15 MJ/kg ASSUMED, stove eff 30% -> 0.56 kg wood heat-up (plus holding losses not included)
