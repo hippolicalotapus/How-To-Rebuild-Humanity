@@ -1,0 +1,36 @@
+5.0% bleach: 2.00 L per 1000 L for 100 mg/L; 4.00 L for 200 mg/L
+5.25% bleach: 1.90 L per 1000 L for 100 mg/L; 3.81 L for 200 mg/L
+8.25% bleach: 1.21 L per 1000 L for 100 mg/L; 2.42 L for 200 mg/L
+4.8 L of 5% per 1000 L -> 240.0 mg/L (not 100)
+4.8 L of 5% gives 100 mg/L in 2.4 m3 -> 2400.0 L
+T= 0 RH=100 exact=  0.00 approx=  0.00 err=+0.00
+T= 0 RH= 80 exact= -3.04 approx= -4.00 err=-0.96
+T= 0 RH= 60 exact= -6.85 approx= -8.00 err=-1.15
+T= 0 RH= 50 exact= -9.20 approx=-10.00 err=-0.80
+T= 0 RH= 40 exact=-12.01 approx=-12.00 err=+0.01
+T= 0 RH= 30 exact=-15.54 approx=-14.00 err=+1.54
+T=10 RH=100 exact= 10.00 approx= 10.00 err=+0.00
+T=10 RH= 80 exact=  6.71 approx=  6.00 err=-0.71
+T=10 RH= 60 exact=  2.59 approx=  2.00 err=-0.59
+T=10 RH= 50 exact=  0.05 approx=  0.00 err=-0.05
+T=10 RH= 40 exact= -2.99 approx= -2.00 err=+0.99
+T=10 RH= 30 exact= -6.80 approx= -4.00 err=+2.80
+T=20 RH=100 exact= 20.00 approx= 20.00 err=-0.00
+T=20 RH= 80 exact= 16.44 approx= 16.00 err=-0.44
+T=20 RH= 60 exact= 12.00 approx= 12.00 err=+0.00
+T=20 RH= 50 exact=  9.26 approx= 10.00 err=+0.74
+T=20 RH= 40 exact=  5.99 approx=  8.00 err=+2.01
+T=20 RH= 30 exact=  1.89 approx=  6.00 err=+4.11
+T=30 RH=100 exact= 30.00 approx= 30.00 err=-0.00
+T=30 RH= 80 exact= 26.17 approx= 26.00 err=-0.17
+T=30 RH= 60 exact= 21.39 approx= 22.00 err=+0.61
+T=30 RH= 50 exact= 18.45 approx= 20.00 err=+1.55
+T=30 RH= 40 exact= 14.93 approx= 18.00 err=+3.07
+T=30 RH= 30 exact= 10.54 approx= 16.00 err=+5.46
+outdoor 400: Q=4.52 L/s, ACH=0.565
+outdoor 420: Q=4.54 L/s, ACH=0.568
+bloom/ore=28.0%  charcoal/bloom=3.90
+bloom/ore=34.9%  charcoal/bloom=4.41
+bloom/ore=29.6%  charcoal/bloom=7.04
+5.08 7.62
+1524.0 1981.2
