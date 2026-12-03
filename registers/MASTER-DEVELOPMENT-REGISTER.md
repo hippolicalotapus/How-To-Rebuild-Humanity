@@ -38,3 +38,6 @@ See registers/CORRECTION-REGISTER.md and registers/VERIFICATION-REGISTER.md. Thi
 3. Integrate corrected A01 water chapter text additively, keeping originals and local full instructions.
 4. Produce planned plates T88-A, T88-B, then W-01 to W-04 once corrections are settled.
 5. Begin Phase 2 (B03 Temperate continental and prairies, B02 Boreal first, given the Alberta baseline) only after A01–A10 integration is on track.
+
+## Decision 2026-12-03 (DECISION-001)
+Collection D scope settled: the ten volumes in the master brief (D01–D10). PROJECT-MANDATE.md's "nine editions" is superseded on count only; COLLECTION-ARCHITECTURE.md's optional D items are folded into D01/D03/D05/D06/D09, A07, A08 and A10. B01–B11 and C01–C13 proposed chapter lists are approved as working plans, amendable by addition, with no duplication of A volumes, protective-only C content and unchanged phase order. See handoffs/decisions/DECISION-001-collection-d-scope-and-bc-chapter-lists.md. The scope-conflict table above is kept as history.
