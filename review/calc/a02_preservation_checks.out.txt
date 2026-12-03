@@ -1,0 +1,164 @@
+== P1 water activity of salt brine (brine phase only; other solutes ignored, which OVERSTATES aw = conservative) ==
+brine-phase salt  3.00 % w/w  molality  0.53  aw 0.9826
+brine-phase salt  5.00 % w/w  molality  0.90  aw 0.9702
+brine-phase salt  8.00 % w/w  molality  1.49  aw 0.9499
+brine-phase salt 10.00 % w/w  molality  1.90  aw 0.9352
+brine-phase salt 12.00 % w/w  molality  2.33  aw 0.9191
+brine-phase salt 15.00 % w/w  molality  3.02  aw 0.8924
+brine-phase salt 18.00 % w/w  molality  3.76  aw 0.8618
+brine-phase salt 20.00 % w/w  molality  4.28  aw 0.8393
+brine-phase salt 22.00 % w/w  molality  4.83  aw 0.8150
+brine-phase salt 24.00 % w/w  molality  5.40  aw 0.7883
+brine-phase salt 26.47 % w/w  molality  6.16  aw 0.7527
+PASS aw at 1 mol/kg (published ~0.9669): got 0.9668 want 0.9669 tol 0.002
+PASS aw saturated NaCl vs FDA slush ~0.753-0.758: got 0.7527 want 0.7550 tol 0.01
+PASS 12 % NaCl inside the 0.95-0.91 band (K-State): got 0.9191 want 0.9300 tol 0.02
+PASS 10 % brine phase near botulinum limit 0.93-0.94: got 0.9352 want 0.9350 tol 0.01
+Brine-phase salt needed for an aw target:
+  aw 0.96:  6.54 % w/w (1.20 mol/kg)
+  aw 0.94:  9.36 % w/w (1.77 mol/kg)
+  aw 0.93: 10.67 % w/w (2.04 mol/kg)
+  aw 0.90: 14.18 % w/w (2.83 mol/kg)
+  aw 0.86: 18.17 % w/w (3.80 mol/kg)
+  aw 0.85: 19.07 % w/w (4.03 mol/kg)
+PASS S for aw 0.85 ~19-20 %: got 0.1907 want 0.1950 tol 0.015
+PASS S for aw 0.94 ~9.5 %: got 0.0936 want 0.0950 tol 0.01
+
+== P2 salt dose: equilibrium (brine-phase) salt from salt added per kg of raw lean meat ==
+salt  2 % of raw weight (20 g/kg): fresh-weight brine phase  2.70 % -> aw 0.9843
+salt  3 % of raw weight (30 g/kg): fresh-weight brine phase  4.00 % -> aw 0.9764
+salt  4 % of raw weight (40 g/kg): fresh-weight brine phase  5.26 % -> aw 0.9685
+salt  5 % of raw weight (50 g/kg): fresh-weight brine phase  6.49 % -> aw 0.9603
+salt 10 % of raw weight (100 g/kg): fresh-weight brine phase 12.20 % -> aw 0.9174
+salt 15 % of raw weight (150 g/kg): fresh-weight brine phase 17.24 % -> aw 0.8699
+PASS 3 % salt alone is NOT preservative: got 0.0400 want 0.0400 tol 0.001
+salt per kg raw meat for brine phase to reach aw 0.94 WITHOUT drying: 74 g (7.4 % of weight)
+... for aw 0.85 WITHOUT drying: 170 g (17.0 % of weight)  (too salty to eat; drying must share the work)
+
+== P3 salt + drying designs, per 1000 g raw lean (water 720, solids 280, protein 210) ==
+salt  20 g, aw<= 0.94: remaining water  193.8 g, product  493.8 g (49.4 % of raw), salt  4.1 % of product, water 39.2 %, moisture:protein 0.92
+salt  20 g, aw<= 0.85: remaining water   84.9 g, product  384.9 g (38.5 % of raw), salt  5.2 % of product, water 22.0 %, moisture:protein 0.40
+salt  30 g, aw<= 0.94: remaining water  290.6 g, product  600.6 g (60.1 % of raw), salt  5.0 % of product, water 48.4 %, moisture:protein 1.38
+salt  30 g, aw<= 0.85: remaining water  127.3 g, product  437.3 g (43.7 % of raw), salt  6.9 % of product, water 29.1 %, moisture:protein 0.61
+salt  40 g, aw<= 0.94: remaining water  387.5 g, product  707.5 g (70.8 % of raw), salt  5.7 % of product, water 54.8 %, moisture:protein 1.85
+salt  40 g, aw<= 0.85: remaining water  169.7 g, product  489.7 g (49.0 % of raw), salt  8.2 % of product, water 34.7 %, moisture:protein 0.81
+salt  50 g, aw<= 0.94: remaining water  484.4 g, product  814.4 g (81.4 % of raw), salt  6.1 % of product, water 59.5 %, moisture:protein 2.31
+salt  50 g, aw<= 0.85: remaining water  212.1 g, product  542.1 g (54.2 % of raw), salt  9.2 % of product, water 39.1 %, moisture:protein 1.01
+salt  60 g, aw<= 0.94: remaining water  581.3 g, product  921.3 g (92.1 % of raw), salt  6.5 % of product, water 63.1 %, moisture:protein 2.77
+salt  60 g, aw<= 0.85: remaining water  254.6 g, product  594.6 g (59.5 % of raw), salt 10.1 % of product, water 42.8 %, moisture:protein 1.21
+salt  80 g, aw<= 0.85: remaining water  339.4 g, product  699.4 g (69.9 % of raw), salt 11.4 % of product, water 48.5 %, moisture:protein 1.62
+salt 100 g, aw<= 0.85: remaining water  424.3 g, product  804.3 g (80.4 % of raw), salt 12.4 % of product, water 52.8 %, moisture:protein 2.02
+PASS 40 g salt, aw 0.85: moisture:protein ratio: got 0.8082 want 0.7900 tol 0.03
+PASS 40 g salt, aw 0.85: product mass: got 489.7122 want 489.8000 tol 0.5
+PASS water balance: removed + remaining = 720: got 720.0000 want 720.0000 tol 1e-09
+PASS mass balance: raw - water removed + salt = product: got 489.7122 want 489.7122 tol 1e-09
+
+== P4 pure drying, no salt: water to remove to reach a moisture:protein ratio (MPR; ASSUMED target from memory of a US FSIS jerky guideline, not read this run) ==
+MPR 0.75: remaining water 157.5 g, yield 43.8 % of raw weight, moisture 36.0 % wet basis
+MPR 0.50: remaining water 105.0 g, yield 38.5 % of raw weight, moisture 27.3 % wet basis
+MPR 0.30: remaining water  63.0 g, yield 34.3 % of raw weight, moisture 18.4 % wet basis
+PASS yield at MPR 0.5: got 38.5000 want 38.5000 tol 0.05
+Weigh-out target: raw strips 2.000 kg at 72 % water, no salt, MPR 0.5 -> 770.0 g
+PASS weigh-out target: got 770.0000 want 770.0000 tol 1e-09
+
+== P5 salt diffusion to the centre of a slab (both faces held at full strength; ASSUMED D) ==
+Fourier number for centre at 50 %: 0.3787; at 90 %: 1.0311
+PASS Fo50 by hand one-term: got 0.3787 want 0.3790 tol 0.003
+PASS Fo90 by hand one-term: got 1.0311 want 1.0310 tol 0.003
+days for centre to reach 90 % of surface salt, by half-thickness L and D (m2/s):
+L(cm) thickness  D=0.5e-10  D=1e-10  D=2e-10
+ 1.0    2.0 cm      23.9      11.9      6.0
+ 1.2    2.5 cm      37.3      18.6      9.3
+ 2.5    5.0 cm     149.2      74.6     37.3
+ 5.0   10.0 cm     596.7     298.4    149.2
+ 7.5   15.0 cm    1342.6     671.3    335.6
+PASS 5 cm half-thickness, D 1e-10, days (hand 1.031*0.0025/1e-10/86400): got 298.3521 want 298.3000 tol 1.0
+PASS time scales as L^2 (doubling L -> 4x): got 4.0000 want 4.0000 tol 1e-09
+(Surface salting never holds the surface at full strength for long, so real times are LONGER; slice thin.)
+
+== P6 drying time scales with thickness (falling-rate, diffusion-limited upper bound) ==
+strip  3 mm thick:  1.00 x the time of a 3 mm strip (upper bound, exponent 2; constant-rate drying lowers it)
+strip  4 mm thick:  1.78 x the time of a 3 mm strip (upper bound, exponent 2; constant-rate drying lowers it)
+strip  6 mm thick:  4.00 x the time of a 3 mm strip (upper bound, exponent 2; constant-rate drying lowers it)
+strip  9 mm thick:  9.00 x the time of a 3 mm strip (upper bound, exponent 2; constant-rate drying lowers it)
+strip 12 mm thick: 16.00 x the time of a 3 mm strip (upper bound, exponent 2; constant-rate drying lowers it)
+PASS 6 mm = 4x 3 mm: got 4.0000 want 4.0000 tol 1e-09
+
+== P7 brine and dry-pack recipes by weight ==
+ 5.00 % brine:   52.6 g salt per kg water (per litre at ~20 C, water 1.00 kg)
+10.00 % brine:  111.1 g salt per kg water (per litre at ~20 C, water 1.00 kg)
+15.00 % brine:  176.5 g salt per kg water (per litre at ~20 C, water 1.00 kg)
+20.00 % brine:  250.0 g salt per kg water (per litre at ~20 C, water 1.00 kg)
+26.47 % brine:  360.0 g salt per kg water (per litre at ~20 C, water 1.00 kg)
+PASS 15 % brine g/kg water: got 176.4706 want 176.4700 tol 0.01
+Brine that is diluted by meat water: 10 kg strips (7.2 kg water) in 8 kg brine at 20 % -> salt 1600 g;
+equilibrium brine strength if NO salt enters meat (upper bound on dilution): 10.5 %
+PASS dilution bound by hand 1600/15200: got 0.1053 want 0.1053 tol 0.0002
+
+== P8 freezing point of brine (ASSUMED recalled points; eutectic 23.3 % at -21.1 C) ==
+  5.0 % brine freezes near   -3.0 C
+ 10.0 % brine freezes near   -6.0 C
+ 15.0 % brine freezes near  -10.9 C
+ 20.0 % brine freezes near  -16.5 C
+ 23.3 % brine freezes near  -21.1 C
+PASS 15 % interpolated point: got -10.9000 want -10.9000 tol 1e-09
+
+== P9 pemmican arithmetic (dried lean + rendered fat), energy by Atwater 4/9/4 kcal/g ==
+1 kg raw lean -> 311 g dried meat at 10 % water (31.1 % yield); protein 67.5 %, fat 9.6 %; energy 3.57 kcal/g
+1:1 by weight pemmican: 6.24 kcal/g = 26.1 kJ/g; protein 33.8 % of mass, 21.6 % of energy
+PASS pemmican energy by hand 0.5*3.57+0.5*8.91: got 6.2389 want 6.2400 tol 0.02
+2000 kcal/day: 321 g pemmican/day (117 kg/yr), raw lean 0.52 kg/day (188 kg/yr), fat 160 g/day
+2500 kcal/day: 401 g pemmican/day (146 kg/yr), raw lean 0.64 kg/day (235 kg/yr), fat 200 g/day
+3000 kcal/day: 481 g pemmican/day (176 kg/yr), raw lean 0.77 kg/day (282 kg/yr), fat 240 g/day
+PASS 2500 kcal -> g/day: got 400.7098 want 400.7098 tol 1e-09
+protein per day at 2500 kcal: 135 g
+Pemmican is NOT a complete diet: no vitamin C and little calcium; see chapter hazards.
+
+== P10 fuel to dry by heat (smoke house or rack by a fire) ==
+100 kg raw to MPR 0.75: water out 56.2 kg; heat efficiency 0.05: wood 169 kg
+100 kg raw to MPR 0.75: water out 56.2 kg; heat efficiency 0.10: wood 85 kg
+100 kg raw to MPR 0.75: water out 56.2 kg; heat efficiency 0.20: wood 42 kg
+100 kg raw to MPR 0.5: water out 61.5 kg; heat efficiency 0.05: wood 185 kg
+100 kg raw to MPR 0.5: water out 61.5 kg; heat efficiency 0.10: wood 93 kg
+100 kg raw to MPR 0.5: water out 61.5 kg; heat efficiency 0.20: wood 46 kg
+PASS wood, MPR .5, eff .10 (hand 61.5*2.26/0.1/15): got 92.6600 want 92.6600 tol 0.05
+
+== P11 household salt budget ==
+50 kg raw meat: salt for 4 % dry-salt design 2.0 kg; for a 10 % brine-phase soak without drying 3.7 kg
+100 kg raw meat: salt for 4 % dry-salt design 4.0 kg; for a 10 % brine-phase soak without drying 7.4 kg
+200 kg raw meat: salt for 4 % dry-salt design 8.0 kg; for a 10 % brine-phase soak without drying 14.9 kg
+PASS 100 kg x 4 %: got 4.0000 want 4.0000 tol 1e-09
+
+== P12 checks of Vol02 Ch3 claims (manuscripts/C02/v02-c03-food-preservation.md, read 2026-12-03) ==
+brine 60 g per kg water = 5.7 % w/w; full equilibrium puts 43 g salt in 1 kg raw (4.3 % of raw weight)
+brine 80 g per kg water = 7.4 % w/w; full equilibrium puts 58 g salt in 1 kg raw (5.8 % of raw weight)
+  strip 3 mm, D 1e-10: hours to centre at 90 % of brine strength   6.4; at 50 %   2.4
+  strip 3 mm, D 2e-10: hours to centre at 90 % of brine strength   3.2; at 50 %   1.2
+  strip 6 mm, D 1e-10: hours to centre at 90 % of brine strength  25.8; at 50 %   9.5
+  strip 6 mm, D 2e-10: hours to centre at 90 % of brine strength  12.9; at 50 %   4.7
+PASS 3 mm strip D1e-10 hours to 90 %: got 6.4444 want 6.4400 tol 0.05
+PASS 6 mm strip D1e-10 hours to 90 % (4x): got 25.7776 want 25.8000 tol 0.1
+  salt 15 g/kg raw, product 15 % moisture: brine-phase  22.4 % -> aw(model) 0.810; MPR 0.25
+  salt 15 g/kg raw, product 20 % moisture: brine-phase  16.9 % -> aw(model) 0.873; MPR 0.35
+  salt 30 g/kg raw, product 15 % moisture: brine-phase  35.4 % -> aw(model) 0.753; MPR 0.26
+  salt 30 g/kg raw, product 20 % moisture: brine-phase  27.9 % -> aw(model) 0.753; MPR 0.37
+  salt 54 g/kg raw, product 15 % moisture: brine-phase  47.8 % -> aw(model) 0.753; MPR 0.28
+  salt 54 g/kg raw, product 20 % moisture: brine-phase  39.3 % -> aw(model) 0.753; MPR 0.40
+PASS 15 g salt, 20 % moisture: brine phase ~16.9 % so aw above 0.85 (model): got 0.1690 want 0.1690 tol 0.002
+salt per kg raw so that 20 %-moisture strips reach model aw 0.85: 17.5 g (1.8 % of raw weight)
+PASS salt for 20 % moisture and aw 0.85: got 17.5315 want 17.5300 tol 0.05
+  3.6.3 bacon 3-4 %: 3 % of weight -> brine phase 4.0 %, aw(model) 0.976
+  3.6.3 bacon 4 %: 4 % of weight -> brine phase 5.3 %, aw(model) 0.968
+  3.6.2 table 8-10 % salt pork: 8 % of weight -> brine phase 10.0 %, aw(model) 0.935
+  3.6.2 10 %: 10 % of weight -> brine phase 12.2 %, aw(model) 0.917
+  3.6.4 box cure 15 %: 15 % of weight -> brine phase 17.2 %, aw(model) 0.870
+  3.6.4 box cure 20 %: 20 % of weight -> brine phase 21.7 %, aw(model) 0.818
+PASS 15 % box cure aw below 0.87: got 0.8699 want 0.8700 tol 0.003
+  3.6.5 brine 100 g salt per kg water = 9.09 % w/w -> aw(model) 0.9420; if 100 g per litre of SOLUTION (density ~1.07 assumed) water = 970 g -> 0.0935 of solution, brine phase 9.35 %
+PASS 100 g/kg water brine aw sits just above the 0.94 botulinum line (model 0.942): got 0.9420 want 0.9420 tol 0.002
+  D 1.0e-10: 2.5 cm slab centre 50 % at   6.8 d, 90 % at  18.6 d;  4 cm slab 50 % at  17.5 d
+  D 1.5e-10: 2.5 cm slab centre 50 % at   4.6 d, 90 % at  12.4 d;  4 cm slab 50 % at  11.7 d
+  D 2.0e-10: 2.5 cm slab centre 50 % at   3.4 d, 90 % at   9.3 d;  4 cm slab 50 % at   8.8 d
+PASS 7 d per 2.5 cm equals model 50 % point at D 1e-10: got 6.8495 want 6.8500 tol 0.05
+
+FAILED: none

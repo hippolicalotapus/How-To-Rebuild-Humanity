@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480" font-family="sans-serif" font-size="13">
+<title>A02-P09 Water activity of salt brine vs brine-phase salt</title><desc>Curve of water activity against percent salt in the water phase, with the 0.94 botulinum and 0.85 control lines. Model plus ASSUMED osmotic coefficients.</desc>
+<rect width="720" height="480" fill="#fff"/>
+<text x="360.0" y="28" text-anchor="middle" font-size="16" font-weight="bold">A02-P09  Water activity of salt water vs salt in the water phase</text>
+<rect x="80" y="60" width="600" height="340" fill="none" stroke="#000"/>
+<line x1="80.0" y1="400" x2="80.0" y2="405" stroke="#000"/><text x="80.0" y="420" text-anchor="middle">0</text>
+<line x1="146.66666666666666" y1="400" x2="146.66666666666666" y2="405" stroke="#000"/><text x="146.66666666666666" y="420" text-anchor="middle">3</text>
+<line x1="213.33333333333331" y1="400" x2="213.33333333333331" y2="405" stroke="#000"/><text x="213.33333333333331" y="420" text-anchor="middle">6</text>
+<line x1="280.0" y1="400" x2="280.0" y2="405" stroke="#000"/><text x="280.0" y="420" text-anchor="middle">9</text>
+<line x1="346.66666666666663" y1="400" x2="346.66666666666663" y2="405" stroke="#000"/><text x="346.66666666666663" y="420" text-anchor="middle">12</text>
+<line x1="413.33333333333326" y1="400" x2="413.33333333333326" y2="405" stroke="#000"/><text x="413.33333333333326" y="420" text-anchor="middle">15</text>
+<line x1="480.0" y1="400" x2="480.0" y2="405" stroke="#000"/><text x="480.0" y="420" text-anchor="middle">18</text>
+<line x1="546.6666666666666" y1="400" x2="546.6666666666666" y2="405" stroke="#000"/><text x="546.6666666666666" y="420" text-anchor="middle">21</text>
+<line x1="613.3333333333333" y1="400" x2="613.3333333333333" y2="405" stroke="#000"/><text x="613.3333333333333" y="420" text-anchor="middle">24</text>
+<line x1="680.0" y1="400" x2="680.0" y2="405" stroke="#000"/><text x="680.0" y="420" text-anchor="middle">27</text>
+<line x1="75" y1="386.9230769230769" x2="80" y2="386.9230769230769" stroke="#000"/><text x="72" y="390.9230769230769" text-anchor="end">0.75</text>
+<line x1="75" y1="321.53846153846143" x2="80" y2="321.53846153846143" stroke="#000"/><text x="72" y="325.53846153846143" text-anchor="end">0.80</text>
+<line x1="75" y1="256.1538461538462" x2="80" y2="256.1538461538462" stroke="#000"/><text x="72" y="260.1538461538462" text-anchor="end">0.85</text>
+<line x1="75" y1="190.76923076923072" x2="80" y2="190.76923076923072" stroke="#000"/><text x="72" y="194.76923076923072" text-anchor="end">0.90</text>
+<line x1="75" y1="125.38461538461547" x2="80" y2="125.38461538461547" stroke="#000"/><text x="72" y="129.38461538461547" text-anchor="end">0.95</text>
+<line x1="75" y1="60.0" x2="80" y2="60.0" stroke="#000"/><text x="72" y="64.0" text-anchor="end">1.00</text>
+<polyline points="80.0,60.0 91.1,63.8 102.2,67.6 113.3,71.3 124.4,75.1 135.6,78.9 146.7,82.8 157.8,86.8 168.9,90.8 180.0,94.9 191.1,99.0 202.2,103.2 213.3,107.6 224.4,111.9 235.6,116.4 246.7,121.0 257.8,125.6 268.9,130.3 280.0,135.0 291.1,139.9 302.2,144.8 313.3,149.8 324.4,155.0 335.6,160.4 346.7,165.8 357.8,171.4 368.9,177.0 380.0,182.8 391.1,188.6 402.2,194.6 413.3,200.7 424.4,207.1 435.6,213.5 446.7,220.1 457.8,226.8 468.9,233.7 480.0,240.7 491.1,247.8 502.2,255.1 513.3,262.5 524.4,270.1 535.6,277.8 546.7,285.7 557.8,293.7 568.9,301.9 580.0,310.2 591.1,318.9 602.2,327.8 613.3,336.8 624.4,346.0 635.6,355.4 646.7,365.0 657.8,374.7" fill="none" stroke="#000" stroke-width="2.5"/>
+<line x1="80" y1="138.4615384615385" x2="680" y2="138.4615384615385" stroke="#000" stroke-dasharray="6,4"/><text x="676" y="133.4615384615385" text-anchor="end">0.94  Clostridium botulinum A and B stop (VT FST-485)</text>
+<line x1="80" y1="256.1538461538462" x2="680" y2="256.1538461538462" stroke="#000" stroke-dasharray="2,3"/><text x="88" y="251.1538461538462" text-anchor="start">0.85  regulatory control line (FDA ITG 39)</text>
+<line x1="288.0" y1="400" x2="288.0" y2="138.49394019260677" stroke="#000" stroke-dasharray="1,3"/><text x="288.0" y="394" text-anchor="middle" font-weight="bold">9.4 %</text>
+<line x1="503.77777777777777" y1="400" x2="503.77777777777777" y2="256.0982416157008" stroke="#000" stroke-dasharray="1,3"/><text x="503.77777777777777" y="394" text-anchor="middle" font-weight="bold">19.1 %</text>
+<text x="380.0" y="442" text-anchor="middle">salt in the water phase, % of (salt + water) by weight</text>
+<text transform="translate(22,230.0) rotate(-90)" text-anchor="middle">water activity a_w (25 C)</text>
+<text x="80" y="454" font-size="11">Brine phase only; meat protein and other solutes lower a_w further, so this curve is on the safe side.</text>
+<text x="80" y="469" font-size="11">Not specialist-reviewed. Script a02_preservation_checks.py.</text>
+</svg>

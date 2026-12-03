@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480" font-family="sans-serif" font-size="13">
+<title>A02-P10 Days for salt to reach the centre of a slab of meat</title><desc>Log-log plot of days for centre to reach 90 percent of surface salt versus slab thickness for three assumed diffusion coefficients.</desc>
+<rect width="720" height="480" fill="#fff"/>
+<text x="360.0" y="28" text-anchor="middle" font-size="16" font-weight="bold">A02-P10  Days for salt to reach the middle of a slab (90 % of surface strength)</text>
+<rect x="80" y="60" width="600" height="340" fill="none" stroke="#000"/>
+<line x1="152.9194041412115" y1="400" x2="152.9194041412115" y2="405" stroke="#000"/><text x="152.9194041412115" y="420" text-anchor="middle">2</text>
+<line x1="255.6935319529295" y1="400" x2="255.6935319529295" y2="405" stroke="#000"/><text x="255.6935319529295" y="420" text-anchor="middle">3</text>
+<line x1="385.1736201197795" y1="400" x2="385.1736201197795" y2="405" stroke="#000"/><text x="385.1736201197795" y="420" text-anchor="middle">5</text>
+<line x1="504.30646804707044" y1="400" x2="504.30646804707044" y2="405" stroke="#000"/><text x="504.30646804707044" y="420" text-anchor="middle">8</text>
+<line x1="607.0805958587885" y1="400" x2="607.0805958587885" y2="405" stroke="#000"/><text x="607.0805958587885" y="420" text-anchor="middle">12</text>
+<line x1="680.0" y1="400" x2="680.0" y2="405" stroke="#000"/><text x="680.0" y="420" text-anchor="middle">16</text>
+<line x1="75" y1="400.0" x2="80" y2="400.0" stroke="#000"/><line x1="80" y1="400.0" x2="680" y2="400.0" stroke="#000" stroke-opacity=".15"/><text x="72" y="404.0" text-anchor="end">1</text>
+<line x1="75" y1="297.00184474342797" x2="80" y2="297.00184474342797" stroke="#000"/><line x1="80" y1="297.00184474342797" x2="680" y2="297.00184474342797" stroke="#000" stroke-opacity=".15"/><text x="72" y="301.00184474342797" text-anchor="end">10</text>
+<line x1="75" y1="194.00368948685596" x2="80" y2="194.00368948685596" stroke="#000"/><line x1="80" y1="194.00368948685596" x2="680" y2="194.00368948685596" stroke="#000" stroke-opacity=".15"/><text x="72" y="198.00368948685596" text-anchor="end">100</text>
+<line x1="75" y1="91.00553423028396" x2="80" y2="91.00553423028396" stroke="#000"/><line x1="80" y1="91.00553423028396" x2="680" y2="91.00553423028396" stroke="#000" stroke-opacity=".15"/><text x="72" y="95.00553423028396" text-anchor="end">1000</text>
+<polyline points="80.0,283.8 95.0,278.5 110.0,273.2 125.0,267.9 140.0,262.6 155.0,257.4 170.0,252.1 185.0,246.8 200.0,241.5 215.0,236.2 230.0,230.9 245.0,225.6 260.0,220.3 275.0,215.0 290.0,209.7 305.0,204.4 320.0,199.1 335.0,193.8 350.0,188.5 365.0,183.2 380.0,177.9 395.0,172.6 410.0,167.4 425.0,162.1 440.0,156.8 455.0,151.5 470.0,146.2 485.0,140.9 500.0,135.6 515.0,130.3 530.0,125.0 545.0,119.7 560.0,114.4 575.0,109.1 590.0,103.8 605.0,98.5 620.0,93.2 635.0,87.9 650.0,82.6 665.0,77.3 680.0,72.1" fill="none" stroke="#000" stroke-width="2.2" stroke-dasharray="2,3"/>
+<polyline points="80.0,314.8 95.0,309.5 110.0,304.2 125.0,298.9 140.0,293.7 155.0,288.4 170.0,283.1 185.0,277.8 200.0,272.5 215.0,267.2 230.0,261.9 245.0,256.6 260.0,251.3 275.0,246.0 290.0,240.7 305.0,235.4 320.0,230.1 335.0,224.8 350.0,219.5 365.0,214.2 380.0,208.9 395.0,203.7 410.0,198.4 425.0,193.1 440.0,187.8 455.0,182.5 470.0,177.2 485.0,171.9 500.0,166.6 515.0,161.3 530.0,156.0 545.0,150.7 560.0,145.4 575.0,140.1 590.0,134.8 605.0,129.5 620.0,124.2 635.0,118.9 650.0,113.6 665.0,108.4 680.0,103.1" fill="none" stroke="#000" stroke-width="2.2"/>
+<polyline points="80.0,345.8 95.0,340.5 110.0,335.2 125.0,330.0 140.0,324.7 155.0,319.4 170.0,314.1 185.0,308.8 200.0,303.5 215.0,298.2 230.0,292.9 245.0,287.6 260.0,282.3 275.0,277.0 290.0,271.7 305.0,266.4 320.0,261.1 335.0,255.8 350.0,250.5 365.0,245.2 380.0,240.0 395.0,234.7 410.0,229.4 425.0,224.1 440.0,218.8 455.0,213.5 470.0,208.2 485.0,202.9 500.0,197.6 515.0,192.3 530.0,187.0 545.0,181.7 560.0,176.4 575.0,171.1 590.0,165.8 605.0,160.5 620.0,155.2 635.0,149.9 650.0,144.7 665.0,139.4 680.0,134.1" fill="none" stroke="#000" stroke-width="2.2" stroke-dasharray="7,4"/>
+<line x1="94" y1="80" x2="134" y2="80" stroke="#000" stroke-width="2.2" stroke-dasharray="7,4"/><text x="142" y="84">D = 2e-10 m2/s (fast)</text>
+<line x1="94" y1="100" x2="134" y2="100" stroke="#000" stroke-width="2.2"/><text x="142" y="104">D = 1e-10 m2/s (planning value)</text>
+<line x1="94" y1="120" x2="134" y2="120" stroke="#000" stroke-width="2.2" stroke-dasharray="2,3"/><text x="142" y="124">D = 0.5e-10 m2/s (slow, cold)</text>
+<text x="380.0" y="442" text-anchor="middle">slab thickness, cm (log scale; salt enters from both faces)</text>
+<text transform="translate(22,230.0) rotate(-90)" text-anchor="middle">days (log scale)</text>
+<text x="80" y="454" font-size="11">Time grows as thickness squared: double the thickness, four times the days.</text>
+<text x="80" y="469" font-size="11">D is ASSUMED, not measured here. Not specialist-reviewed.</text>
+</svg>
