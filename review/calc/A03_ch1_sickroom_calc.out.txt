@@ -1,0 +1,162 @@
+== 1. Room volume and air changes per hour (ACH) ==
+small cabin room 3x3x2.4: 21.6 m3
+bedroom 3x4x2.5: 30.0 m3
+tent/sick bay 5x6x2.7: 81.0 m3
+CHECK ok   3x4x2.5 = 30 m3: got 30.0000 want 30.0
+ASSUMPTION: wind-driven flow Q = E*A*U, E = 0.25-0.35 (effectiveness, perpendicular wind). U in m/s, A open area m2.
+A (m2) | U (m/s) | E | Q m3/h | ACH in 30 m3
+  0.10 |     0.5 | 0.25 |      45 |    1.5
+  0.10 |     0.5 | 0.35 |      63 |    2.1
+  0.10 |     1.0 | 0.25 |      90 |    3.0
+  0.10 |     1.0 | 0.35 |     126 |    4.2
+  0.10 |     2.0 | 0.25 |     180 |    6.0
+  0.10 |     2.0 | 0.35 |     252 |    8.4
+  0.25 |     0.5 | 0.25 |     112 |    3.8
+  0.25 |     0.5 | 0.35 |     158 |    5.2
+  0.25 |     1.0 | 0.25 |     225 |    7.5
+  0.25 |     1.0 | 0.35 |     315 |   10.5
+  0.25 |     2.0 | 0.25 |     450 |   15.0
+  0.25 |     2.0 | 0.35 |     630 |   21.0
+  0.50 |     0.5 | 0.25 |     225 |    7.5
+  0.50 |     0.5 | 0.35 |     315 |   10.5
+  0.50 |     1.0 | 0.25 |     450 |   15.0
+  0.50 |     1.0 | 0.35 |     630 |   21.0
+  0.50 |     2.0 | 0.25 |     900 |   30.0
+  0.50 |     2.0 | 0.35 |    1260 |   42.0
+CHECK ok   window 0.5 m2, 1 m/s, E 0.3: Q = 540 m3/h: got 540.0000 want 540.0
+CHECK ok   -> 18 ACH in 30 m3: got 18.0000 want 18.0
+CHECK ok   0.25 m2, 1 m/s, E 0.30: 270 m3/h: got 270.0000 want 270.0
+CHECK ok   -> 9.0 ACH: got 9.0000 want 9.0
+CHECK ok   0.1 m2, 0.5 m/s, E 0.25 -> 45 m3/h: got 45.0000 want 45.0
+Tightly shut winter room, ASSUMPTION 0.3-1 ACH leakage.
+
+== 2. Clearance time after airing: fraction left = exp(-ACH*t) ==
+ACH | t for 90% | 99% | 99.9% removed (minutes)
+  0.5 |       276 |    553 |     829
+  1.0 |       138 |    276 |     414
+  3.0 |        46 |     92 |     138
+  6.0 |        23 |     46 |      69
+ 12.0 |        12 |     23 |      35
+ 18.0 |         8 |     15 |      23
+CHECK ok   12 ACH, 99% removed = 23.0 min: got 23.0259 want 23.03
+CHECK ok   0.5 ACH, 99% removed = 552.6 min (hand: ln100=4.60517; /0.5 = 9.2103 h): got 552.6204 want 552.62
+10 minutes at 18 ACH leaves fraction 0.0498
+10 minutes at 6 ACH leaves fraction 0.3679
+
+== 3. Heat cost of airing a room in winter ==
+dT 20 C: one full air change of 30 m3 = 0.72 MJ = 0.201 kWh
+dT 35 C: one full air change of 30 m3 = 1.27 MJ = 0.352 kWh
+dT 50 C: one full air change of 30 m3 = 1.81 MJ = 0.502 kWh
+CHECK ok   one air change at dT 35: 1.267 MJ: got 1.2663 want 1.2663
+ASSUMPTION: dry wood 15 MJ/kg, stove efficiency 0.5 -> useful 7.5 MJ/kg
+3 air changes at dT 35: 3.8 MJ = 0.51 kg dry wood (air only; walls and bedding also cool)
+6 air changes at dT 35: 7.6 MJ = 1.01 kg dry wood (air only; walls and bedding also cool)
+18 air changes at dT 35: 22.8 MJ = 3.04 kg dry wood (air only; walls and bedding also cool)
+Energy with 12 ACH held 24 h at dT 35: 365 MJ = 48.6 kg wood
+Why airing is short bursts: hold at 12 ACH all day costs ~ 49 kg wood/day -> not sustainable; burst airing.
+
+== 4. CO2 as a ventilation check (ASSUMPTION: 0.0052 L/s CO2 per resting adult, outdoor 420 ppm) ==
+People | ACH | steady CO2 ppm in 30 m3 room
+     1 | 0.5 |    1668
+     1 | 1.0 |    1044
+     1 | 3.0 |     628
+     1 | 6.0 |     524
+     2 | 0.5 |    2916
+     2 | 1.0 |    1668
+     2 | 3.0 |     836
+     2 | 6.0 |     628
+     4 | 0.5 |    5412
+     4 | 1.0 |    2916
+     4 | 3.0 |    1252
+     4 | 6.0 |     836
+CHECK ok   CO2 ratio, 1 person 0.5 ACH vs outdoor = 3.97: got 3.9714 want 3.9714
+CHECK ok   CO2 ratio, 4 people 1 ACH = 6.94: got 6.9429 want 6.9429
+CHECK ok   CO2 ratio, 4 people 6 ACH = 1.99: got 1.9905 want 1.9905
+CHECK ok   1 person, 1 ACH: 420 + 624 = 1044 ppm: got 1044.0000 want 1044.0
+Rebreathed fraction f = (C-420)/(~38000 ppm in exhaled breath, ASSUMPTION) ; for 1044 ppm: 1.64 %
+
+== 5. Wells-Riley infection risk for a carer or room-mate ==
+P = 1 - exp(-I*q*p*t/Q). ASSUMPTIONS: p = 0.5 m3/h/... use p = 0.48 m3/h (resting breathing 8 L/min). q quanta/h are literature-range, UNVERIFIED in a primary source here.
+disease | ACH | exposure h | P(infection) for susceptible, 1 case, 30 m3
+influenza-like (q=15) |  0.5 | 1 h |  38.12 %
+influenza-like (q=15) |  0.5 | 8 h |  97.85 %
+influenza-like (q=15) |  3.0 | 1 h |   7.69 %
+influenza-like (q=15) |  3.0 | 8 h |  47.27 %
+influenza-like (q=15) | 12.0 | 1 h |   1.98 %
+influenza-like (q=15) | 12.0 | 8 h |  14.79 %
+TB (q=1.25) |  0.5 | 1 h |   3.92 %
+TB (q=1.25) |  0.5 | 8 h |  27.39 %
+TB (q=1.25) |  3.0 | 1 h |   0.66 %
+TB (q=1.25) |  3.0 | 8 h |   5.19 %
+TB (q=1.25) | 12.0 | 1 h |   0.17 %
+TB (q=1.25) | 12.0 | 8 h |   1.32 %
+measles (q=100; Rudnick-Milton range 79-128) |  0.5 | 1 h |  95.92 %
+measles (q=100; Rudnick-Milton range 79-128) |  0.5 | 8 h | 100.00 %
+measles (q=100; Rudnick-Milton range 79-128) |  3.0 | 1 h |  41.34 %
+measles (q=100; Rudnick-Milton range 79-128) |  3.0 | 8 h |  98.60 %
+measles (q=100; Rudnick-Milton range 79-128) | 12.0 | 1 h |  12.48 %
+measles (q=100; Rudnick-Milton range 79-128) | 12.0 | 8 h |  65.58 %
+CHECK ok   flu q15, 0.5 ACH, 8 h: 1-exp(-3.84): got 0.9785 want 0.9785063986549101
+Mask on the patient or carer cuts effective q; ASSUMPTION filter factor 0.5 for a cloth mask worn by the patient (unverified).
+flu, mask factor 1.0, 0.5 ACH, 8 h:  97.9 %
+flu, mask factor 1.0, 6 ACH, 8 h:  27.4 %
+flu, mask factor 0.5, 0.5 ACH, 8 h:  85.3 %
+flu, mask factor 0.5, 6 ACH, 8 h:  14.8 %
+flu, mask factor 0.25, 0.5 ACH, 8 h:  61.7 %
+flu, mask factor 0.25, 6 ACH, 8 h:   7.7 %
+
+== 6. Outbreak size: final-size equation z = 1 - exp(-R*z) (well-mixed, no immunity) ==
+R0 | attack fraction | herd-immunity threshold 1-1/R0
+ 1.2 |   31.4 % |  16.7 %
+ 1.5 |   58.3 % |  33.3 %
+ 2.0 |   79.7 % |  50.0 %
+ 3.0 |   94.0 % |  66.7 %
+ 5.0 |   99.3 % |  80.0 %
+12.0 |  100.0 % |  91.7 %
+CHECK ok   R=2 final size 79.7%: got 0.7968 want 0.7968
+
+People infected in a settlement of 60 with R0 = 2, no control: 48 ; with isolation cutting transmission by 50% (Reff 1.0): ~0 sustained
+Reduction needed to reach Reff<1: 1 - 1/R0
+R0 1.5: need > 33 % of transmission prevented
+R0 2: need > 50 % of transmission prevented
+R0 3: need > 67 % of transmission prevented
+R0 5: need > 80 % of transmission prevented
+
+Expected cases in 60 people, 1 introduced, by R0 and fraction immune (final size with susceptible fraction s): z solves z = s*(1-exp(-R z)) approx
+R0 | immune 0% | 25% | 50% | 75% (percent of the whole 60 infected)
+  2 |  79.7 |  43.7 |   0.0 |   0.0
+  3 |  94.0 |  64.0 |  29.1 |   0.0
+ 12 | 100.0 |  75.0 |  49.9 |  23.5
+
+== 7. Isolation clock (calendar arithmetic) ==
+Measles: rash onset (day 0) = 2027-01-10; infectious from 2027-01-06 to 2027-01-14 (CDC: 4 days before to 4 days after rash)
+Contact last exposed 2027-01-10 -> watch 21 days to 2027-01-31 (21 days: UNVERIFIED here, recall of CDC exclusion period)
+Arrival quarantine 14 days from arrival 2027-02-01 ends 2027-02-15
+Diarrhoea: last loose stool 2027-01-10 18:00 + 48 h = 2027-01-12 18:00
+CHECK ok   48 h = 2 days: got 2.0000 want 2.0
+Influenza-like: onset day 0; separate 5-7 days or fever-free 24 h
+Chickenpox contact watch 21 days ->  2027-01-31  (UNVERIFIED)
+CHECK ok   measles infectious window length 9 days: got 9.0000 want 9
+
+== 8. Sick-room supply budget (ASSUMPTIONS stated) ==
+Bleach 5%: 0.1% = 20 mL/L (as original); 0.5% = 100 mL/L; 0.05% = 10 mL/L
+CHECK ok   0.1% from 5%: 20 mL/L: got 20.0000 want 20.0
+CHECK ok   0.5% from 5%: 100 mL/L: got 100.0000 want 100.0
+CHECK ok   0.05% from 5%: 10 mL/L: got 10.0000 want 10.0
+Per sick-room per day: surfaces 1 L of 0.1% (20 mL stock), commode 2 L of 0.5% (200 mL stock), door dip 3 L of 0.05% (30 mL stock), floor 2 L of 0.1% (40 mL stock)
+Stock per room-day: 290 mL; 14-day outbreak, 3 rooms: 12.18 L of 5% bleach
+CHECK ok   14 days x 3 rooms = 12.18 L: got 12.1800 want 12.18
+Hand-wash water: ASSUMPTION 0.5 L per wash with a tap-bucket. 60 people x 6 washes x 0.5 L = 180.0 L/day; outbreak x2 = 360.0
+Soap: ASSUMPTION 1.5 g per wash: 60x6x1.5 g = 0.54 kg/day; 14 days = 7.56 kg
+Laundry per patient-day ASSUMPTION 3 kg; 10 L water per kg = 30 L; heat 5 -> 60 C:
+  6.91 MJ = 1.92 kWh = 0.92 kg dry wood at 7.5 MJ useful per kg (heating water only; loss from pot excluded)
+CHECK ok   30 L, 55 K heat: 6.9 MJ: got 6.9069 want 6.9069
+Masks: carers per room 2 per day shifts, ASSUMPTION cloth masks 3 per carer in rotation (wash daily): 3 rooms x 2 x 3 = 18
+N95 reuse (UNVERIFIED rotation of 5 paper bags): one wearer needs 5 respirators per 5-day cycle; 6 carers = 30
+Gloves: ASSUMPTION 8 pairs per room-day; 14 d x 3 rooms = 336 pairs; if washed and reused (not recommended) halve
+
+== 9. Hand-hygiene time card ==
+20-30 s wash; 'Happy Birthday' twice ~ 20 s at 2 s/line... steady count of 'one-Mississippi' at about 1 s each: 20-30 counts
+CHECK ok   pendulum 1.0 m: T (hand: 2*pi*0.31928): got 2.0061 want 2.0061
+
+FAILS: 0
