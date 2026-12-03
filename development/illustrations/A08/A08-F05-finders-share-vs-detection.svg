@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#000">
+<rect width="760" height="520" fill="#fff"/>
+<text x="380" y="26" text-anchor="middle" font-size="16" font-weight="bold">Figure A08-F05. Finder's share needed to make honest reporting pay</text>
+<text x="380" y="46" text-anchor="middle" font-size="12">s = (1 - d) - d F/V (not below 0). d = chance a concealed find is detected; F = fine; V = value. Script section S7.</text>
+<line x1="90" y1="440.0" x2="720" y2="440.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="444.0" text-anchor="end">0.00</text>
+<line x1="90" y1="350.0" x2="720" y2="350.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="354.0" text-anchor="end">0.25</text>
+<line x1="90" y1="260.0" x2="720" y2="260.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="264.0" text-anchor="end">0.50</text>
+<line x1="90" y1="170.0" x2="720" y2="170.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="174.0" text-anchor="end">0.75</text>
+<line x1="90" y1="80.0" x2="720" y2="80.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="84.0" text-anchor="end">1.00</text>
+<line x1="90.0" y1="440" x2="90.0" y2="445" stroke="#000"/><text x="90.0" y="460" text-anchor="middle">0</text>
+<line x1="216.0" y1="440" x2="216.0" y2="445" stroke="#000"/><text x="216.0" y="460" text-anchor="middle">0.2</text>
+<line x1="342.0" y1="440" x2="342.0" y2="445" stroke="#000"/><text x="342.0" y="460" text-anchor="middle">0.4</text>
+<line x1="468.0" y1="440" x2="468.0" y2="445" stroke="#000"/><text x="468.0" y="460" text-anchor="middle">0.6</text>
+<line x1="594.0" y1="440" x2="594.0" y2="445" stroke="#000"/><text x="594.0" y="460" text-anchor="middle">0.8</text>
+<line x1="720.0" y1="440" x2="720.0" y2="445" stroke="#000"/><text x="720.0" y="460" text-anchor="middle">1.0</text>
+<line x1="90" y1="80" x2="90" y2="440" stroke="#000" stroke-width="1.5"/><line x1="90" y1="440" x2="720" y2="440" stroke="#000" stroke-width="1.5"/>
+<text x="405" y="484" text-anchor="middle">Chance that concealing a find is detected (d)</text>
+<text x="26" y="260" text-anchor="middle" transform="rotate(-90 26 260)">Finder's share of value needed (s)</text>
+<path d="M90.0,80.0 L102.6,87.2 L115.2,94.4 L127.8,101.6 L140.4,108.8 L153.0,116.0 L165.6,123.2 L178.2,130.4 L190.8,137.6 L203.4,144.8 L216.0,152.0 L228.6,159.2 L241.2,166.4 L253.8,173.6 L266.4,180.8 L279.0,188.0 L291.6,195.2 L304.2,202.4 L316.8,209.6 L329.4,216.8 L342.0,224.0 L354.6,231.2 L367.2,238.4 L379.8,245.6 L392.4,252.8 L405.0,260.0 L417.6,267.2 L430.2,274.4 L442.8,281.6 L455.4,288.8 L468.0,296.0 L480.6,303.2 L493.2,310.4 L505.8,317.6 L518.4,324.8 L531.0,332.0 L543.6,339.2 L556.2,346.4 L568.8,353.6 L581.4,360.8 L594.0,368.0 L606.6,375.2 L619.2,382.4 L631.8,389.6 L644.4,396.8 L657.0,404.0 L669.6,411.2 L682.2,418.4 L694.8,425.6 L707.4,432.8 L720.0,440.0" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="0"/>
+<path d="M90.0,80.0 L102.6,90.8 L115.2,101.6 L127.8,112.4 L140.4,123.2 L153.0,134.0 L165.6,144.8 L178.2,155.6 L190.8,166.4 L203.4,177.2 L216.0,188.0 L228.6,198.8 L241.2,209.6 L253.8,220.4 L266.4,231.2 L279.0,242.0 L291.6,252.8 L304.2,263.6 L316.8,274.4 L329.4,285.2 L342.0,296.0 L354.6,306.8 L367.2,317.6 L379.8,328.4 L392.4,339.2 L405.0,350.0 L417.6,360.8 L430.2,371.6 L442.8,382.4 L455.4,393.2 L468.0,404.0 L480.6,414.8 L493.2,425.6 L505.8,436.4 L518.4,440.0 L531.0,440.0 L543.6,440.0 L556.2,440.0 L568.8,440.0 L581.4,440.0 L594.0,440.0 L606.6,440.0 L619.2,440.0 L631.8,440.0 L644.4,440.0 L657.0,440.0 L669.6,440.0 L682.2,440.0 L694.8,440.0 L707.4,440.0 L720.0,440.0" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="8,4"/>
+<path d="M90.0,80.0 L102.6,94.4 L115.2,108.8 L127.8,123.2 L140.4,137.6 L153.0,152.0 L165.6,166.4 L178.2,180.8 L190.8,195.2 L203.4,209.6 L216.0,224.0 L228.6,238.4 L241.2,252.8 L253.8,267.2 L266.4,281.6 L279.0,296.0 L291.6,310.4 L304.2,324.8 L316.8,339.2 L329.4,353.6 L342.0,368.0 L354.6,382.4 L367.2,396.8 L379.8,411.2 L392.4,425.6 L405.0,440.0 L417.6,440.0 L430.2,440.0 L442.8,440.0 L455.4,440.0 L468.0,440.0 L480.6,440.0 L493.2,440.0 L505.8,440.0 L518.4,440.0 L531.0,440.0 L543.6,440.0 L556.2,440.0 L568.8,440.0 L581.4,440.0 L594.0,440.0 L606.6,440.0 L619.2,440.0 L631.8,440.0 L644.4,440.0 L657.0,440.0 L669.6,440.0 L682.2,440.0 L694.8,440.0 L707.4,440.0 L720.0,440.0" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="2,3"/>
+<line x1="560" y1="118" x2="610" y2="118" stroke="#000" stroke-width="2" stroke-dasharray="0"/><text x="618" y="122">F = 0 (no fine)</text>
+<line x1="560" y1="138" x2="610" y2="138" stroke="#000" stroke-width="2" stroke-dasharray="8,4"/><text x="618" y="142">F = 0.5 V</text>
+<line x1="560" y1="158" x2="610" y2="158" stroke="#000" stroke-width="2" stroke-dasharray="2,3"/><text x="618" y="162">F = V</text>
+<rect x="90" y="350.0" width="630" height="54.0" fill="#000" fill-opacity="0.10" stroke="#000" stroke-dasharray="4,3"/>
+<text x="100" y="377.0" font-size="12">Shaded: the 10-25 % finder's share of Vol08 Ch2 s7.4</text>
+</svg>
