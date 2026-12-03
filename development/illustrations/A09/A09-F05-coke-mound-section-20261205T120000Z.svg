@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 440" font-family="sans-serif" font-size="12" stroke="#000" fill="none" stroke-width="2">
+<title>A09-F05 Ground-pile coke mound, section: 2.0 m wide, 1.0 m high outside, 12.5 cm clay shell, central chimney pole, base air holes (sketch)</title>
+<line x1="40" y1="330" x2="580" y2="330" stroke-width="3"/>
+<path d="M 150.0 330 A 150.0 150.0 0 0 1 450.0 330 Z" fill="#ddd" stroke="#000" stroke-width="3"/>
+<path d="M 168.75 330 A 131.25 131.25 0 0 1 431.25 330 Z" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="300" y1="330" x2="300" y2="156.0" stroke-width="14"/>
+<rect x="142.0" y="320" width="16" height="10" fill="#fff"/><rect x="442.0" y="320" width="16" height="10" fill="#fff"/>
+<line x1="150.0" y1="352" x2="450.0" y2="352" stroke-width="1"/><text x="240" y="370" fill="#000" stroke="none">outside width 2.00 m</text>
+<line x1="480.0" y1="330" x2="480.0" y2="180.0" stroke-width="1"/><text x="486.0" y="255.0" fill="#000" stroke="none">1.00 m</text>
+<text x="314" y="150.0" fill="#000" stroke="none">chimney pole 15 cm, pulled after lighting</text>
+<text x="30" y="180" fill="#000" stroke="none">grey: clay or turf shell 12.5 cm</text>
+<text x="165" y="270" fill="#000" stroke="none">lump coal about</text><text x="165" y="286" fill="#000" stroke="none">1,100 kg</text><text x="165" y="302" fill="#000" stroke="none">800 kg/m3 assumed</text>
+<text x="30" y="310" fill="#000" stroke="none">air hole</text><text x="440.0" y="310" fill="#000" stroke="none">air hole</text>
+<text x="20" y="410" fill="#000" stroke="none">Outdoors only, upwind. Seal cracks with wet clay daily. Dimensions from calc script section 6.</text></svg>
