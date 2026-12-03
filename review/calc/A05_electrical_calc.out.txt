@@ -1,0 +1,158 @@
+
+=== 1 Energy budget, bank and panel (original Ch3 s2.3) ===
+loads Wh/day: {'4 LED x6W x4h': 96, 'radio': 10, 'phone': 20, 'fan': 60, 'pump': 100} total 286
+CHECK budget total Wh/day (original says about 290)        got 286 want 290 tol 5 OK
+bank Wh 1200  Ah 100  with 25% cold allowance 125
+CHECK bank Ah                                              got 100 want 100 tol 0.01 OK
+CHECK bank Ah cold                                         got 125 want 125 tol 0.01 OK
+sun 6.0 h: panel 77 W for 300 Wh; 26 W for 100 Wh winter budget
+sun 3.1 h: panel 149 W for 300 Wh; 50 W for 100 Wh winter budget
+sun 1.3 h: panel 355 W for 300 Wh; 118 W for 100 Wh winter budget
+CHECK June 6 h panel W                                     got 76.92 want 77 tol 0.6 OK
+CHECK Dec 1.3 h panel W                                    got 355 want 355 tol 0.6 OK
+CHECK Winter light 100 Wh at 1.3 h                         got 118.3 want 120 tol 2 OK
+Chain 0.97*0.97*0.85*0.85 = 0.680 ; ratio to 0.65 = 1.05
+autonomy 1 day(s): bank 62 Ah at 12 V, 50% DoD, +25% cold
+autonomy 2 day(s): bank 125 Ah at 12 V, 50% DoD, +25% cold
+autonomy 3 day(s): bank 188 Ah at 12 V, 50% DoD, +25% cold
+
+=== 2 Wire resistance table check (original s6.2) ===
+AWG 14  d 1.628 mm  area 2.08 mm2  R 0.827 ohm/100m (orig 0.83)
+CHECK AWG 14 R/100m vs original                            got 0.8266 want 0.83 tol 0.011 OK
+AWG 12  d 2.053 mm  area 3.31 mm2  R 0.520 ohm/100m (orig 0.52)
+CHECK AWG 12 R/100m vs original                            got 0.5198 want 0.52 tol 0.011 OK
+AWG 10  d 2.588 mm  area 5.26 mm2  R 0.327 ohm/100m (orig 0.33)
+CHECK AWG 10 R/100m vs original                            got 0.3269 want 0.33 tol 0.011 OK
+AWG  8  d 3.264 mm  area 8.37 mm2  R 0.206 ohm/100m (orig 0.21)
+CHECK AWG 8 R/100m vs original                             got 0.2056 want 0.21 tol 0.011 OK
+AWG  6  d 4.115 mm  area 13.30 mm2  R 0.129 ohm/100m (orig 0.13)
+CHECK AWG 6 R/100m vs original                             got 0.1293 want 0.13 tol 0.011 OK
+AWG  4  d 5.189 mm  area 21.15 mm2  R 0.081 ohm/100m (orig 0.08)
+CHECK AWG 4 R/100m vs original                             got 0.08132 want 0.08 tol 0.011 OK
+AWG  2  d 6.544 mm  area 33.63 mm2  R 0.051 ohm/100m (orig 0.05)
+CHECK AWG 2 R/100m vs original                             got 0.05114 want 0.05 tol 0.011 OK
+AWG 1/0  d 8.251 mm  area 53.48 mm2  R 0.032 ohm/100m (orig 0.03)
+CHECK AWG 0 R/100m vs original                             got 0.03216 want 0.03 tol 0.01 OK
+
+=== 3 Voltage drop worked example and maximum length for 3 percent drop ===
+10 A, 10 m one-way, 12 AWG: 1.04 V (8.7% of 12 V); 6 AWG: 0.26 V (2.2%)
+CHECK 12AWG drop V (orig 1.04 using table R)               got 1.04 want 1.04 tol 0.001 OK
+CHECK 6AWG drop V (orig 0.26)                              got 0.26 want 0.26 tol 0.001 OK
+
+Max one-way length (m) for 3 percent drop. Rows AWG, columns: (12 V,10 A) (12 V,30 A) (24 V,10 A) (24 V,30 A) (48 V,10 A) (48 V,30 A)
+AWG  14     2.2    0.7    4.4    1.5    8.7    2.9
+AWG  12     3.5    1.2    6.9    2.3   13.9    4.6
+AWG  10     5.5    1.8   11.0    3.7   22.0    7.3
+AWG   8     8.8    2.9   17.5    5.8   35.0   11.7
+AWG   6    13.9    4.6   27.8    9.3   55.7   18.6
+AWG   4    22.1    7.4   44.3   14.8   88.5   29.5
+AWG   2    35.2   11.7   70.4   23.5  140.8   46.9
+AWG 1/0    56.0   18.7  111.9   37.3  223.8   74.6
+Power as I: 600 W load: 12 V 50 A, 24 V 25 A, 48 V 12.5 A
+Cable loss for same 600 W, 10 m, 10 AWG: 12 V 163.5 W, 24 V 40.9 W, 48 V 10.2 W
+
+=== 4 Cable temperature rise: why fuse protects the wire (I2R, ASSUMED simple model) ===
+AWG 12 at  20 A: 2.1 W/m heat, bare-wire still-air rise 32 K
+AWG 12 at  40 A: 8.3 W/m heat, bare-wire still-air rise 129 K
+AWG 12 at 100 A: 52.0 W/m heat, bare-wire still-air rise 806 K
+AWG 10 at  30 A: 2.9 W/m heat, bare-wire still-air rise 36 K
+AWG 10 at 100 A: 32.7 W/m heat, bare-wire still-air rise 402 K
+Note: insulated bundled wire in a wall rises far more; this only shows scaling with I squared (x4 for double current).
+CHECK I squared scaling 20->40 A                           got 4 want 4 tol 1e-09 OK
+
+=== 5 Battery short-circuit current and fuse breaking duty (ASSUMED internal resistance) ===
+small AGM 7 Ah: ASSUMED Rint 25 mohm -> prospective short current 508 A (ignoring cable)
+100 Ah deep-cycle: ASSUMED Rint 6 mohm -> prospective short current 2117 A (ignoring cable)
+car battery 70 Ah: ASSUMED Rint 5 mohm -> prospective short current 2540 A (ignoring cable)
+With 2 m of 6 AWG each way (4 m total) added: R = 0.011 ohm -> 1137 A
+Melting a 12 AWG wire: sustained 200 A into it would heat 207.9 W/m per metre so it is the fuse, not the wire, that must open.
+
+=== 6 Charge time, original s7.3 (100 Ah half-depleted, 10 A charger) ===
+bulk 3.2 h; absorption tau 2.63 h, run to 0.5 A takes 7.9 h; total 11.0 h
+If absorption is stopped when current falls to 2 A (C/50): absorption 4.2 h, total 7.4 h (about 95% charged)
+FINDING: original 5-8 h holds only if the charge is ended at a ~2 A taper; a true full charge to 0.5 A takes about 11 h in this ASSUMED model.
+A 20 A charger: bulk 1.6 h, absorption tau 2.63 h (current ceiling 20 but acceptance limits; total 9.5 h)
+
+=== 7 Hydrogen and ventilation ===
+H2 per cell per Ah of gassing charge: 0.0187 mol = 0.463 L at 25 C
+12 V bank,  1.0 A all gassing: H2 2.8 L/h; air to stay under 4% H2: 0.07 m3/h
+12 V bank,  1.0 A all gassing: H2 2.8 L/h; air to stay under 1% H2: 0.28 m3/h
+12 V bank,  5.0 A all gassing: H2 13.9 L/h; air to stay under 4% H2: 0.35 m3/h
+12 V bank,  5.0 A all gassing: H2 13.9 L/h; air to stay under 1% H2: 1.39 m3/h
+12 V bank, 10.0 A all gassing: H2 27.8 L/h; air to stay under 4% H2: 0.69 m3/h
+12 V bank, 10.0 A all gassing: H2 27.8 L/h; air to stay under 1% H2: 2.78 m3/h
+Worst-case reading: 10 A entirely into water splitting is a bound, not the real gassing share (real share a few percent to tens of percent, ASSUMED).
+Sealed 4 m x 2.4 m shed volume 9.6 m3: H2 reaches 4% in 13.8 h at 10 A worst case
+CHECK moles per Ah                                         got 0.01866 want 0.01866 tol 0.0001 OK
+
+=== 8 Freezing point vs charge: original vs manufacturer table ===
+SOC 100%: original   -57 C  manufacturer table  -59.4 C  original is warmer (more cautious) by 2.4 K
+SOC  75%: original   -37 C  manufacturer table  -48.3 C  original is warmer (more cautious) by 11.3 K
+SOC  50%: original   -27 C  manufacturer table  -36.7 C  original is warmer (more cautious) by 9.7 K
+SOC  25%: original   -17 C  manufacturer table  -26.7 C  original is warmer (more cautious) by 9.7 K
+SOC   0%: original    -9 C  manufacturer table  -23.3 C  original is warmer (more cautious) by 14.3 K
+Original is the more cautious in all 5 rows; the 100% row differs by 2.4 K (negligible).
+Other source (mathscinotes) puts the discharged freeze near -10 C, matching the original and not the table; so keep the cautious column.
+
+=== 9 Temperature compensation of charge voltage (12 V = 6 cells) ===
+3 mV/cell/C, battery at   0 C: +0.45 V -> absorb 14.4 V becomes 14.85 V
+3 mV/cell/C, battery at -20 C: +0.81 V -> absorb 14.4 V becomes 15.21 V
+3 mV/cell/C, battery at -30 C: +0.99 V -> absorb 14.4 V becomes 15.39 V
+4 mV/cell/C, battery at   0 C: +0.60 V -> absorb 14.4 V becomes 15.00 V
+4 mV/cell/C, battery at -20 C: +1.08 V -> absorb 14.4 V becomes 15.48 V
+4 mV/cell/C, battery at -30 C: +1.32 V -> absorb 14.4 V becomes 15.72 V
+5 mV/cell/C, battery at   0 C: +0.75 V -> absorb 14.4 V becomes 15.15 V
+5 mV/cell/C, battery at -20 C: +1.35 V -> absorb 14.4 V becomes 15.75 V
+5 mV/cell/C, battery at -30 C: +1.65 V -> absorb 14.4 V becomes 16.05 V
+CHECK orig '+1 V at -20 C' within 3-5 mV/cell range        got 0.9 want 0.9 tol 0.5 OK
+Range at -20 C: 0.81 to 1.35 V; original 'roughly +1 V' sits inside it (low side).
+
+=== 10 Small hydro: P = 5 H Q and penstock friction ===
+rho g eta, eta=0.5: 4.91 W per m per L/s
+CHECK 5 x H x Q constant                                   got 4.905 want 4.905 tol 0.01 OK
+8 m, 2.5 L/s: 100 W (4.9 gives 98 W); 2400 Wh/day
+CHECK 100 W example                                        got 100 want 100 tol 0.01 OK
+Hazen-Williams head loss (C=150 ASSUMED for new plastic pipe), 2.5 L/s, 100 m run on 8 m drop:
+  d 25 mm: loss 95.73 m (1197% of head), net head -87.73 m, power -1076 W
+  d 32 mm: loss 28.77 m (360% of head), net head -20.77 m, power -255 W
+  d 40 mm: loss 9.71 m (121% of head), net head -1.71 m, power -21 W
+  d 50 mm: loss 3.27 m (41% of head), net head 4.73 m, power 58 W
+  d 63 mm: loss 1.06 m (13% of head), net head 6.94 m, power 85 W
+velocity in 50 mm: 1.27 m/s
+
+=== 11 PM dc motor as generator (original s8.3 example and battery-charging operating points) ===
+Ke = 0.0175 V/rpm; rpm for 14 V open circuit = 800
+CHECK 800 rpm                                              got 800 want 800 tol 0.01 OK
+torque constant Kt = 0.1671 N m/A (ASSUMED Ra 0.30 ohm, battery 12.8 V, diode 0.5 V)
+cut-in rpm (zero current): 760
+ I(A)  rpm  P_batt(W)  shaft_W  torque(Nm)  eff
+    2   794       26       28      0.33   0.92
+    5   846       64       74      0.84   0.86
+   10   931      128      163      1.67   0.79
+   15  1017      192      267      2.51   0.72
+   20  1103      256      386      3.34   0.66
+Gear ratio from a 200 rpm wheel shaft to 931 rpm: 4.66 : 1
+From a 12 rpm wheel shaft to 931 rpm at 10 A: ratio 78 : 1
+
+=== 12 Dump load sizing and water-tank limit ===
+120 V on 9.6 ohm: 1500 W
+ 12 V on 9.6 ohm: 15 W
+ 48 V on 9.6 ohm: 240 W
+CHECK 12 V on 9.6 ohm                                      got 15 want 15 tol 0.01 OK
+CHECK 48 V on 9.6 ohm                                      got 240 want 240 tol 0.01 OK
+Headlamp 55 W at 13.2 V: R hot = 3.17 ohm; at 14.4 V by constant R: 65 W each; six: 393 W
+Generator max 150 W at 14.4 V: dump resistance 1.38 ohm, current 10.4 A
+Generator max 300 W at 14.4 V: dump resistance 0.69 ohm, current 20.8 A
+Generator max 600 W at 14.4 V: dump resistance 0.35 ohm, current 41.7 A
+Water tank as dump, 300 W into 100 L: 2.6 K/h rise with no losses and no draw
+From 10 C to 95 C: 33 h without draw (losses ignored); thermostat and second dump needed
+Whole-day wheel surplus 300 W x 24 h = 7.2 kWh/day = tank of 100 L heated 62 K per day
+
+=== 13 Cold panel voltage (safety: series strings above 50 V) ===
+Voc at  25 C: 37.0 V  x2 series: 74.0 V  x3 series: 111.0 V
+Voc at -20 C: 41.8 V  x2 series: 83.7 V  x3 series: 125.5 V
+Voc at -35 C: 43.4 V  x2 series: 86.9 V  x3 series: 130.3 V
+Voc at -40 C: 44.0 V  x2 series: 87.9 V  x3 series: 131.9 V
+Two 60-cell panels in series are already above 50 V at -20 C (84 V).
+
+SUMMARY: 24 checks, 24 OK, 0 FAIL
