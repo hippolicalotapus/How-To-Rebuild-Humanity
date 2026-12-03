@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="sans-serif" font-size="12">
+<rect width="960" height="560" fill="#fff"/>
+<title>A06-P09 Stove placement clearances and combustion air</title>
+<text x="20" y="24" font-size="14" font-weight="bold">A06-P09  Stove placement: clearances, shield, hearth, pipe pass-through, combustion air (NOT TO SCALE; centimetres)</text>
+<text x="20" y="42" font-size="11">Cautious figures for an UNLISTED stove (original s9.2 rounded to 46 cm). Factory-listed stove: follow its rating plate. Not specialist-reviewed.</text>
+<g stroke="#000" stroke-width="2" fill="none">
+<line x1="60" y1="470" x2="900" y2="470"/>
+<line x1="60" y1="470" x2="60" y2="90"/>
+<line x1="60" y1="90" x2="900" y2="90" stroke-dasharray="10 4"/>
+</g>
+<rect x="45" y="90" width="15" height="380" fill="#ddd" stroke="#000"/>
+<text x="14" y="85" font-size="11">combustible wall</text>
+<rect x="88" y="270" width="5" height="200" fill="#000"/>
+<text x="92" y="262" font-size="11">non-combustible shield</text>
+<line x1="60" y1="300" x2="88" y2="300" stroke="#000" marker-end="url(#a)"/>
+<text x="100" y="320" font-size="11">25 mm air gap, open top and bottom</text>
+<rect x="260" y="360" width="120" height="110" fill="#bbb" stroke="#000" stroke-width="2"/>
+<text x="276" y="420" font-size="13" font-weight="bold">STOVE</text>
+<rect x="200" y="462" width="300" height="8" fill="#888" stroke="#000"/>
+<text x="206" y="500" font-size="11">hearth: 10 cm brick, stone or clay over sheet metal</text>
+<rect x="314" y="90" width="12" height="270" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="332" y="150" font-size="11">single-wall pipe: 46 cm to burnables</text>
+<rect x="296" y="86" width="48" height="12" fill="#999" stroke="#000"/>
+<text x="350" y="108" font-size="11">thimble / ventilated sleeve; fire-stop; fill kept 46 cm away</text>
+<g stroke="#000" stroke-width="1"><line x1="93" y1="520" x2="260" y2="520"/><line x1="93" y1="515" x2="93" y2="525"/><line x1="260" y1="515" x2="260" y2="525"/></g><text x="270" y="524" font-size="11">stove to shield 46 cm (with shield); stove to bare wall 91 cm</text>
+<g stroke="#000" stroke-width="1"><line x1="500" y1="360" x2="500" y2="90"/><line x1="500" y1="355" x2="500" y2="365"/><line x1="500" y1="85" x2="500" y2="95"/></g><text x="0" y="0" font-size="11"></text>
+<text x="508" y="215" font-size="11">stove top to ceiling: 120 cm minimum</text><text x="508" y="229" font-size="11">(about half with a shielded, air-gapped ceiling)</text>
+<text x="270" y="540" font-size="11">hearth: 45 cm in front of the door, 15-20 cm at the sides</text>
+<rect x="560" y="440" width="150" height="30" fill="#fff" stroke="#000" stroke-width="2" stroke-dasharray="6 3"/>
+<text x="565" y="424" font-size="11">100 mm combustion-air duct from outdoors,</text><text x="565" y="438" font-size="11">outlet near the stove at floor level, with a damper</text>
+<text x="560" y="488" font-size="11">78.5 cm2 = a 2 cm slot 39 cm long;</text><text x="560" y="502" font-size="11">22-38 m3/h at 1-3 Pa (upper bound)</text>
+<text x="20" y="556" font-size="10">Stove air at design cold 8-12 m3/h; room leakage at 0.25 ACH 18 m3/h, at 0.1 ACH 7 m3/h (a tight room starves the stove). Rule: 1 m clear to bedding, curtains, fill.</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 z" fill="#000"/></marker></defs></svg>
