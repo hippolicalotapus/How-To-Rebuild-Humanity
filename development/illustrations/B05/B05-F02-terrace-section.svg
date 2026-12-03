@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="sans-serif" font-size="12">
+<title>B05-F02 Terrace cross-section, not to scale; worked example S=25%, Wb=3 m, U=0.5, VI=0.857 m</title>
+<defs><pattern id="d" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.9" fill="#000"/></pattern>
+<pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 7L7 0" stroke="#000" stroke-width="0.7"/></pattern></defs>
+<rect width="760" height="420" fill="#fff"/>
+<text x="380" y="24" text-anchor="middle" font-weight="bold" font-size="14">B05-F02  Bench terrace with dry-stone riser, section (NOT TO SCALE)</text>
+<!-- original ground (dashed) descending left to right -->
+<path d="M30 70 L730 310" stroke="#000" stroke-dasharray="7 5" fill="none"/>
+<text x="560" y="206" transform="rotate(19 560 206)">original ground, slope S (%)</text>
+<!-- upper bench level y=110 from x=60 to 250 -->
+<path d="M60 110 L250 110" stroke="#000" stroke-width="2.5" fill="none"/>
+<!-- fill region behind wall (hatched) between wall and cut: x 250..420, y 110..190 -->
+<path d="M250 110 L420 110 L420 190 L262 190 Z" fill="url(#h)" stroke="none"/>
+<!-- wall (dotted) -->
+<path d="M250 110 L262 190 L290 190 L290 110 Z" fill="url(#d)" stroke="#000" stroke-width="1.5"/>
+<!-- lower bench level y=190 -->
+<path d="M262 190 L420 190" stroke="#000" stroke-width="2.5"/>
+<!-- lower bench continues down to next riser -->
+<path d="M420 190 L432 270 L700 270" stroke="#000" stroke-width="2.5" fill="none"/>
+<!-- bench width dimension -->
+<path d="M262 215 L420 215" stroke="#000"/><path d="M262 209 L262 221 M420 209 L420 221" stroke="#000"/>
+<text x="341" y="234" text-anchor="middle">(3) Wb = 3.0 m</text>
+<!-- VI dimension -->
+<path d="M475 190 L475 270" stroke="#000"/><path d="M469 190 L481 190 M469 270 L481 270" stroke="#000"/>
+<text x="487" y="234">(4) VI = RH = 0.86 m</text>
+<!-- leaders -->
+<path d="M270 150 L215 150" stroke="#000"/><text x="100" y="154">(1) dry-stone wall</text>
+<path d="M340 150 L340 150" stroke="#000"/><text x="305" y="152" font-size="11">(2) fill</text>
+<path d="M262 70 L270 108" stroke="#000"/><text x="150" y="66">(5) back-drain, loose stone</text>
+<text x="70" y="102">upper bench (level)</text>
+<text x="440" y="184">lower bench (level)</text>
+<text x="40" y="330" font-size="11">Parts: (1) dry-stone riser, inward batter (assumed 1:6 to 1:10; unverified); (2) compacted fill; (3) bench width Wb;</text>
+<text x="40" y="348" font-size="11">(4) vertical interval = riser height for level benches; (5) stone back-drain behind the wall, outlet at foot or weep gaps.</text>
+<text x="40" y="370" font-size="11">VI = S x Wb / (100 - S x U), S in %, U = riser horizontal:vertical (0.5 stone). Example: 25 x 3 / (100 - 12.5) = 0.857 m.</text>
+<text x="40" y="388" font-size="11">Schematic only; labelled numbers are worked-example values. Dotted = wall, diagonal hatch = fill, dashed = original ground.</text>
+<text x="40" y="406" font-size="11">Slope of drawing is exaggerated; re-draw to scale on squared paper (A04) before setting out.</text>
+</svg>

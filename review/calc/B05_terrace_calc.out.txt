@@ -1,0 +1,49 @@
+tan15 slope %=26.8 ; VI=1.46 m (source says 1.46)
+derivation check S=10 Wb=2 U=0.5 RH=0.2105 residual=0.00e+00
+derivation check S=25 Wb=3 U=0.75 RH=0.9231 residual=0.00e+00
+derivation check S=40 Wb=4 U=0.5 RH=2.0000 residual=0.00e+00
+
+Table VI (m) / riser height, horizontal period D=Wb+U*RH, usable fraction Wb/D
+U=0.50 Wb=2: 0.21/95%  0.32/92%  0.44/90%  0.57/88%  0.71/85%  1.00/80%
+U=0.50 Wb=3: 0.32/95%  0.49/92%  0.67/90%  0.86/88%  1.06/85%  1.50/80%
+U=0.50 Wb=4: 0.42/95%  0.65/92%  0.89/90%  1.14/88%  1.41/85%  2.00/80%
+U=0.75 Wb=2: 0.22/92%  0.34/89%  0.47/85%  0.62/81%  0.77/78%  1.14/70%
+U=0.75 Wb=3: 0.32/92%  0.51/89%  0.71/85%  0.92/81%  1.16/78%  1.71/70%
+U=0.75 Wb=4: 0.43/92%  0.68/89%  0.94/85%  1.23/81%  1.55/78%  2.29/70%
+
+Cut cross-section per m run C=Wb*VI/8 (m2) and per 10 m of terrace, U=0.5
+S=15 Wb=2 VI=0.324 C=0.081 m2/m  10m: 0.81 m3
+S=15 Wb=3 VI=0.486 C=0.182 m2/m  10m: 1.82 m3
+S=25 Wb=2 VI=0.571 C=0.143 m2/m  10m: 1.43 m3
+S=25 Wb=3 VI=0.857 C=0.321 m2/m  10m: 3.21 m3
+S=35 Wb=2 VI=0.848 C=0.212 m2/m  10m: 2.12 m3
+S=35 Wb=3 VI=1.273 C=0.477 m2/m  10m: 4.77 m3
+U=0 check: 0.28125 0.28125
+
+Ka(30deg)=0.3333
+Rectangular wall thickness t, soil gamma=17 kN/m3, wall gamma=20, mu=0.5, dry level backfill, no surcharge
+FSot=3*gw*t^2/(Ka*gs*H^2) ; FSsl=mu*gw*t*H/(0.5*Ka*gs*H^2)
+H=0.5 dry: P=0.71 kN/m t_slide=0.21 t_overturn=0.19 (t/H sl 0.425 ot 0.376) | wet(full saturated, water to top): P=1.65 kN/m (x2.33) t_slide=0.50 t_ot=0.29
+H=1.0 dry: P=2.83 kN/m t_slide=0.42 t_overturn=0.38 (t/H sl 0.425 ot 0.376) | wet(full saturated, water to top): P=6.60 kN/m (x2.33) t_slide=0.99 t_ot=0.57
+H=1.5 dry: P=6.38 kN/m t_slide=0.64 t_overturn=0.56 (t/H sl 0.425 ot 0.376) | wet(full saturated, water to top): P=14.86 kN/m (x2.33) t_slide=1.49 t_ot=0.86
+H=2.0 dry: P=11.33 kN/m t_slide=0.85 t_overturn=0.75 (t/H sl 0.425 ot 0.376) | wet(full saturated, water to top): P=26.41 kN/m (x2.33) t_slide=1.98 t_ot=1.15
+FS check 1.0 m wall t=0.43: FSsl=1.52 FSot=1.96
+
+Rational Q=C*i*A/360 =0.03472 m3/s = 34.7 L/s (C=0.5,i=50 mm/h,A=0.5 ha)
+unit check: 1 mm/h on 1 ha = 0.002778 m3/s = 1/360 = 0.002778
+ditch b=0.3 z=1 n=0.03 S=1% y=0.10 A=0.040 Q=22.4 L/s
+ditch b=0.3 z=1 n=0.03 S=1% y=0.15 A=0.067 Q=46.3 L/s
+ditch b=0.3 z=1 n=0.03 S=1% y=0.20 A=0.100 Q=79.1 L/s
+ditch b=0.3 z=1 n=0.03 S=1% y=0.25 A=0.138 Q=121.5 L/s
+ditch b=0.3 z=1 n=0.03 S=1% y=0.30 A=0.180 Q=174.4 L/s
+depth for Q=34.7 L/s : 0.128 m (add freeboard)
+S=0.005 -> y=0.155 m
+S=0.010 -> y=0.128 m
+S=0.020 -> y=0.105 m
+
+A-frame foot span 2.0 m: raise h cm -> slope %
+5 cm -> 2.5 %
+10 cm -> 5.0 %
+20 cm -> 10.0 %
+30 cm -> 15.0 %
+40 cm -> 20.0 %
