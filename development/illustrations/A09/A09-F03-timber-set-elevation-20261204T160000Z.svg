@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" font-family="sans-serif" font-size="12" fill="none" stroke="#000" stroke-width="2">
+<title>A09-F03 Square timber set, front view: legs lean in 1 in 10, cap 0.40 m longer than top width (not to scale in detail; 1.8 m opening)</title>
+<line x1="40" y1="394" x2="600" y2="394" stroke-width="3"/>
+<line x1="212.0" y1="380" x2="233.60000000000002" y2="164.0" stroke-width="16"/><line x1="428.0" y1="380" x2="406.4" y2="164.0" stroke-width="16"/>
+<line x1="209.60000000000002" y1="156.0" x2="430.4" y2="156.0" stroke-width="16"/>
+<polygon points="223.60000000000002,166.0 239.60000000000002,166.0 231.60000000000002,190.0" fill="#000"/><polygon points="400.4,166.0 416.4,166.0 408.4,190.0" fill="#000"/>
+<line x1="209.60000000000002" y1="140.0" x2="430.4" y2="140.0" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="209.60000000000002" y="132.0" fill="#000" stroke="none">lagging boards above cap, rock packed behind</text>
+<line x1="212.0" y1="410" x2="428.0" y2="410" stroke-width="1"/><text x="250" y="426" fill="#000" stroke="none">width at floor 1.80 m</text>
+<line x1="233.60000000000002" y1="224.0" x2="406.4" y2="224.0" stroke-width="1"/><text x="270" y="218.0" fill="#000" stroke="none">top width 1.44 m</text>
+<line x1="468.0" y1="380" x2="468.0" y2="164.0" stroke-width="1"/><text x="476.0" y="272.0" fill="#000" stroke="none">height 1.80 m</text>
+<text x="436.4" y="160.0" fill="#000" stroke="none">cap 1.84 m</text>
+<text x="20" y="310" fill="#000" stroke="none">leg leans in 0.18 m</text><text x="20" y="326" fill="#000" stroke="none">over 1.80 m (1 in 10)</text>
+<text x="20" y="360" fill="#000" stroke="none">hitch 0.10 m into firm floor</text>
+<text x="20" y="440" fill="#000" stroke="none">Leg 1.90 m long (opening + 0.10 m hitch). Wedge each cap/leg joint.</text><text x="20" y="456" fill="#000" stroke="none">Dimensions from calc script section 1; sketch, not to scale in detail.</text></svg>

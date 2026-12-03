@@ -1,0 +1,97 @@
+== 1. Set geometry: legs lean inward 1 in 10 (Original 4.3 step 3)
+opening height 1.5 m, width at floor 1.6 m: top width 1.30 m, cap length 1.70 m, leg length 1.60 m (sloped length 1.61 m)
+opening height 1.5 m, width at floor 1.8 m: top width 1.50 m, cap length 1.90 m, leg length 1.60 m (sloped length 1.61 m)
+opening height 1.5 m, width at floor 2.0 m: top width 1.70 m, cap length 2.10 m, leg length 1.60 m (sloped length 1.61 m)
+opening height 1.8 m, width at floor 1.6 m: top width 1.24 m, cap length 1.64 m, leg length 1.90 m (sloped length 1.91 m)
+opening height 1.8 m, width at floor 1.8 m: top width 1.44 m, cap length 1.84 m, leg length 1.90 m (sloped length 1.91 m)
+opening height 1.8 m, width at floor 2.0 m: top width 1.64 m, cap length 2.04 m, leg length 1.90 m (sloped length 1.91 m)
+opening height 2.0 m, width at floor 1.6 m: top width 1.20 m, cap length 1.60 m, leg length 2.10 m (sloped length 2.11 m)
+opening height 2.0 m, width at floor 1.8 m: top width 1.40 m, cap length 1.80 m, leg length 2.10 m (sloped length 2.11 m)
+opening height 2.0 m, width at floor 2.0 m: top width 1.60 m, cap length 2.00 m, leg length 2.10 m (sloped length 2.11 m)
+
+== 2. Roof pressure model (dead weight of a loosened block): q = rho*g*h_r, h_r = ASSUMED loosened height
+h_r 0.3 m -> q 7.1 kPa
+h_r 0.6 m -> q 14.1 kPa
+h_r 0.9 m -> q 21.2 kPa
+h_r 1.2 m -> q 28.3 kPa
+
+== 3. Cap in bending (simply supported, round pole, small-end diameter d, span L=opening top width)
+WORKED: d=0.15 m L=1.44 m s=1.0 m h_r=0.9 m: w=21.19 kN/m, M=5.49 kN m, sigma=16.6 MPa, MOR/SF=9.5 MPa, deflection 6.5 mm (L/223), end reaction 15.3 kN
+
+Required cap small-end diameter (cm) for lodgepole, allowable=MOR/4; rows h_r, columns spacing s
+h_r 0.3 m: s=0.75  11.4  s=1.0  12.5  s=1.5  14.3  s=2.0  15.8
+h_r 0.6 m: s=0.75  14.3  s=1.0  15.8  s=1.5  18.1  s=2.0  19.9
+h_r 0.9 m: s=0.75  16.4  s=1.0  18.1  s=1.5  20.7  s=2.0  22.8
+h_r 1.2 m: s=0.75  18.1  s=1.0  19.9  s=1.5  22.8  s=2.0  25.0
+
+Max loosened height h_r (m) a cap can carry at allowable=MOR/4, span 1.44 m, s=1.0 m, by species and diameter
+lodgepole     d=12 0.26  d=15 0.52  d=18 0.89  d=20 1.22
+tamarack      d=12 0.35  d=15 0.68  d=18 1.17  d=20 1.61
+black spruce  d=12 0.29  d=15 0.57  d=18 0.99  d=20 1.35
+white spruce  d=12 0.24  d=15 0.46  d=18 0.80  d=20 1.09
+
+== 4. Deflection check at the same loads (limit L/100 ASSUMED so wedging stays tight)
+h_r 0.3 d 15 cm: stress 5.5 MPa deflection 2.2 mm = L/670
+h_r 0.3 d 20 cm: stress 2.3 MPa deflection 0.7 mm = L/2116
+h_r 0.6 d 15 cm: stress 11.1 MPa deflection 4.3 mm = L/335
+h_r 0.6 d 20 cm: stress 4.7 MPa deflection 1.4 mm = L/1058
+h_r 0.9 d 15 cm: stress 16.6 MPa deflection 6.5 mm = L/223
+h_r 0.9 d 20 cm: stress 7.0 MPa deflection 2.0 mm = L/705
+
+== 5. Legs: crushing, Euler buckling, and bearing of the cap on the leg top (across the grain of the cap)
+Euler Pcr leg d=15 cm, L=1.9 m, K=1.0 (pinned-pinned, no braces): 503 kN; slenderness L/r = 51
+Euler Pcr leg d=15 cm, L=1.9 m, K=0.7 (collar braces help (ASSUMED K)): 1026 kN; slenderness L/r = 35
+h_r 0.3 m: leg load R=5.1 kN; leg crush stress 0.29 MPa vs parallel allowable 4.5; bearing on cap across grain 0.29 MPa vs allowable 0.85 MPa (Cx/2) -> OK
+h_r 0.6 m: leg load R=10.2 kN; leg crush stress 0.58 MPa vs parallel allowable 4.5; bearing on cap across grain 0.58 MPa vs allowable 0.85 MPa (Cx/2) -> OK
+h_r 0.9 m: leg load R=15.3 kN; leg crush stress 0.86 MPa vs parallel allowable 4.5; bearing on cap across grain 0.86 MPa vs allowable 0.85 MPa (Cx/2) -> CAP SEAT CRUSHES: widen seat
+h_r 1.2 m: leg load R=20.3 kN; leg crush stress 1.15 MPa vs parallel allowable 4.5; bearing on cap across grain 1.15 MPa vs allowable 0.85 MPa (Cx/2) -> CAP SEAT CRUSHES: widen seat
+Seat area needed (s=1.0 m, cap 18 cm) = R / (Cx/2); leg end area = 177 cm2
+h_r 0.6 m: R=10.2 kN -> seat area >= 120 cm2 = 0.68 x the 15 cm leg end
+h_r 0.9 m: R=15.3 kN -> seat area >= 179 cm2 = 1.02 x the 15 cm leg end
+h_r 1.2 m: R=20.3 kN -> seat area >= 239 cm2 = 1.35 x the 15 cm leg end
+
+== 6. Lagging boards spanning between sets (simply supported, thickness t, load q per m2)
+h_r 0.3 m (q=7.1 kPa): t(mm) s=0.75  17.7  s=1.0  23.6  s=1.25  29.5  s=1.5  35.4  s=2.0  47.2
+h_r 0.6 m (q=14.1 kPa): t(mm) s=0.75  25.0  s=1.0  33.4  s=1.25  41.7  s=1.5  50.1  s=2.0  66.8
+h_r 0.9 m (q=21.2 kPa): t(mm) s=0.75  30.7  s=1.0  40.9  s=1.25  51.1  s=1.5  61.4  s=2.0  81.8
+(allowable = 9.5 MPa; board edge-loading uses width b cancels out)
+
+== 7. Pillars: rule max(4 m, H/10, 8h) from original 4.2; room width r = min(4.5, w)
+ H(m)  h(m) |  w(m)  r(m) extraction  avg pillar stress(MPa)  governing clause
+    8   0.5 |   4.0   4.0    75.0 %     0.78   8 x seam height
+    8   1.0 |   8.0   4.5    59.0 %     0.48   8 x seam height
+   15   1.0 |   8.0   4.5    59.0 %     0.90   8 x seam height
+   20   1.5 |  12.0   4.5    47.1 %     0.93   8 x seam height
+   30   3.0 |  24.0   4.5    29.1 %     1.04   8 x seam height
+   30   1.5 |  12.0   4.5    47.1 %     1.39   8 x seam height
+   50   2.0 |  16.0   4.5    39.1 %     2.01   8 x seam height
+   80   2.0 |  16.0   4.5    39.1 %     3.22   8 x seam height
+  100   1.0 |  10.0   4.5    52.4 %     5.15   H/10
+Original 4.2 examples check: 3 m seam, 30 m cover -> 24.0 m; 1.5 m seam, 20 m cover -> 12.0 m
+
+'Roughly half or more of the coal stays' holds only if extraction <= 50 pct: (w/(w+r))^2 >= 0.5 -> w >= r/(sqrt2-1) = 2.414 r
+r=4.0 m -> w >= 9.7 m. At w=4,r=4 extraction = 75 % (only 25 % stays)
+r=4.5 m -> w >= 10.9 m. At w=4,r=4 extraction = 75 % (only 25 % stays)
+
+Required in-situ pillar strength at SF=2 (ASSUMED) = 2 x avg stress; no Alberta coal strength read: UNVERIFIED
+H=8 h=0.5: avg stress 0.78 MPa -> coal pillar must be >= 1.57 MPa in situ at SF 2
+H=30 h=3.0: avg stress 1.04 MPa -> coal pillar must be >= 2.07 MPa in situ at SF 2
+H=100 h=1.0: avg stress 5.15 MPa -> coal pillar must be >= 10.30 MPa in situ at SF 2
+
+== 8. Haulage: grade 1:100 and rolling resistance coefficient Crr (wood wheel on wood rail ASSUMED 0.01-0.04; iron on iron lower)
+Crr 0.005: loaded cart outward rolls; brake 25 N; empty cart inward push 15 N
+Crr 0.010: loaded cart outward rolls; brake -0 N; empty cart inward push 20 N
+Crr 0.020: loaded cart outward push 49 N; empty cart inward push 29 N
+Crr 0.040: loaded cart outward push 147 N; empty cart inward push 49 N
+Break-even Crr for a loaded cart to coast at grade 1:100 = 0.010. Slope that makes a cart run away if Crr=0.01: more than 1 in 100.
+Field measure: Crr = F/(m g), F steady pull on level rail (spring scale or weighed stones over a pulley). Example: 500 kg cart, steady pull 98 N -> Crr = 0.020
+
+== 9. Handling mass of poles (green density 800 kg/m3 ASSUMED)
+leg 15 cm x 1.9 m: volume 0.0336 m3, mass about 27 kg
+cap 18 cm x 1.84 m: volume 0.0468 m3, mass about 37 kg
+cap 20 cm x 1.84 m: volume 0.0578 m3, mass about 46 kg
+
+== 10. Timber for 100 m of fully supported drift (legs 15 cm x 1.9 m, caps 18 cm x 1.84 m, roof lagging 50 mm over cap width only; side lagging not counted)
+spacing 1.0 m: 101 sets = 202 legs + 101 caps; pole volume 11.5 m3 (about 9.2 t green at 800 kg/m3 ASSUMED); roof lagging 184 m2 = 9.2 m3 at 50 mm
+spacing 1.5 m: 67 sets = 134 legs + 67 caps; pole volume 7.6 m3 (about 6.1 t green at 800 kg/m3 ASSUMED); roof lagging 184 m2 = 9.2 m3 at 50 mm
+spacing 2.0 m: 51 sets = 102 legs + 51 caps; pole volume 5.8 m3 (about 4.7 t green at 800 kg/m3 ASSUMED); roof lagging 184 m2 = 9.2 m3 at 50 mm
