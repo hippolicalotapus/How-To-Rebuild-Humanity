@@ -1,0 +1,70 @@
+Water density (Tanaka 2001) kg/m3
+   0 C   999.8428
+   4 C   999.9749
+  10 C   999.7027
+  15 C   999.1026
+  20 C   998.2067
+  25 C   997.0470
+  30 C   995.6488
+  35 C   994.0326
+  40 C   992.2152
+Air density kg/m3 (simplified CIPM vs NPL form), p hPa, t C, h %RH
+  p=1013.25 t= 20 h=50  1.1993  1.1993
+  p= 900.00 t= 20 h=50  1.0647  1.0647
+  p=1013.25 t=-20 h=50  1.3943  1.4087
+  p= 900.00 t=-20 h=50  1.2384  1.2528
+  p=1013.25 t= 30 h=80  1.1500  1.1501
+  p= 930.00 t= 15 h=60  1.1200  1.1210
+
+rho_air std = 1.1993
+Factor m_true/m_reading, reference weight 8000 kg/m3 (steel/brass),  ra=1.1993
+  water              f=1.001053  err on 1000 g = +1.053 g
+  wood 600           f=1.001853  err on 1000 g = +1.853 g
+  flour 500 (bulk)   f=1.002254  err on 1000 g = +2.254 g
+  grain 800          f=1.001351  err on 1000 g = +1.351 g
+  brass 8500         f=0.999991  err on 1000 g = -0.009 g
+  iron 7870          f=1.000002  err on 1000 g = +0.002 g
+  lead 11340         f=0.999956  err on 1000 g = -0.044 g
+  seawater 1025      f=1.001021  err on 1000 g = +1.021 g
+  worked: 1000.00 g reading water -> true 1001.0528
+  880 hPa 5C 40%: ra=1.1008 water factor 1.000966
+
+Balance sensitivity (knife-edge colinear, loaded): theta = atan(dm*L/(Mb*d))
+  dm=1.0 g L=150 mm Mb=200 g d=3.0 mm -> 14.036 deg; pointer 200 mm: 50.00 mm
+  dm=0.1 g L=150 mm Mb=200 g d=3.0 mm -> 1.432 deg; pointer 200 mm: 5.00 mm
+  d=1 mm: mm per 0.1 g at 200 mm pointer = 15.00
+  d=3 mm: mm per 0.1 g at 200 mm pointer = 5.00
+  d=10 mm: mm per 0.1 g at 200 mm pointer = 1.50
+
+Unequal arm: reading m1 (object left), m2 (object right); true m = sqrt(m1*m2); mean error
+  m1=100.0 m2=100.2 sqrt=100.1000 arith=100.1000 diff=0.000050; arm ratio=0.99800
+  m1=100.0 m2=100.02 sqrt=100.0100 arith=100.0100 diff=0.000000; arm ratio=0.99980
+
+Water-cube calibration: inner cube side s mm -> mass of water at T
+  s=100 mm T=15 C  V=1000.0 mL  m_water=999.10 g
+  s=100 mm T=20 C  V=1000.0 mL  m_water=998.21 g
+  s=100 mm T=25 C  V=1000.0 mL  m_water=997.05 g
+  s=50 mm T=15 C  V=125.0 mL  m_water=124.89 g
+  s=50 mm T=20 C  V=125.0 mL  m_water=124.78 g
+  s=50 mm T=25 C  V=125.0 mL  m_water=124.63 g
+  side error 0.1 mm on 100 mm -> volume error 0.30 %
+  side error 0.1 mm on  50 mm -> volume error 0.60 %
+
+Hydrostatic weighing: rho_o = m_a*rho_w/(m_a-m_w) (apparent masses, small air correction)
+  m_a=250.0 g m_w=215.0 g T=20: rho=7130.0 kg/m3  SG=7.1429
+  m_a=100.0 g m_w=87.3 g T=20: rho=7859.9 kg/m3  SG=7.8740
+  m_a=100.0 g m_w=12.6 g T=20: rho=1142.1 kg/m3  SG=1.1442
+  error sens: m_a=100 m_w=87.3, +-0.1 g on m_w: [7798.5, 7859.9, 7922.3]
+
+Two-component mix (volume additive): mass fraction of A (copper 8960) in mixture density 8700 with B (tin 7290): 0.8695
+
+Water volume per kg: 1/rho_w mL/kg at 4C 1.000, 20C 1.002, 40C 1.008
+Mass of 1000 mL at 5C vs 35C: 999.97 g vs 994.03 g
+
+Steelyard: load W at distance a from fulcrum, counterweight P at b: b = W a/P
+  W=1 kg a=50 mm P=1.0 kg b=50 mm
+  W=5 kg a=50 mm P=1.0 kg b=250 mm
+  W=10 kg a=50 mm P=1.0 kg b=500 mm
+  W=20 kg a=50 mm P=1.0 kg b=1000 mm
+  reading error from 1 mm in b: 20 g
+  beam self-weight shifts zero: balance empty at b0 = Mb*c/P ; correct by zero mark
