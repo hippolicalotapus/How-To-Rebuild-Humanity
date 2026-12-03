@@ -1,0 +1,67 @@
+== 1. Original overshot example (Q 0.04 m3/s, gross head 3 m)
+D 2.6 d 0.217 rpm 8.81
+orig width 6Q/(v d) 0.923
+bucket area k=0.6 0.0325 m2 (orig 0.033)
+fill 0.25 width Q/(k f v d) 1.026
+fill 0.278 width Q/(k f v d) 0.922
+fill 0.333 width Q/(k f v d) 0.769
+bucket vol L 29.2 buckets/s 4.8 water/bucket L 8.33 fill 0.285
+n buckets 32.7
+jet 1.3 v2/2g 0.086
+jet 1.4 v2/2g 0.1
+jet 1.5 v2/2g 0.115
+slot height at jet 1.4, width 0.9: 31.7 mm
+rim-speed head v2/2g at 1.2: 0.073
+
+== 2. Design table Q x H (D=H-0.4, v=1.2, f=0.3, k=0.6, s=0.25, e=0.65)
+H  Q  D  d  rpm  width(f.3)  buckets  P_W  ratio_to_150rpm
+2 20.0 1.6 0.133 14.3 0.69 20 255 10.5
+2 40.0 1.6 0.133 14.3 1.39 20 510 10.5
+2 80.0 1.6 0.133 14.3 2.78 20 1020 10.5
+3 20.0 2.6 0.217 8.8 0.43 33 383 17.0
+3 40.0 2.6 0.217 8.8 0.85 33 765 17.0
+3 80.0 2.6 0.217 8.8 1.71 33 1530 17.0
+4 20.0 3.6 0.3 6.4 0.31 45 510 23.6
+4 40.0 3.6 0.3 6.4 0.62 45 1020 23.6
+4 80.0 3.6 0.3 6.4 1.23 45 2040 23.6
+5 20.0 4.6 0.383 5.0 0.3 58 638 30.1
+5 40.0 4.6 0.383 5.0 0.48 58 1275 30.1
+5 80.0 4.6 0.383 5.0 0.97 58 2551 30.1
+
+== 3. Gear train
+65 16 90 PD 1862.1 458.4 ratio 4.0625 gcd 1
+33 8 80 PD 840.3 203.7 ratio 4.125 gcd 1
+rpm 35.75 147.47 total 16.758
+exact wheel rpm 8.815 stone 147.7
+centre dist stage1 1160.2 mm; stage2 522.0 mm
+chord stone nut 78.0 mm; wallower chord 89.4
+P 765.2 T 830.3 F pit 891.8 N; pitch line speed 0.858 m/s; F=P/v 891.8
+stage2 torque 204.4 F 486.4
+stone torque at 650W, 147.5 rpm 42.1 N m; rim force on 0.45 m radius 93.5 N
+cog F 891 M 56.1 stress MPa 1.75
+cog F 2673 M 168.4 stress MPa 5.26
+white oak MOR 15200 psi = 104.8 MPa; safety on 3x load: 19.9
+
+== 4. Stone speed/weight/burst
+0.6 rpm 233.3 rim speed 7.33
+0.9 rpm 155.6 rim speed 7.33
+1.0 rpm 140.0 rim speed 7.33
+1.2 rpm 116.7 rim speed 7.33
+rho 2600 mass 0.9x0.15 248 with 0.12 eye 244
+rho 2700 mass 0.9x0.15 258 with 0.12 eye 253
+rho 2750 mass 0.9x0.15 262 with 0.12 eye 258
+rim 7.33 m/s hoop stress at eye MPa 0.118
+rim 15 m/s hoop stress at eye MPa 0.496
+rim 30 m/s hoop stress at eye MPa 1.982
+rim 60 m/s hoop stress at eye MPa 7.93
+burst rim speed (4.8 MPa) 46.7 m/s = factor 6.4 ; rpm 991
+flawed stone 0.5 MPa ->  15.1 m/s, factor 2.1
+
+== 5. Output
+300 W: [3.0, 6.0] kg/h at 100..50 Wh/kg
+500 W: [5.0, 10.0] kg/h at 100..50 Wh/kg
+650 W: [6.5, 13.0] kg/h at 100..50 Wh/kg
+800 W: [8.0, 16.0] kg/h at 100..50 Wh/kg
+1500 W: [15.0, 30.0] kg/h at 100..50 Wh/kg
+modern roller mill 65-74 kWh/t => Wh/kg 65-74; ratio to 50-100 band midpoint
+40 people * 0.5 kg = 20.0 kg; at 10 kg/h: 2.0 h

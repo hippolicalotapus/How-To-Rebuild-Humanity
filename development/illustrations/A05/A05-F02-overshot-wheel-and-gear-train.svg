@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="sans-serif" font-size="12">
+<title>A05-F02 Overshot wheel profile and two-stage gear train, worked example (not to scale)</title>
+<rect width="900" height="420" fill="#fff"/>
+<text x="20" y="22" font-size="14">A05-F02 Overshot wheel (Q 40 L/s, H 3 m) and gear train</text>
+<!-- wheel -->
+<circle cx="190" cy="190" r="130" fill="none" stroke="#000" stroke-width="3"/>
+<circle cx="190" cy="190" r="108" fill="none" stroke="#000" stroke-width="1.5"/>
+<circle cx="190" cy="190" r="10" fill="#000"/>
+<g stroke="#000" stroke-width="1.5">
+<path d="M190 60 V82"/><path d="M255 77 L244 96"/><path d="M303 125 L284 136"/><path d="M320 190 H298"/><path d="M303 255 L284 244"/><path d="M255 303 L244 284"/><path d="M190 320 V298"/><path d="M125 303 L136 284"/><path d="M77 255 L96 244"/><path d="M60 190 H82"/><path d="M77 125 L96 136"/><path d="M125 77 L136 96"/>
+</g>
+<!-- launder -->
+<path d="M20 52 H150 L168 62" fill="none" stroke="#000" stroke-width="3"/>
+<path d="M20 44 H140" stroke="#000" stroke-dasharray="6 4"/>
+<text x="20" y="38">launder, water level; jet slot 32 mm high x 0.9 m</text>
+<!-- tailwater -->
+<path d="M20 335 H340" stroke="#000" stroke-width="2"/><text x="20" y="352">tailwater, 0.2 m below lowest bucket</text>
+<!-- dims -->
+<path d="M382 60 V335" stroke="#000"/><path d="M376 60 H388 M376 335 H388" stroke="#000"/>
+<text x="392" y="200">gross head</text><text x="392" y="215">H = 3.0 m</text>
+<path d="M60 360 H320" stroke="#000"/><path d="M60 354 V366 M320 354 V366" stroke="#000"/>
+<text x="130" y="378">D = 2.6 m, 33 buckets, depth 0.22 m, 8.8 rpm</text>
+<!-- gear train -->
+<rect x="470" y="60" width="12" height="130" fill="none" stroke="#000" stroke-width="2"/>
+<circle cx="590" cy="190" r="60" fill="none" stroke="#000" stroke-width="2.5" stroke-dasharray="5 3"/>
+<text x="470" y="52">wheel shaft 8.8 rpm</text>
+<text x="500" y="260">pit wheel 65 cogs @ 90 mm</text>
+<text x="500" y="274">PD 1862 mm</text>
+<circle cx="590" cy="300" r="22" fill="none" stroke="#000" stroke-width="2.5"/>
+<text x="500" y="332">wallower 16 staves, PD 458 mm</text>
+<text x="500" y="346">ratio 4.06 : 1, shaft 35.8 rpm</text>
+<text x="500" y="368">spur 33 @ 80 mm (PD 840) / stone nut 8 (PD 204)</text>
+<text x="500" y="382">ratio 4.125 : 1, stone 147.5 rpm; total 16.76 : 1</text>
+<text x="500" y="400">stone 0.9 m, rim 6.95 m/s, about 253 kg</text>
+<text x="20" y="410">Not to scale. Values are design values from review/calc/A05_wheel_gear_calc.py; unbuilt, untested.</text>
+</svg>
