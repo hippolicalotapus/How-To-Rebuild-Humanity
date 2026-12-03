@@ -22,7 +22,7 @@ C-A05-1 is approved with its planning figure (12.6 m for 3 m3/s at 0.3 m depth) 
 ### Tier 2: approved in principle, gated on a primary-source check
 Integrate only after task X4 records that a primary or authoritative source agrees (Health Canada, Alberta government, CDC, WHO or equivalent). If the source disagrees or cannot be found, the item drops to Tier 3. Label Source-supported at most, with the banner "Not specialist-reviewed".
 
-- **C-W04-1 (well shock).** Adopt at least 100 mg/L free chlorine, 12 h contact, worked example about 4.8 L of 5% bleach per 1,000 L. The older figure of 50 mg/L is retired as the standard, not deleted from the original. X4 must confirm the dose and contact time against CDC and Alberta guidance first.
+- **C-W04-1 (well shock).** Adopt at least 100 mg/L free chlorine, 12 h contact, worked example 2.0 L of 5% bleach per 1,000 L of well water (corrected by erratum E1 below; the original 4.8 L figure was wrong). The older figure of 50 mg/L is retired as the standard, not deleted from the original. X4 must confirm the dose and contact time against CDC and Alberta guidance first.
 - **C-W04-2** (post-shock testing and boiling until a lab test is clear).
 - **C-A10-5 and C-A10-7** (Health Canada cooking temperatures: whole poultry and game birds 82 C, game 74 C, fish 70 C).
 - **C-A10-8** (add an RH limit to the dew-point rule).
@@ -55,3 +55,7 @@ No expenditure is authorized and none is made. The plan costs nothing:
 3. **Reviewer packets.** Task X3 prepares one packet per domain: scope, the claims at stake, the scripts that reproduce the numbers, the sources used, and the open questions. The owner approaches reviewers when ready (for example a public-health inspector, a gas fitter or engineer, a nurse or pharmacist). Volunteer review is fine; record who and what they covered.
 4. **Cheap tests the owner can do.** Dropper calibration (count drops into a measured 5 mL), thermometer check in ice water and boiling water, pendulum period, seed-drill tray test, stove draught and CO alarm check. Task X3 lists the test steps and a results form for each; results go in the verification register as Physically tested only when the owner records them.
 5. **Print-first.** Before any print run, the review state of every safety-critical page must be visible on the page.
+
+
+## Erratum E1 (2026-12-03)
+C-W04-1 originally gave "about 4.8 L of 5% bleach per 1,000 L". That is wrong for 100 mg/L. Arithmetic: 5% bleach is 50 g/L available chlorine; 100 mg/L = 100 g per 1,000 L; 100 / 50 = 2.0 L per 1,000 L (1.9 L at 5.25%). 4.8 L gives 100 mg/L in 2,400 L, or 240 mg/L in 1,000 L. Found by X4 (C-W04-1a, review/calc/X4_primary_source_checks.py); re-derived here. Dose (at least 100 mg/L) and 12 h contact stand. Integrators must state the well volume in the worked example. Not specialist-reviewed.
