@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="440" viewBox="0 0 500 440" font-family="sans-serif" font-size="12">
+<rect width="500" height="440" fill="#fff"/>
+<text x="250" y="20" text-anchor="middle" font-size="14" font-weight="bold">B03-F02 Jar test: settled layers (worked example)</text>
+<!-- jar: x 120..260, y 50..380; scale 1 mm deposit = 4 px; baseline y=380; C=60 mm -> 240 px -> top y=140 -->
+<g stroke="#000" fill="none" stroke-width="2"><path d="M120,50V380H260V50"/></g>
+<!-- clay: 51..60 mm => y 176..140 -->
+<rect x="121" y="140" width="138" height="36" fill="#fff" stroke="#000"/>
+<path d="M121,146L259,146M121,152L259,152M121,158L259,158M121,164L259,164M121,170L259,170" stroke="#000" stroke-width="0.8"/>
+<!-- silt: 24..51 => y 284..176 -->
+<rect x="121" y="176" width="138" height="108" fill="#fff" stroke="#000"/>
+<path d="M121,176L259,284M121,200L259,284M121,224L259,284M121,176L240,284M121,176L200,284" stroke="none"/>
+<g fill="#000"><circle cx="150" cy="200" r="1.5"/><circle cx="190" cy="215" r="1.5"/><circle cx="230" cy="190" r="1.5"/><circle cx="170" cy="245" r="1.5"/><circle cx="215" cy="260" r="1.5"/><circle cx="140" cy="270" r="1.5"/><circle cx="245" cy="235" r="1.5"/></g>
+<!-- sand: 0..24 => y 380..284 -->
+<rect x="121" y="284" width="138" height="96" fill="#bbb" stroke="#000"/>
+<g fill="#000"><circle cx="135" cy="300" r="3"/><circle cx="165" cy="320" r="3"/><circle cx="195" cy="298" r="3"/><circle cx="225" cy="330" r="3"/><circle cx="250" cy="305" r="3"/><circle cx="145" cy="350" r="3"/><circle cx="205" cy="360" r="3"/><circle cx="240" cy="365" r="3"/></g>
+<path d="M121,100H259" stroke="#000" stroke-dasharray="3,3"/>
+<text x="190" y="85" text-anchor="middle" font-size="11">4 water (cloudy above clay)</text>
+<!-- scale -->
+<g stroke="#000"><path d="M290,380V140M284,380H296M284,284H296M284,176H296M284,140H296"/></g>
+<g font-size="11"><text x="300" y="384">0</text><text x="300" y="288">24 mm (A)</text><text x="300" y="180">51 mm (B)</text><text x="300" y="144">60 mm (C)</text></g>
+<text x="360" y="260" font-size="11">5 depth scale</text>
+<!-- labels -->
+<g font-size="12"><text x="20" y="332">1 SAND 40 %</text><text x="20" y="232">2 SILT 45 %</text><text x="20" y="162">3 CLAY 15 %</text></g>
+<g stroke="#000"><path d="M100,328H121M100,228H121M100,158H121"/></g>
+<text x="250" y="410" text-anchor="middle" font-size="10">Not to scale across width; depth scale 1 mm = 4 px as drawn. A read at 45 s-1 min, B at about 8 h (20 C), C next day.</text>
+<text x="250" y="426" text-anchor="middle" font-size="10">Values illustrative. Sand = A/C, silt = (B-A)/C, clay = (C-B)/C. See B03 Ch2 section 8.1.</text>
+</svg>
