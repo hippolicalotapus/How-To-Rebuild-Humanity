@@ -1,0 +1,77 @@
+== 1. Egg float thresholds (egg density 1.055-1.104 fresh, 23 bird species, sciencing.com citing a 1982 study; chicken value UNVERIFIED)
+egg 1.055 g/cm3 floats when brine >= 7.9 % NaCl
+egg 1.080 g/cm3 floats when brine >= 11.3 % NaCl
+egg 1.104 g/cm3 floats when brine >= 14.5 % NaCl
+egg 1.030 g/cm3 floats when brine >= 4.5 % NaCl
+
+== 2. Make test brine: X g salt in (100-X) g water; check mass fraction
+5 95 density 1.034
+10 90 density 1.070
+15 85 density 1.108
+20 80 density 1.147
+26 74 density 1.197
+21% check of old '26 g in 100 g water': 20.6 %
+
+== 3. Home hydrometer (flat-bottom float), depth h = m/(rho*A)
+m=0.05 kg, d=20 mm, A=3.142 cm2
+ 0 % rho 0.998 depth 159.5 mm
+ 5 % rho 1.034 depth 153.9 mm
+10 % rho 1.070 depth 148.7 mm
+15 % rho 1.108 depth 143.6 mm
+20 % rho 1.147 depth 138.8 mm
+26 % rho 1.197 depth 133.0 mm
+
+== 4. Theoretical water per kg salt = (100-X)/X, and realistic recovery
+hot saturation: 0.3899 kg salt per kg water
+X= 3 %: water per kg salt (100 % recovery) 32.33 kg
+X= 5 %: water per kg salt (100 % recovery) 19.00 kg
+X=10 %: water per kg salt (100 % recovery) 9.00 kg
+X=15 %: water per kg salt (100 % recovery) 5.67 kg
+X=20 %: water per kg salt (100 % recovery) 4.00 kg
+X=26 %: water per kg salt (100 % recovery) 2.85 kg
+
+== 5. Stopping point: per 100 kg brine X %, water evaporated for first crystals and for 75 % recovery
+X=10: crystals begin after 64.3 kg evaporated (71.5 % of water); 75 % recovery (7.50 kg salt) needs 83.6 kg evaporated = 92.9 % of water = 11.14 kg water per kg salt
+X=15: crystals begin after 46.5 kg evaporated (54.7 % of water); 75 % recovery (11.25 kg salt) needs 75.4 kg evaporated = 88.7 % of water = 6.70 kg water per kg salt
+X=20: crystals begin after 28.7 kg evaporated (35.9 % of water); 75 % recovery (15.00 kg salt) needs 67.2 kg evaporated = 84.0 % of water = 4.48 kg water per kg salt
+X=26: crystals begin after 7.3 kg evaporated (9.9 % of water); 75 % recovery (19.50 kg salt) needs 57.3 kg evaporated = 77.5 % of water = 2.94 kg water per kg salt
+two-thirds of water gone for 10 % brine: remaining water 30.0 kg dissolves 11.70 kg > 10 kg salt -> no crystals
+
+== 6. Fuel per kg salt (wood Hu=14.312 MJ/kg at 20 % moisture, A01 Ch3)
+X  eta  wood/kg salt  water/kg salt
+ 5 0.10  46.40  24.48
+ 5 0.15  30.93  24.48
+ 5 0.20  23.20  24.48
+ 5 0.35  13.26  24.48
+10 0.10  21.48  11.14
+10 0.15  14.32  11.14
+10 0.20  10.74  11.14
+10 0.35   6.14  11.14
+15 0.10  13.17   6.70
+15 0.15   8.78   6.70
+15 0.20   6.58   6.70
+15 0.35   3.76   6.70
+20 0.10   9.01   4.48
+20 0.15   6.01   4.48
+20 0.20   4.51   4.48
+20 0.35   2.57   4.48
+26 0.10   6.14   2.94
+26 0.15   4.09   2.94
+26 0.20   3.07   2.94
+26 0.35   1.75   2.94
+
+== 7. Freeze-out mass balance: ice fraction = 1 - c0/c1 (pure ice, no entrained brine)
+3.5 -> 10 %: remove 65 % of the mass as ice
+5 -> 10 %: remove 50 % of the mass as ice
+10 -> 15 %: remove 33 % of the mass as ice
+10 -> 20 %: remove 50 % of the mass as ice
+5 -> 23.3 %: remove 79 % of the mass as ice
+
+== 8. Example B (200 people x 10 kg = 2000 kg salt) from 10 % brine, 75 % recovery
+salt in brine 2667 kg; brine 26667 kg = 24922 L (24.9 m3)
+eta 0.1: wood 43.0 t; water evap 22.3 t
+eta 0.15: wood 28.6 t; water evap 22.3 t
+eta 0.2: wood 21.5 t; water evap 22.3 t
+eta 0.35: wood 12.3 t; water evap 22.3 t
+Original Ex B at 100 % recovery: brine 20000 kg = 18.7 m3; water evap 18,000 kg
+Pre-concentrate 3.5 -> 10 % by freezing then boil: see section 7
