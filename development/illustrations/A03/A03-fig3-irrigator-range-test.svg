@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 450" font-family="Arial, sans-serif" font-size="13">
+<rect width="760" height="450" fill="#fff"/>
+<text x="20" y="26" font-size="17" font-weight="bold">A03 Fig 3. Jet range test for a wound irrigator (nozzle 1.0 m above floor)</text>
+<line x1="20" y1="300" x2="740" y2="300" stroke="#000" stroke-width="2"/>
+<rect x="70" y="210.0" width="30" height="90.0" fill="none" stroke="#000"/>
+<text x="40" y="202.0">table / stool</text>
+<line x1="120" y1="210.0" x2="120" y2="300" stroke="#000" stroke-dasharray="4 3"/>
+<text x="126" y="255.0">h = 1.00 m</text>
+<line x1="401.8" y1="292" x2="401.8" y2="314" stroke="#000" stroke-width="2"/>
+<text x="367.8" y="332">4 psi: 3.35 m</text>
+<line x1="526.8" y1="292" x2="526.8" y2="314" stroke="#000" stroke-width="2"/>
+<text x="492.8" y="332">8 psi: 4.74 m</text>
+<line x1="684.4" y1="292" x2="684.4" y2="314" stroke="#000" stroke-width="2"/>
+<text x="650.4" y="332">15 psi: 6.49 m</text>
+<polyline fill="none" stroke="#000" stroke-width="2" points="100.0,210.0 107.1,210.0 114.2,210.1 121.3,210.2 128.5,210.4 135.6,210.6 142.7,210.9 149.8,211.2 156.9,211.6 164.0,212.0 171.1,212.5 178.2,213.0 185.4,213.6 192.5,214.2 199.6,214.9 206.7,215.6 213.8,216.4 220.9,217.2 228.0,218.1 235.2,219.0 242.3,220.0 249.4,221.0 256.5,222.1 263.6,223.2 270.7,224.4 277.8,225.6 285.0,226.9 292.1,228.2 299.2,229.6 306.3,231.0 313.4,232.5 320.5,234.0 327.6,235.6 334.7,237.2 341.9,238.9 349.0,240.6 356.1,242.4 363.2,244.2 370.3,246.1 377.4,248.0 384.5,250.0 391.7,252.0 398.8,254.1 405.9,256.2 413.0,258.4 420.1,260.6 427.2,262.9 434.3,265.2 441.5,267.6 448.6,270.0 455.7,272.5 462.8,275.0 469.9,277.6 477.0,280.2 484.1,282.9 491.2,285.6 498.4,288.4 505.5,291.2 512.6,294.1 519.7,297.0 526.8,300.0"/>
+<text x="20" y="362">Minimum acceptable: jet lands at or beyond the 8 psi mark. Beyond the 15 psi mark: too hard; ease off.</text>
+<text x="20" y="382">Formula: P = rho g x^2 / (4 h); x = horizontal distance, h = nozzle height. P in kPa / 6.895 = psi.</text>
+<text x="20" y="402">Model estimate, not physically tested. See chapter section 9. Not specialist-reviewed.</text>
+<text x="20" y="436" font-size="11">Print scale: 1 m = 90 px on this drawing; mark distances on the floor with a tape measure, not from this sheet.</text></svg>

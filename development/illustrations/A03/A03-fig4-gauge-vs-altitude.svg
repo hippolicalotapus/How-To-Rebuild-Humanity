@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" font-family="Arial, sans-serif" font-size="13">
+<rect width="760" height="500" fill="#fff"/>
+<text x="20" y="26" font-size="17" font-weight="bold">A03 Fig 4. Dial-gauge reading needed for 121 C steam, by elevation</text>
+<rect x="70" y="60" width="620" height="300" fill="none" stroke="#000"/>
+<line x1="70" y1="317.1" x2="690" y2="317.1" stroke="#999" stroke-dasharray="3 3"/><text x="36" y="321.1">15</text>
+<line x1="70" y1="231.4" x2="690" y2="231.4" stroke="#999" stroke-dasharray="3 3"/><text x="36" y="235.4">16</text>
+<line x1="70" y1="145.7" x2="690" y2="145.7" stroke="#999" stroke-dasharray="3 3"/><text x="36" y="149.7">17</text>
+<line x1="70" y1="60.0" x2="690" y2="60.0" stroke="#999" stroke-dasharray="3 3"/><text x="36" y="64.0">18</text>
+<line x1="70.0" y1="360" x2="70.0" y2="366" stroke="#000"/><text x="56.0" y="382">0</text>
+<line x1="173.3" y1="360" x2="173.3" y2="366" stroke="#000"/><text x="159.3" y="382">250</text>
+<line x1="276.7" y1="360" x2="276.7" y2="366" stroke="#000"/><text x="262.7" y="382">500</text>
+<line x1="380.0" y1="360" x2="380.0" y2="366" stroke="#000"/><text x="366.0" y="382">750</text>
+<line x1="483.3" y1="360" x2="483.3" y2="366" stroke="#000"/><text x="469.3" y="382">1000</text>
+<line x1="586.7" y1="360" x2="586.7" y2="366" stroke="#000"/><text x="572.7" y="382">1250</text>
+<line x1="690.0" y1="360" x2="690.0" y2="366" stroke="#000"/><text x="676.0" y="382">1500</text>
+<polyline fill="none" stroke="#000" stroke-width="2.5" points="70.0,313.5 90.7,306.1 111.3,298.6 132.0,291.3 152.7,283.9 173.3,276.6 194.0,269.3 214.7,262.1 235.3,254.9 256.0,247.7 276.7,240.6 297.3,233.5 318.0,226.4 338.7,219.4 359.3,212.4 380.0,205.5 400.7,198.5 421.3,191.6 442.0,184.8 462.7,177.9 483.3,171.2 504.0,164.4 524.7,157.7 545.3,151.0 566.0,144.3 586.7,137.7 607.3,131.1 628.0,124.5 648.7,118.0 669.3,111.5 690.0,105.0"/>
+<circle cx="346.1" cy="216.9" r="4" fill="#000"/><text x="316.1" y="238.9">Edmonton 668 m: 16.2 psi</text>
+<circle cx="444.1" cy="184.1" r="4" fill="#000"/><text x="414.1" y="206.1">Red Deer 905 m: 16.6 psi</text>
+<circle cx="501.9" cy="165.1" r="4" fill="#000"/><text x="471.9" y="187.1">Calgary 1045 m: 16.8 psi</text>
+<text x="290.0" y="404">Elevation above sea level (m)</text>
+<text x="12" y="52">Gauge (psi)</text>
+<text x="20" y="440">Reading = Psat(121 C) - local air pressure. A dial gauge reads above local air pressure.</text>
+<text x="20" y="458">A weighted regulator does NOT compensate for altitude (chapter section 8): lengthen the hold time.</text>
+<text x="20" y="480" font-size="11">Calculation-checked, standard atmosphere; weather moves air pressure a few kPa. Not specialist-reviewed.</text></svg>

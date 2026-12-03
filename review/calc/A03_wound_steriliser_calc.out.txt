@@ -1,0 +1,75 @@
+=== A. IRRIGATION JET (model: impact pressure = 1/2 rho v^2) ===
+A1 target 8-15 psi -> jet speed v = sqrt(2P/rho)
+   4 psi =   27.6 kPa  v =   7.4 m/s
+   8 psi =   55.2 kPa  v =  10.5 m/s
+  10 psi =   68.9 kPa  v =  11.7 m/s
+  15 psi =  103.4 kPa  v =  14.4 m/s
+A2 horizontal range test: P = rho*g*x^2/(4h); x from height h
+  h=0.5 m: x for 8 psi = 3.35 m ; 15 psi = 4.59 m ; 4 psi = 2.37 m
+  h=1.0 m: x for 8 psi = 4.74 m ; 15 psi = 6.49 m ; 4 psi = 3.35 m
+  h=1.5 m: x for 8 psi = 5.81 m ; 15 psi = 7.95 m ; 4 psi = 4.11 m
+  worked: x=3.0 m at h=1.0 m -> 3.2 psi
+A3 pressure from thumb/hand force: P = F/A  (plunger inner diameter d)
+  12 mL syringe  d=16.0 mm A=2.01 cm2 : 10 N-> 7.2 psi; 20 N->14.4 psi; 30 N->21.6 psi
+  20 mL syringe  d=20.0 mm A=3.14 cm2 : 10 N-> 4.6 psi; 20 N-> 9.2 psi; 30 N->13.9 psi
+  35 mL syringe  d=23.0 mm A=4.15 cm2 : 10 N-> 3.5 psi; 20 N-> 7.0 psi; 30 N->10.5 psi
+  60 mL syringe  d=26.5 mm A=5.52 cm2 : 10 N-> 2.6 psi; 20 N-> 5.3 psi; 30 N-> 7.9 psi
+  squeeze bottle, effective squeezed area 40 cm2:
+    F=30 N -> 1.1 psi
+    F=60 N -> 2.2 psi
+    F=100 N -> 3.6 psi
+  gravity head: 1 m of water = 1.42 psi ; 2 m = 2.85 psi
+A4 flow through a round hole: Q = Cd*A*sqrt(2P/rho), Cd=0.6 (sharp-edged orifice)
+  hole 1.0 mm: 4 psi   3.5 mL/s; 8 psi   4.9 mL/s; 15 psi   6.8 mL/s
+  hole 1.5 mm: 4 psi   7.9 mL/s; 8 psi  11.1 mL/s; 15 psi  15.2 mL/s
+  hole 2.0 mm: 4 psi  14.0 mL/s; 8 psi  19.8 mL/s; 15 psi  27.1 mL/s
+  hole 3.0 mm: 4 psi  31.5 mL/s; 8 psi  44.5 mL/s; 15 psi  61.0 mL/s
+A5 time to deliver V litres from one hole at 8 psi:
+  hole 1.5 mm (Q=11.1 mL/s): 0.5 L 0.7 min ; 1 L 1.5 min ; 3 L 4.5 min ; 5 L 7.5 min
+  hole 2.0 mm (Q=19.8 mL/s): 0.5 L 0.4 min ; 1 L 0.8 min ; 3 L 2.5 min ; 5 L 4.2 min
+  hole 3.0 mm (Q=44.5 mL/s): 0.5 L 0.2 min ; 1 L 0.4 min ; 3 L 1.1 min ; 5 L 1.9 min
+  35 mL syringe, 2 mm tip hole, 8 psi: Q= 19.8 mL/s -> 1.8 s per barrel; 3 L = 86 fills
+  bottle with 2 holes of 1.5 mm at 4 psi: Q= 15.7 mL/s; 3 L in 3.2 min; jet at 4 psi = 7.4 m/s
+
+=== B. STEAM STERILISER AT ALTITUDE ===
+B0 model check (IAPWS-IF97 region 4): Tsat(101.325 kPa)=99.97 C ; Psat(121.0 C)=205.0 kPa abs (steam table ~204.9 at 121.0 C)
+B1 gauge reading needed for 121.0 C (dial gauge reads above local air pressure):
+  sea level          Patm= 101.3 kPa  gauge= 103.7 kPa = 15.04 psi  (+0.00 psi vs sea level)
+  Edmonton ~668 m    Patm=  93.6 kPa  gauge= 111.5 kPa = 16.17 psi  (+1.13 psi vs sea level)
+  Red Deer ~905 m    Patm=  90.9 kPa  gauge= 114.1 kPa = 16.55 psi  (+1.51 psi vs sea level)
+  Lethbridge ~920 m  Patm=  90.8 kPa  gauge= 114.3 kPa = 16.58 psi  (+1.53 psi vs sea level)
+  Calgary ~1045 m    Patm=  89.4 kPa  gauge= 115.7 kPa = 16.77 psi  (+1.73 psi vs sea level)
+  1500 m             Patm=  84.6 kPa  gauge= 120.5 kPa = 17.47 psi  (+2.43 psi vs sea level)
+B2 weighted 15 psi (103.4 kPa) regulator: absolute = Patm+103.4 -> temperature
+   time multiplier = 10^((121.0-T)/z), z=10 C (assumed conventional F0 value, not verified here)
+  sea level          T=120.95 C  multiplier=1.01  30 min ->  30.3 min  ; 20 min ->  20.2
+  Edmonton ~668 m    T=119.73 C  multiplier=1.34  30 min ->  40.2 min  ; 20 min ->  26.8
+  Red Deer ~905 m    T=119.31 C  multiplier=1.48  30 min ->  44.3 min  ; 20 min ->  29.5
+  Lethbridge ~920 m  T=119.28 C  multiplier=1.49  30 min ->  44.6 min  ; 20 min ->  29.7
+  Calgary ~1045 m    T=119.06 C  multiplier=1.56  30 min ->  46.9 min  ; 20 min ->  31.3
+  1500 m             T=118.26 C  multiplier=1.88  30 min ->  56.3 min  ; 20 min ->  37.6
+B3 'electric pressure cooker' ~70 kPa gauge:
+  sea level          T=115.39 C  multiplier= 3.64  30 min ->  109.2 min
+  Edmonton ~668 m    T=113.97 C  multiplier= 5.05  30 min ->  151.5 min
+  Red Deer ~905 m    T=113.47 C  multiplier= 5.66  30 min ->  169.8 min
+  Lethbridge ~920 m  T=113.44 C  multiplier= 5.70  30 min ->  171.0 min
+  Calgary ~1045 m    T=113.18 C  multiplier= 6.05  30 min ->  181.5 min
+B4 plain boiling water at altitude (open pot):
+  sea level          Patm=101.3 kPa boils at 100.0 C
+  Edmonton ~668 m    Patm=93.6 kPa boils at 97.8 C
+  Red Deer ~905 m    Patm=90.9 kPa boils at 97.0 C
+  Lethbridge ~920 m  Patm=90.8 kPa boils at 96.9 C
+  Calgary ~1045 m    Patm=89.4 kPa boils at 96.5 C
+  1500 m             Patm=84.6 kPa boils at 95.0 C
+B5 an 1-hour-late canner: hold-time at 118 C and 115 C (30 min reference): 60 min, 119 min
+
+=== C. HEATING IRRIGATION WATER ===
+   1 L from 5 C to boil (97.8 C at 668 m): 0.39 MJ; at 15% stove/pot efficiency 2.6 MJ; dry wood at 15 MJ/kg 0.17 kg
+   3 L from 5 C to boil (97.8 C at 668 m): 1.16 MJ; at 15% stove/pot efficiency 7.8 MJ; dry wood at 15 MJ/kg 0.52 kg
+   5 L from 5 C to boil (97.8 C at 668 m): 1.94 MJ; at 15% stove/pot efficiency 12.9 MJ; dry wood at 15 MJ/kg 0.86 kg
+  10 L from 5 C to boil (97.8 C at 668 m): 3.88 MJ; at 15% stove/pot efficiency 25.9 MJ; dry wood at 15 MJ/kg 1.73 kg
+  cool 5 L from 100 C to 37 C needs removing 1.32 MJ (let stand or add cool boiled water)
+  mix to 37 C: x L boiling + (5-x) L at 5 C -> x=1.68 L boiling + 3.32 L cold boiled
+
+=== D. SUPPLY PLANNING FORMULA (illustrative inputs, NOT evidence) ===
+  10 wounds, 5 days of dressings, 1 change/day: 50 dressing changes; irrigation 40 L first wash + 25 L at 0.5 L/change
