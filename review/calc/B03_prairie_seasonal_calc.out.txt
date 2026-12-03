@@ -1,0 +1,52 @@
+== T1 wind chill (T C, V km/h) ==
+T\V     10     20     30     40     50     60
+ -10  -15.3  -17.9  -19.5  -20.8  -21.8  -22.6
+ -20  -27.2  -30.5  -32.6  -34.1  -35.4  -36.5
+ -30  -39.2  -43.1  -45.6  -47.5  -49.0  -50.3
+ -40  -51.1  -55.7  -58.7  -60.9  -62.7  -64.2
+PASS wc(-20,30): -32.5680 vs -32.6000
+PASS 30^0.16: 1.7232 vs 1.7232
+== T2 wind (km/h) needed to reach WC -28 (frostbite 10-30 min band) ==
+-15 44.6
+-18 20.2
+-20 11.9
+-22 7.0
+-25 already below at 4.8
+PASS FAO ex19 dr: 1.0001 vs 1.0001
+PASS FAO ex19 decl: -0.0753 vs -0.0753
+== T3 Ra at 52 N, mid-month (MJ/m2/d, mm/d equiv) ==
+Jan J= 15 Ra=  7.7 MJ   3.14 mm/d  daylight(extra)= 8.0 h
+Feb J= 46 Ra= 13.2 MJ   5.40 mm/d  daylight(extra)= 9.7 h
+Mar J= 74 Ra= 21.2 MJ   8.63 mm/d  daylight(extra)=11.5 h
+Apr J=105 Ra= 30.8 MJ  12.56 mm/d  daylight(extra)=13.6 h
+May J=135 Ra= 38.2 MJ  15.57 mm/d  daylight(extra)=15.5 h
+Jun J=166 Ra= 41.6 MJ  16.98 mm/d  daylight(extra)=16.5 h
+Jul J=196 Ra= 40.0 MJ  16.33 mm/d  daylight(extra)=16.0 h
+Aug J=227 Ra= 33.8 MJ  13.78 mm/d  daylight(extra)=14.4 h
+Sep J=258 Ra= 24.6 MJ  10.06 mm/d  daylight(extra)=12.4 h
+Oct J=288 Ra= 15.7 MJ   6.39 mm/d  daylight(extra)=10.3 h
+Nov J=319 Ra=  9.0 MJ   3.66 mm/d  daylight(extra)= 8.5 h
+Dec J=349 Ra=  6.3 MJ   2.59 mm/d  daylight(extra)= 7.5 h
+== T4 monthly Hargreaves ET0 and GDD(base 5C, monthly-mean approximation) ==
+Jan Tmean= -9.5 ET0=0.20 mm/d month=   6.2 mm GDD=   0.0
+Feb Tmean= -7.0 ET0=0.46 mm/d month=  13.0 mm GDD=   0.0
+Mar Tmean= -2.0 ET0=1.09 mm/d month=  33.7 mm GDD=   0.0
+Apr Tmean=  5.5 ET0=2.43 mm/d month=  72.8 mm GDD=  15.0
+May Tmean= 11.0 ET0=3.86 mm/d month= 119.6 mm GDD= 186.0
+Jun Tmean= 15.0 ET0=4.79 mm/d month= 143.8 mm GDD= 300.0
+Jul Tmean= 17.0 ET0=4.89 mm/d month= 151.6 mm GDD= 372.0
+Aug Tmean= 16.0 ET0=4.01 mm/d month= 124.3 mm GDD= 341.0
+Sep Tmean= 10.5 ET0=2.36 mm/d month=  70.8 mm GDD= 165.0
+Oct Tmean=  5.0 ET0=1.16 mm/d month=  36.0 mm GDD=   0.0
+Nov Tmean= -3.0 ET0=0.39 mm/d month=  11.8 mm GDD=   0.0
+Dec Tmean= -8.5 ET0=0.18 mm/d month=   5.7 mm GDD=   0.0
+annual ET0 789 mm ; GDD(monthly approx) 1379
+PASS July ET0 hand: 4.8899 vs 4.8899
+July ET0 4.89
+== T5 water: 1 mm over 1 ha = 10.0 m3 ; 25 mm over 0.1 ha = 25.0 m3 ==
+H 6 m: protected 10H = 60 m, 20H = 120 m
+H 8 m: protected 10H = 80 m, 20H = 160 m
+H 12 m: protected 10H = 120 m, 20H = 240 m
+== T6 water budget illustration: ET0 May-Aug vs rain 270 mm (illustrative) ==
+ET0 May-Aug 539 mm; x Kc0.8 = 431 mm; deficit vs 270 = 161
+FAILS: []
