@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 450" width="640" height="450" font-family="sans-serif" font-size="11">
+<title>B02-F02 Cabin heat-loss coefficient by part (W per K), 4 cases. Not to scale for the cabin; axis fixed 0-100 W/K</title>
+<rect width="640" height="450" fill="#fff"/>
+<line x1="70" y1="330.0" x2="590" y2="330.0" stroke="#999" stroke-width="0.5"/><text x="62" y="334.0" text-anchor="end">0</text>
+<line x1="70" y1="278.0" x2="590" y2="278.0" stroke="#999" stroke-width="0.5"/><text x="62" y="282.0" text-anchor="end">20</text>
+<line x1="70" y1="226.0" x2="590" y2="226.0" stroke="#999" stroke-width="0.5"/><text x="62" y="230.0" text-anchor="end">40</text>
+<line x1="70" y1="174.0" x2="590" y2="174.0" stroke="#999" stroke-width="0.5"/><text x="62" y="178.0" text-anchor="end">60</text>
+<line x1="70" y1="122.0" x2="590" y2="122.0" stroke="#999" stroke-width="0.5"/><text x="62" y="126.0" text-anchor="end">80</text>
+<line x1="70" y1="70.0" x2="590" y2="70.0" stroke="#999" stroke-width="0.5"/><text x="62" y="74.0" text-anchor="end">100</text>
+<line x1="70" y1="330" x2="70" y2="70" stroke="#000" stroke-width="1.5"/><line x1="70" y1="330" x2="590" y2="330" stroke="#000" stroke-width="1.5"/>
+<text x="14" y="200.0" transform="rotate(-90 14 200.0)" text-anchor="middle">UA, watts per kelvin (W/K)</text>
+<rect x="100" y="276.8" width="70" height="53.2" fill="#fff" stroke="#000"/>
+<rect x="100" y="260.6" width="70" height="16.2" fill="#bbb" stroke="#000"/>
+<rect x="100" y="250.5" width="70" height="10.1" fill="#777" stroke="#000"/>
+<rect x="100" y="112.7" width="70" height="137.8" fill="#000" stroke="#000"/>
+<rect x="100" y="97.1" width="70" height="15.6" fill="#ddd" stroke="#000"/>
+<rect x="100" y="76.2" width="70" height="20.9" fill="#444" stroke="#000"/>
+<text x="135.0" y="70.2" text-anchor="middle" font-weight="bold">97.6</text>
+<text x="135.0" y="346" text-anchor="middle">1</text>
+<text x="135.0" y="360" text-anchor="middle" font-size="9">no ceiling fill</text>
+<rect x="225" y="276.8" width="70" height="53.2" fill="#fff" stroke="#000"/>
+<rect x="225" y="260.6" width="70" height="16.2" fill="#bbb" stroke="#000"/>
+<rect x="225" y="250.5" width="70" height="10.1" fill="#777" stroke="#000"/>
+<rect x="225" y="228.6" width="70" height="21.9" fill="#000" stroke="#000"/>
+<rect x="225" y="213.0" width="70" height="15.6" fill="#ddd" stroke="#000"/>
+<rect x="225" y="192.1" width="70" height="20.9" fill="#444" stroke="#000"/>
+<text x="260.0" y="186.1" text-anchor="middle" font-weight="bold">53.0</text>
+<text x="260.0" y="346" text-anchor="middle">2</text>
+<text x="260.0" y="360" text-anchor="middle" font-size="9">+ 100 mm fill</text>
+<rect x="350" y="276.8" width="70" height="53.2" fill="#fff" stroke="#000"/>
+<rect x="350" y="260.6" width="70" height="16.2" fill="#bbb" stroke="#000"/>
+<rect x="350" y="250.5" width="70" height="10.1" fill="#777" stroke="#000"/>
+<rect x="350" y="238.6" width="70" height="11.9" fill="#000" stroke="#000"/>
+<rect x="350" y="223.0" width="70" height="15.6" fill="#ddd" stroke="#000"/>
+<rect x="350" y="202.1" width="70" height="20.9" fill="#444" stroke="#000"/>
+<text x="385.0" y="196.1" text-anchor="middle" font-weight="bold">49.2</text>
+<text x="385.0" y="346" text-anchor="middle">3</text>
+<text x="385.0" y="360" text-anchor="middle" font-size="9">+ 200 mm fill</text>
+<rect x="475" y="276.8" width="70" height="53.2" fill="#fff" stroke="#000"/>
+<rect x="475" y="272.7" width="70" height="4.1" fill="#bbb" stroke="#000"/>
+<rect x="475" y="262.6" width="70" height="10.1" fill="#777" stroke="#000"/>
+<rect x="475" y="250.7" width="70" height="11.9" fill="#000" stroke="#000"/>
+<rect x="475" y="235.1" width="70" height="15.6" fill="#ddd" stroke="#000"/>
+<rect x="475" y="214.2" width="70" height="20.9" fill="#444" stroke="#000"/>
+<text x="510.0" y="208.2" text-anchor="middle" font-weight="bold">44.5</text>
+<text x="510.0" y="346" text-anchor="middle">4</text>
+<text x="510.0" y="360" text-anchor="middle" font-size="9">= 3 + window panels</text>
+<text x="14" y="30" font-weight="bold" font-size="13">B02-F02 Where the heat goes: 4 m x 5 m log cabin</text>
+<rect x="70" y="376" width="14" height="10" fill="#fff" stroke="#000"/><text x="90" y="385">walls</text>
+<rect x="240" y="376" width="14" height="10" fill="#bbb" stroke="#000"/><text x="260" y="385">windows</text>
+<rect x="410" y="376" width="14" height="10" fill="#777" stroke="#000"/><text x="430" y="385">door</text>
+<rect x="70" y="392" width="14" height="10" fill="#000" stroke="#000"/><text x="90" y="401">ceiling</text>
+<rect x="240" y="392" width="14" height="10" fill="#ddd" stroke="#000"/><text x="260" y="401">floor</text>
+<rect x="410" y="392" width="14" height="10" fill="#444" stroke="#000"/><text x="430" y="401">infiltration</text>
+<text x="14" y="430" font-size="10">Walls 0.20 m white spruce log, k = 0.11 W/m/K (FPL Table 4-7); fill k = 0.05 ASSUMED; 0.5 air changes/h ASSUMED; floor ASSUMED. Inputs in section 6.</text>
+</svg>
