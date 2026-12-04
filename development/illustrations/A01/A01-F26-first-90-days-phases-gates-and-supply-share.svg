@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" font-family="Helvetica,Arial,sans-serif" font-size="13">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>A01-F26 first 90 days</title>
+<defs><pattern id="h" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#000" stroke-width="1.2"/></pattern></defs>
+<text x="480.0" y="24.0" font-size="14" text-anchor="middle" font-weight="bold">A01-F26  The first 90 days on one page (original s6): phases, gates and what each gate checks</text>
+<rect x="70.0" y="70.0" width="840.0" height="220.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<rect x="107.3" y="100.0" width="93.3" height="56.0" fill="#eee" stroke="#000" stroke-width="1.2"/>
+<text x="154.0" y="124.0" font-size="12" text-anchor="middle" font-weight="bold">A  STABILISE</text>
+<text x="154.0" y="142.0" font-size="11" text-anchor="middle">days 4-14</text>
+<rect x="210.0" y="100.0" width="140.0" height="56.0" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<text x="280.0" y="124.0" font-size="12" text-anchor="middle" font-weight="bold">B  SECURE</text>
+<text x="280.0" y="142.0" font-size="11" text-anchor="middle">days 15-30</text>
+<rect x="359.3" y="100.0" width="270.7" height="56.0" fill="#ccc" stroke="#000" stroke-width="1.2"/>
+<text x="494.7" y="124.0" font-size="12" text-anchor="middle" font-weight="bold">C  STOCK</text>
+<text x="494.7" y="142.0" font-size="11" text-anchor="middle">days 31-60</text>
+<rect x="639.3" y="100.0" width="270.7" height="56.0" fill="#bbb" stroke="#000" stroke-width="1.2"/>
+<text x="774.7" y="124.0" font-size="12" text-anchor="middle" font-weight="bold">D  SUSTAIN</text>
+<text x="774.7" y="142.0" font-size="11" text-anchor="middle">days 61-90</text>
+<rect x="70.0" y="100.0" width="37.3" height="56.0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="88.7" y="124.0" font-size="11" text-anchor="middle" font-weight="bold">72 h</text>
+<text x="88.7" y="142.0" font-size="11" text-anchor="middle">Ch1</text>
+<line x1="70.0" y1="70.0" x2="70.0" y2="290.0" stroke="#000" stroke-width="0.5" stroke-dasharray="2 4"/>
+<line x1="70.0" y1="290.0" x2="70.0" y2="296.0" stroke="#000" stroke-width="1"/>
+<text x="70.0" y="312.0" font-size="12" text-anchor="middle">0</text>
+<line x1="200.7" y1="70.0" x2="200.7" y2="290.0" stroke="#000" stroke-width="0.5" stroke-dasharray="2 4"/>
+<line x1="200.7" y1="290.0" x2="200.7" y2="296.0" stroke="#000" stroke-width="1"/>
+<text x="200.7" y="312.0" font-size="12" text-anchor="middle">14</text>
+<line x1="350.0" y1="70.0" x2="350.0" y2="290.0" stroke="#000" stroke-width="0.5" stroke-dasharray="2 4"/>
+<line x1="350.0" y1="290.0" x2="350.0" y2="296.0" stroke="#000" stroke-width="1"/>
+<text x="350.0" y="312.0" font-size="12" text-anchor="middle">30</text>
+<line x1="630.0" y1="70.0" x2="630.0" y2="290.0" stroke="#000" stroke-width="0.5" stroke-dasharray="2 4"/>
+<line x1="630.0" y1="290.0" x2="630.0" y2="296.0" stroke="#000" stroke-width="1"/>
+<text x="630.0" y="312.0" font-size="12" text-anchor="middle">60</text>
+<line x1="910.0" y1="70.0" x2="910.0" y2="290.0" stroke="#000" stroke-width="0.5" stroke-dasharray="2 4"/>
+<line x1="910.0" y1="290.0" x2="910.0" y2="296.0" stroke="#000" stroke-width="1"/>
+<text x="910.0" y="312.0" font-size="12" text-anchor="middle">90</text>
+<text x="196.7" y="194.0" font-size="11" text-anchor="end">two water sources;</text>
+<text x="196.7" y="211.0" font-size="11" text-anchor="end">all warm at night;</text>
+<text x="196.7" y="228.0" font-size="11" text-anchor="end">latrine and handwash;</text>
+<text x="196.7" y="245.0" font-size="11" text-anchor="end">rules and roles written;</text>
+<text x="196.7" y="262.0" font-size="11" text-anchor="end">nobody travelled alone</text>
+<text x="196.7" y="176.0" font-size="11" text-anchor="end" font-weight="bold">GATE day 14</text>
+<text x="346.0" y="194.0" font-size="11" text-anchor="end">food, fuel, medicine</text>
+<text x="346.0" y="211.0" font-size="11" text-anchor="end">counted in days;</text>
+<text x="346.0" y="228.0" font-size="11" text-anchor="end">cache in place;</text>
+<text x="346.0" y="245.0" font-size="11" text-anchor="end">2 copies of map;</text>
+<text x="346.0" y="262.0" font-size="11" text-anchor="end">overdue plan drilled</text>
+<text x="346.0" y="176.0" font-size="11" text-anchor="end" font-weight="bold">GATE day 30</text>
+<text x="626.0" y="194.0" font-size="11" text-anchor="end">fuel for whole cold</text>
+<text x="626.0" y="211.0" font-size="11" text-anchor="end">season (or a plan);</text>
+<text x="626.0" y="228.0" font-size="11" text-anchor="end">food plan beyond</text>
+<text x="626.0" y="245.0" font-size="11" text-anchor="end">scavenging;</text>
+<text x="626.0" y="262.0" font-size="11" text-anchor="end">2 trained per task</text>
+<text x="626.0" y="176.0" font-size="11" text-anchor="end" font-weight="bold">GATE day 60</text>
+<text x="906.0" y="194.0" font-size="11" text-anchor="end">written audit;</text>
+<text x="906.0" y="211.0" font-size="11" text-anchor="end">stay/go recorded;</text>
+<text x="906.0" y="228.0" font-size="11" text-anchor="end">governance and</text>
+<text x="906.0" y="245.0" font-size="11" text-anchor="end">succession agreed;</text>
+<text x="906.0" y="262.0" font-size="11" text-anchor="end">next-90-day plan</text>
+<text x="906.0" y="176.0" font-size="11" text-anchor="end" font-weight="bold">GATE day 90</text>
+<text x="70.0" y="346.0" font-size="13" text-anchor="start" font-weight="bold">Share of the 90 days' food that must still be obtained after day 0, by days of food in hand at the start (script T16):</text>
+<rect x="90.0" y="360.0" width="150.0" height="54.0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="165.0" y="380.0" font-size="12" text-anchor="middle">3 days in hand</text>
+<text x="165.0" y="402.0" font-size="13" text-anchor="middle" font-weight="bold">97 % from outside</text>
+<rect x="260.0" y="360.0" width="150.0" height="54.0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="335.0" y="380.0" font-size="12" text-anchor="middle">7 days in hand</text>
+<text x="335.0" y="402.0" font-size="13" text-anchor="middle" font-weight="bold">92 % from outside</text>
+<rect x="430.0" y="360.0" width="150.0" height="54.0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="505.0" y="380.0" font-size="12" text-anchor="middle">14 days in hand</text>
+<text x="505.0" y="402.0" font-size="13" text-anchor="middle" font-weight="bold">84 % from outside</text>
+<rect x="600.0" y="360.0" width="150.0" height="54.0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="675.0" y="380.0" font-size="12" text-anchor="middle">30 days in hand</text>
+<text x="675.0" y="402.0" font-size="13" text-anchor="middle" font-weight="bold">67 % from outside</text>
+<rect x="770.0" y="360.0" width="150.0" height="54.0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="845.0" y="380.0" font-size="12" text-anchor="middle">60 days in hand</text>
+<text x="845.0" y="402.0" font-size="13" text-anchor="middle" font-weight="bold">33 % from outside</text>
+<text x="70.0" y="446.0" font-size="12" text-anchor="start">If a gate is missed, extend that phase by a week and fix the weakest item first (original s6.11). Recount water, food, fuel and</text>
+<text x="70.0" y="463.0" font-size="12" text-anchor="start">medicine weekly in days; the smallest is the priority. Six people at 2,500 kcal each need 15,000 kcal a day; a 25 kg sack of rice</text>
+<text x="70.0" y="480.0" font-size="12" text-anchor="start">(about 90,000 kcal) lasts 6 days; 90 days needs 15 sacks, 375 kg, 20 backpack loads of 18.75 kg. Water: 15 L per person per day is 90</text>
+<text x="70.0" y="497.0" font-size="12" text-anchor="start">kg a day for six; at 1 km one way the haul costs about 2.7 person-hours a day (sled, 30 L per trip, assumed speeds).</text>
+<text x="480.0" y="572.0" font-size="11" text-anchor="middle">Draft; phases and gates are the original's s6.1 and s6.11 unchanged; arithmetic from script T13, T16; not print-proofed.</text>
+</svg>

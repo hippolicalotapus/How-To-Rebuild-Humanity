@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Helvetica,Arial,sans-serif" font-size="13">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>A01-F22 search area vs sweep</title>
+<defs><pattern id="h" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#000" stroke-width="1.2"/></pattern></defs>
+<text x="450.0" y="24.0" font-size="14" text-anchor="middle" font-weight="bold">A01-F22  Why search the planned route first: area that could hold a missing walker vs area one team can sweep</text>
+<rect x="300.0" y="60.0" width="540.0" height="330.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="300.0" y1="60.0" x2="300.0" y2="390.0" stroke="#000" stroke-width="0.3" stroke-dasharray="2 4"/>
+<line x1="300.0" y1="390.0" x2="300.0" y2="396.0" stroke="#000" stroke-width="1"/>
+<text x="300.0" y="412.0" font-size="12" text-anchor="middle">0.1</text>
+<line x1="435.0" y1="60.0" x2="435.0" y2="390.0" stroke="#000" stroke-width="0.3" stroke-dasharray="2 4"/>
+<line x1="435.0" y1="390.0" x2="435.0" y2="396.0" stroke="#000" stroke-width="1"/>
+<text x="435.0" y="412.0" font-size="12" text-anchor="middle">1</text>
+<line x1="570.0" y1="60.0" x2="570.0" y2="390.0" stroke="#000" stroke-width="0.3" stroke-dasharray="2 4"/>
+<line x1="570.0" y1="390.0" x2="570.0" y2="396.0" stroke="#000" stroke-width="1"/>
+<text x="570.0" y="412.0" font-size="12" text-anchor="middle">10</text>
+<line x1="705.0" y1="60.0" x2="705.0" y2="390.0" stroke="#000" stroke-width="0.3" stroke-dasharray="2 4"/>
+<line x1="705.0" y1="390.0" x2="705.0" y2="396.0" stroke="#000" stroke-width="1"/>
+<text x="705.0" y="412.0" font-size="12" text-anchor="middle">100</text>
+<line x1="840.0" y1="60.0" x2="840.0" y2="390.0" stroke="#000" stroke-width="0.3" stroke-dasharray="2 4"/>
+<line x1="840.0" y1="390.0" x2="840.0" y2="396.0" stroke="#000" stroke-width="1"/>
+<text x="840.0" y="412.0" font-size="12" text-anchor="middle">1000</text>
+<text x="292.0" y="98.0" font-size="12" text-anchor="end">Possible area: walker at 2 km/h, 1 h</text>
+<rect x="300.0" y="78.0" width="283.4" height="34.0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="589.4" y="100.0" font-size="12" text-anchor="start">13 km2</text>
+<text x="292.0" y="150.0" font-size="12" text-anchor="end">Possible area: 2 km/h, 2 h</text>
+<rect x="300.0" y="130.0" width="364.7" height="34.0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="670.7" y="152.0" font-size="12" text-anchor="start">50 km2</text>
+<text x="292.0" y="202.0" font-size="12" text-anchor="end">Possible area: 3 km/h, 3 h</text>
+<rect x="300.0" y="182.0" width="459.8" height="34.0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="765.8" y="204.0" font-size="12" text-anchor="start">254 km2</text>
+<text x="292.0" y="254.0" font-size="12" text-anchor="end">Swept in 6 h: 3 searchers, 25 m, forest</text>
+<rect x="300.0" y="234.0" width="88.2" height="34.0" fill="url(#h)" stroke="#000" stroke-width="1.2"/>
+<text x="394.2" y="256.0" font-size="12" text-anchor="start">0.45 km2</text>
+<text x="292.0" y="306.0" font-size="12" text-anchor="end">Swept in 6 h: 6 searchers, 50 m, open</text>
+<rect x="300.0" y="286.0" width="210.1" height="34.0" fill="url(#h)" stroke="#000" stroke-width="1.2"/>
+<text x="516.1" y="308.0" font-size="12" text-anchor="start">3.6 km2</text>
+<text x="292.0" y="358.0" font-size="12" text-anchor="end">Route corridor 10 km x 100 m (5 h)</text>
+<rect x="300.0" y="338.0" width="135.0" height="34.0" fill="#bbb" stroke="#000" stroke-width="1.2"/>
+<text x="441.0" y="360.0" font-size="12" text-anchor="start">1 km2</text>
+<text x="450.0" y="440.0" font-size="12" text-anchor="middle">A disc of 13 to 254 km2 cannot be swept by a few people in a day (0.45 to 3.6 km2). A planned route and its handrails (fence, road, power line)</text>
+<text x="450.0" y="458.0" font-size="12" text-anchor="middle">are a line of about 1 km2: one team can clear them in an afternoon. Hence: route and handrails first, area search only with many searchers.</text>
+<text x="450.0" y="492.0" font-size="11" text-anchor="middle">Draft; script T11; search speeds 1.0 and 2.0 km/h and spacings 25/50 m are the original's spacings with assumed speeds; not search-and-rescue reviewed.</text>
+</svg>

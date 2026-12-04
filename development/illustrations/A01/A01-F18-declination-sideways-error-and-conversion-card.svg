@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Helvetica,Arial,sans-serif" font-size="13">
+<rect width="100%" height="100%" fill="#fff"/>
+<title>A01-F18 declination sideways error</title>
+<defs><pattern id="h" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#000" stroke-width="1.2"/></pattern></defs>
+<text x="450.0" y="24.0" font-size="14" text-anchor="middle" font-weight="bold">A01-F18  Sideways error from the compass: ignoring declination, applying it the wrong way, and ordinary reading error</text>
+<rect x="90.0" y="60.0" width="470.0" height="360.0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<line x1="90.0" y1="420.0" x2="90.0" y2="425.0" stroke="#000" stroke-width="1"/>
+<line x1="90.0" y1="60.0" x2="90.0" y2="420.0" stroke="#000" stroke-width="0.3" stroke-dasharray="2 4"/>
+<text x="90.0" y="439.0" font-size="12" text-anchor="middle">0</text>
+<line x1="184.0" y1="420.0" x2="184.0" y2="425.0" stroke="#000" stroke-width="1"/>
+<line x1="184.0" y1="60.0" x2="184.0" y2="420.0" stroke="#000" stroke-width="0.3" stroke-dasharray="2 4"/>
+<text x="184.0" y="439.0" font-size="12" text-anchor="middle">2</text>
+<line x1="278.0" y1="420.0" x2="278.0" y2="425.0" stroke="#000" stroke-width="1"/>
+<line x1="278.0" y1="60.0" x2="278.0" y2="420.0" stroke="#000" stroke-width="0.3" stroke-dasharray="2 4"/>
+<text x="278.0" y="439.0" font-size="12" text-anchor="middle">4</text>
+<line x1="372.0" y1="420.0" x2="372.0" y2="425.0" stroke="#000" stroke-width="1"/>
+<line x1="372.0" y1="60.0" x2="372.0" y2="420.0" stroke="#000" stroke-width="0.3" stroke-dasharray="2 4"/>
+<text x="372.0" y="439.0" font-size="12" text-anchor="middle">6</text>
+<line x1="466.0" y1="420.0" x2="466.0" y2="425.0" stroke="#000" stroke-width="1"/>
+<line x1="466.0" y1="60.0" x2="466.0" y2="420.0" stroke="#000" stroke-width="0.3" stroke-dasharray="2 4"/>
+<text x="466.0" y="439.0" font-size="12" text-anchor="middle">8</text>
+<line x1="560.0" y1="420.0" x2="560.0" y2="425.0" stroke="#000" stroke-width="1"/>
+<line x1="560.0" y1="60.0" x2="560.0" y2="420.0" stroke="#000" stroke-width="0.3" stroke-dasharray="2 4"/>
+<text x="560.0" y="439.0" font-size="12" text-anchor="middle">10</text>
+<line x1="85.0" y1="420.0" x2="90.0" y2="420.0" stroke="#000" stroke-width="1"/>
+<line x1="90.0" y1="420.0" x2="560.0" y2="420.0" stroke="#000" stroke-width="0.3" stroke-dasharray="2 4"/>
+<text x="82.0" y="424.0" font-size="12" text-anchor="end">0</text>
+<line x1="85.0" y1="348.0" x2="90.0" y2="348.0" stroke="#000" stroke-width="1"/>
+<line x1="90.0" y1="348.0" x2="560.0" y2="348.0" stroke="#000" stroke-width="0.3" stroke-dasharray="2 4"/>
+<text x="82.0" y="352.0" font-size="12" text-anchor="end">1</text>
+<line x1="85.0" y1="276.0" x2="90.0" y2="276.0" stroke="#000" stroke-width="1"/>
+<line x1="90.0" y1="276.0" x2="560.0" y2="276.0" stroke="#000" stroke-width="0.3" stroke-dasharray="2 4"/>
+<text x="82.0" y="280.0" font-size="12" text-anchor="end">2</text>
+<line x1="85.0" y1="204.0" x2="90.0" y2="204.0" stroke="#000" stroke-width="1"/>
+<line x1="90.0" y1="204.0" x2="560.0" y2="204.0" stroke="#000" stroke-width="0.3" stroke-dasharray="2 4"/>
+<text x="82.0" y="208.0" font-size="12" text-anchor="end">3</text>
+<line x1="85.0" y1="132.0" x2="90.0" y2="132.0" stroke="#000" stroke-width="1"/>
+<line x1="90.0" y1="132.0" x2="560.0" y2="132.0" stroke="#000" stroke-width="0.3" stroke-dasharray="2 4"/>
+<text x="82.0" y="136.0" font-size="12" text-anchor="end">4</text>
+<line x1="85.0" y1="60.0" x2="90.0" y2="60.0" stroke="#000" stroke-width="1"/>
+<line x1="90.0" y1="60.0" x2="560.0" y2="60.0" stroke="#000" stroke-width="0.3" stroke-dasharray="2 4"/>
+<text x="82.0" y="64.0" font-size="12" text-anchor="end">5</text>
+<text x="325.0" y="458.0" font-size="13" text-anchor="middle">Distance walked (km)</text>
+<text x="44.0" y="240.0" font-size="13" text-anchor="middle" transform="rotate(-90 44 240.0)">Sideways error (km)</text>
+<polyline points="90.0,420.0 113.5,403.6 137.0,387.3 160.5,370.9 184.0,354.6 207.5,338.2 231.0,321.8 254.5,305.5 278.0,289.1 301.5,272.7 325.0,256.4 348.5,240.0 372.0,223.7 395.5,207.3 419.0,190.9 442.5,174.6 466.0,158.2 489.5,141.8 513.0,125.5 536.5,109.1 560.0,92.8" fill="none" stroke="#000" stroke-width="2.5"/>
+<polyline points="90.0,420.0 113.5,411.3 137.0,402.6 160.5,393.9 184.0,385.2 207.5,376.5 231.0,367.7 254.5,359.0 278.0,350.3 301.5,341.6 325.0,332.9 348.5,324.2 372.0,315.5 395.5,306.8 419.0,298.1 442.5,289.4 466.0,280.7 489.5,271.9 513.0,263.2 536.5,254.5 560.0,245.8" fill="none" stroke="#000" stroke-width="2.5" stroke-dasharray="8 4"/>
+<polyline points="90.0,420.0 113.5,418.1 137.0,416.2 160.5,414.3 184.0,412.5 207.5,410.6 231.0,408.7 254.5,406.8 278.0,404.9 301.5,403.0 325.0,401.2 348.5,399.3 372.0,397.4 395.5,395.5 419.0,393.6 442.5,391.7 466.0,389.9 489.5,388.0 513.0,386.1 536.5,384.2 560.0,382.3" fill="none" stroke="#000" stroke-width="1.5"/>
+<polyline points="90.0,420.0 113.5,419.4 137.0,418.7 160.5,418.1 184.0,417.5 207.5,416.9 231.0,416.2 254.5,415.6 278.0,415.0 301.5,414.3 325.0,413.7 348.5,413.1 372.0,412.5 395.5,411.8 419.0,411.2 442.5,410.6 466.0,409.9 489.5,409.3 513.0,408.7 536.5,408.1 560.0,407.4" fill="none" stroke="#000" stroke-width="1.5" stroke-dasharray="2 3"/>
+<line x1="100.0" y1="78.0" x2="136.0" y2="78.0" stroke="#000" stroke-width="2.5"/>
+<text x="142.0" y="82.0" font-size="11" text-anchor="start">thick: declination applied the wrong way (heading off by 2D = 27 deg)</text>
+<line x1="100.0" y1="97.0" x2="136.0" y2="97.0" stroke="#000" stroke-width="2.5" stroke-dasharray="8 4"/>
+<text x="142.0" y="101.0" font-size="11" text-anchor="start">dashed: declination ignored (14 deg)</text>
+<line x1="100.0" y1="116.0" x2="136.0" y2="116.0" stroke="#000" stroke-width="1.5"/>
+<text x="142.0" y="120.0" font-size="11" text-anchor="start">thin: ordinary reading error, 3 deg</text>
+<line x1="100.0" y1="135.0" x2="136.0" y2="135.0" stroke="#000" stroke-width="1.5" stroke-dasharray="2 3"/>
+<text x="142.0" y="139.0" font-size="11" text-anchor="start">dotted: reading error, 1 deg</text>
+<circle cx="325.0" cy="332.9" r="3.5" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="333.0" y="350.9" font-size="12" text-anchor="start">5 km: 1.21 km</text>
+<circle cx="325.0" cy="256.4" r="3.5" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="317.0" y="246.4" font-size="12" text-anchor="end">5 km: 2.27 km</text>
+<rect x="600.0" y="60.0" width="270.0" height="360.0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="612.0" y="84.0" font-size="13" text-anchor="start" font-weight="bold">Conversion card (Edmonton)</text>
+<text x="612.0" y="108.0" font-size="13" text-anchor="start" font-weight="bold">Direction</text>
+<text x="710.0" y="108.0" font-size="13" text-anchor="middle" font-weight="bold">True</text>
+<text x="800.0" y="108.0" font-size="13" text-anchor="middle" font-weight="bold">Set on compass</text>
+<line x1="608.0" y1="115.0" x2="862.0" y2="115.0" stroke="#000" stroke-width="0.5"/>
+<text x="612.0" y="134.0" font-size="13" text-anchor="start">N</text>
+<text x="710.0" y="134.0" font-size="13" text-anchor="middle">0</text>
+<text x="800.0" y="134.0" font-size="13" text-anchor="middle">346.5</text>
+<line x1="608.0" y1="141.0" x2="862.0" y2="141.0" stroke="#000" stroke-width="0.5"/>
+<text x="612.0" y="160.0" font-size="13" text-anchor="start">E</text>
+<text x="710.0" y="160.0" font-size="13" text-anchor="middle">90</text>
+<text x="800.0" y="160.0" font-size="13" text-anchor="middle">76.5</text>
+<line x1="608.0" y1="167.0" x2="862.0" y2="167.0" stroke="#000" stroke-width="0.5"/>
+<text x="612.0" y="186.0" font-size="13" text-anchor="start">S</text>
+<text x="710.0" y="186.0" font-size="13" text-anchor="middle">180</text>
+<text x="800.0" y="186.0" font-size="13" text-anchor="middle">166.5</text>
+<line x1="608.0" y1="193.0" x2="862.0" y2="193.0" stroke="#000" stroke-width="0.5"/>
+<text x="612.0" y="212.0" font-size="13" text-anchor="start">W</text>
+<text x="710.0" y="212.0" font-size="13" text-anchor="middle">270</text>
+<text x="800.0" y="212.0" font-size="13" text-anchor="middle">256.5</text>
+<line x1="608.0" y1="219.0" x2="862.0" y2="219.0" stroke="#000" stroke-width="0.5"/>
+<text x="612.0" y="238.0" font-size="13" text-anchor="start">NW</text>
+<text x="710.0" y="238.0" font-size="13" text-anchor="middle">315</text>
+<text x="800.0" y="238.0" font-size="13" text-anchor="middle">301.5</text>
+<line x1="608.0" y1="245.0" x2="862.0" y2="245.0" stroke="#000" stroke-width="0.5"/>
+<text x="612.0" y="282.0" font-size="12" text-anchor="start">D = +13 deg 31' (13.52 deg) east at</text>
+<text x="612.0" y="299.0" font-size="12" text-anchor="start">Edmonton (WMM2025 value, read</text>
+<text x="612.0" y="316.0" font-size="12" text-anchor="start">2026-12-04).</text>
+<text x="612.0" y="338.0" font-size="13" text-anchor="start" font-weight="bold">MAP to COMPASS: SUBTRACT east D.</text>
+<text x="612.0" y="358.0" font-size="13" text-anchor="start" font-weight="bold">COMPASS to MAP: ADD east D.</text>
+<text x="612.0" y="382.0" font-size="12" text-anchor="start">Your D: ____ deg E. Read D from a</text>
+<text x="612.0" y="399.0" font-size="12" text-anchor="start">current source; the map margin gives</text>
+<text x="612.0" y="416.0" font-size="12" text-anchor="start">GRID declination (section 9.2).</text>
+<text x="60.0" y="490.0" font-size="12" text-anchor="start">Reading: at 5 km, forgetting declination puts you 1.2 km to one side; applying it the wrong way puts you 2.3 km to the other. A</text>
+<text x="60.0" y="507.0" font-size="12" text-anchor="start">3-degree reading error costs 0.26 km at 5 km.</text>
+<text x="450.0" y="552.0" font-size="11" text-anchor="middle">Draft; error = distance x sin(angle); script review/calc/a01_ch6_nav_90day_checks.py T1; declination from magnetic-declination.com (WMM2025) read 2026-12-04; not print-proofed.</text>
+</svg>
