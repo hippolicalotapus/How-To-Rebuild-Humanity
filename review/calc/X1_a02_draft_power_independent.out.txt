@@ -1,0 +1,64 @@
+LBF = 4.4482216152605 N; acre = 4046.8564224 m2
+PASS N/cm 15.24 cm 320 lbf/ft: got 46.7005 want 46.7000 tol 0.06
+PASS k_s 15.24 cm 320 lbf/ft: got 3.0643 want 3.0600 tol 0.006
+PASS N/cm 15.24 cm 490 lbf/ft: got 71.5101 want 71.5000 tol 0.06
+PASS k_s 15.24 cm 490 lbf/ft: got 4.6923 want 4.6900 tol 0.006
+PASS N/cm 15.24 cm 740 lbf/ft: got 107.9949 want 108.0000 tol 0.06
+PASS k_s 15.24 cm 740 lbf/ft: got 7.0863 want 7.0900 tol 0.006
+PASS N/cm 20.32 cm 420 lbf/ft: got 61.2944 want 61.3000 tol 0.06
+PASS k_s 20.32 cm 420 lbf/ft: got 3.0165 want 3.0200 tol 0.006
+PASS N/cm 20.32 cm 650 lbf/ft: got 94.8604 want 94.9000 tol 0.06
+PASS k_s 20.32 cm 650 lbf/ft: got 4.6683 want 4.6700 tol 0.006
+PASS N/cm 20.32 cm 990 lbf/ft: got 144.4796 want 144.5000 tol 0.06
+PASS k_s 20.32 cm 990 lbf/ft: got 7.1102 want 7.1100 tol 0.006
+depth ratio draft 1.3125
+depth ratio draft 1.3265
+depth ratio draft 1.3378
+PASS min rise %: got 31.2500 want 31.2500 tol 0.01
+PASS max rise %: got 33.7838 want 33.8000 tol 0.1
+PASS 12in bottom N (exact): got 2179.6286 want 2179.6000 tol 1.0
+PASS chapter 2180 N: got 2180.0000 want 2179.6286 tol 2.0
+1633 kg team (3600 lb exact 1632.9 kg): Fs10=1601 Fs12=1922; overload vs 12% = 13.4 %; vs 10% = 36.1 %
+PASS overload % vs 12: got 13.4235 want 13.4000 tol 0.1
+PASS 12.7 cm draft: got 1821.4474 want 1821.0000 tol 1.0
+PASS 0.305 m 3.2 km/h FE .6 ha/h: got 0.0586 want 0.0586 tol 0.0001
+2.4 [0.22, 0.264, 0.329]
+3.2 [0.293, 0.351, 0.439]
+4.0 [0.366, 0.439, 0.549]
+imperial divisor = 43560/5280 = 8.25
+PASS source ex2 ac/h: got 0.4364 want 0.4360 tol 0.001
+PASS source ex2 days for 10 ac: got 3.8194 want 3.8200 tol 0.02
+L=0.25 T0=1.0032
+L=0.5 T0=1.4187
+L=0.75 T0=1.7376
+L=1.0 T0=2.0064
+1.000 m, amplitude 5 deg: T=2.0074 s, 30 cycles=60.22 s, vs 60 s: +0.37 %
+1.000 m, amplitude 10 deg: T=2.0102 s, 30 cycles=60.31 s, vs 60 s: +0.51 %
+PASS L for 2 s with g=9.80665: got 0.9936 want 0.9936 tol 0.0005
+x=0.2: T=196 N (g=9.81) 196 N (g=9.80665); pivot reaction = T+Mg = 245 N
+x=0.6: T=589 N (g=9.81) 588 N (g=9.80665); pivot reaction = T+Mg = 638 N
+x=1.0: T=981 N (g=9.81) 981 N (g=9.80665); pivot reaction = T+Mg = 1030 N
+beam length needed >= a + x_max + slider = 1.05 m
+ratio 1.0: a=0.600 b=0.600
+ratio 1.25: a=0.533 b=0.667
+ratio 1.5: a=0.480 b=0.720
+ratio 2.0: a=0.400 b=0.800
+angle 9.35 deg, vertical 97.5, horizontal 592.0; horizontal run 3.947 m
+acre volume 616.7 m3; 2e6 lb = 907.2 t -> bulk density 1.471 t/m3
+m=1633 k=0.1 v=3.2 km/h: P=1423 W = 1.91 hp, 0.87 W/kg
+m=1633 k=0.12 v=3.2 km/h: P=1708 W = 2.29 hp, 1.05 W/kg
+m=1633 k=0.12 v=4.0 km/h: P=2135 W = 2.86 hp, 1.31 W/kg
+m=1633 k=0.12 v=4.8 km/h: P=2562 W = 3.44 hp, 1.57 W/kg
+0.25 ha/day hay kg/ha 40.0 oats kg/ha 2.0 4.0
+0.5 ha/day hay kg/ha 20.0 oats kg/ha 1.0 2.0
+
+== X11 energy cross-check, per animal of a 1633 kg pair, 6 h day, 12 % draft, 3.2 km/h ==
+k=0.1 FE=0.6: mech work 9.2 MJ; at net eff 0.27/0.22/0.17 -> metabolic 34/42/54 MJ above resting
+k=0.1 FE=1.0: mech work 15.4 MJ; at net eff 0.27/0.22/0.17 -> metabolic 57/70/90 MJ above resting
+k=0.12 FE=0.6: mech work 11.1 MJ; at net eff 0.27/0.22/0.17 -> metabolic 41/50/65 MJ above resting
+k=0.12 FE=1.0: mech work 18.4 MJ; at net eff 0.27/0.22/0.17 -> metabolic 68/84/109 MJ above resting
+feed hay 10 kg x 8.0 + oats 0.5 kg x 13 = 86 MJ DE; surplus over 70 MJ maintenance = 16 MJ
+feed hay 10 kg x 9.0 + oats 0.5 kg x 13 = 96 MJ DE; surplus over 70 MJ maintenance = 26 MJ
+feed hay 10 kg x 8.0 + oats 1.0 kg x 13 = 93 MJ DE; surplus over 70 MJ maintenance = 23 MJ
+feed hay 10 kg x 9.0 + oats 1.0 kg x 13 = 103 MJ DE; surplus over 70 MJ maintenance = 33 MJ
+FAILS: []
