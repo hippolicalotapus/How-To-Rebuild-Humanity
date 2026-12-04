@@ -645,20 +645,20 @@ Wash first. Mix fresh each day. Label it. Never mix with anything but water. 10 
 
 ## 20. Figure list
 
-Plain descriptions for the illustrator (task X19). No figures have been drawn for this chapter yet.
+Plain descriptions for the illustrator (task X19). All 12 figures were drawn on 2026-12-04 as monochrome SVG (print width 170 mm, not to scale) in `manuscript/A03/figures/`; the file name follows each description. The drawings carry only dimensions and amounts printed in this chapter.
 
-1. **Fig 1.1 Routes of infection.** Six small panels, one per route in section 5 (stool to mouth, breath, touch, blood, soil into wound, animals and insects), each showing source, route and the barrier that breaks it.
-2. **Fig 1.2 Hand-washing sequence.** Five numbered drawings of hands: wet, soap, rub (with insets for between fingers, thumb, fingertips on palm, wrist), rinse under a poured stream, dry on a personal cloth. Caption "20 seconds".
-3. **Fig 1.3 Tippy-tap.** Side view with dimensions: two forked posts, crossbar at 1 m, 2 to 4 L jug hung by its handle, small hole just below the neck opposite the handle, string from cap to a 50 cm foot lever, soap on a string, stone-filled soak hole 30 cm deep and wide.
-4. **Fig 1.4 Substitute hand-washing vessels.** A tin with a peg-plugged hole; a clay pot; a helper pouring from a ladle over a bowl.
-5. **Fig 1.5 Winter indoor hand-washing point.** Jug on a shelf by the door over a bucket, thermos beside it, soap in a net bag, row of named personal towels on pegs.
-6. **Fig 1.6 Reading a bleach label.** A bottle with the percentage line circled, "unscented" noted, and a handwritten "opened" date; beside it a pool liquid chlorine container marked 10 to 12 % and a stabilised tablet tub crossed out.
-7. **Fig 1.7 The parts method.** One cup of bleach beside 9 cups of water for 0.5 % from 5 % stock; a second row showing 1 and 49 for 0.1 %. Formula printed underneath.
-8. **Fig 1.8 Bucket with a level mark.** Cut-away bucket with a scratched 10 L line, a syringe and spoon beside it, and the four 5 % amounts (50, 100, 200, 1,000 mL) in a small table.
-9. **Fig 1.9 Labelled mix.** A plastic bucket with lid and a label reading strength, date, time, "BLEACH, DO NOT DRINK".
-10. **Fig 1.10 The disinfection ladder.** A ladder with rungs from bottom to top: soap and hot water; boiling; sun and drying; ash; lime; bleach reserve at the top marked "spills and outbreaks only".
-11. **Fig 1.11 What never to mix.** Bleach bottle in the centre with crossed-out links to ammonia, vinegar, toilet-bowl cleaner, urine and alcohol hand-rub.
-12. **Fig 1.12 Butchering hand hygiene.** A gloved hand with a covered finger cut, separate raw and cooked boards, wash bucket and 0.1 % wipe bucket labelled.
+1. **Fig 1.1 Routes of infection.** Six small panels, one per route in section 5 (stool to mouth, breath, touch, blood, soil into wound, animals and insects), each showing source, route and the barrier that breaks it. File: `figures/ch01-fig01-routes-of-infection.svg`.
+2. **Fig 1.2 Hand-washing sequence.** Five numbered drawings of hands: wet, soap, rub (with insets for between fingers, thumb, fingertips on palm, wrist), rinse under a poured stream, dry on a personal cloth. Caption "20 seconds". File: `figures/ch01-fig02-hand-washing-sequence.svg`.
+3. **Fig 1.3 Tippy-tap.** Side view with dimensions: two forked posts, crossbar at 1 m, 2 to 4 L jug hung by its handle, small hole just below the neck opposite the handle, string from cap to a 50 cm foot lever, soap on a string, stone-filled soak hole 30 cm deep and wide. File: `figures/ch01-fig03-tippy-tap.svg`.
+4. **Fig 1.4 Substitute hand-washing vessels.** A tin with a peg-plugged hole; a clay pot; a helper pouring from a ladle over a bowl. File: `figures/ch01-fig04-substitute-hand-washing-vessels.svg`.
+5. **Fig 1.5 Winter indoor hand-washing point.** Jug on a shelf by the door over a bucket, thermos beside it, soap in a net bag, row of named personal towels on pegs. File: `figures/ch01-fig05-winter-indoor-hand-washing-point.svg`.
+6. **Fig 1.6 Reading a bleach label.** A bottle with the percentage line circled, "unscented" noted, and a handwritten "opened" date; beside it a pool liquid chlorine container marked 10 to 12 % and a stabilised tablet tub crossed out. File: `figures/ch01-fig06-reading-a-bleach-label.svg`.
+7. **Fig 1.7 The parts method.** One cup of bleach beside 9 cups of water for 0.5 % from 5 % stock; a second row showing 1 and 49 for 0.1 %. Formula printed underneath. File: `figures/ch01-fig07-parts-method.svg`.
+8. **Fig 1.8 Bucket with a level mark.** Cut-away bucket with a scratched 10 L line, a syringe and spoon beside it, and the four 5 % amounts (50, 100, 200, 1,000 mL) in a small table. File: `figures/ch01-fig08-bucket-with-level-mark.svg`.
+9. **Fig 1.9 Labelled mix.** A plastic bucket with lid and a label reading strength, date, time, "BLEACH, DO NOT DRINK". File: `figures/ch01-fig09-labelled-mix.svg`.
+10. **Fig 1.10 The disinfection ladder.** A ladder with rungs from bottom to top: soap and hot water; boiling; sun and drying; ash; lime; bleach reserve at the top marked "spills and outbreaks only". File: `figures/ch01-fig10-disinfection-ladder.svg`.
+11. **Fig 1.11 What never to mix.** Bleach bottle in the centre with crossed-out links to ammonia, vinegar, toilet-bowl cleaner, urine and alcohol hand-rub. File: `figures/ch01-fig11-what-never-to-mix.svg`.
+12. **Fig 1.12 Butchering hand hygiene.** A gloved hand with a covered finger cut, separate raw and cooked boards, wash bucket and 0.1 % wipe bucket labelled. File: `figures/ch01-fig12-butchering-hand-hygiene.svg`.
 
 ---
 

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="117.3mm" viewBox="0 0 1000 690" font-family="Arial, Helvetica, sans-serif" fill="#000">
+<title>Fig 1.12  Butchering: hands, boards and buckets</title>
+<desc>A gloved hand with a dressing covering a cut on one finger under the glove; two separate boards with knives, one for raw meat only and one for other food; a wash bucket of soap and hot water and a wipe bucket of 0.05 percent bleach, both labelled.</desc>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width="2.4"/></pattern><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#fff"/><circle cx="2" cy="2" r="1.1" fill="#000"/><circle cx="6" cy="6" r="1.1" fill="#000"/></pattern></defs>
+<rect x="0" y="0" width="1000" height="690" fill="#fff"/>
+<rect x="6" y="6" width="988" height="678" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="24" y="38" font-size="21" font-weight="bold">Fig 1.12  Butchering: hands, boards and buckets</text>
+<rect x="22" y="58" width="300" height="510" rx="0" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="34" y="82" font-size="15" font-weight="bold">A  Cover every cut, then glove</text>
+<g transform="translate(172 400) rotate(0) scale(2.3 2.3)">
+<rect x="-19" y="-2" width="38" height="46" rx="0" fill="#fff" stroke="#000" stroke-width="1.5217391304347827"/>
+<rect x="-27" y="-92" width="12" height="54" rx="6" fill="#fff" stroke="#000" stroke-width="1.5217391304347827"/>
+<rect x="-13" y="-102" width="12" height="64" rx="6" fill="#fff" stroke="#000" stroke-width="1.5217391304347827"/>
+<rect x="1" y="-98" width="12" height="60" rx="6" fill="#fff" stroke="#000" stroke-width="1.5217391304347827"/>
+<rect x="15" y="-86" width="12" height="48" rx="6" fill="#fff" stroke="#000" stroke-width="1.5217391304347827"/>
+<rect x="-9" y="-40" width="14" height="46" rx="7" fill="#fff" stroke="#000" stroke-width="1.5217391304347827" transform="translate(-30 -12) rotate(-38)"/>
+<rect x="-29" y="-52" width="58" height="54" rx="11" fill="#fff" stroke="#000" stroke-width="1.5217391304347827"/>
+<rect x="-26.0" y="-56" width="52" height="9" fill="#fff" stroke="none"/>
+<line x1="-14" y1="-56" x2="-14" y2="-47" stroke="#000" stroke-width="1.2173913043478262"/>
+<line x1="0" y1="-56" x2="0" y2="-47" stroke="#000" stroke-width="1.2173913043478262"/>
+<line x1="14" y1="-56" x2="14" y2="-47" stroke="#000" stroke-width="1.2173913043478262"/>
+</g>
+<rect x="120" y="396" width="104" height="26" rx="6" fill="#ddd" stroke="#000" stroke-width="3"/>
+<line x1="130" y1="398" x2="130" y2="420" stroke="#000" stroke-width="1"/>
+<line x1="142" y1="398" x2="142" y2="420" stroke="#000" stroke-width="1"/>
+<line x1="154" y1="398" x2="154" y2="420" stroke="#000" stroke-width="1"/>
+<line x1="166" y1="398" x2="166" y2="420" stroke="#000" stroke-width="1"/>
+<line x1="178" y1="398" x2="178" y2="420" stroke="#000" stroke-width="1"/>
+<line x1="190" y1="398" x2="190" y2="420" stroke="#000" stroke-width="1"/>
+<line x1="202" y1="398" x2="202" y2="420" stroke="#000" stroke-width="1"/>
+<line x1="214" y1="398" x2="214" y2="420" stroke="#000" stroke-width="1"/>
+<rect x="140.1" y="202.2" width="31.6" height="34" rx="0" fill="url(#hatch)" stroke="#000" stroke-width="2"/>
+<text x="238" y="150" font-size="14">dressing</text>
+<text x="238" y="168" font-size="14">over the cut,</text>
+<text x="238" y="186" font-size="14">under the</text>
+<text x="238" y="204" font-size="14">glove</text>
+<line x1="234" y1="176" x2="167.4" y2="216" stroke="#000" stroke-width="1.1"/>
+<circle cx="167.4" cy="216" r="3" fill="#000"/>
+<text x="240" y="430" font-size="14">glove cuff</text>
+<line x1="238" y1="426" x2="224" y2="410" stroke="#000" stroke-width="1.1"/>
+<circle cx="224" cy="410" r="3" fill="#000"/>
+<text x="34" y="520" font-size="13">Wear gloves. Cover every cut with a</text>
+<text x="34" y="537" font-size="13">dressing and a glove or finger cot.</text>
+<text x="34" y="554" font-size="13">Keep the knife hand clean.</text>
+<rect x="334" y="58" width="310" height="510" rx="0" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="346" y="82" font-size="15" font-weight="bold">B  Separate boards and knives</text>
+<rect x="360" y="110" width="180" height="150" rx="8" fill="#ddd" stroke="#000" stroke-width="2.5"/>
+<circle cx="520" cy="130" r="7" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="450" y="180" font-size="18" text-anchor="middle" font-weight="bold">RAW MEAT</text>
+<text x="450" y="204" font-size="18" text-anchor="middle" font-weight="bold">ONLY</text>
+<path d="M572 116 L590 116 L590 202 Q572 180 572 116 Z" fill="#ddd" stroke="#000" stroke-width="2"/>
+<rect x="573" y="202" width="17" height="52" rx="4" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="360" y="310" width="180" height="150" rx="8" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<circle cx="520" cy="330" r="7" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="450" y="380" font-size="18" text-anchor="middle" font-weight="bold">OTHER</text>
+<text x="450" y="404" font-size="18" text-anchor="middle" font-weight="bold">FOOD</text>
+<path d="M572 316 L590 316 L590 402 Q572 380 572 316 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="573" y="402" width="17" height="52" rx="4" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="346" y="520" font-size="13">Wash hands between handling raw and</text>
+<text x="346" y="537" font-size="13">cooked food.</text>
+<rect x="656" y="58" width="322" height="510" rx="0" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="668" y="82" font-size="15" font-weight="bold">C  After each carcass</text>
+<path d="M694 150 Q750.0 95.0 806 150" fill="none" stroke="#000" stroke-width="2.5"/>
+<path d="M690 150 L702.0 260 L798.0 260 L810 150 Z" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<ellipse cx="750" cy="150" rx="60" ry="9" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="704" y="180" width="92" height="54" rx="0" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="750" y="202" font-size="15" text-anchor="middle" font-weight="bold">1 WASH</text>
+<text x="750" y="222" font-size="11" text-anchor="middle">soap, hot water</text>
+<path d="M840 150 Q896.0 95.0 952 150" fill="none" stroke="#000" stroke-width="2.5"/>
+<path d="M836 150 L848.0 260 L944.0 260 L956 150 Z" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<ellipse cx="896" cy="150" rx="60" ry="9" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="850" y="180" width="92" height="54" rx="0" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="896" y="202" font-size="15" text-anchor="middle" font-weight="bold">2 WIPE</text>
+<text x="896" y="222" font-size="12" text-anchor="middle">0.05 % bleach</text>
+<line x1="814" y1="205" x2="834" y2="205" stroke="#000" stroke-width="2.5"/>
+<path d="M834.0 205.0 L824.0 209.6 L824.0 200.4 Z" fill="#000" stroke="none"/>
+<text x="668" y="300" font-size="14">1  Wash knives, boards and tables</text>
+<text x="686" y="318" font-size="14">with soap and hot water.</text>
+<text x="668" y="344" font-size="14">2  Wipe with 0.05 % bleach</text>
+<text x="686" y="362" font-size="14">(10 mL of 5 % bleach in 1 litre).</text>
+<text x="668" y="388" font-size="14">3  Rinse and dry.</text>
+<text x="668" y="414" font-size="14">4  Scald and scrub aprons.</text>
+<text x="668" y="440" font-size="14">5  Wash your hands.</text>
+<text x="668" y="484" font-size="13">Label the bleach bucket: strength, date,</text>
+<text x="668" y="501" font-size="13">time, BLEACH, DO NOT DRINK (Fig 1.9).</text>
+<line x1="20" y1="600" x2="980" y2="600" stroke="#000" stroke-width="1"/>
+<text x="24" y="622" font-size="15" font-weight="bold">Fig 1.12  Butchering hand hygiene. A cut while butchering is the classic start of a hand infection.</text>
+<text x="24" y="642" font-size="15">Gloves over a covered cut; separate boards and knives for raw meat; wash, then wipe with 0.05 % bleach, rinse and dry.</text>
+<text x="24" y="674" font-size="12">A03 ch 1. Original monochrome drawing. NOT TO SCALE: use the written dimensions; do not measure the drawing. Source: sections 8.3, 11.2 and 11.5.</text>
+</svg>

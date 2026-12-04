@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="140.1mm" viewBox="0 0 1000 824" font-family="Arial, Helvetica, sans-serif" fill="#000">
+<title>Fig 1.7  The parts method: mixing bleach by cups</title>
+<desc>Two rows of cups. Top: one cup of 5 percent bleach beside nine cups of water makes 0.5 percent. Bottom: one cup of bleach beside 49 cups of water makes 0.1 percent. The formula is printed underneath: parts of water for 1 part of bleach equals stock strength divided by target strength, minus 1.</desc>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width="2.4"/></pattern><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#fff"/><circle cx="2" cy="2" r="1.1" fill="#000"/><circle cx="6" cy="6" r="1.1" fill="#000"/></pattern></defs>
+<rect x="0" y="0" width="1000" height="824" fill="#fff"/>
+<rect x="6" y="6" width="988" height="812" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="24" y="38" font-size="21" font-weight="bold">Fig 1.7  The parts method: mixing bleach by cups</text>
+<rect x="22" y="58" width="956" height="200" rx="0" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="36" y="86" font-size="18" font-weight="bold">0.5 %  from 5 % bleach:  1 part bleach + 9 parts water</text>
+<path d="M60 120 L67.92 204 L118.08 204 L126 120 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M61.584 136.8 L67.92 204 L118.08 204 L124.416 136.8 Z" fill="url(#hatch)" stroke="#000" stroke-width="1.2"/>
+<text x="93" y="228" font-size="14" text-anchor="middle" font-weight="bold">1 bleach</text>
+<text x="164" y="176" font-size="34" text-anchor="middle" font-weight="bold">+</text>
+<path d="M200 120 L207.92 204 L258.08 204 L266 120 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M201.584 136.8 L207.92 204 L258.08 204 L264.416 136.8 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M282 120 L289.92 204 L340.08 204 L348 120 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M283.584 136.8 L289.92 204 L340.08 204 L346.416 136.8 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M364 120 L371.92 204 L422.08 204 L430 120 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M365.584 136.8 L371.92 204 L422.08 204 L428.416 136.8 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M446 120 L453.92 204 L504.08 204 L512 120 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M447.584 136.8 L453.92 204 L504.08 204 L510.416 136.8 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M528 120 L535.92 204 L586.08 204 L594 120 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M529.584 136.8 L535.92 204 L586.08 204 L592.416 136.8 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M610 120 L617.92 204 L668.08 204 L676 120 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M611.584 136.8 L617.92 204 L668.08 204 L674.416 136.8 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M692 120 L699.92 204 L750.08 204 L758 120 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M693.584 136.8 L699.92 204 L750.08 204 L756.416 136.8 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M774 120 L781.92 204 L832.08 204 L840 120 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M775.584 136.8 L781.92 204 L832.08 204 L838.416 136.8 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M856 120 L863.92 204 L914.08 204 L922 120 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M857.584 136.8 L863.92 204 L914.08 204 L920.416 136.8 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<text x="561" y="228" font-size="14" text-anchor="middle" font-weight="bold">9 water</text>
+<text x="950" y="228" font-size="13" text-anchor="end">blood, vomit, diarrhoea</text>
+<rect x="22" y="270" width="956" height="330" rx="0" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="36" y="298" font-size="18" font-weight="bold">0.1 %  from 5 % bleach:  1 part bleach + 49 parts water</text>
+<path d="M60 390 L67.92 474 L118.08 474 L126 390 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M61.584 406.8 L67.92 474 L118.08 474 L124.416 406.8 Z" fill="url(#hatch)" stroke="#000" stroke-width="1.2"/>
+<text x="93" y="498" font-size="14" text-anchor="middle" font-weight="bold">1 bleach</text>
+<text x="164" y="446" font-size="34" text-anchor="middle" font-weight="bold">+</text>
+<path d="M204 318 L208.08 348 L233.92 348 L238 318 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M204.816 324.0 L208.08 348 L233.92 348 L237.184 324.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M250 318 L254.08 348 L279.92 348 L284 318 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M250.816 324.0 L254.08 348 L279.92 348 L283.184 324.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M296 318 L300.08 348 L325.92 348 L330 318 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M296.816 324.0 L300.08 348 L325.92 348 L329.184 324.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M342 318 L346.08 348 L371.92 348 L376 318 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M342.816 324.0 L346.08 348 L371.92 348 L375.184 324.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M388 318 L392.08 348 L417.92 348 L422 318 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M388.816 324.0 L392.08 348 L417.92 348 L421.184 324.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M434 318 L438.08 348 L463.92 348 L468 318 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M434.816 324.0 L438.08 348 L463.92 348 L467.184 324.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M480 318 L484.08 348 L509.92 348 L514 318 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M480.816 324.0 L484.08 348 L509.92 348 L513.184 324.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M204 356 L208.08 386 L233.92 386 L238 356 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M204.816 362.0 L208.08 386 L233.92 386 L237.184 362.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M250 356 L254.08 386 L279.92 386 L284 356 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M250.816 362.0 L254.08 386 L279.92 386 L283.184 362.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M296 356 L300.08 386 L325.92 386 L330 356 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M296.816 362.0 L300.08 386 L325.92 386 L329.184 362.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M342 356 L346.08 386 L371.92 386 L376 356 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M342.816 362.0 L346.08 386 L371.92 386 L375.184 362.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M388 356 L392.08 386 L417.92 386 L422 356 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M388.816 362.0 L392.08 386 L417.92 386 L421.184 362.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M434 356 L438.08 386 L463.92 386 L468 356 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M434.816 362.0 L438.08 386 L463.92 386 L467.184 362.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M480 356 L484.08 386 L509.92 386 L514 356 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M480.816 362.0 L484.08 386 L509.92 386 L513.184 362.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M204 394 L208.08 424 L233.92 424 L238 394 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M204.816 400.0 L208.08 424 L233.92 424 L237.184 400.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M250 394 L254.08 424 L279.92 424 L284 394 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M250.816 400.0 L254.08 424 L279.92 424 L283.184 400.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M296 394 L300.08 424 L325.92 424 L330 394 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M296.816 400.0 L300.08 424 L325.92 424 L329.184 400.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M342 394 L346.08 424 L371.92 424 L376 394 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M342.816 400.0 L346.08 424 L371.92 424 L375.184 400.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M388 394 L392.08 424 L417.92 424 L422 394 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M388.816 400.0 L392.08 424 L417.92 424 L421.184 400.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M434 394 L438.08 424 L463.92 424 L468 394 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M434.816 400.0 L438.08 424 L463.92 424 L467.184 400.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M480 394 L484.08 424 L509.92 424 L514 394 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M480.816 400.0 L484.08 424 L509.92 424 L513.184 400.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M204 432 L208.08 462 L233.92 462 L238 432 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M204.816 438.0 L208.08 462 L233.92 462 L237.184 438.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M250 432 L254.08 462 L279.92 462 L284 432 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M250.816 438.0 L254.08 462 L279.92 462 L283.184 438.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M296 432 L300.08 462 L325.92 462 L330 432 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M296.816 438.0 L300.08 462 L325.92 462 L329.184 438.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M342 432 L346.08 462 L371.92 462 L376 432 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M342.816 438.0 L346.08 462 L371.92 462 L375.184 438.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M388 432 L392.08 462 L417.92 462 L422 432 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M388.816 438.0 L392.08 462 L417.92 462 L421.184 438.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M434 432 L438.08 462 L463.92 462 L468 432 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M434.816 438.0 L438.08 462 L463.92 462 L467.184 438.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M480 432 L484.08 462 L509.92 462 L514 432 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M480.816 438.0 L484.08 462 L509.92 462 L513.184 438.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M204 470 L208.08 500 L233.92 500 L238 470 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M204.816 476.0 L208.08 500 L233.92 500 L237.184 476.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M250 470 L254.08 500 L279.92 500 L284 470 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M250.816 476.0 L254.08 500 L279.92 500 L283.184 476.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M296 470 L300.08 500 L325.92 500 L330 470 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M296.816 476.0 L300.08 500 L325.92 500 L329.184 476.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M342 470 L346.08 500 L371.92 500 L376 470 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M342.816 476.0 L346.08 500 L371.92 500 L375.184 476.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M388 470 L392.08 500 L417.92 500 L422 470 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M388.816 476.0 L392.08 500 L417.92 500 L421.184 476.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M434 470 L438.08 500 L463.92 500 L468 470 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M434.816 476.0 L438.08 500 L463.92 500 L467.184 476.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M480 470 L484.08 500 L509.92 500 L514 470 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M480.816 476.0 L484.08 500 L509.92 500 L513.184 476.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M204 508 L208.08 538 L233.92 538 L238 508 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M204.816 514.0 L208.08 538 L233.92 538 L237.184 514.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M250 508 L254.08 538 L279.92 538 L284 508 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M250.816 514.0 L254.08 538 L279.92 538 L283.184 514.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M296 508 L300.08 538 L325.92 538 L330 508 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M296.816 514.0 L300.08 538 L325.92 538 L329.184 514.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M342 508 L346.08 538 L371.92 538 L376 508 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M342.816 514.0 L346.08 538 L371.92 538 L375.184 514.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M388 508 L392.08 538 L417.92 538 L422 508 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M388.816 514.0 L392.08 538 L417.92 538 L421.184 514.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M434 508 L438.08 538 L463.92 538 L468 508 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M434.816 514.0 L438.08 538 L463.92 538 L467.184 514.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M480 508 L484.08 538 L509.92 538 L514 508 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M480.816 514.0 L484.08 538 L509.92 538 L513.184 514.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M204 546 L208.08 576 L233.92 576 L238 546 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M204.816 552.0 L208.08 576 L233.92 576 L237.184 552.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M250 546 L254.08 576 L279.92 576 L284 546 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M250.816 552.0 L254.08 576 L279.92 576 L283.184 552.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M296 546 L300.08 576 L325.92 576 L330 546 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M296.816 552.0 L300.08 576 L325.92 576 L329.184 552.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M342 546 L346.08 576 L371.92 576 L376 546 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M342.816 552.0 L346.08 576 L371.92 576 L375.184 552.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M388 546 L392.08 576 L417.92 576 L422 546 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M388.816 552.0 L392.08 576 L417.92 576 L421.184 552.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M434 546 L438.08 576 L463.92 576 L468 546 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M434.816 552.0 L438.08 576 L463.92 576 L467.184 552.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<path d="M480 546 L484.08 576 L509.92 576 L514 546 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M480.816 552.0 L484.08 576 L509.92 576 L513.184 552.0 Z" fill="#ddd" stroke="#000" stroke-width="1.2"/>
+<text x="359" y="592" font-size="14" text-anchor="middle" font-weight="bold">49 water (7 rows of 7)</text>
+<text x="560" y="350" font-size="15">The same cup measures both, so its size does</text>
+<text x="560" y="370" font-size="15">not matter: a cup, a ladle, a tin, a bucket.</text>
+<text x="560" y="420" font-size="15">Bleach first, then the water. Plastic or</text>
+<text x="560" y="440" font-size="15">glass container, not metal.</text>
+<text x="560" y="480" font-size="15">For 0.05 % (99 parts) and 0.025 % (199</text>
+<text x="560" y="500" font-size="15">parts) the count is too high: use a spoon or</text>
+<text x="560" y="520" font-size="15">syringe and a marked bucket (Fig 1.8).</text>
+<rect x="22" y="612" width="956" height="100" rx="0" fill="#fff" stroke="#000" stroke-width="3"/>
+<text x="500" y="644" font-size="19" text-anchor="middle" font-weight="bold">Parts of water to add to 1 part of bleach  =  (stock strength ÷ target strength)  −  1</text>
+<text x="500" y="674" font-size="16" text-anchor="middle">5 ÷ 0.5 − 1 = 9          5 ÷ 0.1 − 1 = 49          6 ÷ 0.5 − 1 = 11          3.5 ÷ 0.5 − 1 = 6</text>
+<text x="500" y="698" font-size="14" text-anchor="middle">Read the stock strength from the label (Fig 1.6). Hatched cup = bleach; grey cups = water.</text>
+<line x1="20" y1="734" x2="980" y2="734" stroke="#000" stroke-width="1"/>
+<text x="24" y="756" font-size="15" font-weight="bold">Fig 1.7  The parts method. With 5 % bleach: 1 cup and 9 of water gives 0.5 %; 1 cup and 49 of water gives 0.1 %.</text>
+<text x="24" y="776" font-size="15">Wash the surface with soap and water first. Mix fresh each day. Label the mix (Fig 1.9).</text>
+<text x="24" y="808" font-size="12">A03 ch 1. Original monochrome drawing. NOT TO SCALE: use the written dimensions; do not measure the drawing. Source: sections 8.4, 8.5 and 8.7.</text>
+</svg>

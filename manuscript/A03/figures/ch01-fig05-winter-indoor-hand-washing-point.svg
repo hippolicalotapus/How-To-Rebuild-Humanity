@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="122.4mm" viewBox="0 0 1000 720" font-family="Arial, Helvetica, sans-serif" fill="#000">
+<title>Fig 1.5  Winter indoor hand-washing point, by the door</title>
+<desc>Wall elevation indoors beside a door: a washing jug on a shelf above a bucket, a thermos of warm water beside the jug, soap hanging in a net bag, and a row of pegs with one named towel for each person.</desc>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width="2.4"/></pattern><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#fff"/><circle cx="2" cy="2" r="1.1" fill="#000"/><circle cx="6" cy="6" r="1.1" fill="#000"/></pattern></defs>
+<rect x="0" y="0" width="1000" height="720" fill="#fff"/>
+<rect x="6" y="6" width="988" height="708" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="24" y="38" font-size="21" font-weight="bold">Fig 1.5  Winter indoor hand-washing point, by the door</text>
+<line x1="30" y1="590" x2="970" y2="590" stroke="#000" stroke-width="3"/>
+<rect x="50" y="120" width="170" height="470" rx="0" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="66" y="140" width="138" height="190" rx="0" fill="none" stroke="#000" stroke-width="1.2"/>
+<rect x="66" y="350" width="138" height="220" rx="0" fill="none" stroke="#000" stroke-width="1.2"/>
+<circle cx="200" cy="370" r="7" fill="#ddd" stroke="#000" stroke-width="2"/>
+<text x="135" y="108" font-size="15" text-anchor="middle" font-weight="bold">door</text>
+<rect x="270" y="336" width="300" height="12" rx="0" fill="#ddd" stroke="#000" stroke-width="2.5"/>
+<path d="M290 348 L290 400 L330 348 M550 348 L550 400 L510 348" fill="none" stroke="#000" stroke-width="2.5"/>
+<path d="M316 250 L330 256 L330 326 Q330 336 340 336 L386 336 Q396 336 396 326 L396 256 Z" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<path d="M396 270 Q424 270 424 292 Q424 314 396 314" fill="none" stroke="#000" stroke-width="5"/>
+<rect x="468" y="256" width="44" height="80" rx="5" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="474" y="238" width="32" height="18" rx="4" fill="#ddd" stroke="#000" stroke-width="2.5"/>
+<line x1="468" y1="280" x2="512" y2="280" stroke="#000" stroke-width="1.2"/>
+<path d="M296 480 Q357.0 425.0 418 480" fill="none" stroke="#000" stroke-width="2.5"/>
+<path d="M292 480 L307.0 590 L407.0 590 L422 480 Z" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<ellipse cx="357" cy="480" rx="65" ry="9" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<circle cx="630" cy="205" r="6" fill="#000" stroke="#000" stroke-width="1"/>
+<line x1="630" y1="205" x2="630" y2="262" stroke="#000" stroke-width="1.6"/>
+<path d="M612 262 Q600 310 630 322 Q660 310 648 262 Z" fill="url(#dots)" stroke="#000" stroke-width="2"/>
+<rect x="617" y="284" width="26" height="18" rx="5" fill="#ddd" stroke="#000" stroke-width="1.8"/>
+<rect x="690" y="196" width="270" height="12" rx="0" fill="#ddd" stroke="#000" stroke-width="2.5"/>
+<circle cx="730" cy="202" r="5" fill="#000" stroke="#000" stroke-width="1"/>
+<path d="M706 214 h48 v150 q-8 8 -16 0 q-8 -8 -16 0 q-8 8 -16 0 z" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="713" y="226" width="34" height="18" rx="0" fill="#ddd" stroke="#000" stroke-width="1.5"/>
+<text x="730" y="239" font-size="11" text-anchor="middle">name</text>
+<circle cx="794" cy="202" r="5" fill="#000" stroke="#000" stroke-width="1"/>
+<path d="M770 214 h48 v150 q-8 8 -16 0 q-8 -8 -16 0 q-8 8 -16 0 z" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="777" y="226" width="34" height="18" rx="0" fill="#ddd" stroke="#000" stroke-width="1.5"/>
+<text x="794" y="239" font-size="11" text-anchor="middle">name</text>
+<circle cx="858" cy="202" r="5" fill="#000" stroke="#000" stroke-width="1"/>
+<path d="M834 214 h48 v150 q-8 8 -16 0 q-8 -8 -16 0 q-8 8 -16 0 z" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="841" y="226" width="34" height="18" rx="0" fill="#ddd" stroke="#000" stroke-width="1.5"/>
+<text x="858" y="239" font-size="11" text-anchor="middle">name</text>
+<circle cx="922" cy="202" r="5" fill="#000" stroke="#000" stroke-width="1"/>
+<path d="M898 214 h48 v150 q-8 8 -16 0 q-8 -8 -16 0 q-8 8 -16 0 z" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="905" y="226" width="34" height="18" rx="0" fill="#ddd" stroke="#000" stroke-width="1.5"/>
+<text x="922" y="239" font-size="11" text-anchor="middle">name</text>
+<text x="270" y="150" font-size="15" font-weight="bold">washing jug indoors by the door</text>
+<line x1="350" y1="158" x2="360" y2="262" stroke="#000" stroke-width="1.1"/>
+<circle cx="360" cy="262" r="3" fill="#000"/>
+<text x="430" y="196" font-size="14">thermos or kettle</text>
+<text x="430" y="214" font-size="14">of warm water</text>
+<line x1="488" y1="220" x2="490" y2="244" stroke="#000" stroke-width="1.1"/>
+<circle cx="490" cy="244" r="3" fill="#000"/>
+<text x="590" y="150" font-size="14">soap in a net bag:</text>
+<text x="590" y="168" font-size="14">it drains and dries</text>
+<line x1="630" y1="174" x2="630" y2="200" stroke="#000" stroke-width="1.1"/>
+<circle cx="630" cy="200" r="3" fill="#000"/>
+<text x="825" y="150" font-size="14" text-anchor="middle">one towel for each person,</text>
+<text x="825" y="168" font-size="14" text-anchor="middle">named, kept dry</text>
+<text x="440" y="500" font-size="15" font-weight="bold">bowl or bucket</text>
+<text x="440" y="520" font-size="14">under the jug</text>
+<line x1="436" y1="506" x2="410" y2="520" stroke="#000" stroke-width="1.1"/>
+<circle cx="410" cy="520" r="3" fill="#000"/>
+<rect x="560" y="420" width="400" height="150" rx="0" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="572" y="444" font-size="14">People skip washing that hurts: keep warm water</text>
+<text x="572" y="462" font-size="14">beside the jug.</text>
+<text x="572" y="486" font-size="14">Empty the bucket into the greywater pit (ch 5),</text>
+<text x="572" y="504" font-size="14">not onto the path, where it becomes a sheet of</text>
+<text x="572" y="522" font-size="14">ice.</text>
+<text x="572" y="546" font-size="14">Keep liquid bleach above freezing.</text>
+<line x1="20" y1="630" x2="980" y2="630" stroke="#000" stroke-width="1"/>
+<text x="24" y="652" font-size="15" font-weight="bold">Fig 1.5  Winter indoor hand-washing point. A frozen hand-washing point is a failed one.</text>
+<text x="24" y="672" font-size="15">Central Alberta baseline (winters to -30 °C and colder): indoors from October. Elsewhere: indoors for your own freezing season.</text>
+<text x="24" y="704" font-size="12">A03 ch 1. Original monochrome drawing. NOT TO SCALE: use the written dimensions; do not measure the drawing. Source: sections 6.3 and 11.6.</text>
+</svg>

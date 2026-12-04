@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="134.3mm" viewBox="0 0 1000 790" font-family="Arial, Helvetica, sans-serif" fill="#000">
+<title>Fig 1.1  Routes of infection and the barrier that breaks each one</title>
+<desc>Six panels, one per route of infection in section 5: stool to mouth, breath, touch, blood and body fluids, soil into a wound, animals and insects. Each shows a source, an arrow for the route, and a barrier bar cutting the arrow, with the barrier named.</desc>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width="2.4"/></pattern><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#fff"/><circle cx="2" cy="2" r="1.1" fill="#000"/><circle cx="6" cy="6" r="1.1" fill="#000"/></pattern></defs>
+<rect x="0" y="0" width="1000" height="790" fill="#fff"/>
+<rect x="6" y="6" width="988" height="778" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="24" y="38" font-size="21" font-weight="bold">Fig 1.1  Routes of infection and the barrier that breaks each one</text>
+<rect x="22" y="58" width="312" height="306" rx="0" fill="none" stroke="#000" stroke-width="1.5"/>
+<rect x="22" y="58" width="312" height="34" rx="0" fill="#ddd" stroke="#000" stroke-width="1.5"/>
+<text x="32" y="81" font-size="16" font-weight="bold">1  Stool to mouth</text>
+<circle cx="68" cy="140" r="13" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M44.0 196.0 Q44.0 158.0 68 158.0 Q92.0 158.0 92.0 196.0 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="68" y="216" font-size="13" text-anchor="middle">source</text>
+<circle cx="288" cy="140" r="13" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M264.0 196.0 Q264.0 158.0 288 158.0 Q312.0 158.0 312.0 196.0 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="288" y="216" font-size="13" text-anchor="middle">next person</text>
+<line x1="114" y1="170" x2="168" y2="170" stroke="#000" stroke-width="3"/>
+<line x1="194" y1="170" x2="254" y2="170" stroke="#000" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M254.0 170.0 L244.0 174.6 L244.0 165.4 Z" fill="#000" stroke="none"/>
+<rect x="170" y="124" width="8" height="92" rx="0" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="184" y="124" width="8" height="92" rx="0" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="181" y="116" font-size="13" text-anchor="middle" font-weight="bold">BARRIER</text>
+<text x="178" y="238" font-size="14" text-anchor="middle">by hands, water, food, flies</text>
+<line x1="32" y1="262" x2="324" y2="262" stroke="#000" stroke-width="1"/>
+<text x="32" y="284" font-size="14" font-weight="bold">What breaks the chain:</text>
+<text x="32" y="305" font-size="15">Latrines, hand-washing, treated water,</text>
+<text x="32" y="325" font-size="15">covered food</text>
+<rect x="342" y="58" width="312" height="306" rx="0" fill="none" stroke="#000" stroke-width="1.5"/>
+<rect x="342" y="58" width="312" height="34" rx="0" fill="#ddd" stroke="#000" stroke-width="1.5"/>
+<text x="352" y="81" font-size="16" font-weight="bold">2  Breath</text>
+<circle cx="388" cy="140" r="13" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M364.0 196.0 Q364.0 158.0 388 158.0 Q412.0 158.0 412.0 196.0 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="388" y="216" font-size="13" text-anchor="middle">source</text>
+<circle cx="608" cy="140" r="13" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M584.0 196.0 Q584.0 158.0 608 158.0 Q632.0 158.0 632.0 196.0 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="608" y="216" font-size="13" text-anchor="middle">next person</text>
+<line x1="434" y1="170" x2="488" y2="170" stroke="#000" stroke-width="3"/>
+<line x1="514" y1="170" x2="574" y2="170" stroke="#000" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M574.0 170.0 L564.0 174.6 L564.0 165.4 Z" fill="#000" stroke="none"/>
+<rect x="490" y="124" width="8" height="92" rx="0" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="504" y="124" width="8" height="92" rx="0" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="501" y="116" font-size="13" text-anchor="middle" font-weight="bold">BARRIER</text>
+<text x="498" y="238" font-size="14" text-anchor="middle">cough, sneeze, talking</text>
+<line x1="352" y1="262" x2="644" y2="262" stroke="#000" stroke-width="1"/>
+<text x="352" y="284" font-size="14" font-weight="bold">What breaks the chain:</text>
+<text x="352" y="305" font-size="15">Distance, fresh air, masks, isolation</text>
+<text x="352" y="325" font-size="15">(ch 4)</text>
+<rect x="662" y="58" width="312" height="306" rx="0" fill="none" stroke="#000" stroke-width="1.5"/>
+<rect x="662" y="58" width="312" height="34" rx="0" fill="#ddd" stroke="#000" stroke-width="1.5"/>
+<text x="672" y="81" font-size="16" font-weight="bold">3  Touch</text>
+<circle cx="708" cy="140" r="13" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M684.0 196.0 Q684.0 158.0 708 158.0 Q732.0 158.0 732.0 196.0 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="708" y="216" font-size="13" text-anchor="middle">source</text>
+<circle cx="928" cy="140" r="13" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M904.0 196.0 Q904.0 158.0 928 158.0 Q952.0 158.0 952.0 196.0 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="928" y="216" font-size="13" text-anchor="middle">next person</text>
+<line x1="754" y1="170" x2="808" y2="170" stroke="#000" stroke-width="3"/>
+<line x1="834" y1="170" x2="894" y2="170" stroke="#000" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M894.0 170.0 L884.0 174.6 L884.0 165.4 Z" fill="#000" stroke="none"/>
+<rect x="810" y="124" width="8" height="92" rx="0" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="824" y="124" width="8" height="92" rx="0" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="821" y="116" font-size="13" text-anchor="middle" font-weight="bold">BARRIER</text>
+<text x="818" y="238" font-size="14" text-anchor="middle">skin, shared towels, bedding</text>
+<line x1="672" y1="262" x2="964" y2="262" stroke="#000" stroke-width="1"/>
+<text x="672" y="284" font-size="14" font-weight="bold">What breaks the chain:</text>
+<text x="672" y="305" font-size="15">Hand-washing, own towel, hot laundry</text>
+<rect x="22" y="376" width="312" height="306" rx="0" fill="none" stroke="#000" stroke-width="1.5"/>
+<rect x="22" y="376" width="312" height="34" rx="0" fill="#ddd" stroke="#000" stroke-width="1.5"/>
+<text x="32" y="399" font-size="16" font-weight="bold">4  Blood and body fluids</text>
+<circle cx="68" cy="458" r="13" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M44.0 514.0 Q44.0 476.0 68 476.0 Q92.0 476.0 92.0 514.0 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="68" y="534" font-size="13" text-anchor="middle">source</text>
+<circle cx="288" cy="458" r="13" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M264.0 514.0 Q264.0 476.0 288 476.0 Q312.0 476.0 312.0 514.0 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="288" y="534" font-size="13" text-anchor="middle">next person</text>
+<line x1="114" y1="488" x2="168" y2="488" stroke="#000" stroke-width="3"/>
+<line x1="194" y1="488" x2="254" y2="488" stroke="#000" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M254.0 488.0 L244.0 492.6 L244.0 483.4 Z" fill="#000" stroke="none"/>
+<rect x="170" y="442" width="8" height="92" rx="0" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="184" y="442" width="8" height="92" rx="0" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="181" y="434" font-size="13" text-anchor="middle" font-weight="bold">BARRIER</text>
+<line x1="32" y1="580" x2="324" y2="580" stroke="#000" stroke-width="1"/>
+<text x="32" y="602" font-size="14" font-weight="bold">What breaks the chain:</text>
+<text x="32" y="623" font-size="15">Never share needles or razors; gloves</text>
+<text x="32" y="643" font-size="15">for blood</text>
+<rect x="342" y="376" width="312" height="306" rx="0" fill="none" stroke="#000" stroke-width="1.5"/>
+<rect x="342" y="376" width="312" height="34" rx="0" fill="#ddd" stroke="#000" stroke-width="1.5"/>
+<text x="352" y="399" font-size="16" font-weight="bold">5  Soil into a wound</text>
+<path d="M354 514 Q388 458 422 514 Z" fill="url(#dots)" stroke="#000" stroke-width="2"/>
+<text x="388" y="534" font-size="13" text-anchor="middle">soil</text>
+<circle cx="608" cy="458" r="13" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M584.0 514.0 Q584.0 476.0 608 476.0 Q632.0 476.0 632.0 514.0 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="608" y="534" font-size="13" text-anchor="middle">next person</text>
+<line x1="434" y1="488" x2="488" y2="488" stroke="#000" stroke-width="3"/>
+<line x1="514" y1="488" x2="574" y2="488" stroke="#000" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M574.0 488.0 L564.0 492.6 L564.0 483.4 Z" fill="#000" stroke="none"/>
+<rect x="490" y="442" width="8" height="92" rx="0" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="504" y="442" width="8" height="92" rx="0" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="501" y="434" font-size="13" text-anchor="middle" font-weight="bold">BARRIER</text>
+<line x1="352" y1="580" x2="644" y2="580" stroke="#000" stroke-width="1"/>
+<text x="352" y="602" font-size="14" font-weight="bold">What breaks the chain:</text>
+<text x="352" y="623" font-size="15">Wound cleaning (ch 2); tetanus vaccine</text>
+<text x="352" y="643" font-size="15">where any exists</text>
+<rect x="662" y="376" width="312" height="306" rx="0" fill="none" stroke="#000" stroke-width="1.5"/>
+<rect x="662" y="376" width="312" height="34" rx="0" fill="#ddd" stroke="#000" stroke-width="1.5"/>
+<text x="672" y="399" font-size="16" font-weight="bold">6  Animals and insects</text>
+<ellipse cx="706" cy="488" rx="26" ry="14" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="738" cy="478" r="9" fill="#fff" stroke="#000" stroke-width="2"/>
+<line x1="690" y1="500" x2="690" y2="516" stroke="#000" stroke-width="2"/>
+<line x1="700" y1="500" x2="700" y2="516" stroke="#000" stroke-width="2"/>
+<line x1="716" y1="500" x2="716" y2="516" stroke="#000" stroke-width="2"/>
+<line x1="726" y1="500" x2="726" y2="516" stroke="#000" stroke-width="2"/>
+<path d="M680 484 q-10 -8 -6 -18" fill="none" stroke="#000" stroke-width="2"/>
+<text x="708" y="534" font-size="13" text-anchor="middle">animal, insect</text>
+<circle cx="928" cy="458" r="13" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M904.0 514.0 Q904.0 476.0 928 476.0 Q952.0 476.0 952.0 514.0 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="928" y="534" font-size="13" text-anchor="middle">next person</text>
+<line x1="754" y1="488" x2="808" y2="488" stroke="#000" stroke-width="3"/>
+<line x1="834" y1="488" x2="894" y2="488" stroke="#000" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M894.0 488.0 L884.0 492.6 L884.0 483.4 Z" fill="#000" stroke="none"/>
+<rect x="810" y="442" width="8" height="92" rx="0" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="824" y="442" width="8" height="92" rx="0" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="821" y="434" font-size="13" text-anchor="middle" font-weight="bold">BARRIER</text>
+<line x1="672" y1="580" x2="964" y2="580" stroke="#000" stroke-width="1"/>
+<text x="672" y="602" font-size="14" font-weight="bold">What breaks the chain:</text>
+<text x="672" y="623" font-size="15">Gloves, repellent, safe handling of</text>
+<text x="672" y="643" font-size="15">game and droppings (ch 3, ch 5)</text>
+<line x1="20" y1="700" x2="980" y2="700" stroke="#000" stroke-width="1"/>
+<text x="24" y="722" font-size="15" font-weight="bold">Fig 1.1  Routes of infection. Germs need a route from one body to the next. Cut the route and the disease stops.</text>
+<text x="24" y="742" font-size="15">Most germs travel on hands. If you do only one thing, wash your hands. The rules apply to everyone, not only the visibly sick.</text>
+<text x="24" y="774" font-size="12">A03 ch 1. Original monochrome drawing. NOT TO SCALE: use the written dimensions; do not measure the drawing. Source: section 5.</text>
+</svg>

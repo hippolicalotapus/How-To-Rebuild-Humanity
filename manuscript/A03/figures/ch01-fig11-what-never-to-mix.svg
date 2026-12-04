@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="136.0mm" viewBox="0 0 1000 800" font-family="Arial, Helvetica, sans-serif" fill="#000">
+<title>Fig 1.11  What never to mix with bleach</title>
+<desc>A bleach bottle in the centre with crossed-out links to ammonia, vinegar or any acid, toilet-bowl cleaner, urine and alcohol hand-rub. Bleach is mixed with water only.</desc>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width="2.4"/></pattern><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#fff"/><circle cx="2" cy="2" r="1.1" fill="#000"/><circle cx="6" cy="6" r="1.1" fill="#000"/></pattern></defs>
+<rect x="0" y="0" width="1000" height="800" fill="#fff"/>
+<rect x="6" y="6" width="988" height="788" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="24" y="38" font-size="21" font-weight="bold">Fig 1.11  What never to mix with bleach</text>
+<line x1="500" y1="390" x2="170" y2="150" stroke="#000" stroke-width="3" stroke-dasharray="10 7"/>
+<line x1="500" y1="390" x2="830" y2="150" stroke="#000" stroke-width="3" stroke-dasharray="10 7"/>
+<line x1="500" y1="390" x2="150" y2="470" stroke="#000" stroke-width="3" stroke-dasharray="10 7"/>
+<line x1="500" y1="390" x2="850" y2="470" stroke="#000" stroke-width="3" stroke-dasharray="10 7"/>
+<line x1="500" y1="390" x2="500" y2="668" stroke="#000" stroke-width="3" stroke-dasharray="10 7"/>
+<path d="M440 330 Q440 290 468 282 L468 256 L532 256 L532 282 Q560 290 560 330 L560 500 Q560 516 544 516 L456 516 Q440 516 440 500 Z" fill="#fff" stroke="#000" stroke-width="3"/>
+<rect x="464" y="234" width="72" height="22" rx="4" fill="#ddd" stroke="#000" stroke-width="3"/>
+<rect x="452" y="356" width="96" height="96" rx="0" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="500" y="396" font-size="19" text-anchor="middle" font-weight="bold">BLEACH</text>
+<text x="500" y="420" font-size="13" text-anchor="middle">chlorine</text>
+<text x="500" y="437" font-size="13" text-anchor="middle">products</text>
+<rect x="70" y="116" width="200" height="68" rx="10" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<text x="170" y="157" font-size="18" text-anchor="middle" font-weight="bold">AMMONIA</text>
+<circle cx="315.2" cy="255.6" r="22" fill="#fff" stroke="#000" stroke-width="3"/>
+<line x1="301.56" y1="241.96" x2="328.84" y2="269.24" stroke="#000" stroke-width="6"/>
+<line x1="301.56" y1="269.24" x2="328.84" y2="241.96" stroke="#000" stroke-width="6"/>
+<rect x="730" y="116" width="200" height="68" rx="10" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<text x="830" y="146" font-size="18" text-anchor="middle" font-weight="bold">VINEGAR</text>
+<text x="830" y="170" font-size="16" text-anchor="middle">or any acid</text>
+<circle cx="684.8" cy="255.6" r="22" fill="#fff" stroke="#000" stroke-width="3"/>
+<line x1="671.16" y1="241.96" x2="698.44" y2="269.24" stroke="#000" stroke-width="6"/>
+<line x1="671.16" y1="269.24" x2="698.44" y2="241.96" stroke="#000" stroke-width="6"/>
+<rect x="50" y="436" width="200" height="68" rx="10" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<text x="150" y="466" font-size="18" text-anchor="middle" font-weight="bold">TOILET-BOWL</text>
+<text x="150" y="490" font-size="18" text-anchor="middle" font-weight="bold">CLEANER</text>
+<circle cx="304" cy="434.8" r="22" fill="#fff" stroke="#000" stroke-width="3"/>
+<line x1="290.36" y1="421.16" x2="317.64" y2="448.44" stroke="#000" stroke-width="6"/>
+<line x1="290.36" y1="448.44" x2="317.64" y2="421.16" stroke="#000" stroke-width="6"/>
+<rect x="750" y="436" width="200" height="68" rx="10" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<text x="850" y="477" font-size="18" text-anchor="middle" font-weight="bold">URINE</text>
+<circle cx="696" cy="434.8" r="22" fill="#fff" stroke="#000" stroke-width="3"/>
+<line x1="682.36" y1="421.16" x2="709.64" y2="448.44" stroke="#000" stroke-width="6"/>
+<line x1="682.36" y1="448.44" x2="709.64" y2="421.16" stroke="#000" stroke-width="6"/>
+<rect x="375" y="634" width="250" height="68" rx="10" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<text x="500" y="675" font-size="18" text-anchor="middle" font-weight="bold">ALCOHOL HAND-RUB</text>
+<circle cx="500" cy="556.8" r="22" fill="#fff" stroke="#000" stroke-width="3"/>
+<line x1="486.36" y1="543.16" x2="513.64" y2="570.44" stroke="#000" stroke-width="6"/>
+<line x1="486.36" y1="570.44" x2="513.64" y2="543.16" stroke="#000" stroke-width="6"/>
+<text x="500" y="76" font-size="18" text-anchor="middle" font-weight="bold">NEVER MIX BLEACH WITH ANY OF THESE, OR WITH ANY OTHER CLEANER</text>
+<text x="500" y="98" font-size="16" text-anchor="middle">The mixture gives off a poisonous gas.</text>
+<rect x="640" y="580" width="330" height="124" rx="0" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="654" y="604" font-size="15" font-weight="bold">If someone coughs or chokes</text>
+<text x="654" y="624" font-size="15" font-weight="bold">while mixing or cleaning:</text>
+<text x="654" y="648" font-size="15">into fresh air at once,</text>
+<text x="654" y="668" font-size="15">and open the room.</text>
+<rect x="30" y="580" width="330" height="124" rx="0" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="44" y="604" font-size="15" font-weight="bold">Bleach is mixed with</text>
+<text x="44" y="624" font-size="15" font-weight="bold">WATER ONLY.</text>
+<text x="44" y="648" font-size="15">Work outdoors or by an open</text>
+<text x="44" y="668" font-size="15">window. Gloves, eye protection.</text>
+<line x1="20" y1="710" x2="980" y2="710" stroke="#000" stroke-width="1"/>
+<text x="24" y="732" font-size="15" font-weight="bold">Fig 1.11  What never to mix. Bleach with ammonia, urine, vinegar or any acid, toilet-bowl cleaner or any other cleaner</text>
+<text x="24" y="752" font-size="15">gives off a poisonous gas. Never mix chlorine products with alcohol hand-rub.</text>
+<text x="24" y="784" font-size="12">A03 ch 1. Original monochrome drawing. NOT TO SCALE: use the written dimensions; do not measure the drawing. Source: section 2, warning 1.</text>
+</svg>

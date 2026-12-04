@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="153.0mm" viewBox="0 0 1000 900" font-family="Arial, Helvetica, sans-serif" fill="#000">
+<title>Fig 1.10  The disinfection ladder: use the lower rungs first</title>
+<desc>A ladder with six rungs from bottom to top: soap and hot water; boiling; sun and drying; ash; lime; and at the top the bleach reserve, marked spills and outbreaks only.</desc>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width="2.4"/></pattern><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#fff"/><circle cx="2" cy="2" r="1.1" fill="#000"/><circle cx="6" cy="6" r="1.1" fill="#000"/></pattern></defs>
+<rect x="0" y="0" width="1000" height="900" fill="#fff"/>
+<rect x="6" y="6" width="988" height="888" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="24" y="38" font-size="21" font-weight="bold">Fig 1.10  The disinfection ladder: use the lower rungs first</text>
+<rect x="286" y="70" width="14" height="730" rx="0" fill="#ddd" stroke="#000" stroke-width="2.5"/>
+<rect x="600" y="70" width="14" height="730" rx="0" fill="#ddd" stroke="#000" stroke-width="2.5"/>
+<rect x="300" y="717" width="300" height="26" rx="0" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<text x="450" y="708" font-size="17" text-anchor="middle" font-weight="bold">1  SOAP AND HOT WATER</text>
+<text x="634" y="712" font-size="14">Scrub, wipe, then rinse. Removes most</text>
+<text x="634" y="730" font-size="14">germs.</text>
+<line x1="614" y1="730" x2="628" y2="730" stroke="#000" stroke-width="1.2"/>
+<text x="270" y="735" font-size="14" text-anchor="end" font-style="italic">routine work</text>
+<rect x="300" y="599" width="300" height="26" rx="0" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<text x="450" y="590" font-size="17" text-anchor="middle" font-weight="bold">2  BOILING</text>
+<text x="634" y="594" font-size="14">Dishes, household cloths and small</text>
+<text x="634" y="612" font-size="14">items. Not instruments or dressings:</text>
+<text x="634" y="630" font-size="14">those follow ch 2.</text>
+<line x1="614" y1="612" x2="628" y2="612" stroke="#000" stroke-width="1.2"/>
+<text x="270" y="617" font-size="14" text-anchor="end" font-style="italic">routine work</text>
+<rect x="300" y="481" width="300" height="26" rx="0" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<text x="450" y="472" font-size="17" text-anchor="middle" font-weight="bold">3  SUN AND DRYING</text>
+<text x="634" y="476" font-size="14">Bedding and nappies in direct summer</text>
+<text x="634" y="494" font-size="14">sun. Winter cold and sun do not</text>
+<text x="634" y="512" font-size="14">disinfect anything soiled with stool.</text>
+<line x1="614" y1="494" x2="628" y2="494" stroke="#000" stroke-width="1.2"/>
+<text x="270" y="499" font-size="14" text-anchor="end" font-style="italic">routine work</text>
+<rect x="300" y="363" width="300" height="26" rx="0" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<text x="450" y="354" font-size="17" text-anchor="middle" font-weight="bold">4  ASH</text>
+<text x="634" y="358" font-size="14">Wood-ash slurry for hands when there is</text>
+<text x="634" y="376" font-size="14">no soap. Dry ash over waste is a cover,</text>
+<text x="634" y="394" font-size="14">not a disinfectant.</text>
+<line x1="614" y1="376" x2="628" y2="376" stroke="#000" stroke-width="1.2"/>
+<text x="270" y="381" font-size="14" text-anchor="end" font-style="italic">no soap; waste cover</text>
+<rect x="300" y="245" width="300" height="26" rx="0" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<text x="450" y="236" font-size="17" text-anchor="middle" font-weight="bold">5  LIME</text>
+<text x="634" y="240" font-size="14">Slaked lime or limewash on latrines,</text>
+<text x="634" y="258" font-size="14">floors and surfaces beside a pit.</text>
+<text x="634" y="276" font-size="14">Corrosive: gloves, eye protection.</text>
+<line x1="614" y1="258" x2="628" y2="258" stroke="#000" stroke-width="1.2"/>
+<text x="270" y="263" font-size="14" text-anchor="end" font-style="italic">latrines and pits</text>
+<rect x="300" y="127" width="300" height="26" rx="0" fill="#000" stroke="#000" stroke-width="2.5"/>
+<text x="450.0" y="146" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff">6  BLEACH RESERVE</text>
+<text x="634" y="122" font-size="14" font-weight="bold">SPILLS AND OUTBREAKS ONLY: blood, vomit,</text>
+<text x="634" y="140" font-size="14" font-weight="bold">diarrhoea, and when illness is</text>
+<text x="634" y="158" font-size="14" font-weight="bold">spreading.</text>
+<line x1="614" y1="140" x2="628" y2="140" stroke="#000" stroke-width="1.2"/>
+<text x="270" y="145" font-size="14" text-anchor="end" font-style="italic">keep in reserve</text>
+<line x1="60" y1="760" x2="60" y2="150" stroke="#000" stroke-width="4"/>
+<path d="M60.0 150.0 L64.6 160.0 L55.4 160.0 Z" fill="#000" stroke="none"/>
+<text x="84" y="460" font-size="15" font-weight="bold" transform="rotate(-90 84 460)">start at the bottom</text>
+<text x="60" y="786" font-size="15" text-anchor="middle" font-weight="bold">use first</text>
+<text x="60" y="134" font-size="15" text-anchor="middle" font-weight="bold">use last</text>
+<line x1="20" y1="810" x2="980" y2="810" stroke="#000" stroke-width="1"/>
+<text x="24" y="832" font-size="15" font-weight="bold">Fig 1.10  The disinfection ladder. Stored bleach is finite: use the cheaper rungs for routine work and keep bleach for</text>
+<text x="24" y="852" font-size="15">body-fluid spills and outbreaks. Always clean first. Do not substitute vinegar, hydrogen peroxide or kerosene for a disinfectant.</text>
+<text x="24" y="884" font-size="12">A03 ch 1. Original monochrome drawing. NOT TO SCALE: use the written dimensions; do not measure the drawing. Source: sections 6.4 and 10.</text>
+</svg>

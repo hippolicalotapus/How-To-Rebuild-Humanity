@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="102.0mm" viewBox="0 0 1000 600" font-family="Arial, Helvetica, sans-serif" fill="#000">
+<title>Fig 1.4  Hand-washing with no plastic jug</title>
+<desc>Three panels: a metal can hung by a wire with a small hole plugged by a wooden peg; a clay pot hung in a cord sling with a peg-plugged hole; a second person pouring water from a ladle over the washer's hands above a bowl.</desc>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width="2.4"/></pattern><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#fff"/><circle cx="2" cy="2" r="1.1" fill="#000"/><circle cx="6" cy="6" r="1.1" fill="#000"/></pattern></defs>
+<rect x="0" y="0" width="1000" height="600" fill="#fff"/>
+<rect x="6" y="6" width="988" height="588" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="24" y="38" font-size="21" font-weight="bold">Fig 1.4  Hand-washing with no plastic jug</text>
+<rect x="22" y="58" width="312" height="430" rx="0" fill="none" stroke="#000" stroke-width="1.5"/>
+<rect x="22" y="58" width="312" height="34" rx="0" fill="#ddd" stroke="#000" stroke-width="1.5"/>
+<text x="32" y="81" font-size="15" font-weight="bold">A  Metal can with a pegged hole</text>
+<rect x="342" y="58" width="312" height="430" rx="0" fill="none" stroke="#000" stroke-width="1.5"/>
+<rect x="342" y="58" width="312" height="34" rx="0" fill="#ddd" stroke="#000" stroke-width="1.5"/>
+<text x="352" y="81" font-size="15" font-weight="bold">B  Clay pot (or birch-bark vessel)</text>
+<rect x="662" y="58" width="312" height="430" rx="0" fill="none" stroke="#000" stroke-width="1.5"/>
+<rect x="662" y="58" width="312" height="34" rx="0" fill="#ddd" stroke="#000" stroke-width="1.5"/>
+<text x="672" y="81" font-size="15" font-weight="bold">C  Ladle and bowl, helper pours</text>
+<rect x="82" y="108" width="190" height="12" rx="6" fill="#ddd" stroke="#000" stroke-width="2"/>
+<text x="178" y="136" font-size="13">branch, rail or hook</text>
+<path d="M132 240 L172 120 L212 240" fill="none" stroke="#000" stroke-width="1.8"/>
+<rect x="132" y="240" width="80" height="120" rx="0" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<ellipse cx="172" cy="240" rx="40" ry="8" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<line x1="132" y1="270" x2="212" y2="270" stroke="#000" stroke-width="1"/>
+<line x1="132" y1="300" x2="212" y2="300" stroke="#000" stroke-width="1"/>
+<line x1="132" y1="330" x2="212" y2="330" stroke="#000" stroke-width="1"/>
+<rect x="104" y="338" width="34" height="9" rx="2" fill="#ddd" stroke="#000" stroke-width="2"/>
+<text x="42" y="400" font-size="14">small hole plugged by a</text>
+<text x="42" y="418" font-size="14">wooden peg</text>
+<line x1="102" y1="386" x2="118" y2="343" stroke="#000" stroke-width="1.1"/>
+<circle cx="118" cy="343" r="3" fill="#000"/>
+<text x="226" y="300" font-size="14">metal can</text>
+<text x="42" y="448" font-size="13">Take the peg out to wash; put it back to</text>
+<text x="42" y="465" font-size="13">stop the flow.</text>
+<rect x="402" y="108" width="190" height="12" rx="6" fill="#ddd" stroke="#000" stroke-width="2"/>
+<path d="M454 250 L498 120 L542 250" fill="none" stroke="#000" stroke-width="1.8"/>
+<path d="M468 232 Q426 280 446 340 Q466 372 498 372 Q530 372 550 340 Q570 280 528 232 Z" fill="#ddd" stroke="#000" stroke-width="2.5"/>
+<rect x="462" y="220" width="72" height="14" rx="5" fill="#ddd" stroke="#000" stroke-width="2.5"/>
+<path d="M442 300 Q498 322 554 300 M454 250 Q442 300 472 366 M542 250 Q554 300 524 366" fill="none" stroke="#000" stroke-width="1.5"/>
+<rect x="416" y="332" width="34" height="9" rx="2" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="362" y="400" font-size="14">small hole plugged by a</text>
+<text x="362" y="418" font-size="14">wooden peg</text>
+<line x1="416" y1="386" x2="430" y2="337" stroke="#000" stroke-width="1.1"/>
+<circle cx="430" cy="337" r="3" fill="#000"/>
+<text x="564" y="262" font-size="14">cord sling</text>
+<text x="362" y="448" font-size="13">Hang it at the latrine door with soap</text>
+<text x="362" y="465" font-size="13">beside it.</text>
+<ellipse cx="748" cy="150" rx="30" ry="20" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<path d="M720 150 Q748 190 776 150" fill="#ddd" stroke="#000" stroke-width="2.5"/>
+<path d="M774 142 L912 108" fill="none" stroke="#000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="842" y="150" font-size="14">helper's ladle</text>
+<line x1="741" y1="186" x2="741" y2="236" stroke="#000" stroke-width="1.6" stroke-dasharray="7 6"/>
+<line x1="748" y1="192" x2="748" y2="230" stroke="#000" stroke-width="1.6" stroke-dasharray="7 6"/>
+<line x1="755" y1="186" x2="755" y2="236" stroke="#000" stroke-width="1.6" stroke-dasharray="7 6"/>
+<g transform="translate(858 262) rotate(-90) scale(0.95 0.95)">
+<rect x="-19" y="-2" width="38" height="46" rx="0" fill="#fff" stroke="#000" stroke-width="2.1052631578947367"/>
+<rect x="-27" y="-92" width="12" height="54" rx="6" fill="#fff" stroke="#000" stroke-width="2.1052631578947367"/>
+<rect x="-13" y="-102" width="12" height="64" rx="6" fill="#fff" stroke="#000" stroke-width="2.1052631578947367"/>
+<rect x="1" y="-98" width="12" height="60" rx="6" fill="#fff" stroke="#000" stroke-width="2.1052631578947367"/>
+<rect x="15" y="-86" width="12" height="48" rx="6" fill="#fff" stroke="#000" stroke-width="2.1052631578947367"/>
+<rect x="-9" y="-40" width="14" height="46" rx="7" fill="#fff" stroke="#000" stroke-width="2.1052631578947367" transform="translate(-30 -12) rotate(-38)"/>
+<rect x="-29" y="-52" width="58" height="54" rx="11" fill="#fff" stroke="#000" stroke-width="2.1052631578947367"/>
+<rect x="-26.0" y="-56" width="52" height="9" fill="#fff" stroke="none"/>
+<line x1="-14" y1="-56" x2="-14" y2="-47" stroke="#000" stroke-width="1.6842105263157894"/>
+<line x1="0" y1="-56" x2="0" y2="-47" stroke="#000" stroke-width="1.6842105263157894"/>
+<line x1="14" y1="-56" x2="14" y2="-47" stroke="#000" stroke-width="1.6842105263157894"/>
+</g>
+<g transform="translate(858 306) rotate(-90) scale(0.95 0.95)">
+<rect x="-19" y="-2" width="38" height="46" rx="0" fill="#fff" stroke="#000" stroke-width="2.1052631578947367"/>
+<rect x="-27" y="-92" width="12" height="54" rx="6" fill="#fff" stroke="#000" stroke-width="2.1052631578947367"/>
+<rect x="-13" y="-102" width="12" height="64" rx="6" fill="#fff" stroke="#000" stroke-width="2.1052631578947367"/>
+<rect x="1" y="-98" width="12" height="60" rx="6" fill="#fff" stroke="#000" stroke-width="2.1052631578947367"/>
+<rect x="15" y="-86" width="12" height="48" rx="6" fill="#fff" stroke="#000" stroke-width="2.1052631578947367"/>
+<rect x="-9" y="-40" width="14" height="46" rx="7" fill="#fff" stroke="#000" stroke-width="2.1052631578947367" transform="translate(-30 -12) rotate(-38)"/>
+<rect x="-29" y="-52" width="58" height="54" rx="11" fill="#fff" stroke="#000" stroke-width="2.1052631578947367"/>
+<rect x="-26.0" y="-56" width="52" height="9" fill="#fff" stroke="none"/>
+<line x1="-14" y1="-56" x2="-14" y2="-47" stroke="#000" stroke-width="1.6842105263157894"/>
+<line x1="0" y1="-56" x2="0" y2="-47" stroke="#000" stroke-width="1.6842105263157894"/>
+<line x1="14" y1="-56" x2="14" y2="-47" stroke="#000" stroke-width="1.6842105263157894"/>
+</g>
+<line x1="751" y1="322" x2="751" y2="350" stroke="#000" stroke-width="1.6" stroke-dasharray="7 6"/>
+<line x1="758" y1="328" x2="758" y2="344" stroke="#000" stroke-width="1.6" stroke-dasharray="7 6"/>
+<line x1="765" y1="322" x2="765" y2="350" stroke="#000" stroke-width="1.6" stroke-dasharray="7 6"/>
+<path d="M702 360 Q722 420 772 420 L812 420 Q862 420 882 360 Z" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<ellipse cx="792" cy="360" rx="90" ry="10" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<text x="890" y="398" font-size="14">bowl</text>
+<text x="682" y="448" font-size="13">The second person pours. Do not rinse in</text>
+<text x="682" y="465" font-size="13">the standing water in the bowl.</text>
+<line x1="20" y1="510" x2="980" y2="510" stroke="#000" stroke-width="1"/>
+<text x="24" y="532" font-size="15" font-weight="bold">Fig 1.4  Substitute hand-washing vessels: a pegged can, a pegged clay pot, or a helper pouring from a ladle.</text>
+<text x="24" y="552" font-size="15">Anything works if water and soap are at the latrine door.</text>
+<text x="24" y="584" font-size="12">A03 ch 1. Original monochrome drawing. NOT TO SCALE: use the written dimensions; do not measure the drawing. Source: sections 6.1 and 6.3.</text>
+</svg>
