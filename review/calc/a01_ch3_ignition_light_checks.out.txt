@@ -1,0 +1,263 @@
+
+T1 Candle: heat, light, oxygen and CO2 (REC: paraffin 42 MJ/kg, 1 cd; ASSUMED burn rate 4-8 g/h)
+  [ok] lumens of a 1 cd source over 4 pi sr: got 12.566, expected 12.566
+  rate g/h | thermal W | lm per W
+         4 |      46.7 |    0.269
+         6 |      70.0 |    0.180
+         8 |      93.3 |    0.135
+  [ok] 4 g/h = 46.7 W: got 46.667, expected 46.667
+  [ok] 8 g/h = 93.3 W: got 93.333, expected 93.333
+  [ok] molar mass C25H52: got 352.69, expected 352.68
+  [ok] O2 per g wax: got 3.4476, expected 3.4475
+  [ok] CO2 per g wax: got 3.1195, expected 3.1198
+  [ok] molar volume at 20 C: got 24.055, expected 24.055
+  rate g/h | CO2 L/h | O2 L/h | vent for +1000 ppm CO2 (m3/h, L/s)
+         4 |    6.82 |  10.37 |   6.82 m3/h =  1.89 L/s
+         6 |   10.23 |  15.55 |  10.23 m3/h =  2.84 L/s
+         8 |   13.64 |  20.73 |  13.64 m3/h =  3.79 L/s
+  [ok] CO2 L/h at 6 g/h: got 10.231, expected 10.232
+  one candle at 6 g/h makes CO2 = 0.57 of a resting adult (18.0 L/h ASSUMED)
+  [ok] candle/person CO2 ratio: got 0.56837, expected 0.5
+  8 h of one candle in a sealed 30 m3 room uses 124 L O2 = 0.41 percentage points of O2
+  [ok] O2 drop % points: got 0.41468, expected 0.41468
+  8 h of one candle (6 g/h) in a sealed 30 m3 room: CO2 added 81.8 L = 2728 ppm (O2 loss is the smaller effect)
+  [ok] ppm after 8 h: got 2728.2, expected 2728.5
+  air changes per hour to hold +1000 ppm from one candle in 30 m3: 0.34
+  [ok] ACH for one candle in 30 m3: got 0.34102, expected 0.341
+
+T1b Burn time from mass
+  mass g | hours at 4 / 6 / 8 g/h
+      20 |    5.0    3.3    2.5
+      30 |    7.5    5.0    3.8
+      60 |   15.0   10.0    7.5
+     100 |   25.0   16.7   12.5
+     200 |   50.0   33.3   25.0
+  [ok] 100 g at 6 g/h: got 16.667, expected 16.667
+  original tea light 4 h: a 14 g tea light implies 3.5 g/h (REC mass)
+  [ok] tea light rate: got 3.5, expected 3.5
+  original 7-10 h at 6 g/h implies 42-60 g candle; at 4 g/h 28-40 g
+
+T2 Illuminance from candles: E = I / d^2 (inverse square, point source facing the page)
+  d m | 1 candle | 3 candles | 6 candles   (lux, no reflector)
+  0.15 |     44.4 |     133.3 |      266.7
+  0.20 |     25.0 |      75.0 |      150.0
+  0.30 |     11.1 |      33.3 |       66.7
+  0.50 |      4.0 |      12.0 |       24.0
+  1.00 |      1.0 |       3.0 |        6.0
+  2.00 |      0.2 |       0.8 |        1.5
+  [ok] 1 cd at 1 ft = 10.76 lux: got 10.764, expected 10.764
+  [ok] 1 cd at 0.3 m: got 11.111, expected 11.111
+  target  10 lux: candles needed at 0.3 m =    0.9; distance for ONE candle =  0.32 m
+  target  30 lux: candles needed at 0.3 m =    2.7; distance for ONE candle =  0.18 m
+  target  50 lux: candles needed at 0.3 m =    4.5; distance for ONE candle =  0.14 m
+  target 100 lux: candles needed at 0.3 m =    9.0; distance for ONE candle =  0.10 m
+  target 300 lux: candles needed at 0.3 m =   27.0; distance for ONE candle =  0.06 m
+  [ok] candles for 300 lux at 0.3 m: got 27, expected 27
+  [ok] distance 1 cd gives 50 lux: got 0.14142, expected 0.1414
+  reflector gain ASSUMED 1.8: three candles at 0.4 m = 33.7 lux
+  [ok] 3 candles + reflector at 0.4 m: got 33.75, expected 33.75
+  LED: 100 lux over 0.5 m2 at utilisation 0.3: 167 lm = 1.67 W
+  LED: 300 lux over 0.5 m2 at utilisation 0.3: 500 lm = 5.00 W
+  [ok] LED W for 100 lux over 0.5 m2: got 1.6667, expected 1.667
+  candle flame 12.6 lm from ~70 W of fuel = 0.18 lm/W; LED 100 lm/W; ratio 557x
+  [ok] LED vs candle efficacy ratio: got 557.04, expected 557.06
+
+T3 Oil lamp: fuel rate to watts, and the food it burns (REC vegetable oil 37 MJ/kg, 0.92 kg/L)
+  mL/h | W of fuel | candle-equivalents at 60 W | kcal/h as food (9 kcal/g)
+     3 |      28.4 |     0.47 |     25
+     5 |      47.3 |     0.79 |     41
+    10 |      94.6 |     1.58 |     83
+    15 |     141.8 |     2.36 |    124
+  [ok] 5 mL/h in watts: got 47.278, expected 47.28
+  [ok] 15 mL/h in watts: got 141.83, expected 141.8
+  original: 'roughly the light of one candle' and '5 to 15 mL per hour' are consistent only at the low end
+  one lamp 4 h/day x 90 d x 6 mL/h = 2.16 L oil = 17885 kcal of food
+  [ok] 2.16 L: got 2.16, expected 2.16
+  [ok] food kcal in 1 L oil: got 8280, expected 8280
+  1 L of oil is 4.1 person-days at 2000 kcal/day
+
+T4 Tallow candles: mould mass, rendering yield, candle-hours per kg, food cost
+  mould 20 mm x 200 mm: 62.8 cm3 = 57 g tallow
+  mould 25 mm x 200 mm: 98.2 cm3 = 88 g tallow
+  mould 30 mm x 250 mm: 176.7 cm3 = 159 g tallow
+  [ok] 25 x 200 mould volume: got 98.175, expected 98.175
+  [ok] 25 x 200 mould mass: got 88.357, expected 88.5
+  3000 g raw fat x 0.75 = 2250 g tallow = 25.5 candles of 25 x 200 mm
+  [ok] candles from 3 kg raw fat: got 25.465, expected 25.465
+  tallow burn 6 g/h (ASSUMED, faster than wax): 1 kg = 167 candle-hours; food energy burned per hour 54 kcal
+  tallow burn 9 g/h (ASSUMED, faster than wax): 1 kg = 111 candle-hours; food energy burned per hour 81 kcal
+  [ok] kcal per candle-hour at 6 g/h: got 54, expected 54
+  6 people sharing one candle for 3 h/day: 162 kcal/day total, 27 kcal per person (1.4 % of 2000)
+  [ok] kcal per person per day: got 27, expected 27
+  90 days: 1.62 kg tallow for 3 candle-hours/day at 6 g/h; 14580 kcal
+  [ok] tallow for 90 days: got 1.62, expected 1.62
+
+T5 Ignition attempts: how many to carry
+  p per attempt | n for 90 % / 95 % / 99 % of at least one success
+            0.3 |   7   9  13
+            0.5 |   4   5   7
+            0.7 |   2   3   4
+            0.9 |   1   2   2
+  [ok] p=0.5 95 %: 5 attempts: got 5, expected 5
+  [ok] p=0.3 95 %: 9 attempts: got 9, expected 9
+  [ok] p=0.9 99 %: 2 attempts: got 2, expected 2
+   5 cold relights needing 99 % each at p=0.5 -> 35 matches; at p=0.8 -> 15
+  15 cold relights needing 99 % each at p=0.5 -> 105 matches; at p=0.8 -> 45
+  40 cold relights needing 99 % each at p=0.5 -> 280 matches; at p=0.8 -> 120
+  [ok] 15 relights at p 0.5 99 %: got 105, expected 105
+  [ok] expected matches p=0.5: got 2, expected 2
+
+T5b Redundancy: three independent methods vs one common-cause failure (ASSUMED values)
+  beta | P(all three fail) = f^3 + beta*f (approx)
+  0.00 | 0.0080
+  0.05 | 0.0176
+  0.20 | 0.0464
+  0.50 | 0.1040
+  [ok] independent f=0.2: got 0.008, expected 0.008
+  [ok] beta 0.2: got 0.0464, expected 0.0464
+  one common cause (all methods wet or frozen, all in one pocket) sets the floor; spread methods in different places
+
+T6 Magnifier fire: sun height, beam power, spot flux, heat loss (Edmonton 53.5 N)
+  [ok] elevation at 21 Dec noon 53.5 N: got 13.06, expected 13.06
+  [ok] elevation at 21 Jun: got 59.94, expected 59.94
+  [ok] airmass at 90 deg: got 0.99971, expected 1
+  [ok] Meinel DNI at AM 1: got 0.9471, expected 0.947
+  Month | noon elev | airmass | clear-sky DNI kW/m2 | ambient C
+  Jan   |     15.2 |    3.76 |    0.564 |   -15
+  Feb   |     23.2 |    2.52 |    0.694 |   -12
+  Mar   |     33.7 |    1.80 |    0.795 |    -5
+  Apr   |     45.9 |    1.39 |    0.866 |     3
+  May   |     55.3 |    1.22 |    0.900 |    10
+  Jun   |     59.8 |    1.16 |    0.913 |    15
+  Jul   |     58.0 |    1.18 |    0.908 |    17
+  Aug   |     50.3 |    1.30 |    0.884 |    16
+  Sep   |     38.7 |    1.60 |    0.829 |    10
+  Oct   |     26.9 |    2.20 |    0.736 |     3
+  Nov   |     17.4 |    3.32 |    0.605 |    -6
+  Dec   |     13.2 |    4.31 |    0.518 |   -13
+  [ok] sun angular diameter rad: got 0.0092502, expected 0.00925
+  [ok] reading glass +2 D focal length m: got 0.5, expected 0.5
+  lens D mm / f mm | spot mm (blur x2) | concentration | month | absorbed kW/m2 | loss kW/m2 at 250 C | margin | flat-tinder margin
+  hand magnifier             50/100 |   1.86 |       723 | Dec |    303.0 |   7.53 |   40.2 |    9.2
+  hand magnifier             50/100 |   1.86 |       723 | Mar |    465.6 |   7.38 |   63.1 |   35.0
+  hand magnifier             50/100 |   1.86 |       723 | Jun |    534.3 |   7.00 |   76.4 |   66.0
+  camera/binocular objective 50/150 |   2.79 |       321 | Dec |    134.7 |   7.53 |   17.9 |    4.1
+  camera/binocular objective 50/150 |   2.79 |       321 | Mar |    206.9 |   7.38 |   28.0 |   15.5
+  camera/binocular objective 50/150 |   2.79 |       321 | Jun |    237.5 |   7.00 |   33.9 |   29.3
+  reading glasses +2 D       40/500 |   9.30 |        18 | Dec |      7.8 |   7.53 |    1.0 |    0.2
+  reading glasses +2 D       40/500 |   9.30 |        18 | Mar |     11.9 |   7.38 |    1.6 |    0.9
+  reading glasses +2 D       40/500 |   9.30 |        18 | Jun |     13.7 |   7.00 |    2.0 |    1.7
+  reading glasses +3.5 D     40/286 |   5.32 |        57 | Dec |     23.7 |   7.53 |    3.1 |    0.7
+  reading glasses +3.5 D     40/286 |   5.32 |        57 | Mar |     36.4 |   7.38 |    4.9 |    2.7
+  reading glasses +3.5 D     40/286 |   5.32 |        57 | Jun |     41.8 |   7.00 |    6.0 |    5.2
+  [ok] loss flux at 250 C, -13 C, h 15: got 7533.9, expected 7533.9
+  loss flux 250 C at -13 C: 7.53 kW/m2 (0.75 W/cm2)
+  [ok] energy per m2 of tinder layer: got 39450, expected 39450
+  energy per m2 to heat 0.5 mm char cloth to 250 C from -13 C: 39.5 kJ/m2 (area cancels)
+  hand magnifier             Dec: net   295.5 kW/m2 -> time to 250 C about   0.13 s (LOWER BOUND on time: ideal spot, no conduction into surrounding tinder, perfect aim)
+  hand magnifier             Mar: net   458.2 kW/m2 -> time to 250 C about   0.09 s (LOWER BOUND on time: ideal spot, no conduction into surrounding tinder, perfect aim)
+  hand magnifier             Jun: net   527.3 kW/m2 -> time to 250 C about   0.07 s (LOWER BOUND on time: ideal spot, no conduction into surrounding tinder, perfect aim)
+  camera/binocular objective Dec: net   127.1 kW/m2 -> time to 250 C about   0.31 s (LOWER BOUND on time: ideal spot, no conduction into surrounding tinder, perfect aim)
+  camera/binocular objective Mar: net   199.6 kW/m2 -> time to 250 C about   0.20 s (LOWER BOUND on time: ideal spot, no conduction into surrounding tinder, perfect aim)
+  camera/binocular objective Jun: net   230.5 kW/m2 -> time to 250 C about   0.17 s (LOWER BOUND on time: ideal spot, no conduction into surrounding tinder, perfect aim)
+  reading glasses +2 D       Dec: net     0.2 kW/m2 -> time to 250 C about 176.36 s (LOWER BOUND on time: ideal spot, no conduction into surrounding tinder, perfect aim)
+  reading glasses +2 D       Mar: net     4.5 kW/m2 -> time to 250 C about   8.70 s (LOWER BOUND on time: ideal spot, no conduction into surrounding tinder, perfect aim)
+  reading glasses +2 D       Jun: net     6.7 kW/m2 -> time to 250 C about   5.90 s (LOWER BOUND on time: ideal spot, no conduction into surrounding tinder, perfect aim)
+  reading glasses +3.5 D     Dec: net    16.2 kW/m2 -> time to 250 C about   2.44 s (LOWER BOUND on time: ideal spot, no conduction into surrounding tinder, perfect aim)
+  reading glasses +3.5 D     Mar: net    29.0 kW/m2 -> time to 250 C about   1.36 s (LOWER BOUND on time: ideal spot, no conduction into surrounding tinder, perfect aim)
+  reading glasses +3.5 D     Jun: net    34.8 kW/m2 -> time to 250 C about   1.13 s (LOWER BOUND on time: ideal spot, no conduction into surrounding tinder, perfect aim)
+  [ok] collected power June 50 mm lens (W): got 1.613, expected 1.613
+  50 mm lens in clear June sun collects 1.61 W; December 0.91 W
+  tilt rule: a flat tinder bed gets only sin(elevation) of the beam: Dec 13 deg -> 0.23; tilt tinder to face the sun
+  [ok] flat tinder factor Dec: got 0.22792, expected 0.2259
+
+T7 Steel wool and battery: maximum power into the wool, P = V^2/(4 R_int) at matched load (ASSUMED internal resistances)
+  9 V alkaline, warm                                  : Pmax  10.1 W, short-circuit current  4.5 A
+  9 V alkaline, cold x3 R                             : Pmax   3.4 W, short-circuit current  1.5 A
+  4 x AA alkaline in series, warm (4 x 0.25 ohm)      : Pmax   9.0 W, short-circuit current  6.0 A
+  4 x AA alkaline in series, cold                     : Pmax   3.0 W, short-circuit current  2.0 A
+  4 x AA lithium primary in series, cold (4 x 0.2)    : Pmax  11.2 W, short-circuit current  7.5 A
+  [ok] 9 V warm Pmax: got 10.125, expected 10.125
+  [ok] 4xAA cold Pmax: got 3, expected 3
+  [ok] heat to glow 2 mg of wool: got 0.639, expected 0.639
+  2 mg of wool to 700 C: 639 mJ; at 3 W that is 0.21 s, at 10 W 0.064 s (all power into the fibre; real contact is poorer)
+  [ok] time at 3 W: got 0.213, expected 0.213
+  one 30 s attempt at ~4 A from a 9 V cell (1.0 Ah usable at low rate, ASSUMED) uses 0.033 Ah = 3.3 % of its charge
+  [ok] 30 s at 4 A: got 0.033333, expected 0.03333
+
+T8 Bow drill: friction power and time to a coal, order of magnitude only
+  [ok] P mu .4 N 50 v .75 ratio .75: got 7.5, expected 7.5
+  mu | N (N) | v (m/s) | Rc/Rs | P (W)
+  0.4 |    30 |    0.50 |  0.75 |   3.00
+  0.4 |    50 |    0.75 |  0.75 |   7.50
+  0.4 |    80 |    1.00 |  0.75 |  16.00
+  0.2 |    50 |    0.75 |  0.75 |   3.75
+  0.4 |    50 |    0.75 |  0.40 |   4.00
+  stroke 0.45 m at 1.5 strokes/s -> mean cord speed 0.68 m/s
+  [ok] mean cord speed: got 0.675, expected 0.675
+  [ok] spindle revolutions per stroke, 20 mm: got 7.162, expected 7.162
+  20 mm spindle turns 7.2 times per 0.45 m stroke (645 rpm at 1.5 strokes/s)
+  [ok] coal heat energy: got 52.7, expected 52.7
+  heat to bring 0.1 g of dust from -10 to 300 C: 52.7 J
+  retention fraction (share of friction power that stays in the dust pile) | time at P=7.5 W
+   0.50 |    14.1 s
+   0.20 |    35.1 s
+   0.10 |    70.3 s
+   0.05 |   140.5 s
+  [ok] time at ret 0.2: got 35.133, expected 35.133
+  halving friction coefficient (glazed, resin-wet) doubles time; halving downward load doubles time
+
+T9 Lamp runtime and 90-day battery count (ASSUMED capacities; cold derate ASSUMED)
+  lamp | P W | warm h | at -20 C (derate 0.5) h
+  3xAAA headlamp low     | 0.05 |   61.2 |   30.6
+  3xAAA headlamp high    | 1.00 |    3.1 |    1.5
+  2xAA flashlight medium | 0.50 |   10.2 |    5.1
+  [ok] 3xAAA low warm: got 61.2, expected 61.2
+  [ok] 3xAAA high cold: got 1.53, expected 1.53
+  3 h/day for 90 days = 270 h on low in the cold needs 8.8 sets of 3 AAA
+  [ok] sets for 270 h: got 8.8235, expected 8.8235
+  keep cells in an inside pocket: the derate applies to the cell temperature, not the air
+  0.05 W at 100 lm/W = 5 lm: enough to walk, not to read
+
+T10 Daylight in a room (BRE average daylight factor, REC): DF = T Aw theta / (A (1 - R^2)) in percent, theta in degrees
+  [ok] room surface area: got 70.4, expected 70.4
+  glazing | T | window m2 | DF % | indoor lux at overcast 5000 lux outside
+  clear glass                            | 0.80 |  1.44 |  1.42 |     71
+  clear plastic film over frame          | 0.75 |  1.44 |  1.33 |     66
+  frosted/greased paper                  | 0.50 |  1.44 |  0.89 |     44
+  two windows, clear glass               | 0.80 |  2.88 |  2.84 |    142
+  clear glass, one pane blanketed 50 %   | 0.80 |  0.72 |  0.71 |     35
+  [ok] DF clear glass: got 1.4182, expected 1.4182
+  DF clear glass = 1.42 %  (below about 2 %: room reads as dim; use the window seat)
+
+T11 Tipping angle of a candle holder: theta = atan((b/2)/h_cg)
+  base mm | cg height mm | angle deg
+       40 |          100 |   11.3
+       70 |           60 |   30.3
+       70 |          100 |   19.3
+      100 |           60 |   39.8
+      100 |          120 |   22.6
+  [ok] 70 x 60: got 30.256, expected 30.26
+  [ok] 40 x 100: got 11.31, expected 11.31
+
+T12 Fuel ladder masses (dry aspen/spruce, density 450 kg/m3 ASSUMED; 14.3 MJ/kg from A01 Ch3 s8.1)
+  size | length cm | one piece g | piece heat kJ | pieces for a 1 kg stage
+  pencil        6 mm |  25 |      3.2 |     45.5 |  314.4
+  thumb        20 mm |  30 |     42.4 |    607.0 |   23.6
+  wrist        50 mm |  40 |    353.4 |   5058.3 |    2.8
+  small split  80 mm |  40 |    904.8 |  12949.2 |    1.1
+  [ok] pencil stick mass g: got 3.1809, expected 3.18
+  [ok] wrist stick mass g: got 353.43, expected 353.4
+  [ok] stage heat ratio thumb/pencil: got 13.333, expected 13.33
+
+T13 Winter light plan, 6 people, 90 days (candle 6 g/h; fat 9 kcal/g; LED low 0.05 W, 3 AAA cells per set, cold derate 0.5)
+  plan | candle-h/day | LED h/day | fat kg (90 d) | food kcal burned | person-days of food (2000/d) | AAA sets
+  A all-candle  |  12.0 |  0.0 |   6.48 |    58320 |   29.2 |   0.0
+  B hybrid      |   6.0 |  3.0 |   3.24 |    29160 |   14.6 |   8.8
+  C minimum     |   3.0 |  0.0 |   1.62 |    14580 |    7.3 |   0.0
+  [ok] plan A fat kg: got 6.48, expected 6.48
+  [ok] plan A person-days: got 29.16, expected 29.16
+  [ok] plan B AAA sets: got 8.8235, expected 8.8235
+  [ok] plan C fat kg: got 1.62, expected 1.62
+
+72 checks run, 0 failed
