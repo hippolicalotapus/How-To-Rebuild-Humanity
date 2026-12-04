@@ -1,0 +1,64 @@
+== 1. Chlorine dose from bleach drops (free chlorine taken as % w/v of NaOCl label strength) ==
+ drop = 0.05 mL
+   EPA 6%   8 drops / US gal                    6.3 mg/L
+   EPA 8.25% 6 drops / US gal                   6.5 mg/L
+   EPA 6%   2 drops / litre                     6.0 mg/L
+   EPA 8.25% 2 drops / litre                    8.2 mg/L
+   draft 5.25% 2 drops / litre                  5.2 mg/L
+   draft 5.25% 4 drops / litre (cloudy/cold)   10.5 mg/L
+ drop = 0.0625 mL
+   EPA 6%   8 drops / US gal                    7.9 mg/L
+   EPA 8.25% 6 drops / US gal                   8.2 mg/L
+   EPA 6%   2 drops / litre                     7.5 mg/L
+   EPA 8.25% 2 drops / litre                   10.3 mg/L
+   draft 5.25% 2 drops / litre                  6.6 mg/L
+   draft 5.25% 4 drops / litre (cloudy/cold)   13.1 mg/L
+ CDC by volume: 0.1 mL per litre and 0.5 mL per US gallon of 5%-9% bleach
+   5.0%:  5.0 mg/L per litre rule;  6.6 mg/L per gallon rule
+   9.0%:  9.0 mg/L per litre rule; 11.9 mg/L per gallon rule
+ CDC 1% bleach: 0.5 mL per litre = 5.0 mg/L; 2.5 mL per gallon = 6.6 mg/L
+ 1 US quart = 0.946 L, so 'per quart or litre' differs by 5.7 %
+
+== 2. Boiling altitude thresholds ==
+   5000 ft = 1524 m
+   6500 ft = 1981 m
+   EPA prints '5,000 feet (1,000 meters)'; 1,000 m = 3281 ft. The two halves do not agree.
+
+== 3. Adult pain-relief daily totals ==
+   ibuprofen 200 mg label max 6 in 24 h          =  1200 mg/24 h
+   ibuprofen 400 mg x 3                          =  1200 mg/24 h
+   ibuprofen 400 mg every 6 h (x 4)              =  1600 mg/24 h
+   acetaminophen 500 mg label max 6 in 24 h      =  3000 mg/24 h
+   acetaminophen 1,000 mg x 3                    =  3000 mg/24 h
+   acetaminophen 1,000 mg every 6 h (x 4)        =  4000 mg/24 h
+   Label limits read: ibuprofen 1,200 mg; acetaminophen 3,000 mg (label warns of liver damage above 4,000 mg).
+
+== 4. Potassium iodide (FDA) ==
+   adults 18+ and pregnant or breastfeeding    130 mg = 1.000 of a 130 mg tablet, 2.00 of a 65 mg tablet
+   over 3 to 18 years                           65 mg = 0.500 of a 130 mg tablet, 1.00 of a 65 mg tablet
+   over 1 month to 3 years                      32 mg = 0.246 of a 130 mg tablet, 0.49 of a 65 mg tablet
+   birth to 1 month                             16 mg = 0.123 of a 130 mg tablet, 0.25 of a 65 mg tablet
+   Iodine content of KI = 126.90/166.00 = 76.4 % (130 mg KI is about 99 mg iodine)
+
+== 5. Ice thickness (Minnesota DNR, new clear ice), inches to cm ==
+   stay off below                 4-4 in = 10 cm      | white ice (double): 20 cm
+   on foot                        4-4 in = 10 cm      | white ice (double): 20 cm
+   snowmobile or small ATV        5-7 in = 13-18 cm   | white ice (double): 25-36 cm
+   side-by-side ATV               7-8 in = 18-20 cm   | white ice (double): 36-41 cm
+   small car or SUV               9-10 in = 23-25 cm   | white ice (double): 46-51 cm
+   medium SUV or small truck      11-12 in = 28-30 cm   | white ice (double): 56-61 cm
+   medium truck                   13-13 in = 33 cm      | white ice (double): 66 cm
+   heavy-duty truck               16-17 in = 41-43 cm   | white ice (double): 81-86 cm
+   heavy truck with wheelhouse    20-20 in = 51 cm      | white ice (double): 102 cm
+   'White ice half as strong, double the thickness' is the same statement as the draft's half-credit rule:
+   effective clear thickness = clear + 0.5 * white.
+
+== 6. Canning altitude bands (feet to metres) ==
+   1000 ft = 305 m
+   2000 ft = 610 m
+   3000 ft = 914 m
+   4000 ft = 1219 m
+   6000 ft = 1829 m
+   8000 ft = 2438 m
+   Central Alberta 650-1,000 m = 2133 to 3281 ft: never the sea-level column.
+   Boiling-water canner: +5 min up to 914 m, +10 min above it. Dial gauge 12 lb. Weighted gauge 15 lb.
