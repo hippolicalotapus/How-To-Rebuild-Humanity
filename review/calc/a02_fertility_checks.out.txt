@@ -1,0 +1,158 @@
+ok  F0a lb/short-ton to kg/t 0.50000
+ok  F0b lb/ac to kg/ha 1.1209
+ok  F0c P in P2O5 0.4364
+ok  F0d K in K2O 0.8302
+
+-- R1 removal per hectare
+   wheat protein 11% -> N 1.93% = 19.3 kg N/t
+   wheat protein 12% -> N 2.11% = 21.1 kg N/t
+   wheat protein 13% -> N 2.28% = 22.8 kg N/t
+   wheat protein 14% -> N 2.46% = 24.6 kg N/t
+ok  R1a protein check inside Vol02 range 20-25 kg/t 22.8
+   Manitoba 30 lb P2O5/ac = 33.6 kg P2O5/ha = 14.7 kg P/ha
+ok  R1b Manitoba P removal 14.68
+   wheat grain yield that removes 14.7 kg P at 3.5 kg P/t: 4.2 t/ha
+   wheat grain 1.5 t/ha: N 34  P 5.2  K 6.8 kg/ha
+   wheat grain 2.0 t/ha: N 45  P 7.0  K 9.0 kg/ha
+   wheat grain 3.0 t/ha: N 68  P 10.5  K 13.5 kg/ha
+ok  R1c Vol02 worked line 3 t/ha = 60-75 N, ~10 P 
+   potatoes 15 t/ha: N 52.5 P 8.25 K 67.5;  hay 3 t/ha: N 60 P 7.5 K 52.5
+   straw taken off (ASSUMED 6 N,1 P,12 K per t, straw=grain mass): wheat 2 t/ha adds N 12 P 2.0 K 24
+
+-- R2 manure, Manitoba solid beef (lb/short ton -> kg/t)
+   total N 5.29 kg/t, NH4-N 0.77, P 1.02, K 5.22
+   available N: table 3.79 lb/t = 1.90 kg/t (35.9% of total); formula on the averages 3.41 lb/t = 1.70 kg/t (32.2%)
+ok  R2a report's own formula does not reproduce its table mean (formula is linear) 3.41 vs 3.79
+   organic-N fraction that would give 3.79: 0.292 (vs 0.25 stated)
+   Table 4 N 0.53% wet = 5.30 kg/t vs 5.29 kg/t from table 1
+ok  R2b table 4 and table 1 agree on total N 
+   P2O5 equivalent 2.34 kg/t; K2O 6.29 kg/t
+   C:N average 14.6; carbon 7.34% wet = 73 kg C/t
+   70 lb N/ac available = 78 kg/ha -> 41.4 t/ha at mean; report: mean 22 t/ac of individual samples (9-44)
+   Vol02 25 t/ha: total N 132 kg/ha; available yr-1 47 (table) or 43 (formula); P 25.5; K 131
+   share available, Vol02 'about half' vs report: 0.36 (table) 0.32 (formula)
+ok  R2c Vol02 'about half available' is above both report figures 
+   min: total 2.70 kg/t, available 0.86 kg/t
+   avg: total 5.29 kg/t, available 1.90 kg/t
+   max: total 8.45 kg/t, available 4.82 kg/t
+
+-- R3 cow nitrogen balance, winter
+   hay CP 10%: N eaten 34.5 kg, excreted at retention 5%: 32.8 kg
+   hay CP 10%: N eaten 34.5 kg, excreted at retention 15%: 29.3 kg
+   hay CP 12%: N eaten 41.4 kg, excreted at retention 5%: 39.4 kg
+   hay CP 12%: N eaten 41.4 kg, excreted at retention 15%: 35.2 kg
+   hay CP 14%: N eaten 48.3 kg, excreted at retention 5%: 45.9 kg
+   hay CP 14%: N eaten 48.3 kg, excreted at retention 15%: 41.1 kg
+   Vol02 4.5 t x 5.29 kg/t = 23.8 kg N in manure+bedding (bedding adds a little N)
+ok  R3a manure N of the same order as excreted N 
+   at CP 10%: excreted 31.1; recovered in 4.5 t = 77%
+   at CP 12%: excreted 37.3; recovered in 4.5 t = 64%
+
+-- R4 C:N blend
+   straw 80 + manure 25: target 27.5 -> 0.15 kg dry brown per kg dry green; check C:N 27.5
+   straw 80 + kitchen 17: target 27.5 -> 0.94 kg dry brown per kg dry green; check C:N 27.5
+   straw 80 + poultry 8: target 27.5 -> 3.71 kg dry brown per kg dry green; check C:N 27.5
+   leaves 60 + grass 20: target 27.5 -> 0.69 kg dry brown per kg dry green; check C:N 27.5
+   sawdust 350 + manure 25: target 27.5 -> 0.11 kg dry brown per kg dry green; check C:N 27.5
+ok  R4a poultry+straw ratio 
+ok  R4b manure at 25 already in range 
+   volume 2.5:1 straw:manure+bedding -> dry mass ratio 0.88:1
+   volume 2.5:1 straw:kitchen -> dry mass ratio 1.10:1
+   volume 2.5:1 straw:poultry manure -> dry mass ratio 0.63:1
+   finished compost application
+   2 cm: 20 L/m2 = 200 m3/ha; N 900 kg/ha total, P 180 kg/ha, mass 120 t/ha
+   3 cm: 30 L/m2 = 300 m3/ha; N 1350 kg/ha total, P 270 kg/ha, mass 180 t/ha
+   5 cm: 50 L/m2 = 500 m3/ha; N 2250 kg/ha total, P 450 kg/ha, mass 300 t/ha
+ok  R4c 1 m3 covers 20 m2 at 5 cm 
+   P removal 8 kg/ha = 5.3 t compost/ha = 8.9 m3/ha = 0.09 cm; Vol02 2-5 cm is 22-56x that
+   P removal 20 kg/ha = 13.3 t compost/ha = 22.2 m3/ha = 0.22 cm; Vol02 2-5 cm is 9-22x that
+
+-- R5 legume N
+   pea grain N 3.4% : removed 82 kg/ha; fixed 54; net to soil -28 kg N/ha (grain removed, straw/roots not counted)
+   pea grain N 3.6% : removed 87 kg/ha; fixed 54; net to soil -33 kg N/ha (grain removed, straw/roots not counted)
+   pea grain N 3.8% : removed 92 kg/ha; fixed 54; net to soil -38 kg N/ha (grain removed, straw/roots not counted)
+ok  R5a pea grain crop fixes less N than its grain removes at the Swift Current yield 
+   faba fixed 67 kg/ha; Saskatchewan table ranges: alfalfa 114-300, sweet clover 5-250, pea 2-200 kg/ha
+   break-even grain yield at fixed 54 kg: 1510 kg/ha
+   ley N credited (plough-down): {'low': 40, 'base': 80, 'high': 120}; hay-cut ley returns half (Vol02): {'low': 20.0, 'base': 40.0, 'high': 60.0}
+   Saskatchewan: background soil N above 30 lb/ac (34 kg/ha) can delay or reduce fixation
+
+-- R6 Plan B five-field rotation (1 ha fields), N and P per hectare of whole rotation per year
+  Variant A: Vol02 as written: 25 t/ha manure, ley ploughed in, no forage grown for the cattle
+    low : N in  34.4 out  45.2 net  -10.8 | P in 4.84 out 4.22 net +0.62 | cows 0.00 manure 25.0 t/ha on potatoes
+    base: N in  51.7 out  57.8 net   -6.1 | P in 4.84 out 5.28 net -0.43 | cows 0.00 manure 25.0 t/ha on potatoes
+    high: N in  65.8 out  70.3 net   -4.5 | P in 4.84 out 6.34 net -1.49 | cows 0.00 manure 25.0 t/ha on potatoes
+  Variant B: closed farm: ley cut for hay, cows fed from it, manure to potatoes
+    low : N in  21.1 out  57.2 net  -36.1 | P in 0.78 out 5.72 net -4.94 | cows 0.90 manure 4.0 t/ha on potatoes
+    base: N in  35.1 out  69.8 net  -34.7 | P in 0.78 out 6.78 net -6.00 | cows 0.90 manure 4.0 t/ha on potatoes
+    high: N in  45.9 out  82.3 net  -36.4 | P in 0.78 out 7.84 net -7.05 | cows 0.90 manure 4.0 t/ha on potatoes
+  Variant C: no animals: ley ploughed in, no manure
+    low : N in  18.5 out  45.2 net  -26.7 | P in 0.00 out 4.22 net -4.22 | cows 0.00 manure 0.0 t/ha on potatoes
+    base: N in  31.9 out  57.8 net  -25.9 | P in 0.00 out 5.28 net -5.28 | cows 0.00 manure 0.0 t/ha on potatoes
+    high: N in  42.0 out  70.3 net  -28.3 | P in 0.00 out 6.34 net -6.34 | cows 0.00 manure 0.0 t/ha on potatoes
+  Sensitivity: base case with the ASSUMED leaching/denitrification/volatilisation loss set to 0 (product removal only)
+    variant A: N in 51.7 out 37.8 net +13.9 kg/ha/yr
+    variant B: N in 35.1 out 49.8 net -14.7 kg/ha/yr
+    variant C: N in 31.9 out 37.8 net -5.9 kg/ha/yr
+ok  R6e product-removal-only deficit for variant C is small -5.9
+    variant B base by field (N in, N out, P in, P out):
+      potatoes         21.0   72.5  3.92  8.25
+      barley+clover     5.0   61.8  0.00  6.60
+      clover ley       85.0   80.0  0.00  7.50
+      wheat/rye         5.0   60.5  0.00  6.30
+      peas             59.4   74.0  0.00  5.25
+ok  R6a variant C (no animals, no inputs) is N-negative in the base case 
+ok  R6b variant B is N-negative in the base case too (hay and grain leave; only the ley N comes in) 
+ok  R6c variant A depends on 5.6 cows' worth of outside forage 
+   Vol02 s4.2 '1 cow per ha of whole rotation' = 5 cows on 5 ha = 16.7 t stored hay = 5.6 ha of ley at 3.0 t/ha; the plan has 1 ha of ley
+ok  R6d ley hay carries 0.9 cow 0.90
+   hay from 1 ha ley carries 0.90 cow; her winter manure 4.0 t on 1 ha potatoes = 4.0 t/ha, N total 21 kg, available yr 1 8 kg
+   variant B base shortfall 34.7 kg N/ha/yr = 173 kg N per year on the 5 ha = 33 t of 5.29 kg N/t manure, or 3.2 extra ha of pea at 54 kg fixed (ignoring grain N)
+   variant C base shortfall 25.9 kg N/ha/yr = 129 kg N per year on the 5 ha = 24 t of 5.29 kg N/t manure, or 2.4 extra ha of pea at 54 kg fixed (ignoring grain N)
+   if straw may supply up to 30% of the winter ration (ASSUMED, feeding value not checked): cows carried 1.28; manure 5.8 t/ha
+
+-- R7 soil N reserve (ASSUMED bulk density and N%)
+   BD 1.1, depth 0.15 m, N 0.2% -> 3,300 kg N/ha
+   BD 1.2, depth 0.15 m, N 0.3% -> 5,400 kg N/ha
+   BD 1.2, depth 0.3 m, N 0.3% -> 10,800 kg N/ha
+   BD 1.3, depth 0.15 m, N 0.4% -> 7,800 kg N/ha
+ok  R7a 15 cm at 0.3% N is 5,400 kg/ha 
+   deficit 20 kg/ha/yr, usable fraction 0.5: lasts 135 years if stock were simply drawn down
+   deficit 20 kg/ha/yr, usable fraction 1.0: lasts 270 years if stock were simply drawn down
+   deficit 40 kg/ha/yr, usable fraction 0.5: lasts 68 years if stock were simply drawn down
+   deficit 40 kg/ha/yr, usable fraction 1.0: lasts 135 years if stock were simply drawn down
+   deficit 80 kg/ha/yr, usable fraction 0.5: lasts 34 years if stock were simply drawn down
+   deficit 80 kg/ha/yr, usable fraction 1.0: lasts 68 years if stock were simply drawn down
+   mineralisation at 2%/yr of 5,400 = 108 kg N/ha/yr; at 1% 54; this is what a no-input crop lives on
+   constant deficit 30 kg/ha/yr: stock after 50 years 3,900 (72%); mineralisation at 2% falls from 108 to 78 kg/ha/yr
+ok  R7b 30 kg/yr deficit takes 28% of 5400 in 50 years 0.278
+
+-- R8 bone phosphorus
+   pure hydroxyapatite P content 18.5% (Vol02 says bone ash 17-18%)
+ok  R8a hydroxyapatite 18.5% P 0.1850
+   cow 500 kg skeleton 10%=50 kg, ash 25%=12.5 kg, P 13% -> 1.62 kg P
+   cow 500 kg skeleton 10%=50 kg, ash 25%=12.5 kg, P 17% -> 2.12 kg P
+   cow 500 kg skeleton 14%=70 kg, ash 25%=17.5 kg, P 13% -> 2.27 kg P
+   cow 500 kg skeleton 14%=70 kg, ash 25%=17.5 kg, P 17% -> 2.98 kg P
+   cow 500 kg skeleton 10%=50 kg, ash 35%=17.5 kg, P 13% -> 2.27 kg P
+   cow 500 kg skeleton 10%=50 kg, ash 35%=17.5 kg, P 17% -> 2.98 kg P
+   cow 500 kg skeleton 14%=70 kg, ash 35%=24.5 kg, P 13% -> 3.19 kg P
+   cow 500 kg skeleton 14%=70 kg, ash 35%=24.5 kg, P 17% -> 4.17 kg P
+   mid estimate per cow 2.7 kg P
+   rotation P taken off the fields (variant B, base) 6.78 kg P/ha/yr; a 5 ha farm 33.9 kg P/yr; one cow's bones = 0.08 years of that
+   Vol02 garden rate 25-50 g bone ash/m2 every 3 yr = 4.2-8.5 g P/m2 = 42-85 kg P/ha per 3 yr = 14-28 kg P/ha/yr; Vol02 field rate 100-200 kg bone meal/ha per 3-5 yr = 2.4-8.0 kg P/ha/yr (raw bone 12% P)
+ok  R8b garden rate is several times the P a vegetable crop removes 
+   labile P pool 30 kg/ha lasts 4 years at removal 6.8 kg/ha/yr with no return (ASSUMED pool)
+   labile P pool 60 kg/ha lasts 9 years at removal 6.8 kg/ha/yr with no return (ASSUMED pool)
+
+-- R9 potassium
+   hay 3 t/ha exports 52 kg K; wood ash 20-50 kg K/t, Vol02 dose 100-200 g/m2 = 1-2 t/ha gives 20-100 kg K/ha (acid soils only)
+ok  R9a hay K export about 52 kg/ha 
+
+-- R10 numbers quoted in the chapter text
+ok  R10a 25 t/ha = 333 barrows of 75 kg 
+ok  R10b garden bone rate over 1000 m2 is 4.2-8.5 kg P per 3 yr, 1.5-3 cows 1.57-3.15
+ok  R10c cow manure N = about 1 t wheat grain N 
+ok  R10d 25 t/ha P = 3.1 potato crops 
+
+ALL CHECKS PASSED
