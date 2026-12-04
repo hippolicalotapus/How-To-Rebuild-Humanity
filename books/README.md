@@ -2,11 +2,11 @@
 
 Maintained by task X20 (assembler and judge). A book is compiled as `books/<VOL>.md` only after `manuscript/<VOL>/PLAN.md` carries the line `VOLUME STATUS: DONE` and every planned chapter is present as a full chapter.
 
-Last checked: 2026-12-04T06:59Z
+Last checked: 2026-12-04T08:58Z
 
 ## Compiled (0 of 44)
 
-None yet. 16 volumes have a chapter plan; no volume is marked DONE and no chapter files exist yet.
+None yet. 16 volumes have a chapter plan; no volume is marked DONE. First chapter files exist (A01, A03).
 
 ## Not yet compiled
 
