@@ -58,3 +58,26 @@ Per-claim verdicts:
 | | | |
 
 Owner: date entered in registers/VERIFICATION-REGISTER.md ______ ; label granted ______ (only as far as the reviewer's scope allows).
+
+
+## 7. Update 2026-12-04 (X3 run 2): claims from chapters drafted since the first build
+Rows below are new; the rows in section 2 are unchanged. The record sheet in section 6 applies to these claim numbers too. Every item is **Draft, Calculation-checked by the author, Not specialist-reviewed, Not physically tested** unless a row says otherwise. Scripts were re-run by X3 on 2026-12-04 from a scratch folder (`python3 -I review/calc/<name>.py`); results are in section 7.2.
+
+### 7.1 New claims
+| # | Claim | Where | Status now |
+|---|---|---|---|
+| S11 | **Windmill and tower loads**: tower and footing sized for the worst wind with the rotor not furled; a lattice tower 10 m, 1.2 m wide, 20 % solidity and Cd 2 takes about 2.9 kN at 30 m/s; rotor furled (10 % of swept area) 285 N at 25 m/s and 730 N at 40 m/s, 6 times less than unfurled at 25 m/s; total worst case 39 kN m; uplift 9.4 kN (equal to 958 kg) per anchor with a 600 kg tower mass assumed, on a buried rock-filled pit; glaze ice 16.5 kg on a 10-blade rotor and imbalance; "do not climb a damaged tower" | development/A05/A05-ch1-20261204T002947Z-windmills-wind-resource-pumping-rotor-tower-and-post-mill.md lines 105-149 (furling, wind force, tower moment, uplift, ice) | Calculation-checked (19 checks); drag coefficient, solidity, furled area and soil weights are ASSUMED; no wind-code check (National Building Code of Canada wind loads not consulted) |
+| S12 | **Shafts, bearings, belts, lineshaft, trip hammer**: allowable bending stress 10 MPa in dry hardwood (about 1/10 of breaking, assumed); 300 mm axle on a 1,000 kg, 1.0 m load gives 0.93 MPa and a 136 mm axle reaches 10 MPa; lock-out routine; runaway and overspeed stop | development/A05/A05-ch1-20261204T013020Z-mechanisms-shafts-bearings-belts-lineshaft-sash-saw-trip-hammer.md lines 93 (axle bending) and 302-303 (lock-out, runaway) | Calculation-checked (31 checks); assumed allowables |
+| S13 | **Levers, tackle, rope and flywheel**: oak crowbar pole 114 mm for 400 kgf (126 mm softwood); proof load 1.25 x working load, one person at a distance; rim speed limit 15 m/s (hoop stress rho v^2 gives only 0.16 MPa wood, 1.62 MPa cast iron at 15 m/s, so the limit is set by joints and flaws; C-A07-45); a free-spinning crank hits the operator | development/A07/A07-ch2B-20261204T014300Z-machines-levers-screws-tackle-rope-friction-gears-and-energy.md lines 109 (crowbar pole), 133 (crank), 311 (rim speed), 352 (proof load), 412 (risks) | Calculation-checked (57 checks); friction coefficients and allowable pressures ASSUMED; no physical test |
+| S14 | **Earth (monolithic) wall**: 45 cm wall at 1,500 kg/m3 holds 101-135 kg water per m2, dries to 3 % in 40-57 days at 1.0 kg/m2 per day per face; chimney stack collapse in earthquake or storm listed as a risk; mortar and lime quantities | development/A06/A06-ch2b-... s.9.9-9.10, s.17 | Assumed water content and evaporation rates; no structural claim of wall strength |
+| S15 | Foundry hazards: damp sand, steam and vents (s.9.8), downforce needed at 15 cm iron head (35.2 against a cope weight of 15.7 kgf, line 184), lead not melted near food equipment (line 323) | development/A09/A09-ch2-20261204T180000Z-foundry-patterns-moulds-and-casting-quantified.md s.9.8 and lines 184, 323 | Calculation-checked; molten metal handling needs a foundry-trained reviewer; not structural in the building sense but listed here for lifting and weight claims |
+
+### 7.2 Scripts re-run on 2026-12-04 (all exit 0)
+A05_wind_calc.py (19 checks, 0 fail), A05_mechanisms_calc.py (31 checks, 0 fail), A07_ch2B_machines_energy_calc.py (57 passed, 0 failed), a09_ch2b_foundry_calc.py (ALL CHECKS PASSED), a06_ch2b_chimney_masonry_calc.py; plus the earlier list: B01_ice_load_calc.py, C05_ashfall_calc.py, C09_flood_calc.py, a06_beam_span_recheck.py, a06_ch3_roof_frame_calc.py, a06_ch5_roads_bridges_calc.py, a06_foundation_wall_calc.py ran. **X4 is still not done for RP-4**: no snow-load, span-table or load-factor source has been recorded against these numbers.
+
+### 7.3 Sources added
+None fetched by X3. S11 to S13 rest on the authors' own assumptions and recalled textbook formulas.
+
+### 7.4 Open questions added
+6. Is a windmill tower sized "for the storm, not the breeze" with these assumed coefficients acceptable for an unmonitored village installation, or should the book require a local wind-code check? (S11)
+7. Is the 15 m/s rim limit with guard adequate, and should the book give a diameter and rpm table instead? (S13)

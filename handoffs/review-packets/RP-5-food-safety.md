@@ -59,3 +59,26 @@ Per-claim verdicts:
 | | | |
 
 Owner: date entered in registers/VERIFICATION-REGISTER.md ______ ; label granted ______ (only as far as the reviewer's scope allows).
+
+
+## 7. Update 2026-12-04 (X3 run 2): claims from chapters drafted since the first build
+Rows below are new; the rows in section 2 are unchanged. The record sheet in section 6 applies to these claim numbers too. Every item is **Draft, Calculation-checked by the author, Not specialist-reviewed, Not physically tested** unless a row says otherwise. Scripts were re-run by X3 on 2026-12-04 from a scratch folder (`python3 -I review/calc/<name>.py`); results are in section 7.2.
+
+### 7.1 New claims
+| # | Claim | Where | Status now |
+|---|---|---|---|
+| FS12 | **Cooking temperatures in a third chapter**: small game 74 C, large game 74 C, fish 70 C (Health Canada, read at excerpt level); game birds and waterfowl keep 74 C for pieces and "for whole birds see A10"; whole poultry 82 C in A10. Three chapters now disagree on whole game birds (A01 Ch5 74 C for pieces, A10 Ch2 supplement B 82 C, A02 salt chapter 74 C for any bird); Health Canada's 82 C is stated for whole poultry only (C-A10-5a) | development/A01/A01-ch5-20261203T230800Z-food-procurement-energy-ledger-and-safe-handling.md s.9.12 (Table, lines 251-253); A10 Ch2 supplement B s.9; A02 salt chapter s.8.9 | Source-supported for fish, small and large game; **game birds is a gap** (OPEN-DECISIONS item 3) |
+| FS13 | **Cooling a thick cut**: a 25-30 cm bone-in hind quarter in near-freezing still air needs a day or more to reach 4 C; in air at 4 C or above the core never gets there; bone out, cut thin, split | A01 Ch5 s.9.8, Figure F15 | Calculation-checked; conduction constants assumed; food danger zone 4-60 C (Health Canada) |
+| FS14 | Hazards named without full treatment: airtight packing of lightly smoked or salted fish (botulism: blurred vision, drooping eyelids, difficulty swallowing; "never seal; burn the batch"), mouldy or **ergot-bearing grain** (food-safety hazard only; recognising, cleaning and discarding), green potatoes, sick or found-dead animal, tularaemia, brucellosis, Trichinella, anthrax, rabies, avian botulism; CWD and cadmium advice | A01 Ch5 lines 59, 62, 282, 313, 318 | Procedure and warnings; chapter says all nutrition limits, the CWD and cadmium advice, parasite advice and plant identification **need a dietitian, a food-safety officer and a local knowledge-holder** |
+| FS15 | Protein limit as a percentage of energy (rabbit starvation arithmetic), jerky and pemmican arithmetic, drying water | A01 Ch5 s.9.2, s.9.6-9.7 | Calculation-checked; nutrition limits need review |
+| FS16 | Ration days of food and bakery quantities (rations, bread yield) | development/A10/A10-ch1-20261204T130000Z-calendar-deadlines-daylight-start-date-rations-night-watch-and-bakery.md | Arithmetic; listed for the nutrition reviewer, not a safe-temperature claim |
+
+### 7.2 Scripts re-run on 2026-12-04 (all exit 0)
+B04_humidity_calc.py, C03_grid_loss_calc.py, a02_livestock_winter_checks.py (FAILS: none), a02_preservation_checks.py (FAILED: none), a02_storage_checks.py (FAILS: none), a10_ch2_quantities_nutrition_temps_recheck.py ran; a01_food_procurement_checks.py (A01 Ch5) ran.
+
+### 7.3 Sources added
+Health Canada safe internal cooking temperatures (SRC-1 in A01 Ch5), danger-zone figure carried from X4 (SRC-5); Canadian Nutrient File (moose 124 kcal/100 g). X3 fetched none.
+
+### 7.4 Open questions added
+6. Whole game birds: 74 C or 82 C, and may a book label an 82 C figure "extended from whole poultry" when Health Canada does not list game birds? (FS12)
+7. Should the book give any smoking or fish-preservation procedure at all that is not refrigerated, given the botulism limit? (FS14)

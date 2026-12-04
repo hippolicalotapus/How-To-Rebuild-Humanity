@@ -111,3 +111,52 @@ Counted by scripted find on development/, handoffs/pipeline/ (not renamed; renam
 
 ### 4. Checks that found no drift
 Every file path cited in the rows resolves, except one shorthand ("development/C05/Ch2" in the C05 row, which means the C05 Ch2 file that exists); no row claims a file that is not on disk; no chapter file on disk lacks a row (A01-A10 and B01-B11, C01-C13, D01-D10 all have a row).
+
+## X3 drift corrections, 2026-12-04 (run 2; appended; nothing above was deleted or edited)
+Real clock at the start of this run: 2026-12-04T02:10Z (`date -u`); the newest commit on main before this run was 2026-12-04T02:09Z. A date alone ("2026-12-04") is taken as not later than the real time.
+
+### 1. Progress-row timestamps later than the real current time (re-checked against 02:10Z)
+Rows whose stamp is now in range, because the real clock has caught up since the first X3 run: A01 (02:05Z), A09 Ch2C (02:00Z), B03 (00:10Z), B06 (01:00Z), B07 (02:00Z). They are no longer flagged.
+Rows still carrying a stamp later than 2026-12-04T02:10Z (claimed, not real; the work may exist but the time cannot be right):
+| Row | Stamp later than the real time |
+|---|---|
+| A03 | 2026-12-04T15:00Z (Last run) and 12:00Z in the row text |
+| A04 | 2026-12-04T17:00Z |
+| A06 | 2026-12-04T19:00Z |
+| A08 | 2026-12-04T20:30Z (Last run); 18:00Z and 20:00Z in the row text |
+| A09 | row text stamps of 2026-12-05 and 2026-12-06 (Ch2 steel and cast-iron file is named 20261206T120000Z) |
+| A10 | 2026-12-07T10:00Z (Last run); row text dated 2026-12-05, 2026-12-06 and 2026-12-07 |
+| B10 | 2026-12-04T12:00Z |
+| B11 | 2026-12-04T04:00Z |
+| C01, C03 | 2026-12-04T04:00Z |
+| C02 | 2026-12-04T06:00Z |
+| C04 | 2026-12-04T12:00Z |
+| C05 | 2026-12-04T14:00Z |
+| C08 | 2026-12-04T08:00Z |
+| C11, C12 | 2026-12-04T05:00Z |
+| D02 | 2026-12-04T06:00Z |
+| D04, D05 | 2026-12-04T07:00Z |
+| D07 | 2026-12-04T08:00Z |
+| D08, D09, D10 | 2026-12-04T09:00Z |
+| B05 | 2026-12-03T25:00Z: hour 25 does not exist (invalid, not merely late); B05 and B06 file names T240000Z and T250000Z likewise |
+That is 23 rows with a later-than-real stamp plus one invalid-hour row (first run: 28 plus the invalid hour; the difference is clock catch-up).
+
+### 2. File names with stamps later than the real time
+Scripted count at 2026-12-04T02:10Z: 76 files under development/ (45 of them chapter files), 49 under handoffs/pipeline/, 31 figures under development/illustrations/. Four files have hour 24 or 25 (B05 and B06 chapters, two B05 handoffs). Not renamed (renaming breaks cross-references). New since the first run: A03 (Ch4B 20261204T150000Z, Ch5 T120000Z), A04 stage10 (T170000Z), A06 Ch2B (T190000Z), Ch6 (T120000Z), A08 Ch1B and Ch2B (T200000Z, T180000Z), A09 foundry (T180000Z) and steel routes (20261206T120000Z), A10 Ch1, Ch2D and Ch5 (to 20261207T100000Z). Use git log for the order of work.
+
+### 3. Row content that disagrees with the files on disk
+| Row | Drift | Correction (as at this date) |
+|---|---|---|
+| A04 | "Original Vol04 has 2 chapters (Ch1 stone, wood and hand tools; Ch2 blacksmithing, smelting and metallurgy)" | The original Vol04 has **six** chapters (Ch3 ceramics, brick, lime, cement and glass; Ch4 textiles, clothing, tanning and leather; Ch5 cordage, basketry, adhesives, resins; Ch6 basic chemistry: soap, lye, alcohol, vinegar, paper, ink, dyes; checked against the headings of originals/Vol04.md in the starter ZIP and against registers/ARCHIVE-INVENTORY.md, 6 sections). The row's own later text already cites Vol04 Ch3 (glass) and Ch5 (cordage). Any percentage built on "2 chapters" is wrong; the A04 row carries no percentage |
+| A03 | "9 supplements / 6 planned chapters" | Disk has 8 files in development/A03: Ch1 rehydration, Ch1 disinfectant arithmetic, Ch1 wound care, Ch1 wound irrigation and steam sterilising, Ch1 sick-room, Ch4 childbirth, Ch4B pre-eclampsia, Ch5 dental and chronic medicine. Eight supplements, not nine; the "about 22 %" is therefore not supported |
+| A10 | own row said 6 files (first X3 run) | Disk has 9 files in development/A10: Ch1 (2), Ch2 (4: conversions, quantities, water-pumps recheck D, metals recheck), Ch3 (1), Ch4 (1), Ch5 (1) |
+| A01 | row lists "4 files incl..." in older text | Disk has 9 files in development/A01 (Ch1; Ch3 x3; Ch4 x2; Ch5; Ch6; stage01 cold refuge), plus the integrated water chapter in development/core/ |
+| A02, A05, A06, A07, A08, A09 | file counts | Agree with disk: 8 files each |
+| A04 | file count | Agrees with disk: 8 files (stage02, 03, 04, 05, 07, 08, 09, 10; stage06 is not on disk, as before) |
+| B and C rows | counts | Agree with disk (2 each except C10-C13 with 1) |
+| D rows | counts | Agree with disk (1 each). The phrase "Collection D scope unreconciled" is still stale (DECISION-001) |
+| D06 row | "Drafted chapters" cell reads "10" and the last cell holds specialist-review text instead of a time | Columns are shifted in this row; content is not lost. Left as is; flagged |
+| A09 | "Last run" column reads "2026-12-04 (Ch2C; file stamp 02:00Z)" | Plausible and now in range (see item 1); the row text also cites 12-05 and 12-06 stamps (not in range) |
+
+### 4. Checks that found no drift
+File paths cited inside the progress rows and handoffs were not re-scanned this run (only the paths in the 28 new chapter files, below). Every volume row A01 to D10 exists (D06 with the column shift above); no chapter file on disk lacks a row; no row claims a chapter file that is not on disk. Path check (scripted): every review/calc and development/ path cited by the 28 new chapter files exists; 0 dangling. Scripts present in review/calc/ (96 files added since the first X3 run, one of them a stray review/calc/__pycache__ bytecode file that should not be in the repository; left in place because it belongs to the A05 run).

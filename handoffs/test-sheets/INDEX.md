@@ -17,3 +17,11 @@ Maintained by task X3. Last built 2026-12-03 (X3 run). Each sheet is a cheap tes
 4. Safety: boiling water scalds; do not run any engine, stove or fuel appliance indoors for a test; the CO alarm is tested with its own test button only. Never create carbon monoxide on purpose.
 
 Expected readings are from calculations in review/calc/ or from the chapter named, and are stated with their basis. They are not specialist-reviewed.
+
+
+## Update 2026-12-04 (X3 run 2)
+- **TS-01 Part B** (household spoon check): added because the home oral rehydration recipe and A03 Ch5 s.5.3 assume a 5 mL teaspoon. Linked to RP-2 claims F4, F18.
+- **TS-03 Part B** (CPR metronome lengths 35.8, 29.6, 24.8 cm for 100, 110, 120 beats per minute): added for A01 Ch4B s.9.11. Linked to RP-2 claim F19.
+- **TS-05 corrected**: the first version's pass question treated 4-30 Pa as acceptable draught; the chapters give a minimum (about 10 to 12.5 Pa). A dated update at the foot of TS-05 sets the thresholds and says that 4 and 8 Pa readings are not acceptable for regular use. RP-3 claim C16.
+- TS-02 and TS-04 unchanged. Every results table is still blank; nothing has been done by the owner.
+- No new sheets beyond DECISION-002 section D4: the A05 Ch3 capacity test, the A03 Ch5 insulin cool-box test (a week with a thermometer) and the A06 Ch2B smoke test are candidates the owner may ask X3 to turn into sheets; each is marked "no physical test" in its chapter.

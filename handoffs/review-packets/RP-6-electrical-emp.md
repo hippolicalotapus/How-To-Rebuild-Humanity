@@ -57,3 +57,25 @@ Per-claim verdicts:
 | | | |
 
 Owner: date entered in registers/VERIFICATION-REGISTER.md ______ ; label granted ______ (only as far as the reviewer's scope allows).
+
+
+## 7. Update 2026-12-04 (X3 run 2): claims from chapters drafted since the first build
+Rows below are new; the rows in section 2 are unchanged. The record sheet in section 6 applies to these claim numbers too. Every item is **Draft, Calculation-checked by the author, Not specialist-reviewed, Not physically tested** unless a row says otherwise. Scripts were re-run by X3 on 2026-12-04 from a scratch folder (`python3 -I review/calc/<name>.py`); results are in section 7.2.
+
+### 7.1 New claims
+| # | Claim | Where | Status now |
+|---|---|---|---|
+| E10 | **Small DC system (the original Vol05 Ch3 safety core, now partly developed; closes part of E9)**: energy sizes battery and panel, current sizes cable and fuse; 600 W at 12 V is 50 A, at 24 V 25 A, at 48 V 12.5 A; cable loss for 600 W over 10 m of 10 AWG 164 W at 12 V, 41 W at 24 V, 10 W at 48 V; fuse at 125 % of continuous load and at or below the wire's safe amps; a charged 100 Ah battery can drive over 2,000 A (6 milliohm assumed) into a dead short; main fuse at the positive post, disconnect, fuse on every branch, diode and fuse and dump path in place before the first rotation of a generator | development/A05/A05-ch3-20261203T232812Z-small-dc-electricity-budget-battery-wiring-dump-load-generator-match.md s.9.2-9.4, s.7 | Calculation-checked (24 checks, 0 fail); internal resistance and fuse ratings assumed; **DC fuse and breaker ratings must be the DC ratings (original s6.3)**; no electrician review |
+| E11 | **Hydrogen and ventilation, freezing and capacity**: charging lead-acid releases hydrogen; battery capacity about half at -20 C (original, unverified here); cold panels rise in open-circuit voltage (37 V at 25 C reaches about 42 V at -20 C, coefficient -0.29 %/K assumed) so two in series can exceed a controller's limit | same, s.9.7, s.9.8, line 201 | Assumed coefficient; the chapter flags the series-voltage hazard "for later chapters" |
+| E12 | **Generator match and dump load**: 12 rpm wheel shaft to about 931 rpm needs about 78 to 1 in two or three stages; household 1,500 W 120 V element is 9.6 ohm, gives 15 W at 12 V and 240 W at 48 V | same, s.9.10, s.9.11, line 179 | Arithmetic re-derived by X3 |
+| E13 | Still not developed (needs the owner, OPEN-DECISIONS 11): panels and their wiring (original s3), rewinding salvaged motors (s8.5), AC and household wiring, grounding and lightning, EMP protection of the A-side loads. D04 Ch1 and C03 still point to "A05 (original Vol05 Ch3)" for these | A05 Ch3 line 260; C03 Ch1-2; D04 Ch1 | **The reviewer cannot review what is not written.** Scope the electrician's review to DC systems only until the owner decides |
+
+### 7.2 Scripts re-run on 2026-12-04 (all exit 0)
+**A05_electrical_calc.py: 24 checks, 24 OK, 0 FAIL**; C03_ch2_shielding_calc.py, C03_grid_loss_calc.py, C04_ch2_calc.py, C04_solar_calc.py, D04_wire_dropcalc.py ran. X3_packet_spotchecks_20261204.py FAILS: 0 (50 A at 12 V, 9.6 ohm, 15 W).
+
+### 7.3 Sources added
+None fetched by X3. A05 Ch3 searched a Canadian insolation chart (solar-store.com) at excerpt level for the sun-hour figures (line 94).
+
+### 7.4 Open questions added
+5. Is a DC-only review acceptable as the first scope of RP-6 until A05 Ch3 grows panels and AC wiring? (E13)
+6. Are DC fuse ratings, one fuse per branch and a main disconnect at the positive post sufficient wording for lay readers building 12-48 V systems? (E10)

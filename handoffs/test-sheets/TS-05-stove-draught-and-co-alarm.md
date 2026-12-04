@@ -47,3 +47,12 @@ The chapter states that the draught at a given installation varies by a factor o
 Draught well outside the 4-30 Pa range in the chapter's table? Yes / No. If yes, do not use the stove until a competent person (gas fitter or WETT-type chimney inspector, if reachable) has looked at it.
 
 Tester: ____________  Date: __________
+
+
+## Update 2026-12-04 (X3): correction to the pass line
+The "Draught well outside the 4-30 Pa range" question above treats 4-30 Pa as a pass range. It is not: the 4 to 30 Pa row in Table 11 of A01 Ch3 is only a unit-conversion table (water-column height for typical drafts). Other chapters give a **minimum**: A01 Ch3 s.8.6 step 4 "about 12 Pa is often quoted for wood stoves" (UNVERIFIED), and A06 Ch2B s.9.8 "target 12.5 to 25 Pa at the collar with a hot fire; below 10 Pa expect smoke; over 40 Pa a stove may burn too hot" (excerpt-level sources: RDOS British Columbia 0.05-0.10 in. w.c., another vendor 0.04-0.08 in. w.c.). Use these rules on this sheet until a gas fitter or chimney inspector says otherwise:
+- **Below 10 Pa (about 1 mm of water on the vertical tube, 10 mm on the 1:10 tube) with a hot fire: do not leave the stove burning unattended; check for the causes listed in A06 Ch2B s.9.8 (starved room, cold flue, blockage, low cap, house exhausting air) and have a competent person look at it before regular use.** The readings 4 and 8 Pa in the table above are therefore **not** acceptable results for regular use.
+- 10 to 12.5 Pa: borderline; record weather and wind and repeat on a colder day.
+- 12.5 to 25 Pa: in the target range of A06 Ch2B.
+- Above 40 Pa: check for overfiring.
+These thresholds are Source-supported at excerpt level only, **Not specialist-reviewed**; they come from review packet RP-3 claim C16. The sheet is not a safety certificate. Add one row to the results table by hand: "Result against the thresholds above: below 10 / 10-12.5 / 12.5-25 / above 40 Pa".

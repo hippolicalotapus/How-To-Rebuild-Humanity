@@ -36,3 +36,25 @@ Mean T at 0.994 m, 10 degrees: ______ s. Within 0.5 % of 2.000 s?  Yes / No.
 Pulse use: count the pendulum beats in 30 s (expected 15 out-and-back swings): ______.
 
 Tester: ____________  Date: __________
+
+
+## Part B (added 2026-12-04 by X3): the CPR metronome lengths
+**Why.** A01 Ch4B s.9.11 (development/A01/A01-ch4-20261204T020549Z-first-aid-panels-cold-injury-heat-illness-splints-and-cpr-metronome.md) says a pendulum can set the chest-compression rate: one beat on each extreme of the swing, so one beat is half the period, T = 2 pi sqrt(L/g). This part checks the three lengths it prints. It does not test CPR and is not a substitute for a first-aid course.
+
+**Steps.** Use the string, bob and pivot of Part A. Hang the bob at each length in the table (pivot to bob centre). Start a swing of a few degrees. Count 100 beats (each pass through the extreme counts as one beat, so 100 beats are 50 full swings) with the clock and record the time. Repeat once.
+
+**Expected readings (calculation, g = 9.81 m/s2; reproduced in review/calc/X3_packet_spotchecks_20261204.py).**
+| Rate per minute | Beat interval (s) | Period (s) | Length L (cm) | Time for 100 beats (s) |
+|---|---|---|---|---|
+| 100 | 0.600 | 1.200 | 35.8 | 60.0 |
+| 110 | 0.545 | 1.091 | 29.6 | 54.5 (the chapter says about 55 s) |
+| 120 | 0.500 | 1.000 | 24.8 | 50.0 |
+A 1 cm error in L changes the rate by about 1.8 per minute (chapter). A 24.8 cm length is the same as a pendulum whose period is 1.000 s, so it beats a full swing every second.
+
+**Results table (blank).**
+| Rate target | L used (cm) | Time for 100 beats, run 1 (s) | Run 2 (s) | Beats per minute = 6000 / time | Within 3 per minute of target? |
+|---|---|---|---|---|---|
+| 100 | | | | | |
+| 110 | | | | | |
+| 120 | | | | | |
+Tester: ____________  Date: __________

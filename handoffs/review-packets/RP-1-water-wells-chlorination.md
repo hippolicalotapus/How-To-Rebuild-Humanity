@@ -80,3 +80,27 @@ Per-claim verdicts:
 | | | |
 
 Owner: date entered in registers/VERIFICATION-REGISTER.md ______ ; label granted ______ (only as far as the reviewer's scope allows).
+
+
+## 7. Update 2026-12-04 (X3 run 2): claims from chapters drafted since the first build
+Rows below are new; the rows in section 2 are unchanged. The record sheet in section 6 applies to these claim numbers too. Every item is **Draft, Calculation-checked by the author, Not specialist-reviewed, Not physically tested** unless a row says otherwise. Scripts were re-run by X3 on 2026-12-04 from a scratch folder (`python3 -I review/calc/<name>.py`); results are in section 7.2.
+
+### 7.1 New claims
+| # | Claim | Where | Status now |
+|---|---|---|---|
+| W13 | **Latrine-to-well travel time by ground**: v = K i / n; sand at natural gradient 52 days over 30 m, 10 days beside a pumped well (i = 0.10), gravel 0.5 day over 30 m and 1.7 days over 100 m; "no practical distance protects a well in clean gravel"; the original's 30 m (50 m in sand or gravel) is a reasonable rule for sand at natural gradient only if the well is sealed; emergency trench at least 30 m from any well and never within 100 m of a shallow gravel well; waste at least 100 m down-gradient in gravel | development/A06/A06-ch6-20261204T120000Z-settlement-sanitation-fire-water-and-wildfire-quantified.md s.7.1, s.9.1 (proposals C-A06-31, C-A06-32) | Arithmetic re-derived by X3 (spot check, 0 fails). **K, i, n and the virus T90 of 10-30 days are ASSUMED; the 4-log reduction target is assumed; Alberta well, setback and private sewage regulations NOT checked.** Biggest practical claim: a distance rule that is unsafe in gravel |
+| W14 | **Well shock at 50 mg/L in a B volume**: "SOURCE AHS" shock dose V x 50 / 52,500 x 1000 mL of 5.25 % bleach (952 mL per 1,000 L), with the AHS Table 1 volumes per foot of casing (4.75, 10.5, 18 mL for 5, 10.9, 19.1 L) | development/B08/B08-ch2-20261203T210000Z-hand-dug-wells-cisterns-rock-catchment.md lines 63 (formula), 76 (Table 2) and 124 (shock step) | **Conflicts with W3 and DECISION-002** (at least 100 mg/L, 12 h, 2.0 L of 5 % per 1,000 L). The 50 mg/L figure is attributed to AHS Table 1 in the chapter; the Alberta Agriculture and Alberta Environment and Parks charts use 200 ppm for 8-48 h (C-W04-1b). Not a chapter error as such, a source conflict. See OPEN-DECISIONS item 14 |
+| W15 | Rain catchment for households in forest: roof water is "unsafe until boiled or disinfected"; fuel to boil 10 L from 28 C is 3,014 kJ, about 2.0 kg of dry wood at 10 % pot efficiency (assumed) | development/B06/B06-ch2-20261203T250000Z-rain-catchment-and-safe-water.md principle 5 (line 14) and s.7.5 | Calculation-checked; "sources partly read". The treatment advice defers to A03 chlorine arithmetic (W1, W2) |
+| W16 | Island and coastal fresh water: blending seawater into fresh water to a target TDS, f = (T - Cf)/(Csea - Cf) with Csea = 35,000 mg/L (planning); well setbacks 50 m and 30 m; survival water minimum | development/B10/B10-ch2-20261204T120000Z-island-and-coastal-fresh-water.md s.7.3, line 127 | The chapter itself lists setbacks, salinity, survival minimum and still efficiency as **unverified**; blending limits are arithmetic only |
+| W17 | Cistern in winter: will a buried or barrel store stay liquid; fire-water volume per house fire 4,500 L (barn 9,000-13,500 L) | development/A06/A06-ch6-20261204T120000Z-... s.9.3, s.9.4 | Calculation-checked; not a drinking-water claim, listed so the reviewer sees the 100 m and 30 m distances in one place |
+
+### 7.2 Scripts re-run on 2026-12-04 (all exit 0)
+a06_ch6_settlement_fire_calc.py ALL CHECKS PASSED; B08_ch2_wells_calc.py ran; B06_ch2_water_calc.py ran; A03_disinfectant_calc.py ran; B11_building_water_calc.py, C11_contamination_calc.py, a06_ch4_water_systems_calc.py, a10_ch4_numbers_behind_trees.py, water003_checks.py, X4_primary_source_checks.py ran. **New X3 file:** review/calc/X3_packet_spotchecks_20261204.py (FAILS: 0) re-derives the bleach doses per 1,000 L (2.0 L of 5 %; 1.9 L of 5.25 %; the retired 4.8 L figure gives 240 mg/L; 952 mL of 5.25 % for 50 mg/L) and the seepage travel times.
+
+### 7.3 Sources added
+AHS and CDC/Alberta charts as already listed; A06 Ch6 read FireSmart zone pages at excerpt level only (fire, not water). No new primary water source was fetched in this run.
+
+### 7.4 Open questions added
+6. Is a distance rule acceptable in a book at all for gravel, or should the book say "do not rely on distance in gravel; use a sealed, cased, deep or upstream well and treat the water"? (W13)
+7. Which shock dose and contact time does the book print when three sources differ (50 mg/L AHS Table 1, at least 100 mg/L CDC, 200 ppm Alberta charts)? This is the owner's call first (OPEN-DECISIONS 14), the reviewer's second. (W14)
+8. Alberta setback distances for wells and private sewage: please supply the current regulation so the 30 m and 50 m figures can be checked. (W13, W16)

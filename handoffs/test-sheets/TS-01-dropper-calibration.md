@@ -45,3 +45,26 @@ Does it match 20 drops per mL (within about 10 %)?  Yes / No. If no, the chapter
 
 Tester name: ____________  Date: __________  Signature: ____________
 Dropper description and where it will be kept: ______________________________
+
+
+## Part B (added 2026-12-04 by X3): household spoon check
+**Why.** The home oral rehydration recipe (6 level teaspoons of sugar and 1/2 level teaspoon of salt per litre; A03 Ch1 rehydration s.8.1, A01 Ch4 s.9.5; no governmental source, interim only) and the A03 Ch5 supplement (s.5.3, "a measuring teaspoon check") assume a 5 mL teaspoon. Household spoons vary; the books say the mark is the spoon. This part measures it. **Do not use the result to make or give a rehydration drink on the strength of this sheet;** it only tells you how far your spoon is from 5 mL.
+
+**Materials.** The same graduated syringe or measured 5 mL container as Part A, a plain spoon, water, a pen or scratch tool.
+
+**Steps.**
+1. Fill the 5 mL measure with water to exactly 5.0 mL.
+2. Pour it slowly into the spoon held level. Note whether it fills the bowl to the brim, to a level line, or overflows.
+3. If it does not fit, pour the excess back and record how much stayed in the measure.
+4. Repeat three times. Scratch or mark the level line on the spoon if one is clear.
+
+**Expected reading.** A medical teaspoon holds 5.0 mL (A03 Ch5 s.5.3). Household cutlery spoons differ; the chapter gives no figure, so no expected value is stated beyond 5.0 mL for a measuring spoon. If your spoon holds V mL at the level mark, a recipe written for 5 mL scales by V / 5 (for example a 4 mL spoon holds 0.8 of the intended amount of sugar or salt by volume). Sugar and salt differ in bulk density, so this is a check of the spoon, not of the recipe.
+
+| Run | Water that fits at the level mark (mL) | Over / under 5 mL (mL) |
+|---|---|---|
+| 1 | | |
+| 2 | | |
+| 3 | | |
+
+Mean spoon volume V = ______ mL; V / 5 = ______.
+Tester: ____________  Date: __________
