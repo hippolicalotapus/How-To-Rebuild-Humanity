@@ -1,0 +1,4 @@
+wrote development/illustrations/A04/A04-F18-viscosity-vs-temperature-and-working-ranges-20261204T170000Z.svg
+wrote development/illustrations/A04/A04-F19-cooling-rate-limit-vs-thickness-20261204T170000Z.svg
+wrote development/illustrations/A04/A04-F21-bubble-rise-time-20261204T170000Z.svg
+wrote development/illustrations/A04/A04-F20-pot-furnace-section-20261204T170000Z.svg

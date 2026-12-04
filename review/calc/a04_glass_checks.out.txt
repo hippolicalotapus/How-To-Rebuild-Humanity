@@ -1,0 +1,286 @@
+molar masses: SiO2 60.084 Na2O 61.979 K2O 94.195 CaO 56.077 Na2CO3 105.988 K2CO3 138.204 CaCO3 100.086 Ca(OH)2 74.092
+
+== 1 Original recipe (100 sand : P potash : L lime) -> glass oxides ==
+  potash P, purity, lime L (form) | glass wt% SiO2 / K2O / CaO | glass kg per 100 kg batch | CaO mol% | K2O mol%
+  40 pur 1.0 L 15 CaCO3 |  73.3 / 20.4 /  6.3 |  86.2 |  7.2 | 14.0
+  40 pur 1.0 L 20 CaCO3 |  71.8 / 20.0 /  8.2 |  85.3 |  9.4 | 13.7
+  40 pur 1.0 L 15 CaOH2 |  71.7 / 20.0 /  8.3 |  88.1 |  9.5 | 13.6
+  40 pur 1.0 L 20 CaOH2 |  69.8 / 19.4 / 10.8 |  87.7 | 12.3 | 13.2
+  40 pur 0.7 L 15 CaCO3 |  78.1 / 15.2 /  6.7 |  81.0 |  7.6 | 10.2
+  40 pur 0.7 L 20 CaCO3 |  76.4 / 14.9 /  8.7 |  80.2 |  9.8 | 10.0
+  40 pur 0.7 L 15 CaOH2 |  76.3 / 14.9 /  8.8 |  82.9 |  9.9 | 10.0
+  40 pur 0.7 L 20 CaOH2 |  74.1 / 14.4 / 11.4 |  82.6 | 12.8 |  9.6
+  50 pur 1.0 L 15 CaCO3 |  69.8 / 24.3 /  6.0 |  85.1 |  7.0 | 16.9
+  50 pur 1.0 L 20 CaCO3 |  68.4 / 23.8 /  7.8 |  84.3 |  9.1 | 16.5
+  50 pur 1.0 L 15 CaOH2 |  68.3 / 23.8 /  7.9 |  86.9 |  9.2 | 16.5
+  50 pur 1.0 L 20 CaOH2 |  66.6 / 23.1 / 10.3 |  86.6 | 11.9 | 16.0
+  50 pur 0.7 L 15 CaCO3 |  75.2 / 18.3 /  6.5 |  78.9 |  7.4 | 12.4
+  50 pur 0.7 L 20 CaCO3 |  73.7 / 17.9 /  8.4 |  78.3 |  9.6 | 12.2
+  50 pur 0.7 L 15 CaOH2 |  73.6 / 17.9 /  8.5 |  80.7 |  9.7 | 12.1
+  50 pur 0.7 L 20 CaOH2 |  71.5 / 17.4 / 11.0 |  80.6 | 12.5 | 11.8
+PASS worked case SiO2 wt%: got 73.317, want 73.32 +/- 0.05
+PASS worked case K2O wt%: got 20.396, want 20.397 +/- 0.05
+PASS worked case CaO wt%: got 6.2875, want 6.2876 +/- 0.05
+PASS worked case glass yield % of batch: got 86.237, want 86.232 +/- 0.05
+PASS CaO from 20 parts slaked lime vs 20 parts limestone (ratio): got 1.3508, want 1.3508 +/- 1e-09
+  CaO delivered per 20 parts: limestone 11.21, slaked lime 15.14, quicklime 20.00
+PASS slaked lime delivers x times limestone CaO: got 1.3508, want 1.3508 +/- 0.0005
+  weakest recipe in the original range (40 potash at 50 % purity, 15 limestone):
+    SiO2 81.6 K2O 11.4 CaO 7.0 wt%, CaO 7.8 mol%, K2O 7.5 mol%
+
+== 2 Batch designer: 100 kg glass of target 73 SiO2 / 15 Na2O-equivalent / 10 CaO / 2 other ==
+  Na alkali purity 1.0: sand  74.49  carbonate  25.65  limestone 17.85  batch 117.99 kg per 100 kg glass; glass/batch  84.8 %; alkali oxide wt% 15.0
+  K alkali purity 1.0: sand  74.49  carbonate  33.45  limestone 17.85  batch 125.79 kg per 100 kg glass; glass/batch  79.5 %; alkali oxide wt% 21.1
+  K alkali purity 0.7: sand  74.49  carbonate  47.78  limestone 17.85  batch 140.12 kg per 100 kg glass; glass/batch  71.4 %; alkali oxide wt% 21.1
+  K alkali purity 0.5: sand  74.49  carbonate  66.90  limestone 17.85  batch 159.23 kg per 100 kg glass; glass/batch  62.8 %; alkali oxide wt% 21.1
+PASS soda sand kg: got 74.49, want 74.49 +/- 0.01
+PASS soda ash kg: got 25.651, want 25.651 +/- 0.01
+PASS limestone kg: got 17.848, want 17.848 +/- 0.01
+PASS potash (pure) kg for same mol alkali: got 33.448, want 33.448 +/- 0.01
+  potash per 100 sand (pure K2CO3) to equal that soda glass in moles: 44.9 parts; at 70 % 64.1; at 50 % 89.8
+PASS potash/sand ratio pure (parts per 100 sand): got 44.903, want 44.903 +/- 0.05
+
+== 3 Wood burned to make the potash (CT Bulletin 198 figures) ==
+  wood per kg K2CO3 (potash figure read as K2O, 80 % leach): 1896 kg; if figure already K2CO3: 2782 kg
+PASS wood per kg K2CO3 (hand: 1/(0.0075*0.0599*0.8*1.4674)): got 1896.4, want 1896.4 +/- 0.5
+  pure-potash glass: 33.4 kg K2CO3 per 100 kg glass -> wood 63430 kg (range 93066 - 63430); per kg glass 634 kg wood
+  at 70 % purity potash the carbonate mass is the same K2CO3 content; purity changes the leach-and-boil workload, not the wood.
+  household ash 5.99 % extremes 2.93-7.51: wood per kg K2CO3 at 2.93 %: 3877 kg; at 7.51 %: 1513 kg
+  ash to leach per kg K2CO3: 14.2 kg ash (= 0.65 bushels of 48 lb ash per kg)
+PASS bushel of ash kg (48 lb): got 21.772, want 21.77 +/- 0.01
+PASS bulletin ash fraction 24.4/3250: got 0.0075077, want 0.0075 +/- 0.0001
+PASS potash per cord (lb) from 0.75 % ash x 6 %: got 1.4625, want 1.46 +/- 0.05
+
+== 4 Batch volume and pot size ==
+  soda glass: 1.180 kg batch per kg glass; loose batch 0.983 L per kg glass; molten glass 0.397 L per kg; ratio 2.48
+PASS batch per kg glass (hand: (74.49+25.65+17.85)/100): got 1.1799, want 1.1799 +/- 0.0005
+PASS volume ratio loose batch / molten glass: got 2.4778, want 2.4778 +/- 0.005
+     5 kg glass =  1.98 L melt; one-fill batch   4.9 L; pot internal volume at 80 % fill   2.5 L
+    10 kg glass =  3.97 L melt; one-fill batch   9.8 L; pot internal volume at 80 % fill   5.0 L
+    20 kg glass =  7.94 L melt; one-fill batch  19.7 L; pot internal volume at 80 % fill   9.9 L
+  10 kg pot, height = diameter: inside diameter 18.5 cm, melt depth at 80 % fill 14.8 cm
+PASS pot diameter 10 kg (hand: V=0.004960 m3, D=(4V/pi)^(1/3)): got 0.18484, want 0.18484 +/- 0.0005
+
+== 5 Heat to melt, and fuel ==
+  CO2 released per kg soda glass 0.185 kg (batch loss 15.7 % of batch)
+PASS CO2 per kg glass (hand: (25.65*44.009/105.988 + 17.85*44.009/100.086)/100): got 0.18499, want 0.18499 +/- 0.0005
+  10 kg: sensible 12.43 + CO2 gas 2.51 + reaction heat 0.4 MJ/kg -> 18.9 MJ = 1.89 MJ/kg glass
+  10 kg: sensible 12.43 + CO2 gas 2.51 + reaction heat 1.3 MJ/kg -> 27.9 MJ = 2.79 MJ/kg glass
+PASS sensible heat 10 kg to 1150 C (hand 10*1.1*1130/1000): got 12.43, want 12.43 +/- 0.01
+  wall loss: 4720 W/m2 x 3.0 m2 = 14.16 kW; 12 h = 612 MJ
+PASS wall flux (hand 1180/0.25): got 4720, want 4720 +/- 1.0
+  furnace body heat-up (0.5 m3 clay, mean 700 C): 520 MJ
+PASS body heat (hand 850 kg * 0.9 * 680 /1000): got 520.2, want 520.2 +/- 0.5
+  air per kg charcoal (85 % C, 23.3 % O2 by mass): 9.73 kg = 8.1 m3 at 20 C
+PASS air per kg charcoal (hand 0.85*2.6667/0.233): got 9.7282, want 9.728 +/- 0.01
+  flue loss per kg charcoal at 30 % excess air, exit 1000 C: 16.7 MJ = 60 % of 28.0 MJ/kg
+PASS flue loss per kg (hand (9.728*1.3+1)*1.25*0.98): got 16.717, want 16.717 +/- 1e-06
+  heat left in furnace per kg charcoal: 11.3 MJ
+  one 10 kg melt, low: melt 19 + walls 612 + body 520 = 1151 MJ -> 102 kg charcoal (10.2 kg/kg glass); stored heat re-used next day not counted
+      charcoal at 20 % yield by mass (A04 stage04 1:4-1:6) -> 510 kg wood; efficiency (melt only / fuel) 0.7 %
+  one 10 kg melt, high: melt 28 + walls 612 + body 520 = 1160 MJ -> 103 kg charcoal (10.3 kg/kg glass); stored heat re-used next day not counted
+      charcoal at 20 % yield by mass (A04 stage04 1:4-1:6) -> 514 kg wood; efficiency (melt only / fuel) 1.0 %
+PASS useful heat low case (hand: (12.43+2.51+4.0) + 4720*3*43200/1e6 + 520.2): got 1150.9, want 1150.9 +/- 0.2
+  mean charcoal burn rate over 16 h: 6.42 kg/h -> air 868 L/min mean; peak during heat-up several times this
+
+== 5b Campaign fuel: fixed body heat-up once, then daily wall loss + re-heat of the body from overnight cool-down ==
+  heavy clay furnace (0.5 m3, 1,700 kg/m3, 3 m2 wall): body 520 MJ, wall 612 MJ/day, overnight re-heat 306 MJ (cools to 300 C, assumed)
+PASS heavy re-heat hand 850*0.9*400/1000: got 306, want 306 +/- 0.01
+    1 days, one 10 kg pot per day:    103 kg charcoal total, 10.28 kg charcoal per kg glass
+    3 days, one 10 kg pot per day:    270 kg charcoal total,  9.01 kg charcoal per kg glass
+    7 days, one 10 kg pot per day:    606 kg charcoal total,  8.65 kg charcoal per kg glass
+   14 days, one 10 kg pot per day:   1192 kg charcoal total,  8.52 kg charcoal per kg glass
+  light insulated furnace (0.3 m3 at 600 kg/m3, k 0.25 W/m/K, 0.15 m): assumed, unverified
+   body 110 MJ, wall flux 1686 W/m2 -> 146 MJ per 12 h, re-heat 65 MJ
+PASS light body hand 180*0.9*680/1000: got 110.16, want 110.16 +/- 0.05
+PASS light wall flux hand 1180/0.7: got 1685.7, want 1685.7 +/- 0.01
+    1 days:     25 kg charcoal total,  2.51 kg charcoal per kg glass
+    3 days:     67 kg charcoal total,  2.25 kg charcoal per kg glass
+    7 days:    152 kg charcoal total,  2.17 kg charcoal per kg glass
+   14 days:    300 kg charcoal total,  2.14 kg charcoal per kg glass
+
+== 5c Raw (unleached) household ash as the flux: composition if 100 sand : X ash ==
+   X=100: SiO2 69.9 K2O  4.3 CaO 23.9 P2O5 1.9 wt% (MgO, Na2O, Al2O3, ash silica not counted); glass kg per kg sand 1.40; wood per kg glass 95 kg
+   X=150: SiO2 60.7 K2O  5.6 CaO 31.2 P2O5 2.5 wt% (MgO, Na2O, Al2O3, ash silica not counted); glass kg per kg sand 1.61; wood per kg glass 124 kg
+   X=200: SiO2 53.7 K2O  6.6 CaO 36.8 P2O5 2.9 wt% (MgO, Na2O, Al2O3, ash silica not counted); glass kg per kg sand 1.82; wood per kg glass 146 kg
+PASS raw ash X=100 glass kg per kg sand (hand 140.3/100): got 1.4025, want 1.4025 +/- 0.0001
+PASS wood per kg glass X=100 hand (1/0.0075)/1.4025: got 95.068, want 95.068 +/- 1e-06
+
+== 9b Thermal equalisation before the cooling rate starts (slab, fundamental mode, one-face a = thickness) ==
+     3 mm: tau    0.2 min; 3 tau =    0.5 min
+     6 mm: tau    0.7 min; 3 tau =    2.0 min
+    12 mm: tau    2.7 min; 3 tau =    8.1 min
+    25 mm: tau   11.7 min; 3 tau =   35.1 min
+    50 mm: tau   46.8 min; 3 tau =  140.4 min
+PASS tau_th 25 mm hand 4*6.25e-4/(9.8696*3.6075e-7): got 702.16, want 702.16 +/- 0.5
+
+== 6 Viscosity against temperature (Arrhenius fit to Wikipedia points, valid 500-900 C only) ==
+  log10 eta(poise) = -15.311 + 22667/T[K]
+   at 900 C: fit 4.011  source 4.0
+PASS fit at 900 C: got 4.0109, want 4 +/- 0.12
+   at 700 C: fit 7.982  source 8.0
+PASS fit at 700 C: got 7.9819, want 8 +/- 0.12
+   at 500 C: fit 14.007  source 14.0
+PASS fit at 500 C: got 14.007, want 14 +/- 0.12
+   working         log10 eta  4.00 poise ->  900.7 C (fit)
+   softening       log10 eta  7.65 poise ->  714.1 C (fit)
+   annealing       log10 eta 13.40 poise ->  516.4 C (fit)
+   strain          log10 eta 14.50 poise ->  487.2 C (fit)
+   annealing_wiki  log10 eta 14.00 poise ->  500.2 C (fit)
+PASS softening point from fit (hand: B/(7.65-A)-273.15): got 714.07, want 714.07 +/- 1e-09
+   decade per K at 600 C: 0.0297 log10 units per K -> factor 10 in viscosity per 33.6 K
+PASS K per decade at 600 C: got 33.634, want 33.634 +/- 1e-09
+   T C : eta (Pa s)  [fit; extrapolate below 500 or above 900 C at your own risk]
+    500 :   1.02e+13
+    520 :   1.85e+12
+    550 :   1.68e+11
+    600 :   4.46e+09
+    650 :   1.75e+08
+    700 :   9.59e+06
+    750 :   6.98e+05
+    800 :   6.48e+04
+    850 :   7.43e+03
+    900 :   1.03e+03
+   Maxwell tau = eta/G at 487 C: 1.06e+03 s (15 min = 0.8 tau)
+   Maxwell tau = eta/G at 516 C: 84.3 s (15 min = 10.7 tau)
+   Maxwell tau = eta/G at 500 C: 336 s (15 min = 2.7 tau)
+PASS tau at annealing point (hand 10^12.4/29.8e9): got 84.291, want 84.3 +/- 0.2
+   soak needed to cut stress to 5 % (3.0 tau) at offsets from the annealing point (viscosity fit):
+      +20 K ( 536.4 C): tau      16.5 s -> 3 tau =     0.823 min
+       +0 K ( 516.4 C): tau      84.3 s -> 3 tau =      4.21 min
+      -14 K ( 502.4 C): tau       278 s -> 3 tau =      13.9 min
+      -28 K ( 488.4 C): tau       958 s -> 3 tau =      47.9 min
+      -42 K ( 474.4 C): tau  3.46e+03 s -> 3 tau =       173 min
+      -56 K ( 460.4 C): tau  1.31e+04 s -> 3 tau =       656 min
+
+== 7 Slumping: viscous beam sag under own weight ==
+PASS closed form vs numeric 3 mm x 150 mm at 1e9 Pa s: got 7.2425e-05, want 7.2425e-05 +/- 7.2425390625e-08
+PASS closed form vs numeric 6 mm x 300 mm at 1e10 Pa s: got 2.897e-05, want 2.897e-05 +/- 2.8970156250000002e-08
+  3 mm window glass spanning a 150 mm gap: centre sag rate and time to sag 20 mm
+   550 C eta  1.68e+11 Pa s:   0.00043 mm/s =    0.0258 mm/min; 20 mm in      775.1 min
+   600 C eta  4.46e+09 Pa s:   0.01623 mm/s =     0.974 mm/min; 20 mm in      20.53 min
+   625 C eta  8.45e+08 Pa s:    0.0857 mm/s =     5.142 mm/min; 20 mm in      3.889 min
+   650 C eta  1.75e+08 Pa s:    0.4135 mm/s =     24.81 mm/min; 20 mm in     0.8062 min
+   675 C eta  3.94e+07 Pa s:     1.836 mm/s =     110.2 mm/min; 20 mm in     0.1816 min
+   700 C eta  9.59e+06 Pa s:     7.551 mm/s =     453.1 mm/min; 20 mm in    0.04414 min
+   725 C eta   2.5e+06 Pa s:     28.93 mm/s =      1736 mm/min; 20 mm in    0.01152 min
+   750 C eta  6.98e+05 Pa s:     103.8 mm/s =      6230 mm/min; 20 mm in   0.003211 min
+   850 C eta  7.43e+03 Pa s:      9746 mm/s = 5.847e+05 mm/min; 20 mm in   3.42e-05 min
+  at the softening viscosity (10^6.65 Pa s) the same 3 mm span sags 973 mm/min
+PASS sag rate formula scaling: doubling span -> x16: got 16, want 16 +/- 1e-09
+PASS sag rate formula scaling: doubling thickness -> /4: got 0.25, want 0.25 +/- 1e-09
+  Viscous sintering (Frenkel) of cullet chips: t ~ 3 eta r / (2 gamma) -> neck closure order; gamma = 0.3 N/m
+   chip radius 1.0 mm at 700 C:       799 min
+   chip radius 1.0 mm at 750 C:      58.1 min
+   chip radius 1.0 mm at 800 C:       5.4 min
+   chip radius 1.0 mm at 850 C:     0.619 min
+   chip radius 3.0 mm at 700 C:   2.4e+03 min
+   chip radius 3.0 mm at 750 C:       174 min
+   chip radius 3.0 mm at 800 C:      16.2 min
+   chip radius 3.0 mm at 850 C:      1.86 min
+PASS sintering time hand: 3*1e6*1e-3/(2*0.3): got 5000, want 5000 +/- 1e-09
+
+== 8 Bubble rise (fining) ==
+PASS free-surface / Stokes ratio: got 1.5, want 1.5 +/- 1e-09
+PASS Stokes hand: d=0.5 mm eta=50: 2*(2.5e-4)^2*2520*9.81/(9*50): got 6.867e-06, want 6.867e-06 +/- 1e-12
+  hours for a bubble to rise 0.10 m (shallow melt) -- rigid (slow) / free-surface (fast)
+  eta Pa s :  d=0.1mm      0.2mm       0.5mm       1 mm
+      10     20.23/ 13.48     5.06/  3.37     0.81/  0.54     0.20/  0.13
+      30     60.68/ 40.45    15.17/ 10.11     2.43/  1.62     0.61/  0.40
+     100    202.26/134.84    50.56/ 33.71     8.09/  5.39     2.02/  1.35
+     300    606.77/404.51   151.69/101.13    24.27/ 16.18     6.07/  4.05
+    1000   2022.56/1348.37   505.64/337.09    80.90/ 53.93    20.23/ 13.48
+PASS rise time 0.1 mm bubble, eta 100, 0.10 m, rigid (hand): got 202.26, want 202.26 +/- 1e-06
+  scaling: time ~ eta / d^2 / (1/depth)
+  smallest bubble (mm diameter) that clears 0.10 m in 12 h (rigid): eta 30: 0.225, 100: 0.411, 300: 0.711
+PASS d_need round trip (rises 0.10 m in 12 h): got 12, want 12 +/- 1e-06
+  sand grain 0.3 mm diameter (density 2650) sinking in melt eta 100: 0.06 um/s (slow; stirring not possible, so grain size is the control)
+
+== 9 Annealing and cooling schedules ==
+  diffusivity kappa = k/(rho cp) = 3.61e-07 m2/s (range 0.7-1.3 W/m/K -> 2.5e-07-4.7e-07)
+PASS kappa hand 1.0/(2520*1100): got 3.6075e-07, want 3.607e-07 +/- 5e-10
+  E alpha/(1-nu) = 0.831 MPa per K; surface stress for centre-to-surface difference dT: sigma = (2/3) * that * dT
+PASS E alpha/(1-nu) (hand 72e9*9e-6/0.78): got 8.3077e+05, want 8.3077e+05 +/- 1.0
+  stress-optical: 1 MPa gives 2.5 nm retardation per mm... check: 2.50 nm per mm of path
+PASS retardation nm per mm per MPa (2.5 Brewster): got 2.5, want 2.5 +/- 1e-09
+  permanent-stress target 1 MPa (about 2.5 nm/mm retardation) and 2 MPa; a = half thickness if both faces cool, a = full thickness if one face is on a shelf
+  thickness mm | rate K/h two-face (1 MPa)  | one-face (1 MPa) | one-face (2 MPa) | time 540 -> 440 C one-face 1 MPa (h)
+       3       |     2084.3                 |     521.1        |    1042.2        |    0.19
+       6       |      521.1                 |     130.3        |     260.5        |    0.77
+      12       |      130.3                 |      32.6        |      65.1        |    3.07
+      25       |       30.0                 |       7.5        |      15.0        |   13.33
+      50       |        7.5                 |       1.9        |       3.8        |   53.31
+PASS rate 12 mm one-face 1 MPa (hand: dT=1/(0.6667*0.8308)=1.805 K; 3600*2*3.607e-7*1.805/0.012^2): got 32.568, want 32.562 +/- 0.1
+PASS rate scales as 1/t^2 (12 -> 24 mm): got 4, want 4 +/- 1e-09
+  below the strain point (stresses temporary): allowed centre-surface difference for 5 MPa: 9.0 K ; for 40 MPa fresh strength: 72.2 K
+  thickness mm | max safe rate (K/h) either direction, one-face, 5 MPa (heating up or cooling down in the elastic range)
+       3       |    2605.4
+       6       |     651.4
+      12       |     162.8
+      25       |      37.5
+      50       |       9.4
+  sudden surface chill of cold glass: dT_crit = sigma(1-nu)/(E alpha) = 48 K at 40 MPa; 6.0 K at 5 MPa (flawed)
+PASS sudden chill dT 40 MPa (hand 40e6*0.78/(72e9*9e-6)): got 48.148, want 48.148 +/- 1e-06
+  Whole-cycle time for a one-face slab: anneal soak 1 h + controlled range (anneal -> strain -100 K) + elastic range at 5 MPa-limited rate to 20 C
+    3 mm one-face:     1.4 h  (sets-of-two-faces: 0.4 from rates /4 for each stage not shown)
+    6 mm one-face:     2.5 h  (sets-of-two-faces: 1.5 from rates /4 for each stage not shown)
+   12 mm one-face:     6.8 h  (sets-of-two-faces: 5.8 from rates /4 for each stage not shown)
+   25 mm one-face:    26.3 h  (sets-of-two-faces: 25.3 from rates /4 for each stage not shown)
+   50 mm one-face:   102.3 h  (sets-of-two-faces: 101.3 from rates /4 for each stage not shown)
+PASS cycle 12 mm hand-sum: got 6.834, want 6.834 +/- 1e-09
+
+  Seam/compatibility stress for two glasses with CTE difference d_alpha (full-strength build-up from strain point 480 C to 20 C):
+   d_alpha    1 x1e-7 /K:    4.2 MPa; retardation across 1 mm of seam path 10.6 nm
+   d_alpha    2 x1e-7 /K:    8.5 MPa; retardation across 1 mm of seam path 21.2 nm
+   d_alpha    3 x1e-7 /K:   12.7 MPa; retardation across 1 mm of seam path 31.8 nm
+   d_alpha    5 x1e-7 /K:   21.2 MPa; retardation across 1 mm of seam path 53.1 nm
+   d_alpha   10 x1e-7 /K:   42.5 MPa; retardation across 1 mm of seam path 106.2 nm
+PASS mismatch stress at 1e-7 (hand 72e9*1e-7*460/0.78/1e6): got 4.2462, want 4.2462 +/- 1e-09
+  (a geometric factor 0.5-1 applies; thin-on-thick laminates differ; used as a ranking, not a failure limit)
+
+== 10 Identifying salvage glass by density (weigh in air and in water) ==
+  typical glass densities g/cm3: soda-lime 2.52 (Wikipedia); borosilicate about 2.2-2.3 and lead crystal about 2.9-3.1 (recalled; verify)
+   true 2.23: 100 g piece reads  55.16 g in water; a +/-0.5 g scale error gives density 2.255-2.205
+   true 2.23: 100 g piece reads  55.16 g in water; a +/-1.0 g scale error gives density 2.281-2.181
+   true 2.52: 100 g piece reads  60.32 g in water; a +/-0.5 g scale error gives density 2.552-2.489
+   true 2.52: 100 g piece reads  60.32 g in water; a +/-1.0 g scale error gives density 2.585-2.458
+   true 3.00: 100 g piece reads  66.67 g in water; a +/-0.5 g scale error gives density 3.046-2.956
+   true 3.00: 100 g piece reads  66.67 g in water; a +/-1.0 g scale error gives density 3.093-2.913
+PASS soda-lime 100 g piece water weight: got 60.317, want 60.317 +/- 0.001
+PASS density round trip: got 2.52, want 2.52 +/- 1e-09
+PASS minimum scale resolution to separate 2.23 and 2.52: dm for 0.145 g/cm3 half-gap at 100 g: got 2.4227, want 2.4227 +/- 1e-09
+   half-gap between borosilicate and soda-lime = density 2.375: an error of 2.42 g in the underwater reading moves 100 g across it
+
+== 11 Radiant heat from a furnace opening ==
+  blackbody 900 C: 107 kW/m2
+  blackbody 1150 C: 233 kW/m2
+PASS blackbody 1150 C (hand 5.67e-8*1423.15^4): got 2.326e+05, want 2.326e+05 +/- 1.0
+   150 x 150 mm hole at 1150 C, face-on, 0.5 m: 6.66 kW/m2 (sunshine about 1 kW/m2)
+   150 x 150 mm hole at 1150 C, face-on, 1.0 m: 1.67 kW/m2 (sunshine about 1 kW/m2)
+   150 x 150 mm hole at 1150 C, face-on, 2.0 m: 0.42 kW/m2 (sunshine about 1 kW/m2)
+   150 x 150 mm hole at 1150 C, face-on, 3.0 m: 0.19 kW/m2 (sunshine about 1 kW/m2)
+PASS flux at 1 m (hand): got 1665.9, want 1666.6 +/- 20.0
+   distance for 1.4 kW/m2 (assumed 'uncomfortable' level): 1.09 m
+   hole open fraction: a 50 x 50 mm peephole cuts the flux x0.111
+
+== 12 Cullet slump mould: whiting and shelf ==
+  whiting (CaCO3 dust) release layer decomposes only above about 800 C in a slow kiln; below that it is safe to 850 C (A04 lime chapter: stone 600-900 C)
+
+== 12b Sag-bar test: measure your own glass's viscosity offset against the reference fit ==
+  worked: 3 mm x 150 mm bar sags 5 mm in 10 min -> eta = 8.69e+09 Pa s
+PASS eta from sag (hand 0.0520833*24721.2*5.0625e-4/(9e-6*8.3333e-6)): got 8.691e+09, want 8.691e+09 +/- 86910468.75
+PASS round trip sag_rate(eta_from_sag): got 8.3333e-06, want 8.3333e-06 +/- 1e-12
+  reference glass reaches that viscosity at 590 C; if the kiln witness says the bar was at 640 C, this glass is +50 K stiffer than the reference, so shift every fixed point by that amount (approximation)
+PASS T_ref hand (22667/(10.939+15.311)-273.15): got 590.37, want 590.35 +/- 1.5
+  time for a 3 mm x 150 mm bar to sag 5 mm against viscosity:
+   eta  1.0e+07 Pa s:     0.0115 min  (reference temperature  699.2 C)
+   eta  1.0e+08 Pa s:      0.115 min  (reference temperature  659.2 C)
+   eta  1.0e+09 Pa s:       1.15 min  (reference temperature  622.4 C)
+   eta  1.0e+10 Pa s:       11.5 min  (reference temperature  588.4 C)
+   eta  1.0e+11 Pa s:        115 min  (reference temperature  556.8 C)
+  Witness anchors (A04 stage05 fixed points): reference glass viscosity and 3 mm x 150 mm bar sag time at zinc 419.5 C, aluminium 660.3 C, and a copper-free hot spot
+    419.5 C: eta   2.6e+16 Pa s; bar sags 5 mm in   2.99e+07 min
+    660.3 C: eta  9.39e+07 Pa s; bar sags 5 mm in      0.108 min
+PASS aluminium anchor eta (hand: 10^(-15.311+22667/933.45)/10): got 9.3864e+07, want 9.3764e+07 +/- 1877282.5497287652
+
+TOTAL FAILS: 0
