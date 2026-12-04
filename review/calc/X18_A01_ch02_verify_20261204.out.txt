@@ -1,0 +1,88 @@
+== 1. Well shock dose: what the CDC tables work out to ==
+  CDC dug 0.6 m x 3 m:     848 L, 1.66 L bleach = 1.96 L per 1,000 L; at 5.0 %: 98 mg/L
+  CDC dug 0.6 m x 3 m:     848 L, 1.66 L bleach = 1.96 L per 1,000 L; at 5.25 %: 103 mg/L
+  CDC dug 0.6 m x 3 m:     848 L, 1.66 L bleach = 1.96 L per 1,000 L; at 8.25 %: 161 mg/L
+  CDC dug 0.9 m x 3 m:    1909 L, 3.78 L bleach = 1.98 L per 1,000 L; at 5.0 %: 99 mg/L
+  CDC dug 0.9 m x 3 m:    1909 L, 3.78 L bleach = 1.98 L per 1,000 L; at 5.25 %: 104 mg/L
+  CDC dug 0.9 m x 3 m:    1909 L, 3.78 L bleach = 1.98 L per 1,000 L; at 8.25 %: 163 mg/L
+  CDC dug 1.2 m x 3 m:    3393 L, 6.62 L bleach = 1.95 L per 1,000 L; at 5.0 %: 98 mg/L
+  CDC dug 1.2 m x 3 m:    3393 L, 6.62 L bleach = 1.95 L per 1,000 L; at 5.25 %: 102 mg/L
+  CDC dug 1.2 m x 3 m:    3393 L, 6.62 L bleach = 1.95 L per 1,000 L; at 8.25 %: 161 mg/L
+  CDC dug 1.5 m x 3 m:    5301 L, 10.41 L bleach = 1.96 L per 1,000 L; at 5.0 %: 98 mg/L
+  CDC dug 1.5 m x 3 m:    5301 L, 10.41 L bleach = 1.96 L per 1,000 L; at 5.25 %: 103 mg/L
+  CDC dug 1.5 m x 3 m:    5301 L, 10.41 L bleach = 1.96 L per 1,000 L; at 8.25 %: 162 mg/L
+  CDC dug 0.9 m x 6 m:    3817 L, 7.56 L bleach = 1.98 L per 1,000 L; at 5.0 %: 99 mg/L
+  CDC dug 0.9 m x 6 m:    3817 L, 7.56 L bleach = 1.98 L per 1,000 L; at 5.25 %: 104 mg/L
+  CDC dug 0.9 m x 6 m:    3817 L, 7.56 L bleach = 1.98 L per 1,000 L; at 8.25 %: 163 mg/L
+  CDC dug 1.2 m x 6 m:    6786 L, 13.24 L bleach = 1.95 L per 1,000 L; at 5.0 %: 98 mg/L
+  CDC dug 1.2 m x 6 m:    6786 L, 13.24 L bleach = 1.95 L per 1,000 L; at 5.25 %: 102 mg/L
+  CDC dug 1.2 m x 6 m:    6786 L, 13.24 L bleach = 1.95 L per 1,000 L; at 8.25 %: 161 mg/L
+  CDC drilled 0.15 m x 3 m:      53 L, 0.118 L bleach = 2.23 L per 1,000 L; at 5.0 %: 111 mg/L
+  CDC drilled 0.15 m x 3 m:      53 L, 0.118 L bleach = 2.23 L per 1,000 L; at 5.25 %: 117 mg/L
+  CDC drilled 0.15 m x 3 m:      53 L, 0.118 L bleach = 2.23 L per 1,000 L; at 8.25 %: 184 mg/L
+  CDC drilled 0.1 m x 3 m:      24 L, 0.048 L bleach = 2.04 L per 1,000 L; at 5.0 %: 102 mg/L
+  CDC drilled 0.1 m x 3 m:      24 L, 0.048 L bleach = 2.04 L per 1,000 L; at 5.25 %: 107 mg/L
+  CDC drilled 0.1 m x 3 m:      24 L, 0.048 L bleach = 2.04 L per 1,000 L; at 8.25 %: 168 mg/L
+  CDC drilled 0.2 m x 3 m:      94 L, 0.177 L bleach = 1.88 L per 1,000 L; at 5.0 %: 94 mg/L
+  CDC drilled 0.2 m x 3 m:      94 L, 0.177 L bleach = 1.88 L per 1,000 L; at 5.25 %: 99 mg/L
+  CDC drilled 0.2 m x 3 m:      94 L, 0.177 L bleach = 1.88 L per 1,000 L; at 8.25 %: 155 mg/L
+  CDC drilled 0.15 m x 30 m:     530 L, 1.18 L bleach = 2.23 L per 1,000 L; at 5.0 %: 111 mg/L
+  CDC drilled 0.15 m x 30 m:     530 L, 1.18 L bleach = 2.23 L per 1,000 L; at 5.25 %: 117 mg/L
+  CDC drilled 0.15 m x 30 m:     530 L, 1.18 L bleach = 2.23 L per 1,000 L; at 8.25 %: 184 mg/L
+  -> CDC tables use about 2 L of bleach per 1,000 L (1.9 to 2.2 in the cells checked).
+  The chapter's old rule, 1 L of 5 % per 1,000 L, gives:
+ok   old rule mg/L: got 50, chapter/source 50 (tol 0.01)
+  New rule printed, 2 L of 5 % per 1,000 L:
+ok   new rule mg/L: got 100, chapter/source 100 (tol 0.01)
+== 2. Section 17 formula and worked examples at the new dose ==
+ok   785 x d x d x depth, 1.2 m x 2.0 m: got 2261, chapter/source 2260 (tol 1)
+ok   pi/4 form of the same: got 2262, chapter/source 2260 (tol 3)
+ok   5 % bleach, L: got 4.52, chapter/source 4.52 (tol 0.01)
+ok   plus one-tenth -> 5.0 L: got 4.972, chapter/source 5 (tol 0.05)
+ok   8.25 % bleach, L: got 2.739, chapter/source 2.74 (tol 0.01)
+ok   plus one-tenth -> 3.0 L: got 3.013, chapter/source 3 (tol 0.02)
+ok   15 cm casing, L per m: got 17.67, chapter/source 17.7 (tol 0.05)
+ok   40 m in 15 cm casing, L: got 706.9, chapter/source 710 (tol 5)
+ok   its dose of 5 %, L: got 1.414, chapter/source 1.4 (tol 0.03)
+ok   1.0 m x 3 m well, L: got 2355, chapter/source 2360 (tol 5)
+ok   its dose with one-tenth, L: got 5.181, chapter/source 5.2 (tol 0.05)
+ok   section 20: per 2 m of water in a 1.2 m well, L: got 4.972, chapter/source 5 (tol 0.05)
+ok   new rule vs CDC cell 1.2 m x 3 m (L): got 6.786, chapter/source 6.62 (tol 0.25)
+== 3. Ice for horses, by the formula on the Minnesota DNR weight page ==
+  15 cm clear ice:    791 kg allowable
+  20 cm clear ice:   1406 kg allowable
+  25 cm clear ice:   2197 kg allowable
+  30 cm clear ice:   3164 kg allowable
+  40 cm clear ice:   5625 kg allowable
+ok   SI form: kg = 3.5 x cm^2, coefficient: got 3.515, chapter/source 3.5 (tol 0.02)
+  assumed horse and light sled 1050 kg -> needs 17 cm; chapter prints 25 to 30 cm
+  assumed loaded team and sleigh 4100 kg -> needs 34 cm; chapter prints 40 cm or more
+ok   25 cm carries (kg): got 2197, chapter/source 2197 (tol 5)
+ok   40 cm carries (kg): got 5625, chapter/source 5624 (tol 10)
+== 4. Pipe string weight (section 14.5) ==
+ok   1-1/4 in sch 40, kg per m: got 3.378, chapter/source 3.38 (tol 0.01)
+ok   60 m of it, kg: got 202.7, chapter/source 203 (tol 1)
+ok   same from dimensions, kg per m: got 3.386, chapter/source 3.38 (tol 0.03)
+== 5. Suction lift (section 14.5) ==
+      0 m: 101.3 kPa, perfect column 10.33 m of water
+    650 m: 93.8 kPa, perfect column 9.56 m of water
+    700 m: 93.2 kPa, perfect column 9.50 m of water
+   1000 m: 89.9 kPa, perfect column 9.16 m of water
+ok   perfect column at 700 m: got 9.503, chapter/source 9.5 (tol 0.06)
+== 6. Hand-pump hours (section 5.6) and Sphere numbers ==
+ok   250 people x 20 L at 15 L/min, hours: got 5.556, chapter/source 5.6 (tol 0.05)
+ok   500 people x 15 L at 15 L/min, hours: got 8.333, chapter/source 8.3 (tol 0.05)
+ok   Sphere (older edition): 500 x 15 L at 16.6 L/min, hours: got 7.53, chapter/source 7.5 (tol 0.05)
+== 7. Roof catch (section 11.3) ==
+ok   100 m2 x 10 mm x 0.8: got 800, chapter/source 800 (tol 0.1)
+ok   100 m2 x 250 mm x 0.8: got 2e+04, chapter/source 20000 (tol 1)
+ok   100 m2 x 375 mm x 0.8: got 3e+04, chapter/source 30000 (tol 1)
+ok   TWDB example, US gal: got 997.4, chapter/source 1000 (tol 5)
+== 8. Snow (section 9.1, 9.2) ==
+ok   15 L water at 1 in 10, L snow: got 150, chapter/source 150 (tol 0.1)
+ok   15 L water at 1 in 15, L snow: got 225, chapter/source 225 (tol 0.1)
+== 9. Stored water container rinse (CDC), strength ==
+  1 tsp of 5 % bleach in 1 quart: 259 mg/L
+  1 tsp of 9 % bleach in 1 quart: 466 mg/L
+
+ALL CHECKS PASS

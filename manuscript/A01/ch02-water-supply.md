@@ -123,7 +123,7 @@ None of this is needed to start. Fill what you have first.
 | Healthy | 15 to 20 | Drinking, cooking and basic washing. Plan on 20 |
 | Comfortable | 40 to 60 | Laundry and bathing. Only with a close, plentiful source |
 
-The 2, 7 and 20 L levels are the same three used in chapter 1. The 15 L floor is the figure usually quoted from humanitarian standards `[UNVERIFIED]`.
+The 2, 7 and 20 L levels are the same three used in chapter 1. The 15 L floor is the Sphere humanitarian minimum for drinking, cooking and personal hygiene, with up to 20 L where the climate is harsh or many people are sick; the same standard gives 7.5 to 15 L as the total basic need (Sphere water supply standard, read Dec 2026).
 
 **A kit allowance is not a need.** Canadian household emergency guidance asks for a three-day kit of 2 L a person a day to drink plus 2 L for cooking and cleaning: 4 L a person a day. That is a storage target for a short outage. It is not a medical ration and not a long-term standard. Heat, hard work, illness, pregnancy, breast-feeding, infants, pets and sanitation all raise the need.
 
@@ -140,15 +140,19 @@ Four people need 112 L for seven days and 224 L for fourteen days at the same al
 
 ### 5.2 Animals
 
-Approximate daily needs `[UNVERIFIED]`; A02 holds the full table.
+Approximate daily needs; A02 holds the full table. The cattle, horse, pig and sheep rows are from the Ontario agriculture ministry factsheet "Water requirements of livestock" (January 2023, read Dec 2026). The goat figure is not in that factsheet and stays `[UNVERIFIED]`.
 
 | Animal | Litres a day | Planning figure used in this chapter |
 |---|---|---|
-| Cow | 40 to 80, more in milk or in heat | 60 |
-| Horse | 30 to 50 | 40 |
-| Pig | 10 to 20 | 15 |
-| Sheep or goat | 4 to 10 | 7 |
-| Hen | 0.2 to 0.3 | 0.3 |
+| Beef cow | 22 to 54 dry, 43 to 67 with a calf | 60 |
+| Dairy cow in milk | 70 to 155, rising with the milk she gives | 115 (not used in the examples: count her separately) |
+| Horse | 26 to 39 for a 450 kg horse, 39 to 59 for a 700 kg horse | 40 (50 for heavy horses) |
+| Pig | 7 to 10 for a fattening pig, 14 to 23 for a sow | 15 |
+| Sheep | 4 to 7, and 9 to 11 for a ewe with lambs | 7 |
+| Goat | as sheep `[UNVERIFIED]` | 7 |
+| Hen | 0.2 to 0.3 `[UNVERIFIED]`, more in heat | 0.3 (0.5 in heat) |
+
+Intake can rise by about half when the air is above 30 °C. The factsheet has no row for laying hens; for meat birds of 5 to 8 weeks it gives 345 to 470 L a day for 1,000 birds at 21 °C, which is 0.35 to 0.47 L a bird, and up to 0.77 L at 32 °C.
 
 A small farm's animals may need more water than its people. Livestock cannot live on snow alone through a cold winter. Plan to chop a water hole or draw water for them every day.
 
@@ -178,7 +182,7 @@ A litre weighs a kilogram. Carrying 80 L a day by hand over 500 m is real, tirin
 
 ### 5.6 A settlement
 
-Keep every household within about 500 m of a water point `[UNVERIFIED]`. Plan one hand pump for about **250 people** `[UNVERIFIED]`. The baseline text said 300 to 500, which assumed ideal conditions and no breakdowns: a pump that gives 15 L a minute must be worked 5.6 hours a day to give 250 people 20 L each, and 8.3 hours a day to give 500 people 15 L each, with no time lost between users. Expect queues and quarrels with fewer pumps than that. Two protected points are better than one, so that a single breakdown does not send everyone to the river.
+Keep every household within about 500 m of a water point, and keep the wait and filling time under 30 minutes. Plan one hand pump for about **250 people**. (Sphere targets, read Dec 2026: no more than 500 m, no more than 30 minutes, no more than 250 people to a tap or hand pump. An older edition of the same standard allowed 500 people to a hand pump giving 16.6 L a minute, 400 to an open well and 250 to a tap.) The baseline text said 300 to 500, which assumed ideal conditions and no breakdowns: a pump that gives 15 L a minute must be worked 5.6 hours a day to give 250 people 20 L each, and 8.3 hours a day to give 500 people 15 L each, with no time lost between users. Expect queues and quarrels with fewer pumps than that. Two protected points are better than one, so that a single breakdown does not send everyone to the river.
 
 ## 6. The first 24 hours: water inside the house
 
@@ -315,7 +319,7 @@ Water runs downhill and gathers in low places. Look for:
 | After a wildfire or ash fall | Ash, metals, chemicals in runoff | Settle and filter heavily. Prefer a deep well |
 | Roadside ditches, industrial sites, mines, tailings | Metals, fuel, de-icers, solvents | Avoid |
 
-**Fallout** is mostly dust. Water that was stored and covered before the event is the safest. Deep groundwater with a covered head is next. Settling, pouring off and filtering surface water removes much of the dust, but the dissolved part passes through, and boiling does nothing to it `[UNVERIFIED]`. Chapter 1 section 6.5 holds the protective rules.
+**Fallout** is mostly dust. Water that was stored and covered before the event is the safest. Deep groundwater with a covered head is next. Settling, pouring off and filtering surface water removes much of the dust, but the dissolved part passes through, and boiling does nothing to it. US public-health guidance for radiation emergencies says the same (CDC, read Dec 2026): boiling does not remove radioactive material; sealed bottled water and water already inside the house, in closed containers, the water heater and the toilet tank (not the bowl), is free of it; suspect tap water is still safe for washing the body and for cleaning; and if there is nothing else to drink, drink the suspect water sooner than go without. How much of the dust settling and filtering remove was not found in a source `[UNVERIFIED]`. Chapter 1 section 6.5 holds the protective rules.
 
 ### 8.5 Source safety check
 
@@ -342,7 +346,7 @@ SOURCE SAFETY CHECK              source ____________  date ______
 3. Add snow a little at a time and stir.
 4. Treat melted snow as surface water: label it B.
 
-Loose new snow gives about **1 litre of water for 10 litres of snow**. Very dry, cold snow gives less, perhaps 1 in 15 to 1 in 20 `[UNVERIFIED]`. Old packed snow and ice give more water for the same pot.
+Loose new snow gives about **1 litre of water for 10 to 15 litres of snow**. A US weather-service note records a winter average of 14 or 15 to 1 at one prairie station and about 10 or 11 to 1 in very cold weather and in the heaviest storms; the lightest snow falls in calm air at about −10 °C (NOAA Weather Prediction Center, read Dec 2026). Very light snow may give as little as 1 in 20 `[UNVERIFIED]`. Measure your own: melt one level bucket and see what it gives. Old packed snow and ice give more water for the same pot.
 
 ### 9.2 What melting costs
 
@@ -354,7 +358,7 @@ The figures are those of chapter 1 section 10.6. Turning 1 kg of snow at −20 �
 | Sheltered fire or poor stove | 15 % | 0.35 kg |
 | Closed stove, pot on top | 30 % | 0.18 kg |
 
-*Worked example.* A family that drinks and cooks with 15 L a day from snow needs about 150 L of loose snow (fifteen 10-litre buckets) and burns about 2.7 kg of wood a day on a closed stove, or 8 kg on an open fire. Supplying 80 L a day from snow would burn about 14 kg a day on the stove. A pot kept on a stove that is already heating the room costs little extra.
+*Worked example.* A family that drinks and cooks with 15 L a day from snow needs about 150 to 225 L of loose snow (fifteen to twenty-three 10-litre buckets) and burns about 2.7 kg of wood a day on a closed stove, or 8 kg on an open fire. Supplying 80 L a day from snow would burn about 14 kg a day on the stove. A pot kept on a stove that is already heating the room costs little extra.
 
 **Never plan livestock water or washing water from melted snow.** A protected well or spring with a lid and insulation, a covered ice hole, or stored water is the better winter answer.
 
@@ -366,10 +370,12 @@ Minimum thickness of clear, hard, blue ice, as in chapter 1 section 10.11:
 |---|---|
 | One person on foot | 15 cm |
 | Group in single file, 5 m apart | 20 cm |
-| One horse and light sled | 25 to 30 cm `[UNVERIFIED]` |
-| Loaded team and sleigh | 40 cm or more `[UNVERIFIED]` |
+| One horse and light sled | 25 to 30 cm |
+| Loaded team and sleigh, up to about 4 tonnes all told | 40 cm or more |
 
-White, grey or snow-covered ice is about half as strong: double every figure. Ice is thin over current, at inlets and outlets, near springs and beaver lodges, and after a thaw. Snow lying on ice keeps it thinner than bare ice nearby. Planned crossings: chapter 11.
+The first two rows are the Canadian Red Cross minimums (15 cm for walking or skating in small groups, 20 cm for larger groups; the same sheet gives 25 cm for snowmobiles). No published chart for horses was found. The horse rows were checked by calculation with the rule the Minnesota Department of Natural Resources prints for clear, solid ice (read Dec 2026): **safe load in kilograms = 3.5 × thickness in cm × thickness in cm.** That gives about 2,200 kg at 25 cm and 5,600 kg at 40 cm, against roughly 1,000 kg for a horse, sled and driver and 4,000 kg for a team with a loaded sleigh. Weigh or estimate a heavier load and work it out; never go under the table. **Grey ice is unsafe at any thickness: stay off it.**
+
+White or snow-covered ice is about half as strong: double every figure. Ice is thin over current, at inlets and outlets, near springs and beaver lodges, and after a thaw. Snow lying on ice keeps it thinner than bare ice nearby. Planned crossings: chapter 11.
 
 1. Two people go, roped, with ice picks round the neck and a pole carried crosswise.
 2. Chisel a test hole every few steps from the shore and measure the thickness with a stick that has a nail across the end to hook under the ice.
@@ -402,7 +408,7 @@ Rain is soft and low in salts, but roofs, gutters and tanks add dirt, droppings,
 |---|---|
 | Bare or factory-painted steel or aluminium, clay or concrete tile, glass | Drinking after treatment |
 | Asphalt shingles | Washing and animals. Oils and grit make it poor drinking water |
-| Lead flashing, copper with acid rain water, treated wood shakes, asbestos-cement sheet, any roof painted before about 1980 `[UNVERIFIED]` | Not for drinking |
+| Lead flashing, copper with acid rain water, treated wood shakes, asbestos-cement sheet, any roof painted before about 1990 (Health Canada, read Dec 2026: buildings put up before 1960 probably carry lead paint, and outside paint may contain lead up to 1990), any paint of unknown age | Not for drinking. The lead-flashing, copper, treated-wood and asbestos-cement entries were not checked against a source `[UNVERIFIED]` |
 
 ### 11.2 Building the catch
 
@@ -421,7 +427,7 @@ With no gutters at all, tie a clean tarpaulin or plastic sheet so that it slopes
 
 ### 11.3 How much a roof gives
 
-**Litres = roof area (m²) × rain (mm) × 0.8.** One millimetre of rain on one square metre is one litre. The 0.8 allows for splash, the first flush and evaporation `[UNVERIFIED]`. Measure the roof area as the ground it covers, not along the slope.
+**Litres = roof area (m²) × rain (mm) × 0.8.** One millimetre of rain on one square metre is one litre. The 0.8 allows for splash, the first flush and evaporation; a state water agency uses the same figure, "a collection efficiency of about 80 percent" (Texas Water Development Board, read Dec 2026). Measure the roof area as the ground it covers, not along the slope.
 
 | 100 m² roof | Catch |
 |---|---|
@@ -430,7 +436,7 @@ With no gutters at all, tie a clean tarpaulin or plastic sheet so that it slopes
 | 25 mm storm | 2,000 L |
 | A year of rain, central Alberta | 20,000 to 30,000 L |
 
-**Central Alberta.** Precipitation is about 400 to 550 mm a year `[UNVERIFIED]`, and a quarter to a third of it falls as snow, so the rain that a roof can catch is roughly 250 to 375 mm. The baseline text gave 30,000 to 45,000 L for a 100 m² roof by counting the snow as rain. That figure is corrected here. Much of the summer rain comes in a few thunderstorms.
+**Central Alberta.** Precipitation is about 400 to 550 mm a year (Environment Canada normals for 1971 to 2000, as tabled by Statistics Canada, read Dec 2026: Edmonton 483 mm, Calgary 413 mm), and a quarter to a third of it falls as snow `[UNVERIFIED]`, so the rain that a roof can catch is roughly 250 to 375 mm. The baseline text gave 30,000 to 45,000 L for a 100 m² roof by counting the snow as rain. That figure is corrected here. Much of the summer rain comes in a few thunderstorms.
 
 **In another region:** set out a straight-sided can in the open, measure the depth of each rain with a ruler, and keep the totals by month for a year.
 
@@ -495,7 +501,7 @@ Hydraulic rams, windmill pumps and water wheels: A05. Hand pumps and rope pumps:
 4. **Keep it away from fuel, solvents, pesticides, latrines and manure.** Plastic lets vapours through into the water.
 5. **Draw with a tap, or with a long-handled dipper used for nothing else** and hung up clean. No hands and no cups in the water.
 6. **Label** each container with its letter, the date and the treatment.
-7. **Use the oldest first.** Clean, sealed, dark, treated water keeps about 6 to 12 months `[UNVERIFIED]`. Boil or treat again anything older than 3 to 6 months, and anything that smells or tastes wrong (chapter 3).
+7. **Use the oldest first, and replace stored water every six months** (CDC emergency water storage guidance, read Dec 2026, which also gives 10 to 21 °C as the storage temperature and says to keep containers out of direct sun and away from fuel and pesticides). If it cannot be replaced, boil or treat again anything older than six months, and anything that smells or tastes wrong (chapter 3).
 8. **Freezing:** water grows by about 9 % when it freezes. Leave one-tenth of every container empty. Frozen water is a reserve that thaws by the stove.
 9. **Infants:** make each feed fresh with water that has been boiled and cooled under a cover. Never use water that might carry nitrate (wells near fertiliser, manure or feedlots): boiling makes nitrate stronger, not weaker.
 10. **Wash hands before touching storage, taps and dippers.** When children keep getting sick, fix the handling before blaming the source.
@@ -562,7 +568,7 @@ This test is a rough guide. The fuller method is in A06.
 - **A pump that sucks from the surface cannot lift water more than about 5 to 6 m** at central Alberta's elevation. Air pressure at 700 m would hold up a column of about 9.5 m in a perfect pump, and real pumps manage much less. If the water stands deeper than that, the cylinder must go down the well.
 - **The old electric pump** is usually best left where it is, with a bailer or a narrow hand pump lowered beside it if the casing allows.
 
-**Pulling a pump is heavy, slow and dangerous.** Sixty metres of 32 mm iron pipe weighs roughly 200 kg, and the pump and wire add 30 to 40 kg `[UNVERIFIED]`. A rusted string may stick and need two or three times its weight to start it. If the estimate is more than your gear can safely lift, leave it in place.
+**Pulling a pump is heavy, slow and dangerous.** Sixty metres of 32 mm (1¼ inch) standard-weight steel pipe weighs about 200 kg empty (3.4 kg a metre, from the standard pipe table, read Dec 2026), and the pump and wire add 30 to 40 kg `[UNVERIFIED]`. Water standing in the pipe above the well's water level adds about 1 kg a metre until it drains. A rusted string may stick and need two or three times its weight to start it. If the estimate is more than your gear can safely lift, leave it in place.
 
 If it must be pulled, build a lifting tripod (figure 2.7):
 
@@ -657,19 +663,19 @@ Do this after building, repairing or opening a well, after a flood, after a dead
 1. **Work out the volume of water in the well.**
    **Litres = 785 × diameter × diameter × depth of water** (both in metres).
    A 15 cm drilled casing holds about 17.7 L per metre of water.
-2. **Work out the dose.** Use 1 L of plain unscented 5 % bleach for every 1,000 L of water. That gives about 50 mg of chlorine per litre, the usual shock strength `[UNVERIFIED]`.
-   **Bleach (L) = litres of water ÷ 1,000 × (5 ÷ strength on the label).**
+2. **Work out the dose.** Use **2 L of plain unscented 5 % bleach for every 1,000 L of water.** That gives about 100 mg of chlorine per litre, the strength the US CDC well-disinfection tables are worked out for ("more than 100 mg/L", bleach of 5 to 9 %; read Dec 2026). The earlier drafts of this chapter printed half this dose; use this one.
+   **Bleach (L) = litres of water ÷ 1,000 × 2 × (5 ÷ strength on the label).**
    Add one-tenth for the walls and the pump.
 3. Mix the bleach into a bucket of water. Wear gloves and keep it out of your eyes.
 4. Pour it in so that it washes down the whole inside of the lining or casing. Brush the lining of a dug well from the top down. Wet the pump parts with it.
 5. Circulate: bail or pump for a few minutes and pour the water back down the sides. **Do not drink it.**
-6. Cover the well and let it stand for at least 12 hours.
+6. Cover the well and let it stand for at least 12 hours (the same CDC page).
 7. Pump or bail to waste until the chlorine smell has gone. Run the waste onto bare ground, away from streams, ponds, gardens and trees: chlorine kills fish and plants.
-8. Boil all drinking water from the well for several days afterwards, and watch for illness. If the water turns cloudy or smelly again after rain, the seal is letting surface water in: go back to section 16.
+8. Boil all drinking water from the well afterwards, and watch for illness. Where a laboratory exists, the CDC rule is to keep boiling until a sample taken 7 to 10 days after the treatment is free of coliform bacteria, and to treat again if it is not. Where none exists, keep boiling for at least those 10 days. If the water turns cloudy or smelly again after rain, the seal is letting surface water in: go back to section 16.
 
-*Worked example.* A dug well lined with rings 1.2 m across has 2.0 m of water in it. Volume: 785 × 1.2 × 1.2 × 2.0 = 2,260 L. Dose of 5 % bleach: 2.26 L, plus one-tenth = **2.5 L**. With 8.25 % bleach: 2.26 × 5 ÷ 8.25 = 1.37 L, plus one-tenth = **1.5 L**. A drilled well with 40 m of water in a 15 cm casing holds about 710 L and needs 0.7 L of 5 % bleach, plus 0.1 to 0.2 L for the pipe and pump.
+*Worked example.* A dug well lined with rings 1.2 m across has 2.0 m of water in it. Volume: 785 × 1.2 × 1.2 × 2.0 = 2,260 L. Dose of 5 % bleach: 2.26 × 2 = 4.52 L, plus one-tenth = **5.0 L**. With 8.25 % bleach: 4.52 × 5 ÷ 8.25 = 2.74 L, plus one-tenth = **3.0 L**. A drilled well with 40 m of water in a 15 cm casing holds about 710 L and needs 1.4 L of 5 % bleach, plus 0.2 L for the pipe and pump.
 
-A well 1.0 m across with 3 m of water holds about 2,360 L and also takes about 2.5 L.
+A well 1.0 m across with 3 m of water holds about 2,360 L and takes about 5.2 L.
 
 ## 18. Protecting a spring
 
@@ -698,7 +704,7 @@ Five people, six hens and one cow, in October, on a farm with a dug well 1.2 m a
 2. **Source.** The recovery test gives 113 L an hour. Ten hours of drawing would give about 1,130 L a day on paper, far more than 162 L, so the well is enough. A backup is still chosen: the creek 400 m away, labelled B.
 3. **Lifting.** A 100 mm bailer lifts 11.8 L a trip. The winter need of 97 L takes 9 trips a day. A windlass over the well is built in the first week and a hand pump is put on the salvage list.
 4. **Reserve.** Seven days of winter need is 97 × 7 = about 680 L: four 200 L barrels, each filled nine-tenths full, standing in the porch packed in straw bales. One day's drinking and cooking water stays in the kitchen.
-5. **Protection.** The well is 45 m uphill of the barn and 50 m from the latrine, in clay: acceptable. The lid is rebuilt to lock, the apron is patched, the fence is mended, and the well is shocked with 2.5 L of 5 % bleach for each 2 m of water in it.
+5. **Protection.** The well is 45 m uphill of the barn and 50 m from the latrine, in clay: acceptable. The lid is rebuilt to lock, the apron is patched, the fence is mended, and the well is shocked with 5 L of 5 % bleach for each 2 m of water in it.
 6. **Records.** A source card for the well and one for the creek, a stock line each Sunday, the well level on the first of each month.
 
 ## 21. Inspection and tests
@@ -877,7 +883,7 @@ End = start + received + released from hold − used − lost − newly held. Ta
 | Depth of water (m) | ____ |
 | Litres = 785 × diameter × diameter × depth | ____ |
 | Bleach strength on the label (%) | ____ |
-| Dose (L) = litres ÷ 1,000 × (5 ÷ strength) | ____ |
+| Dose (L) = litres ÷ 1,000 × 2 × (5 ÷ strength) | ____ |
 | Add one-tenth | ____ |
 | Date shocked, date flushed, smell gone? | ____ / ____ / ____ |
 
@@ -920,26 +926,37 @@ Plain descriptions for the illustrator.
 - New clear ice 10 cm on foot from a US state chart (V-006). This chapter prints 15 cm, which is above it.
 - A toilet at least 30 m from a water source (V-019). The 60 m figure for sand and gravel is not confirmed.
 
+The chapter's own script, `manuscript/A01/calc/ch02_water_supply_checks.py`, still holds the old shock dose in its section 17 checks; the verifier's script holds the corrected ones.
+
 **Stated by the development source file as read from official pages on 2026-12-02, not re-read in this run:** the Canadian household kit allowance of 2 L plus 2 L a person a day.
 
-**`[UNVERIFIED]` items for the verifier, most safety-critical first:**
+**Checked by the verifier task on 2026-12-04 (X18 run 3; entries V-021 to V-032 in `registers/VERIFICATION-LOG.md`; arithmetic in `review/calc/X18_A01_ch02_verify_20261204.py`). Text corrected where marked:**
 
-1. Well shock dose: 1 L of 5 % bleach per 1,000 L (about 50 mg/L) and 12 hours standing (section 17).
-2. Ice for a horse and sled (25 to 30 cm) and a loaded team (40 cm) (section 9.3). Same open item as chapter 1.
-3. Rope and lifting figures: weight of a pipe string, safe load of 12 mm manila, friction loss in the tackle, 20 kg sustained pull on a crank (section 14.5).
-4. Suction lift of 5 to 6 m at 650 to 1,000 m elevation: supported by calculation of the theoretical limit only (section 14.5).
-5. Well and latrine separation of 60 m in sand or gravel (section 15.1).
-6. Fallout and water: how much settling and filtering remove (section 8.4).
-7. Storage life of treated water, 6 to 12 months, and re-treating after 3 to 6 months (section 13.2).
-8. People per hand pump (250), the 500 m distance and the 15 L floor, all remembered from humanitarian standards and not read (sections 5.1, 5.6).
-9. Animal water needs (section 5.2). A02 is the home.
-10. Water heater and house pipe volumes (section 6).
-11. Roof efficiency of 0.8, central Alberta precipitation of 400 to 550 mm and the snow share (section 11.3).
-12. Roofs unfit for drinking water, and the 1980 date for lead paint (section 11.1).
-13. Snow to water ratios; wood energy of 15 MJ per kg and the pot efficiencies (sections 9.1, 9.2). Same open items as chapter 1.
-14. Loaded walking speed of 3 km/h (section 12.1).
-15. Central Alberta groundwater chemistry and which lakes are salty (sections 8.1, 15.1).
-16. Digging rate, life of timber cribbing, rope-pump depth (sections 15.2, 15.4, 19).
+- Well shock dose (section 17, section 20, form in section 25). **Corrected: doubled** to 2 L of 5 % bleach per 1,000 L, about 100 mg/L, the strength the CDC tables are calculated for. Standing time of at least 12 hours confirmed. Boiling until a clean test 7 to 10 days later added.
+- Ice (section 9.3). 15 cm and 20 cm confirmed against the Canadian Red Cross sheet. Horse rows confirmed by calculation only, with the Minnesota formula; "grey ice is unsafe" added.
+- Stored water (section 13.2). **Corrected:** replace every six months (CDC), in place of "keeps 6 to 12 months".
+- Fallout and water (section 8.4). Boiling does not remove radioactive material; water already in the house is clean; confirmed against CDC and added.
+- Sphere figures (sections 5.1, 5.6): 15 L, 500 m, 30 minutes, 250 people to a tap or hand pump confirmed from the Sphere interactive summary. The 2018 handbook text itself was not read.
+- Animal water (section 5.2). **Corrected** from the Ontario factsheet: beef and dairy cows separated, horse range widened, pig and sheep ranges adjusted.
+- Painted roofs (section 11.1). **Corrected** from 1980 to 1990 (Health Canada).
+- Roof efficiency of 0.8 confirmed (Texas Water Development Board). Annual precipitation confirmed for Edmonton and Calgary, 1971 to 2000 normals.
+- Pipe string weight confirmed: 3.4 kg a metre, 203 kg for 60 m.
+- Suction lift: the 9.5 m theoretical column at 700 m confirmed by calculation. The practical 5 to 6 m is not from a source.
+- Snow: 1 in 10 changed to 1 in 10 to 15 after a NOAA note; the worked example now gives a range.
+
+**`[UNVERIFIED]` items still open, most safety-critical first:**
+
+1. Rope and lifting figures: safe load of 12 mm manila, friction loss in the tackle, 20 kg sustained pull on a crank, weight of pump and wire (section 14.5). The OSHA sling-table page could not be read in the verifier's run. Until it is, treat the rope figure as an upper limit and use the thicker rope.
+2. Well and latrine separation of 60 m in sand or gravel (section 15.1). Not printed with a tag in the text; still unconfirmed.
+3. Fallout: how much of the dust settling and filtering remove (section 8.4).
+4. Goat and laying-hen water needs (section 5.2). A02 is the home.
+5. Water heater and house pipe volumes (section 6).
+6. Share of central Alberta precipitation that falls as snow (section 11.3).
+7. Lead flashing, copper, treated wood and asbestos-cement roofs as unfit for drinking water (section 11.1).
+8. Very light snow at 1 in 20; wood energy of 15 MJ per kg and the pot efficiencies (sections 9.1, 9.2). Same open items as chapter 1.
+9. Loaded walking speed of 3 km/h (section 12.1).
+10. Central Alberta groundwater chemistry and which lakes are salty (sections 8.1, 15.1).
+11. Digging rate, life of timber cribbing, rope-pump depth (sections 15.2, 15.4, 19).
 
 **Changes made to the source text when folding it in** (the originals are untouched in `central-alberta-library/` and `development/core/`):
 
