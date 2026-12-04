@@ -37,13 +37,13 @@ FIRST HOUR CARD                                   date ____ time ____
 1. **Carbon monoxide kills without warning.** It has no smell. Never run a generator, vehicle, barbecue, camp stove or charcoal burner indoors or in an attached garage. Headache, nausea or drowsiness while anything is burning means everyone goes into fresh air now. Full method: chapter 6.
 2. **Gas smell (rotten eggs): no flame, no lighter, no switch, no phone.** Open doors and windows, leave, and shut the supply at the meter or tank only if you can do it without a spark. A quarter turn that puts the handle crosswise to the pipe closes it. Stay out until the smell is gone.
 3. **Never use a flame to test for gas** in a cellar, well, pit or mine. A flame is not a dependable test. Ventilate, use a rope and a second person outside, and do not enter if in doubt.
-4. **Downed power lines: assume they are live.** Stay at least 10 m away (about a bus length) `[UNVERIFIED]`. If a line touches a vehicle you are in, stay inside unless it is on fire. If you must get out, jump clear with both feet together and shuffle away with your feet touching.
+4. **Downed power lines: assume they are live.** Stay at least 10 m away (about a bus length; utility guidance, EPCOR, read 2026-12-04). If a line touches a vehicle you are in, stay inside unless it is on fire. If you must get out, jump clear with both feet together and shuffle away with your feet touching.
 5. **A fire bigger than a waste bin: leave and close the door behind you.** Smaller fires: water, or smother with a blanket, sand or soil. Never water on burning fat or oil.
 6. **Sealing a room and burning fuel never go together.** Sealing gaps is for fallout dust only. If anything is burning in the room, keep a vent open.
 7. **Cold injury adds up.** Do not "tough it out". Wet clothing in cold weather is an emergency.
 8. **Do not go onto ice** in the first 72 hours unless a life depends on it (section 10.11).
 9. **Treat all water** that did not come from a sealed bottle or a clean closed tank (section 7, hours 3 to 6).
-10. **Found food and drink:** do not use unlabelled or damaged containers, anything from a flooded store, or meat, dairy, eggs or leftovers from a refrigerator that has been warm for more than 4 hours `[UNVERIFIED]`. Throw away cans that bulge, leak or are creased deeply at the seam. A can that is dented but not bulging and not leaking is usually fine.
+10. **Found food and drink:** do not use unlabelled or damaged containers, anything from a flooded store, or meat, dairy, eggs or leftovers from a refrigerator that has been without power or ice for more than 4 hours, or that has been above 4 °C (US CDC, page dated 2025-11-24). Throw away anything flood water has touched unless the package is waterproof, and cans that bulge, leak, spurt or foam when opened, or are creased deeply at the seam. A can that is dented but not bulging and not leaking is usually fine.
 11. **Never mix household bleach with ammonia or acids.** The gas is poisonous.
 12. **Axes, saws and knives** injure many people in the days after a disaster. Work in daylight, with clear space, cutting away from the body.
 13. **No lone heroes.** Do not enter a burning or damaged building, cross unknown ice or travel at night to get it over with. Tell someone where you are going and when you will be back. A second casualty helps nobody.
@@ -234,20 +234,20 @@ Pencil check with no calculator: 7 hours 10 %, 49 hours (7 × 7) 1 %, 343 hours 
 
 **Most of the dose arrives early.** Of all the outdoor dose between hour 1 and day 14, about 68 % comes in the first 24 hours, 10 % in the second day, 5 % in the third and 16 % in the remaining eleven days. This is why the first day of shelter matters most.
 
-**How much wall or earth is enough.** A rough rule: each 140 kg of material per square metre between you and the fallout halves the radiation `[UNVERIFIED]`. The protection factor is the number of times the radiation is divided.
+**How much wall or earth is enough.** A rough rule: each 140 kg of material per square metre between you and the fallout halves the radiation. The rule agrees with the two halving thicknesses printed in the civil-defence handbook *Nuclear War Survival Skills* (Kearny, 1987): about 9 cm of packed earth and about 6.1 cm of concrete. For the other materials it is a calculation from their density `[UNVERIFIED]`. The protection factor is the number of times the radiation is divided.
 
 | Material | Thickness that halves it (cm) | Thickness for a factor of 10 (cm) | Factor from 30 cm |
 |---|---|---|---|
 | Concrete | 6.1 | 20 | 30 |
 | Brick | 7.8 | 26 | 15 |
-| Packed earth | 8.8 | 29 | 11 |
-| Water | 14 | 46 | 4.4 |
+| Packed earth | 9 | 30 | 10 |
+| Water | 14 | 47 | 4.4 |
 | Dry wood | 28 | 93 | 2.1 |
 | Loose snow | 140 | 465 | 1.2 |
 
-All rows `[UNVERIFIED]`: computed from the rough rule, not taken from a civil-defence table. Never count on a factor above 100. Doors, windows, corners and thin roofs leak. A room with only a few centimetres of wood overhead is not a shelter.
+The concrete and packed-earth rows are from the handbook named above (it adds: 45 cm of packed earth gives a factor of 32, and 90 cm about 1,000). Brick, water, wood and snow are computed from the rough rule and remain `[UNVERIFIED]`. Loose or dry earth is lighter than packed earth: pile it thicker. Unless you have built and measured the cover yourself, never count on a factor above 100. Doors, windows, corners and thin roofs leak. A room with only a few centimetres of wood overhead is not a shelter.
 
-*Worked example.* A family is in a basement with 30 cm of packed earth above the ceiling: factor about 11. If they shelter from hour 4 to hour 24, the outdoor dose in that period is 33 % of the hour-1-to-day-14 total. Divided by 11, they receive about 3 % of that total, plus whatever leaks in.
+*Worked example.* A family is in a basement with 30 cm of packed earth above the ceiling: factor about 10. If they shelter from hour 4 to hour 24, the outdoor dose in that period is 33 % of the hour-1-to-day-14 total. Divided by 10, they receive about 3 % of that total, plus whatever leaks in.
 
 **If the household owns a meter:** write each reading with the time, the place and whether it was indoors. To scale a reading back to the 1-hour rate, multiply by t^1.2. Example: 20 units per hour at 10 hours gives 20 × 15.8 = 317 units per hour at 1 hour, so expect about 3.0 at 48 hours and 1.3 at 96 hours. Use this to plan, not to declare anyone safe.
 
@@ -315,7 +315,7 @@ Copy this on paper and cross off each step. The order below is for cold weather.
 2. **Insulate from the floor.** Cold floors take heat faster than cold air. Put mattresses, cushions, cardboard or boughs under every person, at least 10 cm deep.
 3. **Shrink the space.** Hang blankets across doorways to make a room within a room. Hang a sheet or tarp at about 1.8 to 2.0 m to lower the ceiling: height is wasted heat. Cover windows with two layers of plastic or blanket.
 4. **Dress in layers** (section 9.1). Cover head, neck, hands and feet.
-5. **Heat safely.** Use only a heater made for indoor use or a properly vented wood stove (ch 6). Keep single-wall stoves and pipes 45 cm from anything that burns, or 15 cm behind a proper heat shield `[UNVERIFIED]`. Where any fuel burns, keep a gap of about 5 cm open to outside air. Keep a bucket of water or sand beside the heat source.
+5. **Heat safely.** Use only a heater made for indoor use or a properly vented wood stove (ch 6). Keep a stove that has no maker's clearance plate **90 cm** from anything that burns, on every side and above, and its single-wall pipe **45 cm**. Behind a sheet-metal shield stood off the wall on non-burning spacers, with a 2.5 cm air gap open at the top and bottom, these may come down to **30 cm** for the stove and **23 cm** for the pipe. The floor pad reaches 45 cm beyond the loading door and 30 cm beyond the other sides. A stove with a maker's plate is set by the plate. (US fire-code figures of 36, 18, 12 and 9 inches, as printed by Purdue Extension and the Maine State Fire Marshal; checked 2026-12-04. An earlier draft of this step printed 45 cm for the stove itself, which is too close.) Where any fuel burns, keep a gap of about 5 cm open to outside air. Keep a bucket of water or sand beside the heat source.
 6. **Wet clothes come off at once**, whatever the replacements look like.
 
 ### Hour 3 to 6: water
@@ -355,7 +355,7 @@ Copy this on paper and cross off each step. The order below is for cold weather.
 1. **Keep a watch all night**, changing every 2 hours (section 10.7). The watch tends the stove, looks for fire hazards, checks sleepers for carbon monoxide signs and for cold, keeps the vent open, checks the sick, and listens for people or animals approaching.
 2. **Sleep in shifts and share warmth.** Two people under one blanket are warmer than one. Do not sleep in sweat-damp clothes.
 3. **Eat something warm.** Hard work in the cold may need 3,000 to 4,000 kcal a day `[UNVERIFIED]`. Fat and sugar before bed help keep a sleeper warm.
-4. **Eat perishable food first:** refrigerator, then freezer, then cans and dry goods. A full freezer kept shut stays frozen about 48 hours, a half-full one about 24 hours `[UNVERIFIED]`. In a freezing winter, move frozen food outside in a lidded box under a tarp, where animals cannot get it.
+4. **Eat perishable food first:** refrigerator, then freezer, then cans and dry goods. A full freezer kept shut stays frozen about 48 hours, a half-full one about 24 hours; a shut refrigerator keeps food safe about 4 hours (US CDC, page dated 2025-11-24). Thawed food that still holds ice crystals, or is at 4 °C or colder, can be cooked or frozen again. In a freezing winter, move frozen food outside in a lidded box under a tarp, where animals cannot get it.
 5. **Burn no more fuel than needed.** In winter fuel is life.
 
 ### Hour 24 to 48: strengthen the base
@@ -470,12 +470,12 @@ Wind strips heat from skin. Wind chill is the still-air temperature that would c
 | Wind chill | Risk | Time to frostbite |
 |---|---|---|
 | Above −27 | Low for a dressed, dry person | |
-| −28 to −39 | Rising. Cover all skin | 10 to 30 minutes `[UNVERIFIED]` |
-| −40 to −47 | High | 5 to 10 minutes `[UNVERIFIED]` |
-| −48 to −54 | Very high | 2 to 5 minutes `[UNVERIFIED]` |
-| −55 and colder | Extreme. Stay in | Under 2 minutes `[UNVERIFIED]` |
+| −28 to −39 | Rising. Cover all skin | 10 to 30 minutes |
+| −40 to −47 | High | 5 to 10 minutes |
+| −48 to −54 | Very high | 2 to 5 minutes |
+| −55 and colder | Extreme. Stay in | Under 2 minutes |
 
-Wind chill reaches −27 when the air is −20 °C with a 10 km/h wind, or only −14 °C with a 50 km/h wind. It reaches −40 when the air is −31 °C at 10 km/h, or −23 °C at 50 km/h. Treat the times as a warning, not a promise, and keep up the face checks.
+Wind chill reaches −27 when the air is −20 °C with a 10 km/h wind, or only −14 °C with a 50 km/h wind. It reaches −40 when the air is −31 °C at 10 km/h, or −23 °C at 50 km/h. The times are those of Environment and Climate Change Canada (wind chill page modified 2025-12-16), which adds that in sustained wind over 50 km/h skin can freeze faster than shown. Treat the times as a warning, not a promise, and keep up the face checks.
 
 ### 10.2 How far away is the storm?
 
@@ -483,7 +483,7 @@ Count the seconds between the flash and the thunder. Sound travels about 343 m a
 
 *Worked example.* 12 seconds at 20 °C: 12 × 343 = 4.1 km.
 
-**Shelter rule** `[UNVERIFIED]`: if the count is under 30 seconds (about 10 km), go indoors or into a hard-topped vehicle, and stay 30 minutes after the last thunder. In the open with no shelter: off hilltops, away from lone trees, fences and water, crouch low on your pack.
+**Shelter rule:** if you can hear thunder at all, you are within striking distance. Go indoors (a closed building, not an open shed or porch) or into an all-metal, hard-topped vehicle at once, and stay at least 30 minutes after the last thunder. Use the count to tell whether the storm is coming or going, not to decide whether to shelter. In the open with no shelter: get to low ground (but watch for flooding), off hilltops and out of open fields where you are the tallest thing, away from lone trees, poles, wires, fences, machinery and water; in forest, go under a thick stand of small trees or bushes. (Environment and Climate Change Canada, lightning safety page dated 2026-06-08. It does not print the older rule of sheltering only when the count is under 30 seconds, so that rule has been dropped here.)
 
 For a suspected nuclear flash, do not count. Take cover and shelter (section 6.5).
 
@@ -558,7 +558,7 @@ Write one line for each essential and plan around the shortest.
 
 *Food example.* 60,000 kcal for four people: 6.0 days at 2,500 kcal each, 7.5 days at 2,000, 4.3 days at 3,500.
 
-**Melting snow costs fuel.** To turn 1 kg of snow at −20 °C into boiling water takes about 794 kJ. To melt it and warm it only to 20 °C takes about 460 kJ. With dry wood at 15 MJ per kg `[UNVERIFIED]`:
+**Melting snow costs fuel.** To turn 1 kg of snow at −20 °C into boiling water takes about 794 kJ. To melt it and warm it only to 20 °C takes about 460 kJ. With air-dry wood at 15 MJ per kg (FAO gives roughly 13 to 16 MJ per kg for wood at 12 to 20 % moisture; damp wood gives less, so allow up to a fifth more wood than the table):
 
 | Fire | Share of heat reaching the pot `[UNVERIFIED]` | Wood per litre boiled from −20 °C snow |
 |---|---|---|
@@ -620,7 +620,7 @@ Fire arrival time = distance to the fire ÷ fire speed.
 Your time = distance to safe ground ÷ your speed.
 **Margin = fire arrival time ÷ your time.**
 
-**Rule** `[UNVERIFIED]`: if the margin is 2 or more, go now. If it is less than 2, go to the best bare ground or water you can reach quickly, not to the farther, better place.
+**Rule** `[UNVERIFIED: a planning margin, not from a source]`: if the margin is 2 or more, go now. If it is less than 2, go to the best bare ground or water you can reach quickly, not to the farther, better place.
 
 | Fire is | Fire speed | Safe ground is | Your speed | Fire arrives in | You need | Margin | Action |
 |---|---|---|---|---|---|---|---|
@@ -628,8 +628,10 @@ Your time = distance to safe ground ÷ your speed.
 | 4 km | 6 km/h | 3 km | 4 km/h | 0.67 h | 0.75 h | 0.9 | Too tight |
 | 2 km | 3 km/h | 3 km | 2.5 km/h | 0.67 h | 1.20 h | 0.6 | Too tight: nearest refuge |
 | 8 km | 5 km/h | 3 km | 4 km/h | 1.60 h | 0.75 h | 2.1 | Go now |
+| 4 km | 12 km/h (grass, wind) | 1 km | 4 km/h | 0.33 h | 0.25 h | 1.3 | Too tight: nearest bare ground |
+| 6 km | 12 km/h (grass, wind) | 1 km | 4 km/h | 0.50 h | 0.25 h | 2.0 | Go now |
 
-You will rarely know the fire's speed. Use 3 km/h in light wind and 6 km/h in strong wind as planning figures `[UNVERIFIED]`, and leave earlier than the arithmetic says.
+You will rarely know the fire's speed. Plan on the worst the fuel can do: **6 km/h for a fire in the tops of conifer forest, and 12 km/h for a wind-driven fire in grass, stubble, brush or logging slash** (upper figures from Natural Resources Canada, fire behaviour page modified 2025-11-18). A grass fire 4 km away can arrive in 20 minutes, faster than anyone walks. A fire creeping on the forest floor is far slower, typically under 0.3 km/h, but can climb into the tops when the wind rises. Leave earlier than the arithmetic says.
 
 **How big must bare ground be?** Research for firefighters gives a separation from the flames of at least 4 times the flame height. This guards against radiant heat only, not against smoke or burning embers, and is no promise of survival.
 
@@ -644,7 +646,7 @@ Pick the refuge now, in daylight: a ploughed field, a gravel pit, a wide road ju
 
 ### 10.10 Stranded vehicle: how long will the fuel last?
 
-An idling engine burns about 0.8 to 1.5 L an hour `[UNVERIFIED]`. Ten minutes in each hour uses 3.2 to 6 L in 24 hours. A 40 L tank, with a quarter kept back for driving out, lasts 5 to 9 days on that schedule. Never idle in a garage or with the tailpipe in a drift.
+An idling car engine burns about 1 to 2 L an hour: about 1.1 L with nothing switched on (US Argonne National Laboratory), over 1.5 L for a 3-litre engine (Natural Resources Canada); the 2 L is an allowance for the heater fan, lights, cold and bigger engines, and a large truck burns more. Ten minutes in each hour uses 4 to 8 L in 24 hours. A 40 L tank, with a quarter kept back for driving out, lasts 4 to 7 days on that schedule. Never idle in a garage or with the tailpipe in a drift.
 
 ### 10.11 Ice
 
@@ -655,8 +657,8 @@ An idling engine burns about 0.8 to 1.5 L an hour `[UNVERIFIED]`. Ten minutes in
 | One person on foot | 15 cm | 10 cm is an absolute floor, for one unloaded person on known clear ice only. Do not plan on it |
 | Group in single file | 20 cm | At least 5 m between people |
 | Snowmobile | 25 cm | No heavy sled behind |
-| One horse and light sled | 25 to 30 cm | `[UNVERIFIED]` |
-| Loaded team and sleigh | 40 cm or more | `[UNVERIFIED]` |
+| One horse and light sled | 25 to 30 cm | `[UNVERIFIED]` No official horse table was found. Use 30 cm |
+| Loaded team and sleigh | 40 cm or more | `[UNVERIFIED]` As above. Hooves load the ice at points; keep animals walking and spaced |
 
 White, grey or snow ice is about half as strong: double every figure. Never trust ice over moving water, at inlets and outlets, near springs, bends, bridge piers or beaver lodges, after a thaw, or on a pond that has just been drawn down. Chisel a test hole every few steps. Carry two spikes on a cord round the neck to pull yourself out. Never go alone.
 
@@ -712,7 +714,7 @@ Pack one for each person even if you mean to stay. Pack in this order, so the mo
 A family of four: two adults, two children. It is 6 p.m. on 10 January. Power and phone are out. Outside it is −28 °C with a north-west wind of 20 km/h. The house has a wood stove with a good chimney, a 180 L water heater, a half-full freezer, about two cords of split wood and 30 L of bottled water. It has been dark since about 5 p.m. and will be until about 8:45 a.m.
 
 1. **First hour.** S.T.O.P. No gas smell. No lines down near the house. Wind chill from the table: −25 °C at 20 km/h is −37; −30 °C is −43. At −28 °C it is about **−40**: bare skin can freeze in minutes. Nobody goes out without full cover, and only in pairs.
-2. **Ranking.** Cold is the only hazard above band 3. One adult checks the stove: frost cleared from the chimney cap, pipe sound, 45 cm clear around it. The other closes the bedrooms, hangs blankets over the doorways of the kitchen and living room and lays mattresses on cardboard near the stove.
+2. **Ranking.** Cold is the only hazard above band 3. One adult checks the stove: frost cleared from the chimney cap, pipe sound, 90 cm clear around the stove and 45 cm around the pipe. The other closes the bedrooms, hangs blankets over the doorways of the kitchen and living room and lays mattresses on cardboard near the stove.
 3. **Water (hours 1 to 6).** Heater power off, inlet closed, 180 L drained into pots and jugs. The bathtub is filled only because the room will stay heated. Stock: 30 + 180 = **210 L**. At 7 L each, four people use 28 L a day: **7.5 days**. Drinking and cooking alone, at 3.5 L each: 15 days.
 4. **If the stock runs out:** 28 L a day from snow means about 280 L of loose snow (twenty-eight 10-litre buckets) and, on the closed stove, 28 × 0.18 = about **5 kg of wood a day**. Only the drinking share must be boiled. Clean stored water is not boiled again unless it smells wrong.
 5. **Food.** The freezer is half full: about 24 hours shut. In this cold the food goes outside in a lidded box under a tarp, and stays frozen. Refrigerator food is eaten first.
@@ -877,8 +879,9 @@ OUTBREAK: diarrhoea or fever in more than one person. The first 48 hours.
  5 FIND THE SOURCE: same meal? same water? same toilet? Stop using it now.
  6 DANGER: blood in the stool, stiff neck, fever more than 3 days, a baby or old
    person not drinking, no urine for 8 hours, confusion. Get the best care there is.
- 7 LAUNDRY of the sick: do not shake it. Boil 5 to 10 minutes, or soak in
-   disinfectant as in A03 ch 1 [UNVERIFIED]. Wash hands afterwards.
+ 7 LAUNDRY of the sick: do not shake it. Wash with soap, then soak 15 minutes
+   in 0.05 % bleach (A03 ch 1), or boil 10 minutes [boiling time UNVERIFIED].
+   Wash hands afterwards.
 ```
 
 ### Card 6: soil
@@ -1011,26 +1014,35 @@ Plain descriptions for the illustrator. Old figure numbers from the development 
 - New clear ice 10 cm on foot (Minnesota DNR); an earlier pass recorded the Canadian Red Cross figures of 15 cm alone, 20 cm group, 25 cm snowmobile. The table in section 10.11 is at or above both.
 - Potassium iodide protects only the thyroid and dosing is by age (FDA).
 
-**Supported only by search excerpts read on 2026-12-03 (full documents not read), as recorded in the development file:** the fallout decay rule and the 7–10 rule; the wind chill formula; the rise in frostbite risk below wind chill −27; the 4 × flame height separation.
+**Supported only by search excerpts read on 2026-12-03 (full documents not read), as recorded in the development file:** the fallout decay exponent of 1.2; the wind chill formula; the 4 × flame height separation.
 
-**`[UNVERIFIED]` items for the verifier, most safety-critical first:**
+**Checked by the verifier on 2026-12-04 (task X18, run 4; `registers/VERIFICATION-LOG.md` V-033 to V-044; arithmetic in `review/calc/X18_A01_ch01_verify_20261204.py`).** Pages were read through a summarising fetch tool, not in full by eye.
 
-1. Frostbite time bands by wind chill (section 10.1).
-2. Stove clearances of 45 cm, or 15 cm with a shield (section 7; home is ch 6).
-3. Shielding: 140 kg per square metre per halving, and the whole table built on it (section 6.5).
-4. Ice for a horse and sled (25 to 30 cm) and a loaded team (40 cm): no official figure found in the earlier pass.
-5. Refrigerator 4 hours, freezer 48 and 24 hours (sections 2 and 7).
-6. Downed power line distance of 10 m.
-7. The 30-second, 30-minute lightning rule.
-8. Wildfire margin rule of 2 and the planning fire speeds of 3 and 6 km/h.
-9. Magnetic declination for central Alberta, 12 to 15° east. An earlier pass found no value on the Natural Resources Canada page.
-10. Walking speeds in snow; the 0.7 kcal per kg per km coefficient and snow multipliers.
-11. Wood energy 15 MJ per kg and the pot efficiencies of 10, 15 and 30 %.
-12. Idle fuel flow of 0.8 to 1.5 L an hour.
-13. Stove wood use of 15 to 25 kg a day and the weight of a cord (1,300 to 2,400 kg).
-14. Energy need of 3,000 to 4,000 kcal a day for hard cold work.
-15. The 4-hour sleep block; wind at head height one third lower than mast height; the ±30 % on the wind observation bands.
-16. Oral rehydration recipe and laundry treatment on card 5: the home for both is A03 (ch 4 and ch 1). This card must match them once they are written.
+- Frostbite times by wind chill: confirmed as printed (Environment and Climate Change Canada). The wind chill table was recomputed and agrees with the formula; the formula itself was still not read in a primary source.
+- Stove clearances: **corrected.** The draft's 45 cm applies to the pipe only. A stove without a maker's plate needs 90 cm; behind a spaced sheet-metal shield 30 cm (stove) and 23 cm (pipe).
+- Fallout shielding: the halving thicknesses of packed earth (9 cm) and concrete (6.1 cm) confirmed from *Nuclear War Survival Skills*; the earth row changed from 8.8 to 9 cm and its factor from 11 to 10. That book also supports the seven-ten rule (1,000 falls to 100 in 7 hours and to 10 in 48 hours).
+- Refrigerator 4 hours, freezer 48 and 24 hours: confirmed (US CDC).
+- Downed line, 10 m: confirmed from a utility page already in the source cache (EPCOR).
+- Lightning: **corrected.** Shelter when thunder is heard at all; the 30-second count is no longer the trigger. 30 minutes after the last thunder confirmed.
+- Wildfire speeds: **corrected.** 3 and 6 km/h replaced by upper figures of 6 km/h (conifer crown fire) and 12 km/h (grass, brush, slash) from Natural Resources Canada.
+- Idling fuel: **corrected** from 0.8 to 1.5 L an hour to 1 to 2 L an hour; the tank now lasts 4 to 7 days, not 5 to 9.
+- Wood energy of 15 MJ per kg: within the FAO range of 13 to 16 for air-dry wood.
+- Laundry on card 5: now matches A03 ch 1 (wash, then 0.05 % bleach for 15 minutes).
+
+**`[UNVERIFIED]` items still open, most safety-critical first:**
+
+1. Ice for a horse and sled (25 to 30 cm) and a loaded team (40 cm). No official horse table was found in two runs. The figures pass Gold's formula (kg = 3.5 × cm²) with assumed loads of 1,100 kg and 3,500 kg, which is a starting point and not a confirmation.
+2. Shielding rows for brick, water, dry wood and snow: computed from the mass rule, not read in a source.
+3. Wildfire margin rule of 2: a planning margin with no source.
+4. Magnetic declination for central Alberta, 12 to 15° east. The NOAA calculator could not be fetched in the verifier's run.
+5. The wind chill formula in its metric form, and wind at head height one third lower than at mast height.
+6. Boiling time for the laundry of the sick (card 5); the home is A03 ch 1, where it is also open.
+7. Walking speeds in snow; the 0.7 kcal per kg per km coefficient and snow multipliers.
+8. Pot efficiencies of 10, 15 and 30 %.
+9. Stove wood use of 15 to 25 kg a day and the weight of a cord (1,300 to 2,400 kg).
+10. Energy need of 3,000 to 4,000 kcal a day for hard cold work (the source page could not be fetched).
+11. The 4-hour sleep block; the ±30 % on the wind observation bands.
+12. Oral rehydration recipe on card 5: the home is A03 ch 4. The card must match it once it is written.
 
 **Changes made to the source text when folding it in** (the originals are untouched in `central-alberta-library/` and `development/A01/`):
 
