@@ -1,0 +1,185 @@
+PASS C1 source example 18 DD F
+PASS C1 18 DD F = 10 DD C
+  mean 3 C: GDD0 3 GDD5 0
+  mean 5 C: GDD0 5 GDD5 0
+  mean 12 C: GDD0 12 GDD5 7
+PASS C1 GDD0-GDD5 equals 5 on any day with mean >=5
+
+C2 calibration of the illustrative climate (frost = screen Tmin <= 0 C)
+  last spring frost 0C: median May 23  75th pct May 31  90th pct Jun 08  sd 12.6 d
+  first fall frost 0C: median Sep 13  25th pct Sep 06  10th pct Aug 29  sd 11.3 d
+  frost-free period: mean 111 d, 10th pct 88, 25th pct 100, 90th 134
+  GDD base 5 C, May 1-Sep 30: mean 1136, 10th pct 935, sd 159
+  GDD base 0 C, May 1-Sep 30: mean 1888, 10th pct 1675
+  July mean 15.6 C, January mean -10.0 C, annual mean 2.8 C
+PASS C2 median last frost between May 10 and May 31 | May 23
+PASS C2 median first frost between Aug 28 and Sep 25 | Sep 13
+PASS C2 mean frost-free period 90-125 d | 111
+  late-frost tail: 25% risk is median+8.0 d, 10% risk is median+16.0 d  (Manitoba: about +8 d and >= +13 d)
+PASS C2 tail shape within a factor 1.6 of Manitoba (+8, +13)
+
+C3 [M]: 25% risk +8 d implies sd 11.9 d; the 10% risk then falls 15.2 d after the median (published: later than May 28 vs median about May 15 = +13 d or more)
+PASS C3 normal model reproduces +13 d or more at 10% | 15.2
+C4 requirements (GDD base 0 C from seeding) in the two cases:
+  Barley        source midpoint 1396   published-days anchor (81.2 d from May 15) 1123  ratio 0.80
+  Spring wheat  source midpoint 1602   published-days anchor (100.0 d from May 15) 1384  ratio 0.86
+  Oats          source midpoint 1610   published-days anchor (92.0 d from May 15) 1272  ratio 0.79
+  Flax          source midpoint 1702   published-days anchor (93.8 d from May 15) 1300  ratio 0.76
+PASS C4 anchored requirement is below the source requirement for every crop
+
+C4/C5 case S: median and 90th-percentile maturity date; P(mature + 7 d margin before first 0 C frost) / P(before first -2 C frost, no margin)
+  Barley        sow Apr 25: median Aug 14   90th Aug 27   not-by-Oct31  0.0%  safe   89% /  98%
+  Barley        sow May 5 : median Aug 18   90th Aug 31   not-by-Oct31  0.1%  safe   85% /  97%
+  Barley        sow May 15: median Aug 23   90th Sep 05   not-by-Oct31  0.1%  safe   78% /  95%
+  Barley        sow May 25: median Aug 30   90th Sep 13   not-by-Oct31  0.4%  safe   64% /  90%
+  Barley        sow Jun 5 : median Sep 10   90th Sep 28   not-by-Oct31  2.8%  safe   40% /  75%
+  Spring wheat  sow Apr 25: median Aug 29   90th Sep 17   not-by-Oct31  1.3%  safe   65% /  88%
+  Spring wheat  sow May 5 : median Sep 03   90th Sep 22   not-by-Oct31  2.1%  safe   56% /  83%
+  Spring wheat  sow May 15: median Sep 09   90th Oct 01   not-by-Oct31  3.9%  safe   43% /  74%
+  Spring wheat  sow May 25: median Sep 18   90th Oct 29   not-by-Oct31  9.7%  safe   27% /  58%
+  Spring wheat  sow Jun 5 : median Oct 05   90th >Oct 31  not-by-Oct31 28.0%  safe   10% /  32%
+  Oats          sow Apr 25: median Aug 30   90th Sep 18   not-by-Oct31  1.5%  safe   63% /  87%
+  Oats          sow May 5 : median Sep 04   90th Sep 23   not-by-Oct31  2.3%  safe   55% /  82%
+  Oats          sow May 15: median Sep 10   90th Oct 03   not-by-Oct31  4.5%  safe   41% /  73%
+  Oats          sow May 25: median Sep 19   90th >Oct 31  not-by-Oct31 10.7%  safe   25% /  56%
+  Oats          sow Jun 5 : median Oct 07   90th >Oct 31  not-by-Oct31 30.1%  safe    9% /  30%
+  Flax          sow Apr 25: median Sep 07   90th Oct 01   not-by-Oct31  4.6%  safe   48% /  76%
+  Flax          sow May 5 : median Sep 12   90th Oct 10   not-by-Oct31  6.6%  safe   39% /  69%
+  Flax          sow May 15: median Sep 19   90th >Oct 31  not-by-Oct31 11.9%  safe   26% /  56%
+  Flax          sow May 25: median Oct 01   90th >Oct 31  not-by-Oct31 24.8%  safe   13% /  38%
+  Flax          sow Jun 5 : median >Oct 31  90th >Oct 31  not-by-Oct31 52.5%  safe    4% /  16%
+
+C4/C5 case P: median and 90th-percentile maturity date; P(mature + 7 d margin before first 0 C frost) / P(before first -2 C frost, no margin)
+  Barley        sow Apr 25: median Jul 27   90th Aug 06   not-by-Oct31  0.0%  safe   99% / 100%
+  Barley        sow May 5 : median Jul 31   90th Aug 09   not-by-Oct31  0.0%  safe   98% / 100%
+  Barley        sow May 15: median Aug 04   90th Aug 13   not-by-Oct31  0.0%  safe   97% / 100%
+  Barley        sow May 25: median Aug 11   90th Aug 19   not-by-Oct31  0.0%  safe   94% / 100%
+  Barley        sow Jun 5 : median Aug 19   90th Aug 28   not-by-Oct31  0.0%  safe   86% /  98%
+  Spring wheat  sow Apr 25: median Aug 14   90th Aug 26   not-by-Oct31  0.0%  safe   89% /  98%
+  Spring wheat  sow May 5 : median Aug 17   90th Aug 30   not-by-Oct31  0.0%  safe   86% /  98%
+  Spring wheat  sow May 15: median Aug 23   90th Sep 04   not-by-Oct31  0.1%  safe   79% /  96%
+  Spring wheat  sow May 25: median Aug 30   90th Sep 12   not-by-Oct31  0.4%  safe   66% /  91%
+  Spring wheat  sow Jun 5 : median Sep 09   90th Sep 27   not-by-Oct31  2.3%  safe   43% /  77%
+  Oats          sow Apr 25: median Aug 06   90th Aug 17   not-by-Oct31  0.0%  safe   95% / 100%
+  Oats          sow May 5 : median Aug 10   90th Aug 20   not-by-Oct31  0.0%  safe   94% /  99%
+  Oats          sow May 15: median Aug 14   90th Aug 25   not-by-Oct31  0.0%  safe   90% /  99%
+  Oats          sow May 25: median Aug 21   90th Sep 01   not-by-Oct31  0.0%  safe   83% /  97%
+  Oats          sow Jun 5 : median Aug 30   90th Sep 12   not-by-Oct31  0.2%  safe   65% /  91%
+  Flax          sow Apr 25: median Aug 08   90th Aug 19   not-by-Oct31  0.0%  safe   94% /  99%
+  Flax          sow May 5 : median Aug 11   90th Aug 22   not-by-Oct31  0.0%  safe   92% /  99%
+  Flax          sow May 15: median Aug 16   90th Aug 27   not-by-Oct31  0.0%  safe   88% /  98%
+  Flax          sow May 25: median Aug 23   90th Sep 04   not-by-Oct31  0.1%  safe   79% /  96%
+  Flax          sow Jun 5 : median Sep 02   90th Sep 15   not-by-Oct31  0.5%  safe   59% /  88%
+PASS C4 case S: earlier sowing matures earlier for every crop
+PASS C5 case S: safe probability falls with later sowing (all crops)
+PASS C5 case S: barley safer than wheat at May 15
+PASS C4 case P: earlier sowing matures earlier for every crop
+PASS C5 case P: safe probability falls with later sowing (all crops)
+PASS C5 case P: barley safer than wheat at May 15
+PASS C5 anchored case is safer than source case for wheat May 15
+PASS C4 model reproduces its anchor
+
+C6 delay penalty: median maturity date moves how many days per day of sowing delay
+  case S Barley        Apr25->May15: 0.45 d/d   May15->Jun5: 0.86 d/d
+  case S Spring wheat  Apr25->May15: 0.55 d/d   May15->Jun5: 1.24 d/d
+  case S Oats          Apr25->May15: 0.55 d/d   May15->Jun5: 1.29 d/d
+  case S Flax          Apr25->May15: 0.60 d/d   May15->Jun5: 3.43 d/d
+  case P Barley        Apr25->May15: 0.40 d/d   May15->Jun5: 0.71 d/d
+  case P Spring wheat  Apr25->May15: 0.45 d/d   May15->Jun5: 0.81 d/d
+  case P Oats          Apr25->May15: 0.42 d/d   May15->Jun5: 0.74 d/d
+  case P Flax          Apr25->May15: 0.42 d/d   May15->Jun5: 0.79 d/d
+PASS C6 case S: late-sowing penalty exceeds early-sowing penalty (wheat)
+PASS C6 case S: early-sowing penalty below 1.0 (wheat)
+PASS C6 case P: late-sowing penalty exceeds early-sowing penalty (wheat)
+PASS C6 case P: early-sowing penalty below 1.0 (wheat)
+
+C7 base conversion in the simulation (wheat, sown May 15)
+  case S: 1602 GDD0 corresponds to 1013 GDD5 (sd 57) after 119 days
+  case P: 1384 GDD0 corresponds to 885 GDD5 (sd 44) after 101 days
+PASS C7 anchored wheat requirement in GDD5 is of the same order as the [M] 'about 1,200' | 885
+  season GDD5 May 1-Sep 30 in the model: mean 1136; [M] gives 1,347-1,860 for agro-Manitoba, so the model climate is cooler than Manitoba's cropland
+
+C8 insurance by spreading: fraction of seed area that matures before the first 0 C frost with 7 d margin
+  case S: wheat all May 15                           mean fraction 0.43  nothing mature  56.9%  under half  56.9%
+  case S: wheat 3 sowings May 5/15/25                mean fraction 0.42  nothing mature  43.7%  under half  56.9%
+  case S: half wheat + half barley, May 15           mean fraction 0.60  nothing mature  22.2%  under half  22.2%
+  case S: third each wheat, barley, oats, May 15     mean fraction 0.54  nothing mature  22.2%  under half  56.9%
+PASS C8 case S: mixing wheat with barley cuts total-failure years
+PASS C8 case S: three sowings of wheat do not raise total-failure years
+  case P: wheat all May 15                           mean fraction 0.79  nothing mature  20.7%  under half  20.7%
+  case P: wheat 3 sowings May 5/15/25                mean fraction 0.77  nothing mature  14.0%  under half  20.7%
+  case P: half wheat + half barley, May 15           mean fraction 0.88  nothing mature   2.9%  under half   2.9%
+  case P: third each wheat, barley, oats, May 15     mean fraction 0.89  nothing mature   2.9%  under half   9.9%
+PASS C8 case P: mixing wheat with barley cuts total-failure years
+PASS C8 case P: three sowings of wheat do not raise total-failure years
+
+C9 days to sow an area, then the late-plot penalty
+  0.5 ha at 0.35 ha/day (ASSUMED sow and harrow rate): 1.4 working days; last plot is 0.4 d later than first
+  2.0 ha at 0.35 ha/day (ASSUMED sow and harrow rate): 5.7 working days; last plot is 4.7 d later than first
+  5.0 ha at 0.35 ha/day (ASSUMED sow and harrow rate): 14.3 working days; last plot is 13.3 d later than first
+  5.0 ha at 0.8 ha/day (ASSUMED sow and harrow rate): 6.2 working days; last plot is 5.2 d later than first
+PASS C9 5 ha at 0.35 ha/day takes about 14 working days
+  case S: wheat first plot May 5 safe 56% ; last plot May 19 safe 37% (loss 20 points)
+PASS C9 case S: last plot no safer than first
+  case P: wheat first plot May 5 safe 86% ; last plot May 19 safe 75% (loss 11 points)
+PASS C9 case P: last plot no safer than first
+
+C10a potato tops frost exposure after emergence (damaging threshold Vol02: -1 C; GDD base 7 C to emergence ASSUMED); window ends Jul 1
+  needs 100 GDD7: plant May 5: mean emergence Jun 07, P(tops hit by a -1 C frost, emergence to Jul 1) 2.6%
+  needs 100 GDD7: plant May 15: mean emergence Jun 10, P(tops hit by a -1 C frost, emergence to Jul 1) 1.5%
+  needs 100 GDD7: plant May 25: mean emergence Jun 14, P(tops hit by a -1 C frost, emergence to Jul 1) 0.7%
+  needs 150 GDD7: plant May 5: mean emergence Jun 15, P(tops hit by a -1 C frost, emergence to Jul 1) 0.5%
+  needs 150 GDD7: plant May 15: mean emergence Jun 18, P(tops hit by a -1 C frost, emergence to Jul 1) 0.3%
+  needs 150 GDD7: plant May 25: mean emergence Jun 21, P(tops hit by a -1 C frost, emergence to Jul 1) 0.1%
+  needs 200 GDD7: plant May 5: mean emergence Jun 23, P(tops hit by a -1 C frost, emergence to Jul 1) 0.1%
+  needs 200 GDD7: plant May 15: mean emergence Jun 24, P(tops hit by a -1 C frost, emergence to Jul 1) 0.1%
+  needs 200 GDD7: plant May 25: mean emergence Jun 28, P(tops hit by a -1 C frost, emergence to Jul 1) 0.0%
+PASS C10a later planting does not raise exposure (need 100)
+
+C10b age of potato haulm (days from planting) at the first -1 C frost
+  plant May 5: median 136 d, 10th pct 122 d, P(haulm younger than 90 d) 0%, younger than 110 d 2%, younger than 130 d 26%
+  plant May 15: median 126 d, 10th pct 112 d, P(haulm younger than 90 d) 0%, younger than 110 d 7%, younger than 130 d 62%
+  plant May 25: median 116 d, 10th pct 102 d, P(haulm younger than 90 d) 2%, younger than 110 d 26%, younger than 130 d 90%
+  plant Jun 5: median 105 d, 10th pct 91 d, P(haulm younger than 90 d) 8%, younger than 110 d 65%, younger than 130 d 99%
+PASS C10b median haulm age at frost is less than the [M] upper range 140
+
+C15 chance a screen frost of -3 C or colder hits emerged cereal seedlings (emergence at 140 GDD base 0 C from sowing, ASSUMED from [S] 125-160 for wheat; window to Jun 15)
+  sow Apr 25: mean emergence May 17  P(Tmin<=-3 after emergence) 18.8%   P(Tmin<=-5)  3.9%
+  sow May 5 : mean emergence May 22  P(Tmin<=-3 after emergence)  7.6%   P(Tmin<=-5)  1.1%
+  sow May 15: mean emergence May 29  P(Tmin<=-3 after emergence)  1.9%   P(Tmin<=-5)  0.2%
+  sow May 25: mean emergence Jun 06  P(Tmin<=-3 after emergence)  0.4%   P(Tmin<=-5)  0.0%
+  sow Jun 5 : mean emergence Jun 15  P(Tmin<=-3 after emergence)  0.0%   P(Tmin<=-5)  0.0%
+PASS C15 seedling frost risk falls as sowing is delayed
+PASS C15 -5 C is rarer than -3 C
+
+C11 standard error of the mean last-frost date from n years of your own log (sd 12.6 d):
+  n= 1: SE 12.6 d, 95% half-width 24.7 d
+  n= 3: SE 7.3 d, 95% half-width 14.3 d
+  n= 5: SE 5.6 d, 95% half-width 11.1 d
+  n=10: SE 4.0 d, 95% half-width 7.8 d
+  paired against a reference thermometer, n=1: 95% half-width of the site offset 6.9 d (sd of difference 3.5 d ASSUMED)
+  paired against a reference thermometer, n=3: 95% half-width of the site offset 4.0 d (sd of difference 3.5 d ASSUMED)
+PASS C11 three-year mean still uncertain by more than 5 d (95%)
+
+C12 strips needed per variety to see a maturity-date difference:
+  difference 5 d, strip-to-strip sd 2.0 d (ASSUMED): 2.51 -> 3 strips per variety (normal approximation; add one for small samples)
+  difference 3 d, strip-to-strip sd 2.0 d (ASSUMED): 6.98 -> 7 strips per variety (normal approximation; add one for small samples)
+  difference 5 d, strip-to-strip sd 3.0 d (ASSUMED): 5.65 -> 6 strips per variety (normal approximation; add one for small samples)
+PASS C12 5 d / 2 d needs 3 strips
+
+C13 day length at 52.3 N (geometric, no refraction): Jun 21 16.5 h, May 15 15.5 h, Sep 15 12.4 h
+PASS C13 June day length 16.0-17.5 h (Vol02 says about 17)
+
+C14 days to maturity, Vol02 Ch2 s2.1 vs [M] Table 1
+  Barley        Vol02 80-95  [M] 60-90  overlap 10 d 
+  Oats          Vol02 90-105  [M] 85-88  overlap 0 d NO OVERLAP
+  Spring wheat  Vol02 95-115  [M] 90-100  overlap 5 d 
+  Field peas    Vol02 85-100  [M] 90-100  overlap 10 d 
+  Potatoes      Vol02 90-120  [M] 110-140  overlap 10 d 
+  Faba          Vol02 100-120  [M] 105-115  overlap 10 d 
+  Flax          Vol02 90-100  [M] 85-100  overlap 10 d 
+PASS C14 potatoes overlap only 10 d
+PASS C14 oats ranges do not overlap
+  model median days from May 15 sowing, case S: Barley 100, Spring wheat 117, Oats 118, Flax 127 | case P: Barley 81, Spring wheat 100, Oats 92, Flax 94
+
+ALL 38 CHECKS PASS
