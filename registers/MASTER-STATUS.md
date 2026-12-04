@@ -2,15 +2,15 @@
 
 Rebuilt 2026-12-04T06:53Z by task X17 with `registers/build_master_status.py`. Do not edit by hand: the next run overwrites it.
 
-How to read it. Planned = chapter rows in `manuscript/<VOL>/PLAN.md`. Written = `chNN-*.md` chapter files present (part files not counted). Part = chapters whose plan status is PART n. DONE = chapters whose plan status is DONE. Volume status is DONE only when PLAN.md carries the line `VOLUME STATUS: DONE`. Last progress = latest commit under `manuscript/<VOL>/` (UTC). Writer = the task whose `status/W*.md` heading names the volume.
+How to read it. Planned = chapter rows in `manuscript/<VOL>/PLAN.md`. Written = `chNN-*.md` chapter files present (part files not counted). Part = chapters whose plan status is PART n. DONE = chapters whose plan status is DONE. Volume status is DONE only when PLAN.md carries the line `VOLUME STATUS: DONE`. Last progress = latest commit under `manuscript/<VOL>/` (UTC), not counting commits by the cross tasks X17 to X20. Writer = the task whose `status/W*.md` heading names the volume.
 
 Totals: 16 of 44 volumes planned, 0 DONE. Chapters: 192 planned, 0 written, 0 in parts, 0 DONE.
 
 | Vol | Title | Writer | Planned | Written | Part | DONE | Volume status | Last progress |
 |---|---|---|---|---|---|---|---|---|
-| A01 | Survival | W01 | 12 | 0 | 0 | 0 | PLANNED | 2026-12-04T06:53Z |
+| A01 | Survival | W01 | 12 | 0 | 0 | 0 | PLANNED | 2026-12-04T06:19Z |
 | A02 | Agriculture | W01 | 0 | 0 | 0 | 0 | NO PLAN | - |
-| A03 | Medicine | W02 | 12 | 0 | 0 | 0 | PLANNED | 2026-12-04T06:53Z |
+| A03 | Medicine | W02 | 12 | 0 | 0 | 0 | PLANNED | 2026-12-04T06:18Z |
 | A04 | Materials and tools | W02 | 0 | 0 | 0 | 0 | NO PLAN | - |
 | A05 | Energy and mechanics | W03 | 12 | 0 | 0 | 0 | PLANNED | 2026-12-04T06:19Z |
 | A06 | Construction | W03 | 0 | 0 | 0 | 0 | NO PLAN | - |

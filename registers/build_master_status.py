@@ -30,7 +30,9 @@ STALL_HOURS = 6
 
 def git_time(*paths):
     """Latest commit time (UTC) touching any of the paths, or None."""
-    out = subprocess.run(["git", "log", "-1", "--format=%ct", "--", *paths],
+    # Commits by the cross tasks (subject starts "X17:" ... "X20:") are not writer progress.
+    out = subprocess.run(["git", "log", "-1", "--format=%ct", "--invert-grep",
+                          "--grep=^X[0-9][0-9]*[: ]", "--", *paths],
                          capture_output=True, text=True).stdout.strip()
     return datetime.datetime.fromtimestamp(int(out), datetime.timezone.utc) if out else None
 
@@ -116,7 +118,7 @@ def main():
         "How to read it. Planned = chapter rows in `manuscript/<VOL>/PLAN.md`. Written = `chNN-*.md` chapter "
         "files present (part files not counted). Part = chapters whose plan status is PART n. DONE = chapters "
         "whose plan status is DONE. Volume status is DONE only when PLAN.md carries the line "
-        "`VOLUME STATUS: DONE`. Last progress = latest commit under `manuscript/<VOL>/` (UTC). "
+        "`VOLUME STATUS: DONE`. Last progress = latest commit under `manuscript/<VOL>/` (UTC), not counting commits by the cross tasks X17 to X20. "
         "Writer = the task whose `status/W*.md` heading names the volume.",
         "",
         f"Totals: {n_plan} of 44 volumes planned, {n_done} DONE. Chapters: {tot[0]} planned, "
