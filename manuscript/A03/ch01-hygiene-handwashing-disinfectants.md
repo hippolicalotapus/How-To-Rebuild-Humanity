@@ -2,7 +2,7 @@
 
 Volume A03 Medicine. Written by task W02 on 2026-12-04 from the central Alberta baseline text and the A03 development supplements (sources listed in section 21). This chapter is general education. It does not replace a trained nurse, doctor or infection-control worker. Where one is present, they decide.
 
-Figures marked `[UNVERIFIED]` were not checked against a source in the run that wrote this chapter. They are listed in section 21 for the verifier.
+Figures marked `[UNVERIFIED]` have not been checked against a source. The verifier (task X18) checked this chapter on 2026-12-04; figures it confirmed carry a short source note, and section 21 lists what was changed and what is still open.
 
 ---
 
@@ -159,8 +159,8 @@ Materials: a plastic jug of 2 to 4 litres with a handle and a cap; a nail or awl
 | Option | How | Notes |
 |---|---|---|
 | Water alone, scrubbed hard | 30 seconds under poured water | Removes much dirt and many germs. Weaker than soap. |
-| Wood ash and water | Rub a pinch of fine, clean, cold hardwood ash (aspen, birch, maple) with water between the palms into a thin slurry. Scrub 20 seconds. Rinse well. | Traditional. Alkaline, so it can irritate skin. Use plain ash and water only, never strong lye. How it compares with soap is not known here `[UNVERIFIED]`; it is better than water alone. |
-| Alcohol hand-rub (section 9) | Enough to wet both hands all over; rub until dry, about 20 to 30 seconds `[UNVERIFIED]` | Only on hands that look clean. Does **not** kill spores and does not reliably stop the germs of vomiting and diarrhoea illness. After the latrine and in a diarrhoea sick-room, use soap and water. |
+| Wood ash and water | Rub a pinch of fine, clean, cold hardwood ash (aspen, birch, maple) with water between the palms into a thin slurry. Scrub 20 seconds. Rinse well. | Traditional. Alkaline, so it can irritate skin. Use plain ash and water only, never strong lye. Whether ash works as well as soap is not known: a 2020 Cochrane review found too little evidence to say, and no data on harm. Use it only when there is no soap. |
+| Alcohol hand-rub (section 9) | Enough to wet both hands all over; rub until dry, 20 to 30 seconds (WHO hand-rub guide, read Dec 2026) | Only on hands that look clean. Does **not** kill spores and does not reliably stop the germs of vomiting and diarrhoea illness. After the latrine and in a diarrhoea sick-room, use soap and water. |
 | Weak bleach, 0.05 % | A quick dip, then rinse | Only after handling infectious spills, or at an isolation door (ch 4). Harsh on skin. Occasional use only. |
 
 ### 6.5 Soap
@@ -187,7 +187,7 @@ Cold, cracked hands are the commonest way germs get in during winter. Use warm w
 | Agent | Good for | Not for, and cautions |
 |---|---|---|
 | Soap and water | Hands, skin, wound edges, dishes, surfaces | Does not sterilise. Always the first step. |
-| Boiling (rolling boil) | Dishes, household cloths and small items in routine cleaning: 5 to 10 minutes `[UNVERIFIED]`. Laundry after illness: 10 minutes `[UNVERIFIED]`. | Kills most germs, **not all spores**. Instruments and dressings need the longer time and method in ch 2. At 650 to 900 m water boils at about 97 °C `[UNVERIFIED]`; do not shorten the time. |
+| Boiling (rolling boil) | Dishes, household cloths and small items in routine cleaning: 5 to 10 minutes `[UNVERIFIED]`. Laundry after illness: 10 minutes `[UNVERIFIED]`. | Kills most germs, **not all spores**. Instruments and dressings need the longer time and method in ch 2. At 650 to 900 m water boils at about 97 to 98 °C (calculated; section 21); do not shorten the time. |
 | Pressure steam | True sterilising of wrapped instruments and cloth | Method, altitude correction and gauge checks are in ch 2. |
 | Dry heat in an oven | Metal and glass | Times and temperatures are in ch 2. Not for cloth or plastic. |
 | Chlorine bleach (sodium hypochlorite) | Surfaces, toilets, laundry, sick-room, spills | Strong on skin and lungs. Section 8. |
@@ -208,28 +208,28 @@ Hydrogen peroxide, alcohol and undiluted iodine stay **out of open wounds**. Pla
 
 1. **Strength is what matters, not volume.** Every recipe is a target strength made from a stock of known strength.
 2. **Dirt uses up chlorine.** Blood, pus, soil and food react with it. Wash with soap and water first or the stated strength never reaches the germs.
-3. **Mix fresh.** Diluted bleach loses strength within a day or two `[UNVERIFIED]`. Make only what will be used that day and throw the rest into the greywater pit.
+3. **Mix fresh every day.** Do not rely on a diluted mix more than 24 hours old (US CDC and MSF, read Dec 2026). Make only what will be used that day and throw the rest into the greywater pit.
 4. **Do not stretch bleach by mixing it weaker.** When stock is short, treat fewer surfaces at the right strength and use soap, boiling and sunlight for the rest.
 
 ### 8.2 Read the label
 
 - Use **plain, unscented** bleach. Scented, "splashless" and thickened products are not what the tables assume.
-- The label gives the percentage of sodium hypochlorite (or "available chlorine"). Household bleach in Canada and the USA is usually **5 to 6 %** (labels often say 5.25 %). "Ultra" or "concentrated" laundry bleach can be 7 to 8.25 %. Pool "liquid chlorine" is usually **10 to 12 %**. Local labels were not checked for this chapter `[UNVERIFIED]`: read yours.
+- The label gives the percentage of sodium hypochlorite (or "available chlorine"). Household bleach in Canada and the USA is usually **5 to 6 %** (labels often say 5.25 %). "Ultra" or "concentrated" laundry bleach can be 7 to 8.25 %. Pool "liquid chlorine" is usually **10 to 12 %**. US CDC (read Dec 2026) gives 5 to 9 % for most household bleach and says not to use a product whose label gives no percentage. Canadian labels and pool products were not checked `[UNVERIFIED]`: read yours.
 - **ppm** (parts per million, the same as mg per litre) = percent × 10,000. So 0.05 % = 500 ppm, 0.1 % = 1,000 ppm, 0.5 % = 5,000 ppm.
 - French labels may give "degrees chlorum": 1 degree = 0.3 % active chlorine.
 - Write the date opened on the bottle.
 
 ### 8.3 Which strength for which job
 
-Strengths and contact times in this table come from the baseline text and have not been checked against a source `[UNVERIFIED]`.
+Checked by the verifier in December 2026 (section 21, log entries V-010 to V-012). The sources differ, and the stronger value is printed. The US CDC household recipe works out to 0.10 to 0.18 %, held wet for at least 1 minute. The MSF cholera guide uses 0.05 % for hands and for laundry, and 0.2 % for floors, surfaces and dishes with 15 minutes of contact. CDC's guidance for Ebola settings uses 0.5 % for 10 minutes on surfaces that may carry blood or body fluids, and its rodent guidance uses 1 part bleach to 9 of water for 5 minutes. The baseline text's 0.05 % for routine surfaces was weaker than all of these and has been raised to 0.1 %.
 
 | Job | Strength | Leave wet for | Then |
 |---|---|---|---|
-| Routine surfaces, floors, toilets, dishes, toys, tables after raw meat, knives and boards after butchering | **0.05 %** (500 ppm) | 10 minutes | Rinse anything that touches food or mouths |
-| Laundry and tools after illness; sick-room surfaces and touch points | **0.1 %** (1,000 ppm) | 15 to 30 minutes soak | Wash and rinse |
-| Blood, vomit, diarrhoea, rodent droppings, commodes and bedpans | **0.5 %** (5,000 ppm) | 10 minutes or more | Wipe up, rinse, air the room |
-| Hand or boot dip at an isolation door | 0.05 % | Quick dip | Rinse hands afterwards |
-| Washing out a dirty or infected wound, last resort only | 0.025 % (250 ppm), in boiled and cooled water, from fresh stock | Rinsed out at once | See ch 2 before using. Never 0.1 % or stronger on tissue. |
+| Hand or boot dip at an isolation door; soaking washed laundry after illness | **0.05 %** (500 ppm) | Hands: a quick dip. Laundry: 15 minutes, not longer | Rinse. Never the routine way to clean hands: it damages skin |
+| Disinfecting washed surfaces: toilets, floors, tables after raw meat, knives and boards after butchering, dishes and toys after illness, tools, sick-room surfaces and touch points | **0.1 %** (1,000 ppm) | At least 1 minute, kept visibly wet; 10 to 15 minutes where you can | Rinse anything that touches food or mouths |
+| Floors, surfaces and dishes during an outbreak of severe watery diarrhoea | **0.2 %** (2,000 ppm): 40 mL of 5 % bleach in each litre of mix, or 1 part to 24 | 15 minutes | Rinse metal. See ch 4 |
+| Blood, vomit, diarrhoea, rodent droppings, commodes and bedpans | **0.5 %** (5,000 ppm) | 10 minutes | Wipe up, rinse, air the room. (In a cholera unit MSF uses 2 % in the excreta and vomit buckets; ch 4.) |
+| Washing out a dirty or infected wound, last resort only | 0.025 % (250 ppm), in boiled and cooled water, from fresh stock | Rinsed out at once | See ch 2 before using. Never 0.1 % or stronger on tissue. (One laboratory and animal study, Heggers 1991: 0.025 % killed bacteria without harming tissue, 0.25 % harmed tissue, and weaker than 0.025 % did not kill.) |
 | Drinking water | Not here | | A01 ch 3 |
 
 ### 8.4 The one formula
@@ -272,7 +272,7 @@ For a bucket, multiply the Table 2 figure by the number of litres. With 5 % blea
 
 1. **6 % bleach, want 0.5 % for a vomit spill.** 6 ÷ 0.5 − 1 = 11. One cup of bleach and 11 cups of water.
 2. **3.5 % bleach, want 0.5 %.** 3.5 ÷ 0.5 − 1 = 6. One part bleach, 6 parts water.
-3. **12 % pool liquid chlorine, want 10 litres of 0.05 % for mopping.** 12 ÷ 0.05 − 1 = 239 parts water, too many to count in cups. Use the second formula: 1,000 × 0.05 ÷ 12 = 4.2 mL per litre, so 42 mL in the 10 litre bucket, then water to the mark.
+3. **12 % pool liquid chlorine, want 10 litres of 0.05 % for a boot dip.** 12 ÷ 0.05 − 1 = 239 parts water, too many to count in cups. Use the second formula: 1,000 × 0.05 ÷ 12 = 4.2 mL per litre, so 42 mL in the 10 litre bucket, then water to the mark.
 4. **6 % bleach, want a 20 litre tub of 0.1 % for sick-room laundry.** 1,000 × 0.1 ÷ 6 = 16.7 mL per litre. 16.7 × 20 = 333 mL of bleach, then water to the 20 litre mark.
 
 ### 8.6 Steps
@@ -311,10 +311,10 @@ Use **unstabilised calcium hypochlorite** only (sold as pool "shock"). Read the 
 
 ### 8.9 Old, frozen or unlabelled stock
 
-Bleach weakens in storage, in about 6 to 12 months and faster in heat and light `[UNVERIFIED]`. Nothing in the field measures how much is left unless you have chlorine test strips.
+Bleach weakens in storage, and faster in heat and light. One maker (Clorox, read Dec 2026) says its bleach lasts up to a year when kept away from heat and sunlight, and that older bottles should not be relied on to disinfect. A maker's letter of 2003, quoted by a university safety office, puts the loss at about 20 % of the label strength a year after the first 6 months, for bleach kept at 10 to 21 °C. Neither figure measures your bottle. Nothing in the field measures how much is left unless you have chlorine test strips.
 
-- **Bottle under 6 months old, kept cool and dark, label readable:** treat it as the label strength `[UNVERIFIED]`.
-- **Over a year old, or no label, or stored hot:** use **double** the bleach `[UNVERIFIED]`. This is a safety margin, not a measured figure. If the true strength were known as a fraction of the label, the multiplier would be 1 ÷ fraction (80 % left: × 1.25; half left: × 2; a third left: × 3).
+- **Bottle under 6 months old, kept cool and dark, label readable:** treat it as the label strength.
+- **Over a year old, or no label, or stored hot:** use fresher stock if there is any. If there is none, use **double** the bleach `[UNVERIFIED]`. This is a safety margin, not a measured figure, and the maker does not stand behind bleach of this age at all. If the true strength were known as a fraction of the label, the multiplier would be 1 ÷ fraction (80 % left: × 1.25; half left: × 2; a third left: × 3).
 - A doubled mix may be up to twice too strong. That is acceptable for floors, commodes and spills. It is **not** acceptable on a wound: use fresh unopened stock for the 0.025 % wound mix or use boiled water or salt water instead (ch 2).
 - **Frozen solid:** thaw slowly indoors and stir. The bottle may have split. Treat the strength as uncertain `[UNVERIFIED]`, use it soon, and use it for surfaces only.
 - Use the oldest bottle first.
@@ -329,7 +329,7 @@ The baseline planning figure for ordinary times is 0.1 to 0.2 litres of 5 % blea
 
 ## 9. Hand-rub alcohol
 
-Hand-rub needs **at least 60 % alcohol**; 70 to 80 % is better. It is for hands that already look clean. Greasy or dirty hands must be washed first.
+Hand-rub needs **at least 60 % alcohol** (US CDC, read Dec 2026); 70 to 80 % is better. It is for hands that already look clean. Greasy or dirty hands must be washed first.
 
 **Ready-made stock:** 70 % isopropyl ("rubbing alcohol") and 60 to 80 % ethanol are used as they are.
 
@@ -357,7 +357,7 @@ The glycerol (glycerin) protects the skin. A few drops per bottle is the minimum
 
 - Spirits of 40 % (vodka, whisky) cannot be made stronger by mixing. They do not disinfect. Neither do wine or beer.
 - Home-distilled alcohol varies in strength. Check it with a hydrometer if you have one (A04). It may contain methanol: skin only, labelled, never drunk.
-- Use enough to wet both hands all over (about 3 mL, a small palmful `[UNVERIFIED]`) and rub until dry.
+- Use a palmful in a cupped hand, enough to wet both hands all over, and rub until dry, 20 to 30 seconds (WHO hand-rub guide, read Dec 2026).
 - Alcohol does not kill spores and does not reliably stop the germs of vomiting and diarrhoea illness. In a diarrhoea sick-room and after the latrine, wash with soap and water.
 - Not for open wounds.
 - Store capped and cool, away from flame. It can stay in a cold shed.
@@ -397,17 +397,17 @@ Do not substitute vinegar, hydrogen peroxide or kerosene for a disinfectant.
 - **Drink only treated water.** Rolling boil for 1 minute; 3 minutes above 1,500 m. If you do not know your height, or you are above 1,000 m and have fuel to spare, boil for 3 minutes. (Checked: US EPA and CDC emergency water guidance, read December 2026 by the verifier, log entry V-002.) Cool it in a clean covered container. Full method and the bleach dose for drinking water: A01 ch 3.
 - Giardia ("beaver fever") is common in Alberta ponds, streams and lakes. Snowmelt from ground used by animals is not safe either. Snow and ice melted for washing a wound are only as clean as the ground they lay on: boil first.
 - Chlorine works poorly in cold or cloudy water and is weak against *Cryptosporidium*. In winter, boil. Use chlorine only if fuel is short (A01 ch 3).
-- Latrines at least 30 m from, and downhill of, any well, stream or lake; double that in sand or gravel `[UNVERIFIED]`. Dig before the ground freezes (ch 5).
+- Latrines at least 30 m from any well, stream or lake, with the bottom of the pit at least 1.5 m above the water table, and farther away in fissured rock or limestone (Global WASH Cluster sanitation standards for emergencies, 2021, read Dec 2026). Put them downhill of the water source, and double the distance in sand or gravel: these two are the baseline text's own margins `[UNVERIFIED]`. Dig before the ground freezes (ch 5).
 - Bury or burn garbage. Keep carcasses and waste away from water.
 
 ### 11.2 Food
 
 - Separate boards and knives for raw meat. Wash hands between handling raw and cooked food.
-- Cook meat through. Baseline temperatures at the centre of the meat `[UNVERIFIED]`: minced meat 71 °C, whole pork 71 °C, poultry 74 °C, bear and other wild game 74 °C and well done. With no thermometer: no pink, juices clear, and the centre too hot to touch.
-- The *Trichinella* worm in northern bear survives freezing, so freezing bear meat does not make it safe `[UNVERIFIED]`. Cook it.
-- Cover food against flies and mice. After raw meat, wash the table, then wipe with 0.05 % bleach and rinse.
-- Cooked food: no more than 2 hours at room temperature in warm weather `[UNVERIFIED]`. In winter a cold porch is a larder; protect it from animals.
-- Wash all garden greens and foraged berries, above all low-growing ones. Fox, coyote and dog droppings carry tapeworm eggs (*Echinococcus*). Cooking kills the eggs; freezing does not `[UNVERIFIED]`.
+- Cook meat through. Temperatures at the centre of the meat (Health Canada, read Dec 2026): minced beef, pork or lamb 71 °C; whole pork 71 °C; poultry pieces and minced poultry 74 °C; a **whole bird 82 °C**, measured in the thickest part of the thigh; bear and all other wild game, and anything reheated, 74 °C. With no thermometer: no pink, juices clear, and the centre too hot to touch.
+- Some *Trichinella* worms in wild game survive freezing, so freezing bear meat does not make it safe. Salting, drying and smoking do not reliably kill them either. Cook it, and wash the mincer after each use. (US CDC, read Dec 2026.)
+- Cover food against flies and mice. After raw meat, wash the table, then wipe with 0.1 % bleach and rinse.
+- Cooked food: no more than 2 hours between 4 °C and 60 °C, and no more than 1 hour when the air is hotter than 32 °C. Keep hot food at 60 °C or hotter and cold food at 4 °C or colder. (USDA Food Safety and Inspection Service, read Dec 2026.) In winter a cold porch is a larder; protect it from animals.
+- Wash all garden greens and foraged berries, above all low-growing ones. Fox, coyote and dog droppings carry tapeworm eggs (*Echinococcus*). Wash such food carefully or cook it, and do not eat fruit or greens picked straight off the ground (US CDC, read Dec 2026). Do not count on freezing to kill the eggs: the baseline text says it does not, and that was not confirmed in this check `[UNVERIFIED]`.
 - Rabbits and hares can carry tularemia. Wear gloves to skin them, avoid slow or sick-looking animals, cook thoroughly, wash hands.
 - Throw out any tin or jar that bulges, spurts, is cloudy or smells foul (botulism; A02 preservation chapter).
 - Boil milk from animals that have aborted or look ill; better, boil all raw milk.
@@ -416,9 +416,9 @@ Do not substitute vinegar, hydrogen peroxide or kerosene for a disinfectant.
 ### 11.3 Laundry and bedding
 
 - **Routine:** soap and hot water once a week. Air and sun the bedding.
-- **After wounds, diarrhoea, scabies or lice:** boil 10 minutes, **or** hot wash at 60 °C or above, **or** soak in 0.1 % bleach for 30 minutes and then wash and rinse `[UNVERIFIED]`. Wear gloves. Do not shake soiled cloth; it throws germs into the air.
+- **After wounds, diarrhoea, scabies or lice:** boil (10 minutes is the baseline figure `[UNVERIFIED]`), **or** hot wash at 70 °C or hotter for 10 minutes, **or** wash and then soak in 0.05 to 0.1 % bleach for 15 minutes, not longer, and rinse. (US CDC laundry guidance: 70 to 80 °C for 10 minutes, or wash by hand and then boil or soak in disinfectant, and dry in the sun. MSF: 0.05 % for 15 minutes. For lice alone, CDC: 55 °C or hotter. Read Dec 2026.) Wear gloves. Do not shake soiled cloth; it throws germs into the air.
 - Keep one bucket for soiled laundry only. Scrub it afterwards.
-- **Drying:** in the sun in summer; in winter on a rack by the stove, away from food. Damp clothing chills the wearer and breeds germs. A hard freeze (−18 °C or colder for several days) also kills lice and mites on dry items `[UNVERIFIED]`.
+- **Drying:** in the sun in summer; in winter on a rack by the stove, away from food. Damp clothing chills the wearer and breeds germs. A hard freeze (−18 °C or colder for several days) is said to kill lice and mites on dry items `[UNVERIFIED]`. Checked alternative for things that cannot be washed hot: seal them in a bag for two weeks (US CDC, body lice, read Dec 2026).
 - **Fuel budget:** hot laundry, boiling and bathing all burn wood. Plan one hot-water laundry day a week, and boil dressings and instruments on the same day while the stove is already hot.
 - Mark one pot "medical" for boiling dressings and instruments. It is never a cooking pot.
 
@@ -436,7 +436,7 @@ Do not substitute vinegar, hydrogen peroxide or kerosene for a disinfectant.
 ### 11.5 Butchering, hides and farm work
 
 - A cut while butchering is the classic start of a hand infection, and of diseases caught from animals (erysipeloid or "fish-handler's finger", brucellosis, orf). Wear gloves. Keep one hand, the knife hand, clean. Cover every cut with a dressing and a glove or finger cot.
-- After each carcass: wash knives, boards and tables with soap and hot water, wipe with 0.05 % bleach, rinse and dry. Scald and scrub aprons.
+- After each carcass: wash knives, boards and tables with soap and hot water, wipe with 0.1 % bleach, rinse and dry. Scald and scrub aprons.
 - Do not handle sick animals, or stillborn or aborted calves and lambs, without gloves and a face covering. Wash hard afterwards (brucellosis, Q fever, leptospirosis; A02 livestock chapter).
 - Do not eat a deer, elk or moose that is thin, drooling, stumbling or behaving oddly (chronic wasting disease). From any deer, elk or moose, do not eat the brain, spinal cord, eyes, spleen or lymph nodes. Wear gloves to field-dress.
 - Wear gloves with calves that have round scaly patches (ringworm, a fungus). Wash hands; keep towels separate.
@@ -516,7 +516,7 @@ Rub a little cooking oil mixed with fine ash or soot over a learner's hands. Hav
 | Surfaces still slimy or smelly after "disinfecting" | Dirt not washed off first; mix too old or too weak | Wash first; mix fresh; check the age of the stock |
 | Bleach stings the throat and eyes | Mix too strong, room closed | Open up; leave the room; remake at the right strength |
 | Sudden choking and coughing while cleaning | Bleach met an acid, ammonia or urine | Everyone out to fresh air at once; air the room well before going back; a person who stays breathless needs care as for a chest emergency |
-| Cloth turns yellow and brittle | Mix too strong, soak too long, water too hot | 0.1 % at most; 30 minutes; rinse |
+| Cloth turns yellow and brittle | Mix too strong, soak too long, water too hot | 0.1 % at most; 15 minutes; rinse |
 | Metal pits and rusts | Chlorine on steel or aluminium | Rinse and dry at once; use alcohol or boiling for metal |
 | Bleach smells weak | Old or frozen stock | Double it (section 8.9); plan to move down the ladder (section 10) |
 | Bleach frozen solid in the shed | Cold storage | Thaw slowly indoors; stir; if the bottle cracked, use soon and for surfaces only |
@@ -566,9 +566,9 @@ Rub a little cooking oil mixed with fine ash or soot over a learner's hands. Hav
 | Chlorine | Unscented household bleach of known strength, measured in mL | Pool liquid chlorine by Table 2; cups method | Unstabilised hypochlorite powder by weight; old stock doubled |
 | Measuring | Marked jug and syringe | One cup as a "part"; scratched bucket | Level spoons |
 | Hand-rub | Bought 70 % alcohol or a Table 3 mix with glycerol | 2 parts strong alcohol to 1 part water | None: soap and water |
-| Surfaces, routine | Soap and water, then 0.05 % | Soap and hot water only | Scrub, sun and dry |
+| Surfaces, routine | Soap and water, then 0.1 % where disinfection is needed | Soap and hot water only | Scrub, sun and dry |
 | Body-fluid spills | Wash, then 0.5 % for 10 minutes | 0.5 % on the spill only; soap elsewhere | Scrape up and bury with lime or burn; scrub with hot soapy water; boil the cloths |
-| Laundry after illness | Hot wash at 60 °C or 0.1 % soak | Boil 10 minutes | Soap wash, long sun-dry, or a hard freeze for lice |
+| Laundry after illness | Hot wash at 70 °C for 10 minutes, or wash and soak 15 minutes in 0.05 to 0.1 % | Boil | Soap wash, long sun-dry, or a hard freeze for lice |
 
 **Many patients, little bleach:** keep 0.5 % for spills and commodes and 0.1 % for sick-room touch points (door handles, cup, bed frame). Stop bleaching floors and routine surfaces. Do not weaken the mix for blood or stool.
 
@@ -588,8 +588,8 @@ For a wound: stop the bleeding first (A01 ch 7), then wash your own hands, then 
 
 | Want | Mix | For |
 |---|---|---|
-| 0.05 % | 10 mL (2 level teaspoons) in 1 litre | Routine surfaces, dishes, boot dip |
-| 0.1 % | 20 mL (4 level teaspoons) in 1 litre | Laundry after illness, sick-room |
+| 0.05 % | 10 mL (2 level teaspoons) in 1 litre | Hand or boot dip at an isolation door; laundry soak, 15 minutes |
+| 0.1 % | 20 mL (4 level teaspoons) in 1 litre | Disinfecting washed surfaces, toilets, dishes, sick-room |
 | 0.5 % | 100 mL bleach + 900 mL water (1 part to 9) | Blood, vomit, diarrhoea, commodes, droppings |
 | 0.025 % | 5 mL (1 level teaspoon) in 1 litre of boiled, cooled water, fresh stock | Wounds, last resort only, see ch 2 |
 
@@ -658,7 +658,7 @@ Plain descriptions for the illustrator (task X19). No figures have been drawn fo
 9. **Fig 1.9 Labelled mix.** A plastic bucket with lid and a label reading strength, date, time, "BLEACH, DO NOT DRINK".
 10. **Fig 1.10 The disinfection ladder.** A ladder with rungs from bottom to top: soap and hot water; boiling; sun and drying; ash; lime; bleach reserve at the top marked "spills and outbreaks only".
 11. **Fig 1.11 What never to mix.** Bleach bottle in the centre with crossed-out links to ammonia, vinegar, toilet-bowl cleaner, urine and alcohol hand-rub.
-12. **Fig 1.12 Butchering hand hygiene.** A gloved hand with a covered finger cut, separate raw and cooked boards, wash bucket and 0.05 % wipe bucket labelled.
+12. **Fig 1.12 Butchering hand hygiene.** A gloved hand with a covered finger cut, separate raw and cooked boards, wash bucket and 0.1 % wipe bucket labelled.
 
 ---
 
@@ -689,23 +689,35 @@ Tables 1, 2 and 3, the powder table, the bucket amounts, the spoon equivalents a
 - The dilution formula (stock ÷ target − 1), the 3.5 % to 0.5 % example, the powder formula with its 14.3 g example and the degrees chlorum conversion: the development file records them as read on the US CDC page "Appendix E: Chlorine disinfectant solution preparation" on 2026-12-03.
 - The two WHO hand-rub formulations: recorded as read in the WHO Guidelines on Hand Hygiene in Health Care (NCBI Bookshelf NBK144054) on 2026-12-03. That run noted that 14.5 mL of 98 % glycerol gives 1.42 %, not the stated 1.45 %; the WHO figure is printed here unchanged.
 
-**No web lookups were made in the run that wrote this chapter.**
+**No web lookups were made in the run that wrote this chapter.** The verifier's lookups are listed in `registers/SOURCE-CACHE.md`.
 
-**Open items for the verifier (X18), safety-critical first**
+**Verifier's check, task X18, 2026-12-04** (details and sources in `registers/VERIFICATION-LOG.md`, entries V-010 to V-020; arithmetic in `review/calc/X18_A03_ch01_verify_20261204.py`)
 
-1. Bleach strengths by job (0.05 %, 0.1 %, 0.5 %) and their contact times (section 8.3).
-2. The 0.025 % wound strength (home is ch 2).
-3. Bleach decay with age and heat; the "double if over a year old" rule; the "under 6 months, treat as label strength" rule; how long a diluted mix keeps; behaviour after freezing (sections 8.1, 8.9).
-4. Minimum alcohol strength of 60 %, the rub volume of about 3 mL and the 20 to 30 second time; the size of the volume change when alcohol and water are mixed (section 9).
-5. Boiling times: 5 to 10 minutes for dishes and household cloths, 10 minutes for laundry; boiling point at 650 to 900 m (sections 7, 10, 11.3).
-6. Laundry at 60 °C; hard freeze of −18 °C for several days against lice and mites (section 11.3).
-7. Cooking temperatures; the 2 hour rule; *Trichinella* and *Echinococcus* surviving freezing (section 11.2).
-8. Wood ash for hand-washing compared with soap (section 6.4).
-9. Latrine distance of 30 m, doubled in sand or gravel (home is ch 5).
-10. Supply planning figures (section 13) and the outbreak use of 1 to 3 litres a day (section 8.10).
-11. Typical label strengths of Canadian household bleach and pool liquid chlorine (section 8.2).
-12. Local abundance of soapwort in Alberta (section 6.5).
-13. Sun-drying time for bedding and nappies; smell and colour as a rough check of a mix (sections 10, 14).
-14. Hypochlorite from salt water by direct current: mentioned as existing, no procedure given.
+Changed in the text:
+
+- Routine surface disinfection raised from 0.05 % to **0.1 %**, with a 0.2 % row added for outbreaks of watery diarrhoea (section 8.3, sections 11.2, 11.5 and 17, the card, Fig 1.12). Other volumes that print 0.05 % for surfaces should follow this chapter.
+- Laundry soak changed from 0.1 % for 30 minutes to 0.05 to 0.1 % for 15 minutes; hot wash raised from 60 °C to 70 °C for 10 minutes (sections 8.3, 11.3, 15, 17).
+- Whole poultry 82 °C added; the 1 hour limit above 32 °C added (section 11.2).
+- Latrine rule: 1.5 m above the water table and "farther in fissured rock" added (section 11.1).
+- Hand-rub amount printed as a palmful; the unsourced "about 3 mL" removed (section 9).
+- Old bleach: the maker's one-year limit printed; "6 to 12 months" removed (section 8.9).
+- "Ash is better than water alone" removed: the Cochrane review does not support any ranking (section 6.4).
+
+Confirmed without change: Tables 1, 2 and 3 and the powder table (every cell recomputed); the 0.45 % and sick-room budget arithmetic; 0.5 % for body-fluid spills and rodent droppings; 0.05 % as a hand dip, not for routine use; a fresh mix every day; hand-rub of at least 60 % alcohol, rubbed 20 to 30 seconds, and not relied on against the germs of vomiting and diarrhoea illness or on dirty hands; minced meat and pork 71 °C, poultry pieces and game 74 °C; the 2 hour rule; freeze-resistant *Trichinella* in wild game; boiling point of about 97 to 98 °C at 650 to 900 m (calculated, not a source).
+
+**Still open (not confirmed; marked `[UNVERIFIED]` in the text)**
+
+1. Boiling times of 5 to 10 minutes for dishes and household cloths and 10 minutes for laundry (sections 7, 10, 11.3). CDC's laundry guidance lists boiling but gives no time.
+2. The "double if over a year old" multiplier and the behaviour of bleach after freezing (section 8.9).
+3. Whether freezing kills *Echinococcus* eggs (section 11.2).
+4. The −18 °C freeze against lice and mites (section 11.3).
+5. Latrine "downhill" and "double in sand or gravel" (home is ch 5).
+6. Supply planning figures (sections 6.5 and 13) and outbreak bleach use of 1 to 3 litres a day (section 8.10).
+7. Label strengths of Canadian household bleach and of pool liquid chlorine (section 8.2).
+8. Local abundance of soapwort in Alberta (section 6.5).
+9. Sun-drying time for bedding and nappies; smell and colour as a rough check of a mix; shelf life of dry sealed products past their date (sections 10, 13, 14).
+10. Hypochlorite from salt water by direct current: mentioned as existing, no procedure given.
+11. The size of the volume change when alcohol and water are mixed (section 9). Table 3 avoids the question by topping up to a final mark.
+12. The 0.025 % wound strength rests on one laboratory and animal study; how to use it is ch 2's to state and has had no clinical review.
 
 **Not done:** no review by a clinician, microbiologist or infection-control specialist; no field test; no print proof. The oil-and-ash teaching test in section 14 is this writer's suggestion and has not been tried.

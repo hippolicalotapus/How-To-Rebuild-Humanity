@@ -1,0 +1,122 @@
+1. Table 1, parts of water per 1 part bleach = stock/target - 1
+  OK  3.5% -> 0.025%: computed 139.00, chapter prints 139
+  OK  5% -> 0.025%: computed 199.00, chapter prints 199
+  OK  5.25% -> 0.025%: computed 209.00, chapter prints 209
+  OK  6% -> 0.025%: computed 239.00, chapter prints 239
+  OK  8% -> 0.025%: computed 319.00, chapter prints 319
+  OK  10% -> 0.025%: computed 399.00, chapter prints 399
+  OK  12% -> 0.025%: computed 479.00, chapter prints 479
+  OK  3.5% -> 0.05%: computed 69.00, chapter prints 69
+  OK  5% -> 0.05%: computed 99.00, chapter prints 99
+  OK  5.25% -> 0.05%: computed 104.00, chapter prints 104
+  OK  6% -> 0.05%: computed 119.00, chapter prints 119
+  OK  8% -> 0.05%: computed 159.00, chapter prints 159
+  OK  10% -> 0.05%: computed 199.00, chapter prints 199
+  OK  12% -> 0.05%: computed 239.00, chapter prints 239
+  OK  3.5% -> 0.1%: computed 34.00, chapter prints 34
+  OK  5% -> 0.1%: computed 49.00, chapter prints 49
+  OK  5.25% -> 0.1%: computed 51.50, chapter prints 51.5
+  OK  6% -> 0.1%: computed 59.00, chapter prints 59
+  OK  8% -> 0.1%: computed 79.00, chapter prints 79
+  OK  10% -> 0.1%: computed 99.00, chapter prints 99
+  OK  12% -> 0.1%: computed 119.00, chapter prints 119
+  OK  3.5% -> 0.5%: computed 6.00, chapter prints 6
+  OK  5% -> 0.5%: computed 9.00, chapter prints 9
+  OK  5.25% -> 0.5%: computed 9.50, chapter prints 9.5
+  OK  6% -> 0.5%: computed 11.00, chapter prints 11
+  OK  8% -> 0.5%: computed 15.00, chapter prints 15
+  OK  10% -> 0.5%: computed 19.00, chapter prints 19
+  OK  12% -> 0.5%: computed 23.00, chapter prints 23
+2. Table 2, mL bleach per litre of finished mix = 1000*target/stock
+  OK  3.5% -> 0.025%: computed 7.14, chapter prints 7.1
+  OK  5% -> 0.025%: computed 5.00, chapter prints 5.0
+  OK  5.25% -> 0.025%: computed 4.76, chapter prints 4.8
+  OK  6% -> 0.025%: computed 4.17, chapter prints 4.2
+  OK  8% -> 0.025%: computed 3.12, chapter prints 3.1
+  OK  10% -> 0.025%: computed 2.50, chapter prints 2.5
+  OK  12% -> 0.025%: computed 2.08, chapter prints 2.1
+  OK  3.5% -> 0.05%: computed 14.29, chapter prints 14.3
+  OK  5% -> 0.05%: computed 10.00, chapter prints 10.0
+  OK  5.25% -> 0.05%: computed 9.52, chapter prints 9.5
+  OK  6% -> 0.05%: computed 8.33, chapter prints 8.3
+  OK  8% -> 0.05%: computed 6.25, chapter prints 6.2
+  OK  10% -> 0.05%: computed 5.00, chapter prints 5.0
+  OK  12% -> 0.05%: computed 4.17, chapter prints 4.2
+  OK  3.5% -> 0.1%: computed 28.57, chapter prints 28.6
+  OK  5% -> 0.1%: computed 20.00, chapter prints 20.0
+  OK  5.25% -> 0.1%: computed 19.05, chapter prints 19.0
+  OK  6% -> 0.1%: computed 16.67, chapter prints 16.7
+  OK  8% -> 0.1%: computed 12.50, chapter prints 12.5
+  OK  10% -> 0.1%: computed 10.00, chapter prints 10.0
+  OK  12% -> 0.1%: computed 8.33, chapter prints 8.3
+  OK  3.5% -> 0.5%: computed 142.86, chapter prints 142.9
+  OK  5% -> 0.5%: computed 100.00, chapter prints 100.0
+  OK  5.25% -> 0.5%: computed 95.24, chapter prints 95.2
+  OK  6% -> 0.5%: computed 83.33, chapter prints 83.3
+  OK  8% -> 0.5%: computed 62.50, chapter prints 62.5
+  OK  10% -> 0.5%: computed 50.00, chapter prints 50.0
+  OK  12% -> 0.5%: computed 41.67, chapter prints 41.7
+3. Powder table, g per litre = target/powder*1000
+  OK  35% powder -> 0.05%: computed 1.43, chapter prints 1.4
+  OK  65% powder -> 0.05%: computed 0.77, chapter prints 0.8
+  OK  70% powder -> 0.05%: computed 0.71, chapter prints 0.7
+  OK  35% powder -> 0.1%: computed 2.86, chapter prints 2.9
+  OK  65% powder -> 0.1%: computed 1.54, chapter prints 1.5
+  OK  70% powder -> 0.1%: computed 1.43, chapter prints 1.4
+  OK  35% powder -> 0.5%: computed 14.29, chapter prints 14.3
+  OK  65% powder -> 0.5%: computed 7.69, chapter prints 7.7
+  OK  70% powder -> 0.5%: computed 7.14, chapter prints 7.1
+4. Table 3, mL stock per litre of hand-rub = 1000*target/stock
+  OK  99.8% -> 60%: computed 601.20, chapter prints 601
+  OK  99.8% -> 70%: computed 701.40, chapter prints 701
+  OK  99.8% -> 75%: computed 751.50, chapter prints 752
+  OK  99.8% -> 80%: computed 801.60, chapter prints 802
+  OK  96% -> 60%: computed 625.00, chapter prints 625
+  OK  96% -> 70%: computed 729.17, chapter prints 729
+  OK  96% -> 75%: computed 781.25, chapter prints 781
+  OK  96% -> 80%: computed 833.33, chapter prints 833
+  OK  95% -> 60%: computed 631.58, chapter prints 632
+  OK  95% -> 70%: computed 736.84, chapter prints 737
+  OK  95% -> 75%: computed 789.47, chapter prints 790
+  OK  95% -> 80%: computed 842.11, chapter prints 842
+  OK  70% stock -> 60%: computed 857.14, chapter prints 857
+  quick mix 2:1 by volume, ignoring shrinkage: 95% -> 63.3%, 99% -> 66.0% (chapter: about 63 to 66%)
+5. Section 8.4 and 8.10 figures
+  OK  100 mL of 5% into a full litre, %: computed 0.45, chapter prints 0.45
+  OK  sick-room day, mL of 5%: computed 450.00, chapter prints 450
+  OK  week, L: computed 3.15, chapter prints 3.2
+  OK  four weeks, L: computed 12.60, chapter prints 12.6
+  OK  20 people x 6 months x 0.1 L: computed 12.00, chapter prints 12
+  OK  20 people x 6 months x 0.2 L: computed 24.00, chapter prints 24
+6. What the CDC household mix works out to (5 tablespoons = 1/3 US cup per US gallon; 4 teaspoons per US quart)
+  5% bleach: gallon recipe 0.096% (958 ppm), quart recipe 0.102%
+  5.25% bleach: gallon recipe 0.101% (1006 ppm), quart recipe 0.107%
+  6% bleach: gallon recipe 0.115% (1149 ppm), quart recipe 0.122%
+  8.25% bleach: gallon recipe 0.158% (1580 ppm), quart recipe 0.168%
+  9% bleach: gallon recipe 0.172% (1724 ppm), quart recipe 0.184%
+  -> 0.10 to 0.18 %. The chapter's 0.05 % for routine surface disinfection is half the CDC household strength.
+  CDC rodent clean-up: 1.5 cups per gallon, or 1 part to 9:
+  5% bleach, 1 to 9: 0.50%
+  6% bleach, 1 to 9: 0.60%
+  8.25% bleach, 1 to 9: 0.82%
+  MSF cholera: surfaces 0.2% = 2000.0 ppm; 5% bleach, mL per litre of mix: 40.0
+7. Boiling point of water with height (ICAO standard atmosphere + Antoine equation)
+      0 m:  101.3 kPa, boils at 100.0 C
+    650 m:   93.8 kPa, boils at  97.8 C
+    900 m:   91.0 kPa, boils at  97.0 C
+   1000 m:   89.9 kPa, boils at  96.7 C
+   1500 m:   84.6 kPa, boils at  95.0 C
+   2000 m:   79.5 kPa, boils at  93.4 C
+  -> 650 to 900 m: about 97.8 to 97.0 C. Chapter's 'about 97 C' holds (weather moves it a few tenths).
+8. Old bleach: multiplier = 1/fraction left. If loss were 20 % of label strength a year after the first 6 months
+   (one manufacturer's letter of 2003, quoted by Weill Cornell EHS; not a measured law):
+  0.5 y: 100% left, multiplier 1.00
+  1 y: 90% left, multiplier 1.11
+  1.5 y: 80% left, multiplier 1.25
+  2 y: 70% left, multiplier 1.43
+  3 y: 50% left, multiplier 2.00
+  -> on that rate 'double' covers a bottle to about 3 years. The rate in a hot shed is unknown, so the rule stays a margin, not a measurement.
+9. Temperatures: 130 F = 54.4 C; 90 F = 32.2 C; 40 F = 4.4 C; 140 F = 60.0 C; 5 F = -15.0 C; 6 in = 15.24 cm
+10. 14.5 mL of 98% glycerol in 1 L: 1.42 % (WHO states 1.45 %)
+
+ALL TABLE CHECKS PASSED
