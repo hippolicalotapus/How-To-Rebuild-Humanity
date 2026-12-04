@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 452" font-family="sans-serif" font-size="12" fill="none" stroke="#000" stroke-width="1.5">
+<title>A06-P14 Latrine trench and groundwater travel</title>
+<rect width="800" height="452" fill="#fff" stroke="none"/>
+<text x="20" y="22" font-size="14" fill="#000" stroke="none" font-weight="bold" text-anchor="start">A06-P14  Yearly latrine trench (section) and well-to-latrine groundwater travel (schematic)</text>
+<line x1="40" y1="90" x2="400" y2="90" stroke-width="2"/><path d="M200 90 L200 240 L280 240 L280 90"/><path d="M200 140 L280 140" stroke-dasharray="4 3"/><text x="290" y="144" font-size="11" fill="#000" stroke="none" text-anchor="start">cap 0.5 m</text>
+<path d="M205 145 L275 145 L275 238 L205 238 Z" stroke-dasharray="1 3"/><text x="290" y="200" font-size="11" fill="#000" stroke="none" text-anchor="start">fill zone 1.0 m (waste + ash/soil)</text>
+<line x1="195" y1="90" x2="195" y2="240"/><text x="100" y="170" font-size="11" fill="#000" stroke="none" text-anchor="start">1.5 m deep</text>
+<line x1="200" y1="78" x2="280" y2="78"/><text x="205" y="72" font-size="11" fill="#000" stroke="none" text-anchor="start">0.8 m</text>
+<text x="40" y="280" font-size="11" fill="#000" stroke="none" text-anchor="start">water table must be deeper than 3.0 m (1.5 m clearance under the base)</text>
+<circle cx="480" cy="200" r="7" stroke-width="2.5"/><text x="468" y="224" font-size="11" fill="#000" stroke="none" font-weight="bold" text-anchor="start">WELL</text>
+<rect x="640" y="190" width="60" height="22" stroke-dasharray="3 2"/><text x="640" y="182" font-size="11" fill="#000" stroke="none" text-anchor="start">latrine field</text>
+<line x1="480" y1="245" x2="700" y2="245"/><text x="560" y="262" font-size="11" fill="#000" stroke="none" text-anchor="start">30 m (original) -> sand: 52 d; gravel: 0.5 d</text>
+<text x="430" y="100" font-size="11" fill="#000" stroke="none" text-anchor="start">groundwater flow this way  → (do not assume it follows the surface slope)</text>
+<text x="430" y="116" font-size="11" fill="#000" stroke="none" text-anchor="start">latrine must be DOWN-gradient of the well</text>
+<text x="430" y="140" font-size="11" fill="#000" stroke="none" text-anchor="start">gravel: even 100 m is 1.7 days, so no distance protects a gravel well</text>
+<text x="430" y="310" font-size="11" fill="#000" stroke="none" font-weight="bold" text-anchor="start">ground</text>
+<text x="525" y="310" font-size="11" fill="#000" stroke="none" font-weight="bold" text-anchor="start">30 m</text>
+<text x="620" y="310" font-size="11" fill="#000" stroke="none" font-weight="bold" text-anchor="start">50 m</text>
+<text x="715" y="310" font-size="11" fill="#000" stroke="none" font-weight="bold" text-anchor="start">100 m</text>
+<text x="430" y="330" font-size="11" fill="#000" stroke="none" text-anchor="start">clean gravel</text>
+<text x="525" y="330" font-size="11" fill="#000" stroke="none" text-anchor="start">0.5 d</text>
+<text x="620" y="330" font-size="11" fill="#000" stroke="none" text-anchor="start">0.9 d</text>
+<text x="715" y="330" font-size="11" fill="#000" stroke="none" text-anchor="start">1.7 d</text>
+<text x="430" y="350" font-size="11" fill="#000" stroke="none" text-anchor="start">clean sand</text>
+<text x="525" y="350" font-size="11" fill="#000" stroke="none" text-anchor="start">52 d</text>
+<text x="620" y="350" font-size="11" fill="#000" stroke="none" text-anchor="start">87 d</text>
+<text x="715" y="350" font-size="11" fill="#000" stroke="none" text-anchor="start">174 d</text>
+<text x="430" y="370" font-size="11" fill="#000" stroke="none" text-anchor="start">silty sand</text>
+<text x="525" y="370" font-size="11" fill="#000" stroke="none" text-anchor="start">608 d</text>
+<text x="620" y="370" font-size="11" fill="#000" stroke="none" text-anchor="start">1,013 d</text>
+<text x="715" y="370" font-size="11" fill="#000" stroke="none" text-anchor="start">2,026 d</text>
+<text x="430" y="400" font-size="10" fill="#000" stroke="none" text-anchor="start">Darcy v = K i / n; i = 0.02, K 1e-2, 1e-4, 1e-5 m/s, n 0.30-0.35 (all ASSUMED)</text>
+<text x="20" y="440" font-size="10" fill="#000" stroke="none" text-anchor="start">Trench: 4.5 m per year for 50 people at 0.06 m3/person/yr + 20 % cover (script s2). Source: review/calc/a06_ch6_settlement_fire_calc.py s1-s2.</text>
+</svg>

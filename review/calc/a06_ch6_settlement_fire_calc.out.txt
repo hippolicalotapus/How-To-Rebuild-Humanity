@@ -1,0 +1,171 @@
+
+=== 1 Well to latrine: groundwater travel time by Darcy, v = K i / n  (K, i, n ASSUMED) ===
+  gradient i = 0.02 (natural) and 0.10 (drawn down beside a pumped well, ASSUMED)
+  clean gravel     i=0.02 v=  57.6000 m/d  30 m:        0.5 d  50 m:        0.9 d  100 m:        1.7 d
+  clean gravel     i=0.10 v= 288.0000 m/d  30 m:        0.1 d  50 m:        0.2 d  100 m:        0.3 d
+  clean sand       i=0.02 v=   0.5760 m/d  30 m:       52.1 d  50 m:       86.8 d  100 m:      173.6 d
+  clean sand       i=0.10 v=   2.8800 m/d  30 m:       10.4 d  50 m:       17.4 d  100 m:       34.7 d
+  silty sand       i=0.02 v=   0.0494 m/d  30 m:      607.6 d  50 m:     1012.7 d  100 m:     2025.5 d
+  silty sand       i=0.10 v=   0.2469 m/d  30 m:      121.5 d  50 m:      202.5 d  100 m:      405.1 d
+  silt             i=0.02 v=   0.0004 m/d  30 m:    69444.4 d  50 m:   115740.7 d  100 m:   231481.5 d
+  silt             i=0.10 v=   0.0022 m/d  30 m:    13888.9 d  50 m:    23148.1 d  100 m:    46296.3 d
+  intact clay till i=0.02 v=   0.0000 m/d  30 m:  6076388.9 d  50 m: 10127314.8 d  100 m: 20254629.6 d
+  intact clay till i=0.10 v=   0.0000 m/d  30 m:  1215277.8 d  50 m:  2025463.0 d  100 m:  4050925.9 d
+  ok: clean gravel: 50 m is under 2 days at natural gradient (the 50 m rule gives no real attenuation)
+  ok: clean sand: 30 m takes about 52 days at i=0.02
+  ok: clean sand beside a pumped well (i=0.10): 30 m in about 10 days
+  log10 reduction = t/T90.  Needed travel time for 4-log at T90 = 10, 30 d: 40 120 days
+  clean gravel i=0.02 distance for 4-log (T90 10 d / 30 d):   2304.0 m /   6912.0 m
+  clean gravel i=0.10 distance for 4-log (T90 10 d / 30 d):  11520.0 m /  34560.0 m
+  clean sand   i=0.02 distance for 4-log (T90 10 d / 30 d):     23.0 m /     69.1 m
+  clean sand   i=0.10 distance for 4-log (T90 10 d / 30 d):    115.2 m /    345.6 m
+  silty sand   i=0.02 distance for 4-log (T90 10 d / 30 d):      2.0 m /      5.9 m
+  silty sand   i=0.10 distance for 4-log (T90 10 d / 30 d):      9.9 m /     29.6 m
+  ok: sand i=0.02 4-log at T90 10 d needs 23 m (30 m rule holds only for sand at natural gradient)
+  ok: sand, pumped gradient, T90 30 d: 4-log needs more than 100 m
+
+=== 2 Latrine trench sizing  (sludge rate 0.04-0.09 m3/person/yr; source excerpt: wet pit 0.04, range 0.02-0.09) ===
+  N= 12 rate 0.04:  0.58 m3/yr -> trench 0.8 m wide x 1.0 m usable depth:   0.7 m long per year
+  N= 12 rate 0.06:  0.86 m3/yr -> trench 0.8 m wide x 1.0 m usable depth:   1.1 m long per year
+  N= 12 rate 0.09:  1.30 m3/yr -> trench 0.8 m wide x 1.0 m usable depth:   1.6 m long per year
+  N= 50 rate 0.04:  2.40 m3/yr -> trench 0.8 m wide x 1.0 m usable depth:   3.0 m long per year
+  N= 50 rate 0.06:  3.60 m3/yr -> trench 0.8 m wide x 1.0 m usable depth:   4.5 m long per year
+  N= 50 rate 0.09:  5.40 m3/yr -> trench 0.8 m wide x 1.0 m usable depth:   6.7 m long per year
+  N=150 rate 0.04:  7.20 m3/yr -> trench 0.8 m wide x 1.0 m usable depth:   9.0 m long per year
+  N=150 rate 0.06: 10.80 m3/yr -> trench 0.8 m wide x 1.0 m usable depth:  13.5 m long per year
+  N=150 rate 0.09: 16.20 m3/yr -> trench 0.8 m wide x 1.0 m usable depth:  20.2 m long per year
+  N=300 rate 0.04: 14.40 m3/yr -> trench 0.8 m wide x 1.0 m usable depth:  18.0 m long per year
+  N=300 rate 0.06: 21.60 m3/yr -> trench 0.8 m wide x 1.0 m usable depth:  27.0 m long per year
+  N=300 rate 0.09: 32.40 m3/yr -> trench 0.8 m wide x 1.0 m usable depth:  40.5 m long per year
+  ok: 50 people at 0.06 m3/p/yr incl. 20 % cover: 3.6 m3/yr, 4.5 m of trench per year
+  50 people, 5 years: 22.5 m trench, 3 strips of 10 m, field 69 m2
+  ok: 5-year trench total 22.5 m in 3 strips of 10 m
+  digging volume per yearly trench: 5.4 m3 ; at 1.5-3 m3 per person-day: 1.8-3.6 person-days
+  ok: yearly trench digging volume 5.4 m3
+  trench base 1.5 m deep + 1.5 m clearance => seasonal high water table must be deeper than 3.0 m
+
+=== 3 Fire water: brigade flow, per-fire volumes, reserve, barrels, freezing ===
+  bucket every 3 s: 200 L/min
+  bucket every 4 s: 150 L/min
+  ok: 150-200 L/min for a good brigade (original confirmed)
+  ok: house fire 100 L/min x 45 min = 4,500 L (original confirmed)
+  evaporation efficiency 1.0: 0.33 L/min per m2 wetted
+  evaporation efficiency 0.5: 0.66 L/min per m2 wetted
+  evaporation efficiency 0.3: 1.11 L/min per m2 wetted
+  wetted area per neighbour (wall 20 m2 + roof face 24 m2) = 44 m2
+    eta 0.5: 29 L/min per neighbour, 1316 L over 45 min, two neighbours 2632 L
+    eta 0.3: 49 L/min per neighbour, 2193 L over 45 min, two neighbours 4386 L
+  ok: ideal evaporative demand 0.33 L/min per m2 at 12.5 kW/m2
+  ok: two exposed neighbours kept wet for 45 min need more than the original 2 x 500 L (2632 L)
+  note: 100 L/min brigade total vs two neighbours at eta 0.5 (58 L/min): brigade only just covers exposure protection and no direct attack
+  ok: barn or hay fire 2-3x house: 9,000-13,500 L
+  reserve = house + barn + second house fire: 18000 - 22500 L
+  ok: reserve with a barn: 18,000-22,500 L before any safety margin
+  population  50: original per-capita 20,000-30,000 per 100 -> 10000-15000 L ; floor with a barn 18,000-22,500
+  population 100: original per-capita 20,000-30,000 per 100 -> 20000-30000 L ; floor with a barn 18,000-22,500
+  population 150: original per-capita 20,000-30,000 per 100 -> 30000-45000 L ; floor with a barn 18,000-22,500
+  population 300: original per-capita 20,000-30,000 per 100 -> 60000-90000 L ; floor with a barn 18,000-22,500
+  ok: per-capita rule gives 10,000 L for 50 people, below the 18,000 L floor if a barn is in the village
+  ok: 3 x 3 x 1.2 m tank = 10,800 L (original confirmed)
+  tanks for 22,500 L: 2.08
+  one 200 L barrel at 100 L/min lasts 2.0 min; 7 barrels (Plan A) 14 min
+  ok: a barrel is about 2 minutes of brigade flow, so barrels are first response only
+  barrel surface 2.04 m2, energy to freeze 70.1 MJ
+    bare barrel, wind, h=25 W/m2K              dT 20 K: loss    1020 W -> freezes solid in    19.1 h (0.8 d)
+    bare barrel, wind, h=25 W/m2K              dT 30 K: loss    1531 W -> freezes solid in    12.7 h (0.5 d)
+    bare barrel, calm, h=8                     dT 20 K: loss     327 W -> freezes solid in    59.7 h (2.5 d)
+    bare barrel, calm, h=8                     dT 30 K: loss     490 W -> freezes solid in    39.8 h (1.7 d)
+    10 cm straw wrap (k 0.06), R=1.67+0.04     dT 20 K: loss      24 W -> freezes solid in   816.4 h (34.0 d)
+    10 cm straw wrap (k 0.06), R=1.67+0.04     dT 30 K: loss      36 W -> freezes solid in   544.2 h (22.7 d)
+    20 cm straw wrap, R=3.33+0.04              dT 20 K: loss      12 W -> freezes solid in  1608.9 h (67.0 d)
+    20 cm straw wrap, R=3.33+0.04              dT 30 K: loss      18 W -> freezes solid in  1072.6 h (44.7 d)
+  ok: bare windy barrel at -30 C freezes solid in about 12 h (12.7 h)
+  FDD 1500: bare ice 1.36 m, snow-covered 0.5-0.75x: 0.68-1.02 m
+  FDD 2000: bare ice 1.58 m, snow-covered 0.5-0.75x: 0.79-1.18 m
+  ok: Stefan limit 1.36 m at FDD 1500 exceeds the 1.2 m depth of the 3 x 3 x 1.2 m tank: it can freeze solid
+  ok: same Stefan figure as A06 Ch4 (1.36 m)
+  buried cistern: ice skin under lid, E_per_m2 = 917*334e3*h ; seasonal heat out per m2 = FDD*86400/R (ground heat ignored: upper bound)
+    0.9 m earth only (k 1.0 frozen, ASSUMED) R=0.9 FDD 1500: 144 MJ/m2 -> ice skin <= 0.47 m
+    0.9 m earth only (k 1.0 frozen, ASSUMED) R=0.9 FDD 2000: 192 MJ/m2 -> ice skin <= 0.63 m
+    0.6 m earth + 0.3 m straw: R=0.6+5.0       FDD 1500: 23 MJ/m2 -> ice skin <= 0.08 m
+    0.6 m earth + 0.3 m straw: R=0.6+5.0       FDD 2000: 31 MJ/m2 -> ice skin <= 0.10 m
+    0.9 m earth + 0.3 m straw: R=0.9+5.0       FDD 1500: 22 MJ/m2 -> ice skin <= 0.07 m
+    0.9 m earth + 0.3 m straw: R=0.9+5.0       FDD 2000: 29 MJ/m2 -> ice skin <= 0.10 m
+  ok: lid of 0.6 m earth + 0.3 m dry straw: upper-bound ice skin under 0.1 m (0.076 m)
+  ok: 0.9 m earth alone, upper bound ice skin 0.47 m: lid must be insulated
+  ok: 3 x 3 x 2.5 m water depth = 22.5 m3 = 22,500 L
+  pit depth = water 2.5 + top of water 1.0 below grade = 3.5 m; excavation 45 m3 plus 0.3 m wall allowance each side
+
+=== 4 House-to-house radiant separation (view factor, wall fully involved)  ===
+  ok: equal parallel unit squares at distance 1: 0.1998 (standard value)
+  ok: point-to-rectangle formula agrees with numerical integration (8 x 2.5 m at 6 m)
+  flame/wall emitter T=1000 K eps 0.9: E = 51 kW/m2
+  flame/wall emitter T=1100 K eps 0.9: E = 75 kW/m2
+  flame/wall emitter T=1200 K eps 0.9: E = 106 kW/m2
+  T 1000 K, whole wall burning                           -> flux kW/m2: 4 m: 12.4; 6 m: 6.9; 8 m: 4.3; 10 m: 2.9; 12 m: 2.1; 15 m: 1.4; 20 m: 0.8
+  T 1000 K, window openings only (15 % of wall, ASSUMED) -> flux kW/m2: 4 m: 1.9; 6 m: 1.0; 8 m: 0.6; 10 m: 0.4; 12 m: 0.3; 15 m: 0.2; 20 m: 0.1
+  T 1100 K, whole wall burning                           -> flux kW/m2: 4 m: 18.1; 6 m: 10.1; 8 m: 6.3; 10 m: 4.3; 12 m: 3.1; 15 m: 2.0; 20 m: 1.2
+  T 1100 K, window openings only (15 % of wall, ASSUMED) -> flux kW/m2: 4 m: 2.7; 6 m: 1.5; 8 m: 0.9; 10 m: 0.6; 12 m: 0.5; 15 m: 0.3; 20 m: 0.2
+  T 1200 K, whole wall burning                           -> flux kW/m2: 4 m: 25.7; 6 m: 14.4; 8 m: 9.0; 10 m: 6.0; 12 m: 4.3; 15 m: 2.8; 20 m: 1.6
+  T 1200 K, window openings only (15 % of wall, ASSUMED) -> flux kW/m2: 4 m: 3.9; 6 m: 2.2; 8 m: 1.3; 10 m: 0.9; 12 m: 0.6; 15 m: 0.4; 20 m: 0.2
+  T 1000 K: distance where facing wall receives 12.5 kW/m2: 4.0 m (whole wall), 0.1 m (window openings 15 %); 28 kW/m2: 1.8 m
+  T 1100 K: distance where facing wall receives 12.5 kW/m2: 5.2 m (whole wall), 0.1 m (window openings 15 %); 28 kW/m2: 2.8 m
+  T 1200 K: distance where facing wall receives 12.5 kW/m2: 6.5 m (whole wall), 1.0 m (window openings 15 %); 28 kW/m2: 3.7 m
+  ok: whole-wall 12.5 kW/m2 distance 4.0 / 5.2 / 6.5 m at 1000 / 1100 / 1200 K
+  ok: 6 m: 10.1 kW/m2 at 1100 K (below 12.5) but 14.4 at 1200 K (above): the original 6 m is marginal, not generous
+  ok: 8 m: below 12.5 kW/m2 even at 1200 K (9.0)
+  ok: window flames only (15 % of wall): 12.5 kW/m2 only inside 0.1 m, so most early ignition at 6 m is by embers and flame leaning through, not radiation
+  12 m long wall 1100 K: 12.5 kW/m2 at 6.0 m
+  8 m x 4 m (high gable) 1100 K: 12.5 kW/m2 at 6.9 m
+  radiant rule alone does not cover embers or wind-tilted flame; thatch and shakes throw embers
+
+=== 5 Wildfire: stay-or-go distance, flame length, ring width ===
+  original: 1 km in 5 min = 12 km/h
+  original: 1 km in 10 min = 6 km/h
+  ok: original 1 km in 5-10 min = 6-12 km/h
+  time to arrival from distance d at 6 and 12 km/h
+   d= 1 km:  10.0 min at 6 km/h,   5.0 min at 12 km/h
+   d= 2 km:  20.0 min at 6 km/h,  10.0 min at 12 km/h
+   d= 3 km:  30.0 min at 6 km/h,  15.0 min at 12 km/h
+   d= 5 km:  50.0 min at 6 km/h,  25.0 min at 12 km/h
+   d= 6 km:  60.0 min at 6 km/h,  30.0 min at 12 km/h
+   d= 8 km:  80.0 min at 6 km/h,  40.0 min at 12 km/h
+   d=12 km: 120.0 min at 6 km/h,  60.0 min at 12 km/h
+  ok: fire 2 km upwind: 10-20 min to arrive
+  ok: fire 3 km upwind at 12 km/h: 15 min, less than the original 30-min deadline
+  R= 6 km/h go now: gather 10 + move 15                need fire >= 3.0 km away (incl. 5 min margin)
+  R= 6 km/h prepare: gather 10 + prep 20 + move 15     need fire >= 5.0 km away (incl. 5 min margin)
+  R=12 km/h go now: gather 10 + move 15                need fire >= 6.0 km away (incl. 5 min margin)
+  R=12 km/h prepare: gather 10 + prep 20 + move 15     need fire >= 10.0 km away (incl. 5 min margin)
+  ok: go-now needs the fire 6 km away at 12 km/h (30 min incl. margin)
+  ok: prepare-then-go needs the fire 10 km away at 12 km/h
+  refuge 300 m: walking with children/carts at 3 km/h = 6 min; at 2 km/h = 9 min
+  refuge 500 m: walking with children/carts at 3 km/h = 10 min; at 2 km/h = 15 min
+  refuge 1000 m: walking with children/carts at 3 km/h = 20 min; at 2 km/h = 30 min
+  grass load 0.2 kg/m2, ROS  6 km/h: I=   6000 kW/m, flame length 4.2 m, flame residence (1 m deep) 0.6 s
+  grass load 0.2 kg/m2, ROS 12 km/h: I=  12000 kW/m, flame length 5.8 m, flame residence (1 m deep) 0.3 s
+  grass load 0.3 kg/m2, ROS  6 km/h: I=   9000 kW/m, flame length 5.1 m, flame residence (1 m deep) 0.6 s
+  grass load 0.3 kg/m2, ROS 12 km/h: I=  18000 kW/m, flame length 7.0 m, flame residence (1 m deep) 0.3 s
+  grass load 0.5 kg/m2, ROS  6 km/h: I=  15000 kW/m, flame length 6.5 m, flame residence (1 m deep) 0.6 s
+  grass load 0.5 kg/m2, ROS 12 km/h: I=  30000 kW/m, flame length 8.9 m, flame residence (1 m deep) 0.3 s
+  ok: grass front 0.3 kg/m2 at 12 km/h: flame length 7.0 m
+  wide grass front, flame 7.0 m high, E=30 kW/m2 (ASSUMED) at ground level -> flux: 5 m: 12.2; 10 m: 8.6; 15 m: 6.3; 20 m: 4.9; 30 m: 3.2; 40 m: 2.3
+  wide grass front, flame 7.0 m high, E=60 kW/m2 (ASSUMED) at ground level -> flux: 5 m: 24.4; 10 m: 17.2; 15 m: 12.6; 20 m: 9.7; 30 m: 6.4; 40 m: 4.6
+  distance for 12.5 kW/m2 (wall ignition level) from the front: E=30: 4.7 m ; E=60: 15.1 m
+  distance for 4 kW/m2 (limit for bare skin, short exposure; SOURCE NOT FETCHED): E=30: 24.3 m ; E=60: 44.4 m
+  ok: grass front reaches 12.5 kW/m2 at 5-15 m depending on assumed flame emissive power (30-60 kW/m2): the 30 m building setback covers radiation, the 5-10 m bare strip alone does not
+  ok: a person needs well over 20 m from the front: refuge must be burned or bare ground, not 'nearby grass'
+
+=== 6 Fire-break ring and village plans ===
+  A (11 houses, 50 people)               core   8800 m2 r0= 52.9 m; ring inner r= 82.9 m; bare strip 8 m:  0.44 ha, perimeter   546 m; mown 25 m:  1.62 ha
+      labour: plough one team 0.4 ha/day -> 1.1 team-days; scythe 0.2 ha/person-day -> 8.1 person-days (ASSUMED rates)
+  B (32 houses, 150 people)              core  25600 m2 r0= 90.3 m; ring inner r=120.3 m; bare strip 8 m:  0.62 ha, perimeter   781 m; mown 25 m:  2.21 ha
+      labour: plough one team 0.4 ha/day -> 1.6 team-days; scythe 0.2 ha/person-day -> 11.1 person-days (ASSUMED rates)
+  C (65 houses, 300 people, one-ring bound) core  52000 m2 r0=128.7 m; ring inner r=158.7 m; bare strip 8 m:  0.82 ha, perimeter  1022 m; mown 25 m:  2.81 ha
+      labour: plough one team 0.4 ha/day -> 2.0 team-days; scythe 0.2 ha/person-day -> 14.1 person-days (ASSUMED rates)
+  ok: Plan A bare strip about 0.44 ha
+  4 m fire lane: cart 1.5 m wide + 3 m access gap rule leaves 2.5 m
+  barrel count Plan A: groups of 5 houses -> 2 barrels per group + hall + smithy + barn = 7 barrels = 1400 L = 14 min of brigade flow
+  ok: Plan A barrels 7 (original: 1 per 3-5 houses plus hall, smithy, barn)
+
+ALL CHECKS PASSED
