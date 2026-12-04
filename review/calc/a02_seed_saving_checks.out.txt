@@ -1,0 +1,198 @@
+== S1 Inbreeding from a small population (Wright): dF=1/(2Ne); F_t=1-(1-dF)^t
+Ne=   5 dF=0.1000  F1=0.1000 F5=0.4095 F10=0.6513 F20=0.8784
+Ne=  10 dF=0.0500  F1=0.0500 F5=0.2262 F10=0.4013 F20=0.6415
+Ne=  25 dF=0.0200  F1=0.0200 F5=0.0961 F10=0.1829 F20=0.3324
+Ne=  50 dF=0.0100  F1=0.0100 F5=0.0490 F10=0.0956 F20=0.1821
+Ne= 100 dF=0.0050  F1=0.0050 F5=0.0248 F10=0.0489 F20=0.0954
+Ne= 200 dF=0.0025  F1=0.0025 F5=0.0124 F10=0.0247 F20=0.0488
+Ne= 500 dF=0.0010  F1=0.0010 F5=0.0050 F10=0.0100 F20=0.0198
+PASS S1a Ne=50 dF=1%
+PASS S1b Ne=50 F10=0.0956 0.09562
+PASS S1c Ne=10 F10=0.4013 0.40126
+Ne=10: years to F=0.10: 2.1  to F=0.25: 5.6
+Ne=25: years to F=0.10: 5.2  to F=0.25: 14.2
+Ne=50: years to F=0.10: 10.5  to F=0.25: 28.6
+Ne=100: years to F=0.10: 21.0  to F=0.25: 57.4
+Ne=200: years to F=0.10: 42.1  to F=0.25: 114.9
+PASS S1d Ne=100 years to F=.10 =21.0 21.02
+sim mean H after 5 gens Ne=10 (start H=0.5): 0.387 expected 0.387
+PASS S1e Wright-Fisher simulation within 0.03 of formula sim=0.387 formula H0*(1-1/20)^5=0.387
+
+== S2 Effective size from how seed is taken
+Ne_sex(1 male,20 female)= 3.8095238095238093  Ne_sex(10,10)= 20.0  Ne_sex(5,45)= 18.0
+PASS S2a 1 male 20 female Ne=3.81
+PASS S2b 10+10 Ne=20
+N=25: equal seed per plant (Vk=0) Ne=49.0; random mating Poisson-like Vk=2 Ne=24.5; uneven Vk=10 Ne=8.2; Vk=30 Ne=3.1
+N=50: equal seed per plant (Vk=0) Ne=99.0; random mating Poisson-like Vk=2 Ne=49.5; uneven Vk=10 Ne=16.5; Vk=30 Ne=6.2
+N=100: equal seed per plant (Vk=0) Ne=199.0; random mating Poisson-like Vk=2 Ne=99.5; uneven Vk=10 Ne=33.2; Vk=30 Ne=12.4
+PASS S2c N=50 equal seed Ne=99 (=2N-1)
+PASS S2d N=50 Vk=2 Ne=49.5
+PASS S2e N=50 Vk=30 Ne=6.1
+
+== S2b Plants needed to hold F <= 0.10 for 10 years (planning limit, assumed)
+ per-year dF allowed 0.01048  -> Ne >= 47.7
+PASS S2f Ne needed 47.7 47.71
+ seed-number variance Vk=0: need N >= 25 parent plants (Ne=49.0)
+ seed-number variance Vk=2: need N >= 49 parent plants (Ne=48.5)
+ seed-number variance Vk=5: need N >= 84 parent plants (Ne=47.7)
+ seed-number variance Vk=10: need N >= 144 parent plants (Ne=47.8)
+PASS S2g equal seed needs 25 plants
+PASS S2h Vk=2 needs 49
+PASS S2i Vk=10 needs 144 (143.6 rounded up); Vk=5 needs 84
+PASS S2j N from the formula really reaches Ne_need
+ 20-30 plants (Vol02 s7.4 table for biennials): equal seed Ne= 39.0 - 59.0 ; F10 = 0.121 - 0.082 ; Vk=5 Ne= 11.1 - 16.9 F10= 0.368 - 0.26
+
+== S3 Keeping a rare variant: P(keep) = 1-(1-q)^(2N) (diploid sampling, N plants, no selection)
+q=0.200: N for 95% =    7   for 99% =   11
+q=0.100: N for 95% =   15   for 99% =   22
+q=0.050: N for 95% =   30   for 99% =   45
+q=0.020: N for 95% =   75   for 99% =  114
+q=0.010: N for 95% =  150   for 99% =  230
+q=0.005: N for 95% =  299   for 99% =  460
+PASS S3a q=.05 95% N=30
+PASS S3b q=.01 95% N=150
+PASS S3c keep(0.05,30)>=0.95
+PASS S3e selfer lines need N=ln(1-P)/ln(1-q): 59 for 5% line at 95%, 299 for 1% at 95%
+PASS S3d q=.10 95% N=15 (ceil 14.2)
+
+== S4 Selection intensity vs population (truncation selection, normal trait)
+top 50.0% saved: intensity i=0.798 sd
+top 25.0% saved: intensity i=1.271 sd
+top 10.0% saved: intensity i=1.755 sd
+top  5.0% saved: intensity i=2.063 sd
+top  2.0% saved: intensity i=2.421 sd
+top  1.0% saved: intensity i=2.665 sd
+PASS S4a top 10% i=1.755 1.7550
+PASS S4b top 5% i=2.063 2.0627
+PASS S4c top 50% i=0.798
+grow 1000 plants, save n with equal seed each (Ne=2n-1), heritability h2=0.3 assumed:
+ n= 500 p=0.500 i=0.80 Ne= 999 dF/yr= 0.05% gain=0.24 sd/yr  years-to-F10%= 210.5
+ n= 250 p=0.250 i=1.27 Ne= 499 dF/yr= 0.10% gain=0.38 sd/yr  years-to-F10%= 105.1
+ n= 100 p=0.100 i=1.75 Ne= 199 dF/yr= 0.25% gain=0.53 sd/yr  years-to-F10%=  41.9
+ n=  50 p=0.050 i=2.06 Ne=  99 dF/yr= 0.51% gain=0.62 sd/yr  years-to-F10%=  20.8
+ n=  20 p=0.020 i=2.42 Ne=  39 dF/yr= 1.28% gain=0.73 sd/yr  years-to-F10%=   8.2
+ n=  10 p=0.010 i=2.67 Ne=  19 dF/yr= 2.63% gain=0.80 sd/yr  years-to-F10%=   4.0
+PASS S4d n=50 Ne=99
+PASS S4e gain rises as n falls
+PASS S4f dF rises as n falls
+
+== S5 Off-types and mixing
+outcross r=0.005 rogue-eff e=0.0: yr1=0.50% yr5=2.48% yr10=4.89% steady=100.00%
+outcross r=0.005 rogue-eff e=0.5: yr1=0.25% yr5=0.48% yr10=0.50% steady=0.50%
+outcross r=0.005 rogue-eff e=0.9: yr1=0.05% yr5=0.06% yr10=0.06% steady=0.06%
+outcross r=0.020 rogue-eff e=0.0: yr1=2.00% yr5=9.61% yr10=18.29% steady=100.00%
+outcross r=0.020 rogue-eff e=0.5: yr1=1.00% yr5=1.91% yr10=1.96% steady=1.96%
+outcross r=0.020 rogue-eff e=0.9: yr1=0.20% yr5=0.22% yr10=0.22% steady=0.22%
+PASS S5a no roguing, r=2%: 10 yr off-type 18.3%
+PASS S5b steady state matches iteration
+PASS S5c steady e=.9 r=.02 =0.2217% (0.002/0.902) 0.2217
+Residue m kg of old variety on floor/sack/winnower into M kg of new lot:
+  m=0.2 kg into M=50 kg -> 0.40% off-type by mass
+  m=1 kg into M=50 kg -> 1.96% off-type by mass
+  m=1 kg into M=200 kg -> 0.50% off-type by mass
+  m=2 kg into M=100 kg -> 1.96% off-type by mass
+PASS S5d 1 kg into 50 kg=1.96%
+PASS S5e 0.2 kg into 50 = 0.40%
+
+== S6 Seed viability equation  v = Ki - p/sigma ; log10 sigma = KE - CW*log10(m) - CH*t - CQ*t^2
+Ki for 99% start: 2.326  for 95%: 1.645
+PASS S6a probit 99%=2.326
+PASS S6b probit 85%=1.036
+wheat A (Ellis et al 2007)
+  m=10%: years from 99% to 85%: -18C=     76.9  0C=     25.6  10C=     10.2  20C=      3.3  30C=      0.8
+  m=12%: years from 99% to 85%: -18C=     29.9  0C=      9.9  10C=      4.0  20C=      1.3  30C=      0.3
+  m=14%: years from 99% to 85%: -18C=     13.5  0C=      4.5  10C=      1.8  20C=      0.6  30C=      0.1
+  m=16%: years from 99% to 85%: -18C=      6.7  0C=      2.2  10C=      0.9  20C=      0.3  30C=      0.1
+wheat B (Ellis et al 1990, single-temp)
+  m=10%: years from 99% to 85%: -18C=     35.1  0C=     12.8  10C=      5.4  20C=      1.8  30C=      0.5
+  m=12%: years from 99% to 85%: -18C=     12.1  0C=      4.4  10C=      1.8  20C=      0.6  30C=      0.2
+  m=14%: years from 99% to 85%: -18C=      4.9  0C=      1.8  10C=      0.7  20C=      0.3  30C=      0.1
+  m=16%: years from 99% to 85%: -18C=      2.2  0C=      0.8  10C=      0.3  20C=      0.1  30C=      0.0
+PASS S6c hand log10 sigma wheat B 12%,20C = 2.2475 2.2468
+ sigma wheat B 12% 20C = 176.5 d; wheat A = 361.3 d
+wheat A (Ellis et al 2007): 12%->11% life x1.57; 10C->5C life x1.63; to double life at 12% dry to 10.50% (1.50 points)
+wheat B (Ellis et al 1990, single-temp): 12%->11% life x1.67; 10C->5C life x1.59; to double life at 12% dry to 10.66% (1.34 points)
+PASS S6d 12->11% life factor wheat B = (12/11)^5.86 = 1.665 1.665
+PASS S6d2 both sets: one moisture point gives x1.5-1.7 not x2
+PASS S6e doubling life at 12% needs 1.3-1.5 moisture points, not 1
+Years from 99% germination down to 85% / to 50% (two constant sets)
+ heated house, 14% grain        A:     0.6 /     1.0   B:     0.3 /     0.5
+ heated house, 12% grain        A:     1.3 /     2.3   B:     0.6 /     1.1
+ cool dry cellar 5C, 12%        A:     6.5 /    11.7   B:     2.9 /     5.3
+ cool dry cellar 5C, 14%        A:     2.9 /     5.2   B:     1.2 /     2.1
+ sealed dry jar 5C, 10%         A:    16.6 /    30.0   B:     8.5 /    15.4
+ unheated shed ~0C mean, 14%    A:     4.5 /     8.1   B:     1.8 /     3.2
+ freezer -18C, 12% sealed       A:    29.9 /    53.9   B:    12.1 /    21.7
+PASS S6f drier+cooler always lasts longer
+PASS S6g two constant sets agree within factor 3 in the 10-14% / 0-30C grid
+ ratio A/B across grid min=1.72 max=2.75
+
+== S7 Germination test confidence (Wilson 95%) and detection
+ 18/20: 90%  95% interval 69.9-97.2  (+/- 13.7)
+ 45/50: 90%  95% interval 78.6-95.7  (+/- 8.5)
+ 90/100: 90%  95% interval 82.6-94.5  (+/- 6.0)
+ 180/200: 90%  95% interval 85.1-93.4  (+/- 4.2)
+ 360/400: 90%  95% interval 86.7-92.6  (+/- 3.0)
+PASS S7a 18/20 interval 69.9-97.2 69.90-97.21
+PASS S7a2 16/20 interval 58.4-91.9 58.40-91.93
+PASS S7b 90/100 interval 82.6-94.5 82.56-94.48
+ n for +/-5 points at 90%: 139  at 95%: 73  +/-3 points at 90%: 385
+PASS S7c n for +/-5 at 90% = 139
+ Chance a 100-seed test reads <=88 when true germination is g:
+  true 95%: 0.4%
+  true 92%: 10.3%
+  true 90%: 29.7%
+  true 85%: 83.7%
+  true 80%: 98.7%
+  true 70%: 100.0%
+PASS S7d true 95% -> false alarm ~1-2% 0.0043
+PASS S7e true 80% -> alarm >95% 0.9874
+PASS S7f true 90% -> alarm 29.7% (normal approx with continuity: Phi(-0.5)=0.309) 0.2970
+
+== S8 Reserve against consecutive failed seasons
+ q=0.03: 20 y chance of a run of >=1/2/3 failed seasons:  45.6%    1.7%    0.0%
+ q=0.10: 20 y chance of a run of >=1/2/3 failed seasons:  87.8%   16.1%    1.6%
+ q=0.21: 20 y chance of a run of >=1/2/3 failed seasons:  99.1%   52.0%   12.8%
+PASS S8a DP vs Monte Carlo q=.21 j=2 0.5201
+PASS S8b q=.21 j=1 = 1-(0.79)^20
+PASS S8b reserve overrun values quoted: q=.10 run>=4 0.15%, q=.21 run>=4 2.6%, q=.03 run>=3 0.05%, q=.03 run>=2 1.7%
+PASS S8c longer run is rarer
+ Reserve cost as share of one normal harvest (m-fold yield): j sowings reserved = j/m
+  m=6: 1 year 16.7%  2 years 33.3%  3 years 50.0%
+  m=8: 1 year 12.5%  2 years 25.0%  3 years 37.5%
+  m=10: 1 year 10.0%  2 years 20.0%  3 years 30.0%
+  m=15: 1 year 6.7%  2 years 13.3%  3 years 20.0%
+PASS S8d m=8, 2 years = 25%
+ Years in store before a reserve is >=85% (needs scenario S6 life):
+  heated house, 14% grain          85% life A=   0.6 B=   0.3 y -> holds a 1-year reserve by both sets
+  heated house, 12% grain          85% life A=   1.3 B=   0.6 y -> holds a 1-year reserve by both sets
+  cool dry cellar 5C, 12%          85% life A=   6.5 B=   2.9 y -> holds a 2-year reserve by both sets
+  cool dry cellar 5C, 14%          85% life A=   2.9 B=   1.2 y -> holds a 1-year reserve by both sets
+  sealed dry jar 5C, 10%           85% life A=  16.6 B=   8.5 y -> holds a 5-year reserve by both sets
+  unheated shed ~0C mean, 14%      85% life A=   4.5 B=   1.8 y -> holds a 1-year reserve by both sets
+  freezer -18C, 12% sealed         85% life A=  29.9 B=  12.1 y -> holds a 5-year reserve by both sets
+
+== S9 Bulking from a small founder lot (no eating, one lot, re-sown whole each year)
+ founder 0.5 kg at 95% germ, 8-fold: yr1: sow 0.5kg on 0.005ha -> 4.0kg; yr2: sow 4.0kg on 0.040ha -> 32.0kg; yr3: sow 32.0kg on 0.320ha -> 256.0kg; yr4: sow 256.0kg on 2.560ha -> 2048.0kg; yr5: sow 2048.0kg on 20.480ha -> 16384.0kg
+ founder 0.5 kg at 40% germ, 8-fold: yr1: sow 0.5kg on 0.002ha -> 1.7kg; yr2: sow 1.7kg on 0.017ha -> 13.5kg; yr3: sow 13.5kg on 0.135ha -> 107.8kg; yr4: sow 107.8kg on 1.078ha -> 862.3kg; yr5: sow 862.3kg on 8.623ha -> 6898.5kg
+ founder 5 kg at 60% germ, 8-fold: yr1: sow 5.0kg on 0.032ha -> 25.3kg; yr2: sow 25.3kg on 0.253ha -> 202.1kg; yr3: sow 202.1kg on 2.021ha -> 1616.8kg; yr4: sow 1616.8kg on 16.168ha -> 12934.7kg; yr5: sow 12934.7kg on 129.347ha -> 103477.9kg
+PASS S9a 0.5 kg yr1 area 0.005 ha
+PASS S9b yr3 sow 32 kg
+PASS S9b2 weak lot (40%) yr1 harvest = 0.5*0.40/0.95*8 = 1.684 kg 1.6842
+ Years until sowing area >= 10 ha:
+  0.5 kg, 95% germ, 5-fold, keep 20%: 7 y ; keep 0: 6 y
+  0.5 kg, 95% germ, 8-fold, keep 20%: 6 y ; keep 0: 5 y
+  0.5 kg, 95% germ, 12-fold, keep 20%: 5 y ; keep 0: 5 y
+  0.5 kg, 40% germ, 5-fold, keep 20%: 8 y ; keep 0: 7 y
+  0.5 kg, 40% germ, 8-fold, keep 20%: 6 y ; keep 0: 6 y
+  0.5 kg, 40% germ, 12-fold, keep 20%: 5 y ; keep 0: 5 y
+  2 kg, 95% germ, 5-fold, keep 20%: 6 y ; keep 0: 5 y
+  2 kg, 95% germ, 8-fold, keep 20%: 5 y ; keep 0: 4 y
+  2 kg, 95% germ, 12-fold, keep 20%: 4 y ; keep 0: 4 y
+  10 kg, 95% germ, 5-fold, keep 20%: 5 y ; keep 0: 4 y
+  10 kg, 95% germ, 8-fold, keep 20%: 4 y ; keep 0: 4 y
+  10 kg, 95% germ, 12-fold, keep 20%: 4 y ; keep 0: 3 y
+PASS S9c 0.5 kg 8-fold keep0 reaches 10ha in 5 y
+PASS S9d lower fold takes longer
+
+ALL CHECKS PASSED
