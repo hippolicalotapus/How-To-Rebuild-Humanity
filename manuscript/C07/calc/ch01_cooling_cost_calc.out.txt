@@ -1,0 +1,17 @@
+dT  GDD5  %norm  lost%  HDD18  fuel x  warm days  lost days  warmest
+  0   1213  100.0    0.0   5680  1.000    169        0     16.2
+0.5   1130   93.1    6.9   5862  1.032    165        4     15.7
+  1   1048   86.4   13.6   6045  1.064    160        9     15.2
+  2    892   73.6   26.4   6410  1.129    152       17     14.2
+  3    746   61.4   38.6   6775  1.193    142       27     13.2
+  4    608   50.1   49.9   7140  1.257    134       35     12.2
+  6    361   29.7   70.3   7870  1.386    112       57     10.2
+  8    166   13.7   86.3   8600  1.514     83       86      8.2
+1 C as a share of the absolute annual mean (275.6 K): 0.36 %
+1 C share of GDD5 lost: 13.6 %
+section 7 example: earlier mean 15.70, lowest earlier 14.8, recent mean 14.03, drop 1.67, recent years below lowest earlier: 3 of 3
+dT 1 C ~ 150 m higher at 6.5 C/km
+dT 2 C ~ 310 m higher at 6.5 C/km
+dT 3 C ~ 460 m higher at 6.5 C/km
+dT 4 C ~ 620 m higher at 6.5 C/km
+D2 window: 137 -> 127 days = 10 days; GDD0 1840 -> 1621 = 219 (11.9 %)
