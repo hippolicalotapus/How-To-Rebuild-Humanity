@@ -12,7 +12,7 @@ Each of the 44 scheduled tasks advances ONE volume per run. Read this file first
 7. Commit with a clear message. `git pull --rebase` then push to main as a fast-forward. Other volume runs push to the same repo: on rejection fetch, rebase and retry up to 5 times with short waits. Never force-push. If the clone returns HTTP 429, wait 5 seconds and retry once.
 
 ## Safety limits (all volumes)
-- No weapon, explosive, toxin, pathogen-enhancement or drug synthesis detail. Where a catastrophe volume (nuclear, biological, chemical) touches these, cover protection, detection, decontamination, treatment and recovery only.
+- No weapon, explosive, toxin, pathogen-enhancement or drug synthesis detail. Named explicitly (2026-12-03): no synthesis, extraction, precursor or process detail for LSD or other ergot-derived compounds (including from rye ergot) and none for methamphetamine or other illicit drugs. Ergot is covered only as a food-safety hazard (recognising contaminated grain, cleaning and discarding it, ergotism symptoms and when to seek care); methamphetamine only as a contamination or exposure hazard where relevant. This applies to every volume and every task, including X1-X4. Where a catastrophe volume (nuclear, biological, chemical) touches these, cover protection, detection, decontamination, treatment and recovery only.
 - Medical and hazardous procedures: state precautions, list what needs specialist review, and do not present unverified improvisation as proven.
 - Do not publish anything publicly. No public release, no spending, no new public repositories or sites.
 
