@@ -1,0 +1,218 @@
+
+=== 1 Original shaft rules (Vol05 Ch1 s5.4) reproduced ===
+CHECK bending 1000 kg, 1.0 m span -> 100 mm                          got 100 want 100 tol 0.1 OK
+CHECK bending 1000 kg, 0.5 m span -> about 80 mm                     got 79.37 want 80 tol 1 OK
+CHECK twist 3 x 830 N m -> about 75 mm                               got 74.55 want 75 tol 1 OK
+CHECK 45 mm shaft passes to about 180 N m working                    got 182.6 want 180 tol 3 OK
+bending rule table (mm): rows W kg, columns span m
+  W\L     0.4    0.6    0.8    1.0    1.5    2.0
+    100    34     39     43     46     53     58
+    250    46     53     58     63     72     79
+    500    58     67     74     79     91    100
+   1000    74     84     93    100    114    126
+   2000    93    106    117    126    144    159
+twist rule table (mm): working torque N m -> diameter
+  T    25 N m ->  23.2 mm
+  T    50 N m ->  29.2 mm
+  T   100 N m ->  36.8 mm
+  T   200 N m ->  46.4 mm
+  T   400 N m ->  58.4 mm
+  T   830 N m ->  74.5 mm
+  T  1500 N m ->  90.8 mm
+
+=== 1b Stress the rule actually leaves in the steel (ASSUMED: mild steel yield 250, ultimate 400 MPa) ===
+1000 kg, 1.0 m, 100 mm: bending stress 25.0 MPa -> yield factor 10.0
+CHECK bending stress left by the rule, 1000 kg 1 m 100 mm (MPa)      got 24.98 want 25 tol 0.2 OK
+1000 kg, 0.5 m, 79.4 mm: bending stress 25.0 MPa
+830 N m working on 75 mm: shear 10.0 MPa; shear yield (0.577 Sy) 144 MPa -> factor 14.4
+CHECK working shear on 75 mm at 830 N m (MPa)                        got 10.02 want 10 tol 0.2 OK
+fatigue (rotating, fully reversed): Se 100 MPa (0.25 Su, assumed), Kt 2.0 -> bending factor 2.0
+revolutions in 20 years at 9 rpm continuous: 9.46e+07
+CHECK 20 years at 9 rpm (million revs)                               got 94.61 want 94.6 tol 0.2 OK
+a 45 mm shaft at the same 1000 kg / 1.0 m would see 274 MPa (yield factor 0.9)
+
+=== 1c Wooden axle (ASSUMED allowable bending 10 MPa for dry ash, about one tenth of modulus of rupture) ===
+300 mm axle, 1000 kg over 1.0 m: bending stress 0.93 MPa
+diameter needed for 10 MPa allowable: 136 mm
+after 50 mm of rot all round (200 mm sound core): 3.12 MPa
+torque 2490 N m design on 300 mm: shear 0.47 MPa
+CHECK wooden axle needs about 136 mm for 10 MPa                      got 135.7 want 136 tol 2 OK
+
+=== 1d Lineshaft: diameter, twist, sag and critical speed (steel, E 200 GPa, G 79 GPa) ===
+   P kW   n rpm   T N m   rule d mm   (twist rule on 3 x T)
+   0.25     36     66.3     32.1
+   0.25     60     39.8     27.1
+   0.25     90     26.5     23.7
+   0.25    120     19.9     21.5
+   0.50     36    132.6     40.5
+   0.50     60     79.6     34.1
+   0.50     90     53.1     29.8
+   0.50    120     39.8     27.1
+   1.00     36    265.3     51.0
+   1.00     60    159.2     43.0
+   1.00     90    106.1     37.6
+   1.00    120     79.6     34.1
+   1.50     36    397.9     58.3
+   1.50     60    238.7     49.2
+   1.50     90    159.2     43.0
+   1.50    120    119.4     39.1
+CHECK 0.5 kW at 90 rpm torque (N m)                                  got 53.05 want 53.05 tol 0.1 OK
+40 mm shaft carrying 53.1 N m: twist 0.153 deg per metre
+40 mm shaft, span 1.0 m, central load 485 N: sag 0.40 mm (0.40 mm/m), critical speed 1491 rpm = 16.6 x 90 rpm
+40 mm shaft, span 1.5 m, central load 485 N: sag 1.36 mm (0.91 mm/m), critical speed 812 rpm = 9.0 x 90 rpm
+40 mm shaft, span 2.0 m, central load 485 N: sag 3.22 mm (1.61 mm/m), critical speed 527 rpm = 5.9 x 90 rpm
+bare 40 mm shaft, 2 m span: first critical speed 1189 rpm (no pulleys)
+
+=== 2 Bearings: pressure, rubbing speed, friction loss ===
+CHECK 750 kg on 100 x 150 mm journal pressure (MPa)                  got 0.4905 want 0.49 tol 0.01 OK
+wheel journal 750 kg, 8.8 rpm (the Ch1B example wheel); friction coefficient ASSUMED
+   d mm   L mm   p MPa  v m/s   PV MPa m/s   loss W at mu 0.05 / 0.10 / 0.15
+     60     90    1.36   0.028    0.0377      10.2 /  20.3 /  30.5 <-- over 1 MPa
+     80    120    0.77   0.037    0.0283      13.6 /  27.1 /  40.7 
+    100    150    0.49   0.046    0.0226      17.0 /  33.9 /  50.9 
+    100    100    0.74   0.046    0.0339      17.0 /  33.9 /  50.9 
+    150    225    0.22   0.069    0.0151      25.4 /  50.9 /  76.3 
+two journals at mu 0.10: 67.8 W of the example wheel's 760 W = 8.9 percent
+CHECK two 100 mm journals, mu 0.10, loss percent of 760 W            got 8.921 want 8 tol 1 OK
+lineshaft 40 mm journals: load 245 N each, 60 mm long, 90 rpm
+  p 0.102 MPa, v 0.188 m/s, PV 0.0192, loss 4.62 W each
+gudgeon on a wood axle: 80 mm iron journal 120 mm long, 750 kg: p 0.77 MPa
+
+=== 3 Flat leather belts (SOURCE excerpt: allowable stress 1.75 MPa about 15 y life, 2.8 MPa reasonable; density 1000; ===
+  mu oak-tanned on cast iron dry 0.25, wet 0.20, greasy 0.15; on wood 0.30; raw-hide lace joint 60-70 %, metal hooks 35-40 %,
+  cemented in shop 80-90 %; standard thickness 5 mm for widths 35-63, 6.5 mm for 50-140; centre distance >= 3.5 x big pulley)
+original example: 600 mm and 180 mm pulleys, centre distance 3 x 600 = 1800 mm
+  wrap on small pulley 166.6 deg, belt length 4850 mm
+CHECK wrap angle (deg)                                               got 166.6 want 166.6 tol 0.2 OK
+CHECK belt length (mm)                                               got 4850 want 4850 tol 0.5 OK
+  at the 3.5 x 600 = 2100 mm of the source: wrap 168.5 deg, length 5446 mm
+  belt speed of the original example (lineshaft 90 rpm, 600 mm pulley): 2.83 m/s
+CHECK belt speed of original example (m/s)                           got 2.827 want 2.83 tol 0.01 OK
+CHECK grindstone side speed 180 mm at 300 rpm (m/s)                  got 2.827 want 2.83 tol 0.01 OK
+CHECK ratio 600/180                                                  got 3.333 want 3.33 tol 0.01 OK
+what 600 mm pulley rpm gives 5, 7.5, 10 m/s: 159 rpm, 239 rpm, 318 rpm
+pulley diameter at 90 rpm for 5, 7.5, 10 m/s: 1.06 m, 1.59 m, 2.12 m
+
+capacity table: kW through a leather belt, strength 1.75 MPa x joint 0.65, belt speed v, wrap 167 deg
+ belt speed 2.83 m/s
+   width mm  thick  mu 0.25 dry   mu 0.20 wet   mu 0.15 greasy   (kW)
+      50     5.0       0.41          0.35          0.28
+      63     5.0       0.52          0.44          0.36
+      75     6.5       0.81          0.69          0.55
+     100     6.5       1.07          0.92          0.73
+     140     6.5       1.50          1.28          1.03
+     180     8.0       2.38          2.03          1.63
+ belt speed 5.00 m/s
+   width mm  thick  mu 0.25 dry   mu 0.20 wet   mu 0.15 greasy   (kW)
+      50     5.0       0.72          0.61          0.49
+      63     5.0       0.91          0.77          0.62
+      75     6.5       1.40          1.20          0.96
+     100     6.5       1.87          1.59          1.28
+     140     6.5       2.62          2.23          1.79
+     180     8.0       4.14          3.53          2.83
+ belt speed 7.50 m/s
+   width mm  thick  mu 0.25 dry   mu 0.20 wet   mu 0.15 greasy   (kW)
+      50     5.0       1.05          0.89          0.72
+      63     5.0       1.32          1.13          0.90
+      75     6.5       2.04          1.74          1.40
+     100     6.5       2.72          2.32          1.86
+     140     6.5       3.81          3.25          2.61
+     180     8.0       6.03          5.15          4.13
+ belt speed 10.00 m/s
+   width mm  thick  mu 0.25 dry   mu 0.20 wet   mu 0.15 greasy   (kW)
+      50     5.0       1.34          1.14          0.92
+      63     5.0       1.69          1.44          1.16
+      75     6.5       2.61          2.23          1.79
+     100     6.5       3.48          2.97          2.38
+     140     6.5       4.88          4.16          3.34
+     180     8.0       7.72          6.59          5.28
+50 x 5 belt at 7.5 m/s: T1 limit 270 N, effective pull 140 N, 1.05 kW
+0.5 kW at 7.50 m/s dry, 166 deg     Te 67 N T1 129 N T2 62 N shaft pull 191 N -> min width (5 mm, 1.75 MPa, 0.65 joint) 24 mm
+0.5 kW at 7.50 m/s wet, 166 deg     Te 67 N T1 151 N T2 85 N shaft pull 236 N -> min width (5 mm, 1.75 MPa, 0.65 joint) 28 mm
+0.5 kW at 7.50 m/s greasy, 166 deg  Te 67 N T1 189 N T2 122 N shaft pull 311 N -> min width (5 mm, 1.75 MPa, 0.65 joint) 35 mm
+0.5 kW at 7.50 m/s greasy, 120 deg  Te 67 N T1 247 N T2 181 N shaft pull 428 N -> min width (5 mm, 1.75 MPa, 0.65 joint) 46 mm
+0.5 kW at 2.83 m/s dry, 166 deg     Te 177 N T1 342 N T2 165 N shaft pull 507 N -> min width (5 mm, 1.75 MPa, 0.65 joint) 61 mm
+0.5 kW at 2.83 m/s wet, 166 deg     Te 177 N T1 401 N T2 224 N shaft pull 625 N -> min width (5 mm, 1.75 MPa, 0.65 joint) 71 mm
+0.5 kW at 2.83 m/s greasy, 166 deg  Te 177 N T1 500 N T2 323 N shaft pull 823 N -> min width (5 mm, 1.75 MPa, 0.65 joint) 89 mm
+0.5 kW at 2.83 m/s greasy, 120 deg  Te 177 N T1 655 N T2 479 N shaft pull 1134 N -> min width (5 mm, 1.75 MPa, 0.65 joint) 116 mm
+CHECK 0.5 kW at 7.5 m/s effective pull (N)                           got 66.67 want 66.7 tol 0.1 OK
+CHECK T1 for 0.5 kW, 7.5 m/s, mu 0.25, 166 deg (N)                   got 129 want 129 tol 1.5 OK
+slack-side spacing: 120 deg wrap only (original minimum) at mu 0.25: capacity factor 0.408 vs 0.517 at 166 deg
+a belt speed of 2.26 m/s (1.2 m pulley at 36 rpm): 0.5 kW needs Te 221 N
+belt tension share: static (initial) tension is about (T1+T2)/2 = 96 N for the 7.5 m/s dry case
+load a belt puts on a bearing is about T1+T2; slipping with a dry belt at 166 deg occurs when Te/T1 > 0.517
+belt-joint efficiency: raw-hide laced 0.65 vs metal hooks 0.375 vs shop-cemented 0.85: capacity ratio 1.00 : 0.58 : 1.31
+flat belt drive crown: 1-2 percent of width: 50 mm belt = 0.5-1.0 mm, 100 mm belt = 1.0-2.0 mm
+
+=== 4 Sash saw (ASSUMED: kerf 4 mm, cutting energy 10/30/60 MJ per m3 of kerf wood, crank/guide efficiency 0.7, idle drag 100 W) ===
+   log height mm  feed mm/stroke  spm   P at 10 / 30 / 60 MJ/m3 (W)    cut speed mm/min   min per 4 m cut
+     200         1.0           90      117 /    151 /    203            90              44.4
+     200         2.0           90      134 /    203 /    306           180              22.2
+     200         3.0           90      151 /    254 /    409           270              14.8
+     200         5.0           90      186 /    357 /    614           450               8.9
+     300         1.0           90      126 /    177 /    254            90              44.4
+     300         2.0           90      151 /    254 /    409           180              22.2
+     300         3.0           90      177 /    331 /    563           270              14.8
+     300         5.0           90      229 /    486 /    871           450               8.9
+     400         1.0           90      134 /    203 /    306            90              44.4
+     400         2.0           90      169 /    306 /    511           180              22.2
+     400         3.0           90      203 /    409 /    717           270              14.8
+     400         5.0           90      271 /    614 /   1129           450               8.9
+shaft power available from the 760 W example wheel after 15 percent drivetrain loss: 646 W
+  300 mm log, 90 spm, 10 MJ/m3: largest feed that fits 19.9 mm/stroke
+  300 mm log, 90 spm, 30 MJ/m3: largest feed that fits 7.0 mm/stroke
+  300 mm log, 90 spm, 60 MJ/m3: largest feed that fits 3.5 mm/stroke
+CHECK 300 mm, 3 mm/stroke, 90 spm, 30 MJ/m3 power (W)                got 331.4 want 331.4 tol 0.5 OK
+CHECK heavy cut 400 mm, 5 mm, 100 spm, 30 MJ/m3 (W): low end of original 0.7-1.5 kW got 682.5 want 700 tol 40 OK
+crank radius 0.25 m; mean blade speed at 60/90/120 spm: 1.00 / 1.50 / 2.00 m/s; peak (crank) speed at 90 spm 2.36 m/s
+   60 spm: frame 30 kg peak inertia force 296 N (1.0 x weight), crank pin load; ratio from 9 rpm wheel 6.7 : 1
+   90 spm: frame 30 kg peak inertia force 666 N (2.3 x weight), crank pin load; ratio from 9 rpm wheel 10.0 : 1
+  120 spm: frame 30 kg peak inertia force 1184 N (4.0 x weight), crank pin load; ratio from 9 rpm wheel 13.3 : 1
+CHECK frame inertia at 90 spm, 30 kg (N)                             got 666.2 want 666 tol 3 OK
+two-stage ratio to 90 rpm from 8.8 rpm wheel: 10.23; 4:1 gear stage gives 35.2 rpm, then belt step-up 2.56 : 1
+
+=== 5 Trip hammer (original: 20-40 kg, fall 0.3-0.4 m, 72 blows/min, 70-140 J, 80-170 W) ===
+   mass kg  fall m   E per blow J   power at 72/min W   impact speed m/s   fall time s
+     20     0.30        58.9           70.6              2.43             0.247
+     20     0.35        68.7           82.4              2.62             0.267
+     20     0.40        78.5           94.2              2.80             0.286
+     30     0.30        88.3          105.9              2.43             0.247
+     30     0.35       103.0          123.6              2.62             0.267
+     30     0.40       117.7          141.3              2.80             0.286
+     40     0.30       117.7          141.3              2.43             0.247
+     40     0.35       137.3          164.8              2.62             0.267
+     40     0.40       157.0          188.4              2.80             0.286
+CHECK 30 kg x 0.35 m lift energy (J)                                 got 103 want 103 tol 0.5 OK
+CHECK blows per minute 9 rpm x 8 cams                                got 72 want 72 tol 0.001 OK
+CHECK power at 72 bpm 30 kg 0.35 m (W)                               got 123.6 want 123.6 tol 0.5 OK
+lowest and highest of the original ranges: 59 J / 71 W and 157 J / 188 W (original says 70-140 J, 80-170 W)
+helve: head at b = 1.50 m, cam contact at a = 0.50 m from the pivot, head lift 0.35 m -> tail travel 117 mm
+  head lift angle 13.5 deg; static cam force to start lifting (helve weight ignored) 883 N
+CHECK tail travel (mm)                                               got 116.7 want 116.7 tol 0.5 OK
+CHECK static cam force 30 kg, b/a 3 (N)                              got 882.9 want 883 tol 2 OK
+  cam contact radius 0.40 m: peak shaft torque while lifting about 353 N m; mean torque for 124 W / 0.5 efficiency at 9 rpm: 263 N m
+CHECK peak shaft torque in lift (N m)                                got 353.2 want 353 tol 1.5 OK
+timing at 9 rpm with 8 cams: period 0.833 s
+  free fall 0.267 s; spare = period - fall - lift time. Lift arc by cam:
+    lift arc 15 deg -> lift 0.278 s, spare +0.288 s OK
+    lift arc 20 deg -> lift 0.370 s, spare +0.196 s OK
+    lift arc 25 deg -> lift 0.463 s, spare +0.103 s OK
+    lift arc 30 deg -> lift 0.556 s, spare +0.011 s TOO TIGHT
+    lift arc 35 deg -> lift 0.648 s, spare -0.082 s TOO TIGHT
+CHECK period 8 cams at 9 rpm (s)                                     got 0.8333 want 0.833 tol 0.001 OK
+CHECK free fall time 0.35 m (s)                                      got 0.2671 want 0.267 tol 0.001 OK
+cams for 6, 8, 10, 12 on 9 rpm: blows/min 54/72/90/108; period 1.11/0.83/0.67/0.56 s
+tail travel needed for 117 mm over 25 deg arc at 0.40 m radius: arc length 175 mm (chord) - cam rise 117 mm needs a gentle spiral, slope 0.67
+
+=== 6 Substitutes (ASSUMED values marked): wooden lineshaft and canvas belt ===
+wooden lineshaft, 0.5 kW at 90 rpm, design torque 159 N m, allowable shear 0.7 MPa (ASSUMED): d = 105 mm
+wooden lineshaft, 0.5 kW at 90 rpm, design torque 159 N m, allowable shear 1.0 MPa (ASSUMED): d = 93 mm
+wooden lineshaft, 0.5 kW at 90 rpm, design torque 159 N m, allowable shear 1.5 MPa (ASSUMED): d = 81 mm
+CHECK wooden lineshaft at 1.0 MPa (mm)                               got 93.24 want 93 tol 1.5 OK
+100 mm wooden shaft (E 10 GPa assumed), span 1.0 m, central load 485 N: sag 0.21 mm (0.21 mm/m)
+100 mm wooden shaft (E 10 GPa assumed), span 1.5 m, central load 485 N: sag 0.69 mm (0.46 mm/m)
+canvas-stitched belt dry on iron mu 0.20 vs oak leather 0.25: friction-limited capacity ratio 0.85 (strength not rescaled; canvas strength not read)
+CHECK canvas / leather friction capacity ratio                       got 0.8536 want 0.85 tol 0.01 OK
+wood pulley raises mu to 0.30 (source): capacity factor 0.582 vs 0.517 on iron (ratio 1.13)
+
+SUMMARY: 31 checks, 0 fail
