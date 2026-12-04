@@ -1,0 +1,179 @@
+
+=== T1 Lever (original Example 2) re-run ===
+effort kgf = 44.44 N = 436.0
+MA = 9.0
+fulcrum 0.15 m: effort kgf = 21.05 hand/stone travel = 19.0
+load on the fulcrum rock (load + effort) kgf = 444.4 and at 0.15 m: 421.1
+stone rise per 0.5 m hand stroke, fulcrum 0.3 m: 55.6 mm; at 0.15 m: 26.3 mm
+
+=== T2 Lever: how thick must the pole be? bending moment M = load x load arm; d^3 = 32 M / (pi sigma) ===
+working stresses from original Table 5.1: softwood 6, oak 8, hand-forged iron 50 MPa
+load 200 kgf, load arm 0.3 m: M =   588.6 N m;  d softwood(6)   100 mm  oak(8)    91 mm  iron(50)    49 mm
+load 200 kgf, load arm 0.15 m: M =   294.3 N m;  d softwood(6)    79 mm  oak(8)    72 mm  iron(50)    39 mm
+load 400 kgf, load arm 0.3 m: M =  1177.2 N m;  d softwood(6)   126 mm  oak(8)   114 mm  iron(50)    62 mm
+load 400 kgf, load arm 0.15 m: M =   588.6 N m;  d softwood(6)   100 mm  oak(8)    91 mm  iron(50)    49 mm
+load 800 kgf, load arm 0.3 m: M =  2354.4 N m;  d softwood(6)   159 mm  oak(8)   144 mm  iron(50)    78 mm
+load 800 kgf, load arm 0.15 m: M =  1177.2 N m;  d softwood(6)   126 mm  oak(8)   114 mm  iron(50)    62 mm
+check by inverse: oak 100 mm round pole at 8 MPa carries load arm 0.3 m load = 267.0 kgf
+check: 60 mm oak pole at 8 MPa carries load kgf at arm 0.3 m = 57.6
+
+=== T3 Wheel and axle and windlass (original Example 3) ===
+MA = 4.0
+ideal handle force kgf = 5.0  with +10 and +20 percent: 5.5 6.0
+handle turns to raise 10 m of rope on a 0.10 m radius drum (no rope build-up): 15.92
+handle travel per metre of bucket:  4.0 m
+each rope layer on the drum of rope dia 15 mm raises radius; MA at 3rd layer 3.08
+
+=== T4 Ramp (original Example 4) and rolling a barrel ===
+sin 0.3333 cos 0.9428 angle deg 19.47
+frictionless pull kgf 66.7
+sliding mu 0.4 kgf 142.1
+sliding stays put on the ramp (no pull) if mu > tan(theta): 0.3536 so mu 0.4 holds; a ROLLING barrel has no such hold
+parbuckle: half of W sin theta kgf = 33.3
+table: pull (kgf) for 200 kg on ramps of length 2,3,4,6 m for rise 1 m, mu 0 / 0.1 / 0.4
+  length 2 m: mu 0:  100.0  mu 0.1:  117.3  mu 0.4:  169.3   parbuckle (mu 0)  50.0
+  length 3 m: mu 0:   66.7  mu 0.1:   85.5  mu 0.4:  142.1   parbuckle (mu 0)  33.3
+  length 4 m: mu 0:   50.0  mu 0.1:   69.4  mu 0.4:  127.5   parbuckle (mu 0)  25.0
+  length 6 m: mu 0:   33.3  mu 0.1:   53.1  mu 0.4:  112.2   parbuckle (mu 0)  16.7
+work to lift 200 kg 1 m (ideal) J = 1962.0  work by sliding on the 3 m ramp J = 4182.0  i.e. efficiency 0.469
+rope anchor at the ramp top carries the other half too, kgf: 33.3
+
+=== T5 Wedge and screw (original Example 5) ===
+wedge 300 mm long, 40 mm thick: ideal MA 7.5 ; half angle deg 3.81
+friction angle mu 0.3 (ASSUMED wood on wood): 16.7 deg: wedge stays in if half angle < 16.7
+screw MA = 377.0
+20 kgf push ideal kgf 7540.0
+losses 70-90 percent -> kgf 754.0 to 2262.0
+lead angle deg (dm 40 mm, pitch 5 mm): 2.28 ; self-locking while mu > tan(lead) = 0.0398
+efficiency = F p /(2 pi T): square thread, raising (formula recalled from standard machine-design texts; not re-derived from a source here)
+  mu thread 0.10 collar 0.00: T/F  2.807 N m per kN, efficiency  28.4 %, axial force from 20 kgf at 0.30 m:    2138 kgf
+  mu thread 0.15 collar 0.00: T/F  3.819 N m per kN, efficiency  20.8 %, axial force from 20 kgf at 0.30 m:    1571 kgf
+  mu thread 0.25 collar 0.00: T/F  5.854 N m per kN, efficiency  13.6 %, axial force from 20 kgf at 0.30 m:    1025 kgf
+  mu thread 0.10 collar 0.10: T/F  4.807 N m per kN, efficiency  16.6 %, axial force from 20 kgf at 0.30 m:    1248 kgf
+  mu thread 0.15 collar 0.15: T/F  6.819 N m per kN, efficiency  11.7 %, axial force from 20 kgf at 0.30 m:     880 kgf
+  mu thread 0.25 collar 0.25: T/F 10.854 N m per kN, efficiency   7.3 %, axial force from 20 kgf at 0.30 m:     553 kgf
+axial force with collar friction kgf 880.0
+nut length so thread-flank bearing pressure <= ASSUMED 2 MPa (wood on wood), outer 40, root 30 mm, 5 mm pitch
+  load 800 kgf: area per turn 550 mm2, turns 7.1, nut length 36 mm
+  load 1500 kgf: area per turn 550 mm2, turns 13.4, nut length 67 mm
+screw core stress at 1500 kgf, 30 mm root: MPa 20.8 against softwood 4-6
+
+=== T6 Pulleys: tackle with sheave efficiency eta; W = F (eta + eta^2 + ... + eta^n) for lead over a fixed sheave ===
+Example 6: W 200 kgf, n = 4
+  eta 1.00: effort   50.0 kgf, efficiency 100.0 %, rope pulled for 1 m lift 4 m, work in   1962 J vs out   1962 J
+  eta 0.95: effort   56.7 kgf, efficiency  88.1 %, rope pulled for 1 m lift 4 m, work in   2227 J vs out   1962 J
+  eta 0.92: effort   61.3 kgf, efficiency  81.5 %, rope pulled for 1 m lift 4 m, work in   2406 J vs out   1962 J
+  eta 0.90: effort   64.6 kgf, efficiency  77.4 %, rope pulled for 1 m lift 4 m, work in   2536 J vs out   1962 J
+  eta 0.85: effort   73.8 kgf, efficiency  67.7 %, rope pulled for 1 m lift 4 m, work in   2897 J vs out   1962 J
+effort for 200 kgf by number of parts (rows) at eta 0.95 0.90 0.85, then efficiency %:
+  n=1:  210.5   222.2   235.3   efficiency%  95.0   90.0   85.0
+  n=2:  108.0   117.0   127.2   efficiency%  92.6   85.5   78.6
+  n=3:   73.8    82.0    91.5   efficiency%  90.3   81.3   72.9
+  n=4:   56.7    64.6    73.8   efficiency%  88.1   77.4   67.7
+  n=5:   46.5    54.3    63.4   efficiency%  86.0   73.7   63.0
+  n=6:   39.7    47.4    56.7   efficiency%  83.9   70.3   58.8
+  n=8:   31.3    39.0    48.5   efficiency%  79.9   64.1   51.5
+load on the overhead anchor = W + F:  261.3 kgf (eta 0.92)
+power at 0.4 m/s rope speed (0.1 m/s lift), F 61.3 kgf -> 241.0 W vs 75 W sustained person
+Alternative rig: the hauling part comes off the MOVING block (so it also supports): W = F (1 + eta + ... + eta^(n-1))
+  n=4 eta 0.95: effort  53.9 kgf (lead over extra fixed sheave:  56.7)
+  n=4 eta 0.92: effort  56.4 kgf (lead over extra fixed sheave:  61.3)
+  n=4 eta 0.9: effort  58.2 kgf (lead over extra fixed sheave:  64.6)
+Test of a tackle with weights: F_up = W/S, F_down = W/S' where S' = sum eta^-k
+  eta 0.95: F_up  56.7, F_down  43.9, geometric mean 49.92 (ideal 50.0), error -0.16 %, efficiency from sqrt(Fdown/Fup)  88.0 % (true  88.1 %)
+  eta 0.9: F_up  64.6, F_down  38.2, geometric mean 49.65 (ideal 50.0), error -0.69 %, efficiency from sqrt(Fdown/Fup)  76.8 % (true  77.4 %)
+  eta 0.85: F_up  73.8, F_down  32.8, geometric mean 49.18 (ideal 50.0), error -1.63 %, efficiency from sqrt(Fdown/Fup)  66.6 % (true  67.7 %)
+F_down at eta 0.90: 38.2 kgf: below that pull the load runs down; a tackle never holds a load by friction alone
+
+=== T7 Capstan T_load = T_hold e^(mu theta) (original Example 16 and Experiment 10) ===
+one turn mu 0.4: e^x = 12.35 hold 40.5
+two turns: 152.4 hold 3.28
+hold force (kgf) for a 500 kgf load by turns and by mu
+  turns:            0.5      1.0      1.5      2.0      3.0
+  mu 0.15:    312.11   194.83   121.62    75.92    29.58
+  mu 0.20:    266.74   142.30    75.92    40.50    11.53
+  mu 0.30:    194.83    75.92    29.58    11.53     1.75
+  mu 0.40:    142.30    40.50    11.53     3.28     0.27
+  mu 0.50:    103.94    21.61     4.49     0.93     0.04
+two turns at the dry value 0.4 gives 3.3 kgf; wet/greasy mu 0.15: 75.9 kgf - a factor 23.1 more
+turns needed to hold 500 kgf with a 10 kgf pull by mu:
+  mu 0.15: 4.15 turns
+  mu 0.20: 3.11 turns
+  mu 0.30: 2.08 turns
+  mu 0.40: 1.56 turns
+  mu 0.50: 1.25 turns
+Experiment 10: 10 kg held by 3 kg over half turn: mu = 0.383
+  holding weight uncertain +-0.25 kg: mu from 0.358 to 0.411
+  holding weight uncertain +-0.5 kg: mu from 0.334 to 0.441
+heat while a rope slips: power = (T_load - T_hold) x speed; 500 kgf, 2 turns mu 0.4
+   speed 0.05 m/s:    244 W; lowering 3 m takes    60 s, total heat 14.6 kJ
+   speed 0.1 m/s:    487 W; lowering 3 m takes    30 s, total heat 14.6 kJ
+   speed 0.3 m/s:   1462 W; lowering 3 m takes    10 s, total heat 14.6 kJ
+e^x by hand: e^2.5 = 12.1825; e^2.513 = 12.1825 x (1 + 0.013 + 0.013^2/2) = 12.342 exact 12.342
+
+=== T8 Gears and belts (original Example 17) ===
+omega 5 rpm = 0.5236  torque from 290 W = 553.9
+omega 100 rpm = 10.472  torque = 27.69
+stages 48:12 =  4.0  60:12 = 5.0  total 20.0  -> rpm 100
+with 0.90 per stage (two stages): power at stone = 234.9  torque = 22.43  ; by torque chain 554 x 0.81 / 20 = 22.43
+intermediate shaft: rpm 20  torque 124.6 N m
+Tooth geometry with ASSUMED circular pitch p = 40 mm: D = N p / pi
+  N 12: pitch diameter  152.8 mm
+  N 48: pitch diameter  611.2 mm
+  centre distance of stage 1: 382.0 mm
+  tangential tooth force at the waterwheel gear: 1813.0 N = 185.0 kgf
+  cog as a cantilever (width 60, root thickness 20, height 28 mm), 1 tooth(teeth) sharing: bending stress  12.7 MPa vs oak 8-12 (original Table 5.1)
+  cog as a cantilever (width 60, root thickness 20, height 28 mm), 2 tooth(teeth) sharing: bending stress   6.3 MPa vs oak 8-12 (original Table 5.1)
+  face width needed for 8 MPa with one tooth carrying all: 95.0 mm
+Belt: 600 mm at 30 rpm drives 150 mm: 120.0 rpm; belt speed 0.942 m/s
+belt, centre distance 1.5 m: wrap on small pulley rad 2.84 deg 162.7 ; belt length m 4.212
+  tension ratio e^(mu wrap) at mu 0.3 (ASSUMED leather on wood): 2.34 ; net pull = T1 (1 - 1/ratio) = 0.573 T1
+  open belt with centre distance 0.6 m: wrap on small pulley 136.0 deg (too close)
+  with max T1 of 20 kgf (ASSUMED), net pull 112.5 N, power at 0.94 m/s 106.0 W
+
+=== T9 Bearings (original Example 27) ===
+journal 80 x 100 mm: pressure 1.226 MPa
+journal 80 x 150 mm: pressure 0.818 MPa
+friction torque per journal 39.2 total 78.5 of 553.9:  14.2 %
+friction power at 5 rpm: 41.1 W of 290 = 14.2 %; per journal heat 20.5 W
+loss fraction by mu and shaft radius (two journals of 1000 kg each, wheel torque 553.9):
+  mu 0.05: r=20 mm:   3.5 %  r=30 mm:   5.3 %  r=40 mm:   7.1 %  r=50 mm:   8.9 %
+  mu 0.10: r=20 mm:   7.1 %  r=30 mm:  10.6 %  r=40 mm:  14.2 %  r=50 mm:  17.7 %
+  mu 0.20: r=20 mm:  14.2 %  r=30 mm:  21.3 %  r=40 mm:  28.3 %  r=50 mm:  35.4 %
+  mu 0.40: r=20 mm:  28.3 %  r=30 mm:  42.5 %  r=40 mm:  56.7 %  r=50 mm:  70.8 %
+dry hardwood mu 0.4, r 40 mm: 56.7 % (original: over half)
+sliding speed at journal surface at 5 rpm, r 40 mm: 0.0209 m/s
+shortest journal for pressure limit 1.0 MPa at d 80 mm: 123.0 mm
+
+=== T10 Energy, work, power (original section 4) ===
+stone 1962.0 J
+cart 100.0 J
+village water 39240.0 J =  0.0392 MJ; at 75 W: 523.0 s = 8.7 min
+20 L:  1962.0000000000002 J; at 75 W 26.2 s
+flywheel I 1.7999999999999998 omega 6.283 E 35.53 J; rim speed 1.88 m/s
+hoop stress of a thin ring rho v^2 (formula recalled; no spokes, no joints): wood 700 kg/m3 at 15 m/s: 0.158 MPa; cast iron 7200 at 15 m/s: 1.62 MPa
+rim speed 15 m/s: rpm on a 0.3 m radius ring 477.0 ; on a 1 m radius wheel 143.0
+Flywheel size: I = dE / (Cs omega^2). dE ASSUMED 12 J, Cs 0.10, 120 rpm:
+  I = 0.76 kg m2; ring radius 0.3 m mass 8.4 kg; radius 0.45 m 3.8 kg
+Falling ram: 100 kg dropped 2 m: v = 6.26 m/s; average force over a 20 mm stop: 98.1 kN = 10000.0 kgf; over 200 mm: 1000.0 kgf
+Speed doubles, energy x4: cart 50 kg at 4 m/s 400.0 J; stopping in 0.5 m takes 800.0 N = 82.0 kgf
+A weight clock: 10 kg falling 1.5 m in 24 h: energy 147.2 J, mean power 1.7 mW
+A worker day: 75 W x 8 h = 2.16 MJ; food energy at ASSUMED muscle efficiency 25 and 20 %: 2065.0 to 2581.0 kcal (efficiency unverified)
+Stone 235 W equals 3.1 people at 75 W; a horse at 650 W equals 8.7 people
+Chain efficiency: wheel 0.60 (ASSUMED) x gears 0.81 x bearings 0.86 x belt 0.95 = 0.397
+
+=== T11 Consistency with the original's own rules ===
+Screw press 1500 kgf, 30 mm root: stress 20.8 MPa; softwood compression working stress 4-6
+Tackle anchor: W + F = 261 kgf; use 2x for jerking pulls
+
+=== T12 Exercises (answers) ===
+E1 effort 27.27 kgf
+E2 MA 4.375 handle force 6.57 kgf
+E3 sliding 148.2 kgf; parbuckle 30.0
+E4 effort 48.5 kgf; rope 10.0 m
+E5 hold at mu 0.3: 17.75 kgf; at mu 0.15: 72.97
+E6 ratio 15 = 3 x 5; torque wheel 358.1 shaft 23.87
+E7 ideal 2945.0 kgf; at 15 percent 442.0
+E8 J 3532.0 ; s at 75 W 47.1
+
+SUMMARY: 57 checks passed, 0 failed
