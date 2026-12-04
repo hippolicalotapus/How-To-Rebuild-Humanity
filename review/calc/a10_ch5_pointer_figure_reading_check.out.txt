@@ -1,0 +1,76 @@
+V10C5 span: file lines 10646-12615 (1970 lines, 38517 words)
+
+(1a) internal 'Section x' pointers in the Ch5 main text: 145; unresolved labels: 1
+     Section 13       not a Ch5 heading label (x1), lines [11781]
+
+(1b) external 'V#C# §x' pointers in the Ch5 main text: 102; in named chapter 35; elsewhere in same volume 67; not found 0
+     of the 67 'elsewhere in volume' hits, 67 point at an addendum (-pN; label found somewhere in the volume, not checked against the addendum's own span) and 0 point at a main chapter whose own span lacks the label:
+
+(2) FIGURE PRESENCE (does the quoted figure occur anywhere in the named chapter span, addenda included?)
+   V8C4    12 hit(s)  reserve about 80 days (V8C4-p3 s25.1)
+   V8C4     6 hit(s)  band of 30 needs about 93 % of labour (s27.3)
+   V8C4     1 hit(s)  communal cooking about 82 % (s27)
+   V8C4     2 hit(s)  famine shelf about 15 % of annual energy (s27.5)
+   V8C4     1 hit(s)  450-500 spare person-days a month Nov-Apr, 100-person village (s29)
+   V1C4     9 hit(s)  CPR at V1C4 s6.6
+   V7C6     1 hit(s)  scribe course about twelve months (V7C6-p3)
+   V7C6     3 hit(s)  copying stretch 2-3 hours (V7C6-p3 s D)
+   V10C2   10 hit(s)  last spring frost 20 May on the V10C2 card
+   V10C2    7 hit(s)  tender crops 1 June
+   V1C6     5 hit(s)  ice 15 cm on foot in V1C6
+   V1C6     2 hit(s)  ice 10 cm in V1C6 (QA says wrong)
+   V6C5    10 hit(s)  ice 10 cm in V6C5 (QA says wrong)
+   V1C1b    6 hit(s)  ice 10 cm in V1C1b
+
+(3) COMMON CORE s3.1 (12 items; whole chapter counted, addenda included = upper bound; Ch5 says about 15-20 h)
+   V10C1 s0-s5 counted to line 382: 5295 words (whole chapter 32253)
+   V1C1      4563 words
+   V1C1b     9859 words
+   V10C1     5295 words
+   V1C2     12875 words
+   V1C3      9032 words
+   V1C4      9330 words
+   V3C1     10217 words
+   V3C2     12673 words
+   V1C6      9127 words
+   V3C6      9212 words
+   V10C2    39916 words
+   V10C3    30066 words
+   total all 12 (V10C3 as a read-through) 162165 words; excluding V10C2/V10C3 (look-up cards) 92183 words
+   at 150 wpm: all 12 =  18.0 h;  ten read-through chapters =  10.2 h
+   at 200 wpm: all 12 =  13.5 h;  ten read-through chapters =   7.7 h
+   at 238 wpm: all 12 =  11.4 h;  ten read-through chapters =   6.5 h
+   at 300 wpm: all 12 =   9.0 h;  ten read-through chapters =   5.1 h
+   a 15-20 h budget at 238 wpm covers 214200 to 285600 words (232 % to 310 % of the ten read-through chapters)
+   NOTE 238 wpm = recalled mean adult silent-reading rate for non-fiction (Brysbaert 2019 meta-analysis, remembered, NOT re-opened; unverified). 150 wpm is the usual slow rate for study reading.
+
+(4) INTERNAL COUNTS
+   s5.3 titled 'first ten skills': table rows numbered 1 to 12 = 12 rows
+   s5.4 teacher's course weeks covered: [(1, 2), (3, 4), (5, 6), (7, 8), (9, 10), (11, 11), (12, 12)] -> covers 1 to 12 with no gap: True
+   s7 case count:  14 headed cases (script pattern; check by hand)
+   s8.1 failure-mode table: 39 numbered rows, numbers 1 to 39, sequential: True
+   numbered ## headings in the Ch5 main text: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '14'] (11-13 absent; s14 intro says 'Sections 1-13')
+
+(3b) PER-ITEM READING HOURS (whole chapter, addenda included; V10C1 = s0-s5 only)
+   item     words  150 wpm  238 wpm  300 wpm
+   V1C1      4563    0.51 h    0.32 h    0.25 h
+   V1C1b     9859    1.10 h    0.69 h    0.55 h
+   V10C1     5295    0.59 h    0.37 h    0.29 h
+   V1C2     12875    1.43 h    0.90 h    0.72 h
+   V1C3      9032    1.00 h    0.63 h    0.50 h
+   V1C4      9330    1.04 h    0.65 h    0.52 h
+   V3C1     10217    1.14 h    0.72 h    0.57 h
+   V3C2     12673    1.41 h    0.89 h    0.70 h
+   V1C6      9127    1.01 h    0.64 h    0.51 h
+   V3C6      9212    1.02 h    0.65 h    0.51 h
+   V10C2    39916    4.44 h    2.80 h    2.22 h
+   V10C3    30066    3.34 h    2.11 h    1.67 h
+   sum     162165    18.0 h    11.4 h     9.0 h
+   30-day plan at 1 h a day of reading: 30 h of the 150 wpm total fits in 30 days
+   unit-numbers per 1,000 words, s6.10 item 1 chapters (from the library-size script; regex count):
+     V1C1    11.6
+     V1C1b   29.0
+     V1C3     9.3
+     V1C4    16.3
+     V3C1    18.0
+     V3C2    26.7
