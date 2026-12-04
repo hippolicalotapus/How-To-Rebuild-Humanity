@@ -1,6 +1,6 @@
 # A07 Chapter 2B — Machines that trade force for distance: levers, windlass, ramp, wedge and screw, tackle, rope friction, gears, belts, bearings, and the arithmetic of energy and power
 
-Status: DRAFT, calculation-checked by the author only. Develops Vol07 Chapter 2 (Physics and Mechanics for Builders) section 3 (levers, wheels, ramps, screws, pulleys, gears; subsections 3.1 to 3.8, Worked Examples 2 to 6, 16, 17 and 27, Experiment 10) and section 4 (energy, work, power; Worked Example 7). The original text is unchanged in the archive; nothing here replaces it. Every number marked "script" comes from review/calc/A07_ch2B_machines_energy_calc.py (run 2026-12-04, 57 checks pass, 0 fail, output saved in review/calc/A07_ch2B_machines_energy_calc_output.txt). Figures A07-F11 and A07-F12 come from review/calc/A07_ch2B_make_figures.py.
+Status: DRAFT, calculation-checked by the author only. Develops Vol07 Chapter 2 (Physics and Mechanics for Builders) section 3 (levers, wheels, ramps, screws, pulleys, gears; subsections 3.1 to 3.8, Worked Examples 2 to 6, 16, 17 and 27, Experiment 10) and section 4 (energy, work, power; Worked Example 7). The original text is unchanged in the archive; nothing here replaces it. Every number marked "script" comes from review/calc/A07_ch2B_machines_energy_calc.py (run 2026-12-04, 57 checks pass, 0 fail, output saved in review/calc/A07_ch2B_machines_energy_calc_output.txt). Figures A07-F13 and A07-F14 come from review/calc/A07_ch2B_make_figures.py.
 
 Not covered here (left to later A07 supplements): structures, beams, columns and foundations (original 5), heat (6), fluids (7), electricity and magnetism (8), ropes and chains (9), timekeeping and gravity experiments (10, partly done in Ch1A), light and sound (12), and the Pass-3 addendum to Chapter 2. Those are cross-referenced in section 21.
 
@@ -16,8 +16,8 @@ The original gives each machine its ideal rule and one worked example. It is rig
 2. **The fulcrum reaction and how far the load actually moves** per stroke (section 7.2), and cribbing, the way to lift higher than one stroke (section 7.5).
 3. **Rolling against sliding on a ramp**, why a sliding barrel can hold itself on a 1 in 3 ramp but a rolling one cannot, and the real work efficiency of the ramp: 47 % in the original example (section 9).
 4. **A screw press with its collar and nut included**: efficiency 12 % to 21 % instead of the original's loose 10 to 30 %, the length of a wooden nut, and the stress in the screw core (section 10).
-5. **A model of tackle friction that reproduces the original's 60 to 65 kgf** and shows it corresponds to a sheave efficiency of 0.90 to 0.93, not "5 to 10 % per sheave" as stated, plus a weight test that finds the true ideal effort with friction cancelled (section 11, figure F11).
-6. **Rope-friction sensitivity.** The grip of a post depends on e raised to a power of the friction, so the same two turns hold 500 kgf with a 3.3 kgf pull when the rope is dry (μ 0.4) and need 76 kgf when it is wet or greasy (μ 0.15), 23 times more. Heat released while lowering. A hand method for e^x (section 12, figure F12).
+5. **A model of tackle friction that reproduces the original's 60 to 65 kgf** and shows it corresponds to a sheave efficiency of 0.90 to 0.93, not "5 to 10 % per sheave" as stated, plus a weight test that finds the true ideal effort with friction cancelled (section 11, figure F13).
+6. **Rope-friction sensitivity.** The grip of a post depends on e raised to a power of the friction, so the same two turns hold 500 kgf with a 3.3 kgf pull when the rope is dry (μ 0.4) and need 76 kgf when it is wet or greasy (μ 0.15), 23 times more. Heat released while lowering. A hand method for e^x (section 12, figure F14).
 7. **Gear teeth and belts as parts that can break or slip**: tooth force and bending stress, pitch diameters, belt length and wrap (section 13).
 8. **Bearing loss as a table** of friction coefficient against shaft radius (section 14).
 9. **Energy and power made practical**: impact force from a falling ram, flywheel sizing from a speed-fluctuation rule, a day's human work in food energy, chain efficiency (section 15).
@@ -212,7 +212,7 @@ W = F (e + e² + … + eⁿ).
 
 For the original's four-part tackle, a 5 % loss at each sheave (e = 0.95) gives 56.7 kgf, not 60 to 65; the original's 60 to 65 kgf corresponds to e of about 0.90 to 0.93 (64.6 at 0.90; 61.3 at 0.92). The original's final figure is realistic; its "5 to 10 % per sheave" wording is the part that does not match (at 5 to 10 % per sheave the model gives 57 to 65 kgf, so the original quotes the upper part of that range). If the hauling part comes straight off the moving block (so it also supports the load), effort is lower: 56.4 kgf at e = 0.92 (script T6). Work check: at e = 0.92 the hand does 61.3 × 9.81 × 4 = 2,406 J to deliver 1,962 J: 81.5 %.
 
-Beyond six parts the return is small: at e = 0.90, going from 6 to 8 parts saves 8.4 kgf and costs 6.2 points of efficiency (figure F11).
+Beyond six parts the return is small: at e = 0.90, going from 6 to 8 parts saves 8.4 kgf and costs 6.2 points of efficiency (figure F13).
 
 ### 11.3 What the overhead beam carries
 The fixed block carries the load plus the hauling pull: W + F = 200 + 61.3 = **261 kgf**, before any jerk. Hang the tackle from a beam or tree limb rated for at least twice that (a jerked haul can double the force); never from a single pin or nail.
@@ -241,7 +241,7 @@ The hold force changes by a factor e^(Δμ × θ). Table 4 gives the hold force 
 | 0.40 (dry rough wood) | 142.3 | 40.5 | 11.5 | 3.28 | 0.27 |
 | 0.50 | 103.9 | 21.6 | 4.49 | 0.93 | 0.04 |
 
-The two-turn hold goes from **3.3 kgf at μ 0.4 to 75.9 kgf at μ 0.15**: 23 times more (figure F12). A rope that holds a child's grip when dry may pull an adult off their feet when wet. **Rule: choose the number of turns from the lowest μ you may meet.** To hold 500 kgf with a pull of 10 kgf a person can steadily keep, the turns are 1.25 (μ 0.5), 1.56 (0.4), 2.08 (0.3), 3.11 (0.2) and 4.15 (0.15). Add a spare half turn, and a second person on the tail.
+The two-turn hold goes from **3.3 kgf at μ 0.4 to 75.9 kgf at μ 0.15**: 23 times more (figure F14). A rope that holds a child's grip when dry may pull an adult off their feet when wet. **Rule: choose the number of turns from the lowest μ you may meet.** To hold 500 kgf with a pull of 10 kgf a person can steadily keep, the turns are 1.25 (μ 0.5), 1.56 (0.4), 2.08 (0.3), 3.11 (0.2) and 4.15 (0.15). Add a spare half turn, and a second person on the tail.
 
 ### 12.3 Heat
 When a load is lowered by letting the rope slip over the post, the power turned into heat is (T_load − T_hold) × speed. For 500 kgf lowered with two turns at μ 0.4 (script T7):
@@ -423,7 +423,7 @@ Unverified or not done:
 - No lever, tackle, press, gear or bearing has been built or tested; all friction and strength inputs are assumptions. A mechanical engineer should check the tooth, nut, screw and pole calculations (7.3, 10.5, 13.3) before they are printed as working rules.
 - The tackle model assumes a constant loss per sheave; real friction also depends on load and rope stiffness. The weight test of 11.4 recovers the ideal effort within 2 % in the model only.
 - No independent re-run of the script by another person.
-- Figures F11 and F12 rendered and viewed after layout fixes; not print-proofed. Planned figures not drawn: a lever and cribbing sequence, a ramp and parbuckle diagram, a screw press, a gear train with pitch diameters, and a belt layout.
+- Figures F13 and F14 rendered and viewed after layout fixes; not print-proofed. Planned figures not drawn: a lever and cribbing sequence, a ramp and parbuckle diagram, a screw press, a gear train with pitch diameters, and a belt layout.
 
 ## 21. Cross-references
 

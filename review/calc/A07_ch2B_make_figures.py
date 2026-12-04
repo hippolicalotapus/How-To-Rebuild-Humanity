@@ -1,11 +1,11 @@
-"""Makes A07-F11 (block-and-tackle: effort by parts and sheave efficiency) and A07-F12 (capstan hold force by turns and mu). Monochrome SVG, values computed here."""
+"""Makes A07-F13 (block-and-tackle: effort by parts and sheave efficiency) and A07-F14 (capstan hold force by turns and mu). Monochrome SVG, values computed here."""
 import math
 out="development/illustrations/A07/"
 def tackle(n,e): return sum(e**k for k in range(1,n+1))
 # ---------- F11
 W,H=700,490
 s=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="sans-serif" font-size="12">','<rect width="100%" height="100%" fill="white"/>',
-'<text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold">F11  Block and tackle: effort to lift 200 kgf, by rope parts and sheave efficiency</text>',
+'<text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold">F13  Block and tackle: effort to lift 200 kgf, by rope parts and sheave efficiency</text>',
 '<text x="350" y="40" text-anchor="middle">Computed from W = F (e + e^2 + ... + e^n), lead over a fixed sheave (script T6); not measured.</text>']
 # left: schematic 4-part tackle
 s.append('<rect x="20" y="56" width="250" height="390" fill="none" stroke="#999"/>')
@@ -42,10 +42,10 @@ n=4; s.append(f'<circle cx="{GX(4):.1f}" cy="{GY(200/tackle(4,0.92)):.1f}" r="5"
 s.append(f'<text x="{GX(4)+10:.1f}" y="{GY(200/tackle(4,0.92))-12:.1f}" font-size="11">n = 4, e = 0.92: 61 kgf</text>')
 s.append('<text x="350" y="468" text-anchor="middle" font-size="11">Past 6 parts extra parts save little: at e = 0.90, 6 to 8 parts saves 8.4 kgf and costs 6.2 points of efficiency.</text>')
 s.append('</svg>')
-open(out+"A07-F11-block-and-tackle-effort-by-parts-and-efficiency.svg","w").write("\n".join(s))
+open(out+"A07-F13-block-and-tackle-effort-by-parts-and-efficiency.svg","w").write("\n".join(s))
 # ---------- F12
 s=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="sans-serif" font-size="12">','<rect width="100%" height="100%" fill="white"/>',
-'<text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold">F12  Holding a 500 kgf load on a post: hold force against turns, for five values of friction</text>',
+'<text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold">F14  Holding a 500 kgf load on a post: hold force against turns, for five values of friction</text>',
 '<text x="350" y="40" text-anchor="middle">Computed from T_hold = T_load / e^(mu x 2 pi x turns) (script T7); log scale; not measured.</text>']
 gx0,gx1,gy0,gy1=90,660,70,380
 s.append(f'<rect x="{gx0}" y="{gy0}" width="{gx1-gx0}" height="{gy1-gy0}" fill="none" stroke="black"/>')
@@ -70,4 +70,4 @@ for mu in (0.4,0.15):
 s.append('<text x="350" y="425" text-anchor="middle">At two turns the hold needed is 3.3 kgf if mu is 0.4 but 75.9 kgf if wet or greasy rope has mu 0.15: 23 times more.</text>')
 s.append('<text x="350" y="441" text-anchor="middle">Design for the LOWEST mu you might meet, keep a spare turn, never rely on the dry value.</text>')
 s.append('</svg>')
-open(out+"A07-F12-capstan-hold-force-by-turns-and-friction.svg","w").write("\n".join(s))
+open(out+"A07-F14-capstan-hold-force-by-turns-and-friction.svg","w").write("\n".join(s))
