@@ -1,0 +1,94 @@
+== T1 Day length at 53.5 N (hours), 1st and 15th of each month ==
+ Jan: 1st  7.58 h (night 16.42)   15th  8.00 h (night 16.00)
+ Feb: 1st  8.85 h (night 15.15)   15th  9.72 h (night 14.28)
+ Mar: 1st 10.68 h (night 13.32)   15th 11.68 h (night 12.32)
+ Apr: 1st 12.91 h (night 11.09)   15th 13.92 h (night 10.08)
+ May: 1st 15.02 h (night  8.98)   15th 15.87 h (night  8.13)
+ Jun: 1st 16.66 h (night  7.34)   15th 17.00 h (night  7.00)
+ Jul: 1st 16.95 h (night  7.05)   15th 16.53 h (night  7.47)
+ Aug: 1st 15.67 h (night  8.33)   15th 14.79 h (night  9.21)
+ Sep: 1st 13.60 h (night 10.40)   15th 12.59 h (night 11.41)
+ Oct: 1st 11.43 h (night 12.57)   15th 10.43 h (night 13.57)
+ Nov: 1st  9.30 h (night 14.70)   15th  8.49 h (night 15.51)
+ Dec: 1st  7.80 h (night 16.20)   15th  7.50 h (night 16.50)
+ solstices: 21 Dec 7.47 h; 21 Jun 17.04 h
+== T2 Deadline arithmetic (Part 22) ==
+ adobe: last bricks 15 Jul + 28 d = 12 Aug; for walls by 15 Aug last bricks by 18 Jul
+ 1 Sep to 15 Oct = 44 d; 15 Oct to 1 Jun = 229 d; 1 Sep to 1 Jan = 122 d
+ winter of 160 / 180 d from 01 Oct: ends 10 Mar / 30 Mar
+ winter of 160 / 180 d from 15 Oct: ends 24 Mar / 13 Apr
+ 1 Jun stock check to 1 Sep = 92 d; seeding danger span 25 Apr-15 May = 21 d; harvest span 15 Aug-15 Sep = 32 d
+== T3 Tender-crop margin: planting date + days to maturity vs first fall frost (Vol02: first frost early to mid Sept) ==
+ claim 'about 1 June plant, 100 frost-free days':
+  1 Jun + 100 d = 09 Sep
+  days from 1 Jun to frost on 01 Sep = 92
+  days from 1 Jun to frost on 15 Sep = 106
+ harvest-ready date (planting + maturity days); '*' = after 1 Sep (early frost), '**' = after 15 Sep (late frost):
+  plant             55d       65d       75d       85d       95d      105d
+  25 May       19 Jul    29 Jul    08 Aug    18 Aug    28 Aug   07 Sep*
+  01 Jun       26 Jul    05 Aug    15 Aug    25 Aug   04 Sep*   14 Sep*
+  08 Jun       02 Aug    12 Aug    22 Aug    01 Sep   11 Sep*  21 Sep**
+  15 Jun       09 Aug    19 Aug    29 Aug   08 Sep*  18 Sep**  28 Sep**
+ latest planting date for maturity M so that harvest is ready by 1 Sep / 15 Sep:
+  M= 55: plant by 08 Jul / 22 Jul
+  M= 65: plant by 28 Jun / 12 Jul
+  M= 75: plant by 18 Jun / 02 Jul
+  M= 85: plant by 08 Jun / 22 Jun
+  M= 95: plant by 29 May / 12 Jun
+  M=105: plant by 19 May / 02 Jun
+ potatoes planted 10-20 May: 100-120 d to maturity -> 18 Aug to 17 Sep
+ cereals sown 25 Apr-15 May, 90-110 d -> 24 Jul to 02 Sep
+== T4 Starting-date table: ration fraction with 122 d of food (Part 21.1 example) ==
+ days of food = 122.1
+ start      d to 1 Sep  d to 15 Sep  d to 1 Nov    fraction@1Sep  @15Sep  @1Nov   (335 d fraction = 36.4%)
+ 01 Oct 2026     335        349        396        36.4%    35.0%    30.8%
+ 01 Nov 2026     304        318        365        40.2%    38.4%    33.4%
+ 01 Dec 2026     274        288        335        44.6%    42.4%    36.4%
+ 01 Jan 2027     243        257        304        50.2%    47.5%    40.2%
+ 01 Feb 2027     212        226        273        57.6%    54.0%    44.7%
+ 01 Mar 2027     184        198        245        66.3%    61.7%    49.8%
+ 01 Apr 2027     153        167        214        79.8%    73.1%    57.0%
+ 1 Dec + 9 months = 1 Sep (274 d); + 10 months = 1 Oct (304 d); 1 Dec + 335 d = 01 Nov 2027
+ food days needed for 40% floor: T*0.40: {'1 Dec->1 Sep': 110, '1 Dec->15 Sep': 115, '1 Oct->1 Sep': 134}
+== T5 Hay left on 1 March for feeding seasons (uniform use) ==
+ feed 15 Oct-30 Apr (197 d): used by 1 Mar 69.5%, left 30.5%
+ feed 01 Nov-30 Apr (180 d): used by 1 Mar 66.7%, left 33.3%
+ feed 01 Nov-15 May (195 d): used by 1 Mar 61.5%, left 38.5%
+ feed 15 Oct-15 May (212 d): used by 1 Mar 64.6%, left 35.4%
+== T6 Fire-watch rota: two on watch, 4-hour shifts, sunset to sunrise ==
+ month  night h  shifts  watchers/night  group of adults:  8   12   20   30  (nights between turns)
+ Jan     16.0       4               8                1.0   1.5   2.5   3.8
+ Feb     14.3       4               8                1.0   1.5   2.5   3.8
+ Mar     12.3       4               8                1.0   1.5   2.5   3.8
+ Apr     10.1       3               6                1.3   2.0   3.3   5.0
+ May      8.1       3               6                1.3   2.0   3.3   5.0
+ Jun      7.0       2               4                2.0   3.0   5.0   7.5
+ Jul      7.5       2               4                2.0   3.0   5.0   7.5
+ Aug      9.2       3               6                1.3   2.0   3.3   5.0
+ Sep     11.4       3               6                1.3   2.0   3.3   5.0
+ Oct     13.6       4               8                1.0   1.5   2.5   3.8
+ Nov     15.5       4               8                1.0   1.5   2.5   3.8
+ Dec     16.5       5              10                0.8   1.2   2.0   3.0
+ person-hours of watch per night in December at 2 watchers: 40
+== T7 Bakery (Part 40) ==
+ 100 people x 0.363 kg flour = 36.3 kg; x1.35 = 49.0 kg; loaves of 0.8 kg = 61.3
+ firings at 20 loaves per firing = 3.05 -> 4
+ firings at 25 loaves per firing = 2.44 -> 3
+ loaves per person per day: 0.61 ; people fed per firing at 20/25 loaves: 33 41
+== T8 Wall-chart burn-down (Part 37) ==
+ 100% on 1 Oct to 8% on 1 Sep: 335 d, 0.275 %/d = 8.3 %/month straight line
+  01 Nov: 91.5% left on the straight line
+  01 Jan: 74.7% left on the straight line
+  01 Mar: 58.5% left on the straight line
+  01 May: 41.8% left on the straight line
+  01 Jun: 33.3% left on the straight line
+  01 Aug: 16.5% left on the straight line
+ note: 8% 'plus reserve' on 1 Sep means a straight line cannot hold in June (tightest month) if stores are eaten early.
+== T9 Noon sun height and 1 m stick shadow at 53.5 N; 15 Dec night at other latitudes ==
+ 21 Jun: noon height 59.9 deg, shadow of 1 m stick 58 cm
+ equinox: noon height 36.5 deg, shadow of 1 m stick 135 cm
+ 21 Dec: noon height 13.1 deg, shadow of 1 m stick 431 cm
+ night on 15 Dec at 49 N: 15.8 h; day 8.2 h
+ night on 15 Dec at 53.5 N: 16.5 h; day 7.5 h
+ night on 15 Dec at 58 N: 17.5 h; day 6.5 h
+wrote svg
