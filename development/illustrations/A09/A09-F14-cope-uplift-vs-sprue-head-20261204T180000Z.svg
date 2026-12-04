@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 430" font-family="sans-serif" font-size="12" fill="none" stroke="#000" stroke-width="1.5">
+<title>A09-F14 Force lifting the cope against sprue head height, three metals, 208 mm pulley mould</title>
+<rect x="80" y="80" width="500" height="270"/>
+<line x1="80.0" y1="350.0" x2="80.0" y2="356.0" /><text x="80.0" y="370.0" fill="#000" stroke="none" text-anchor="middle" font-size="12">5</text>
+<line x1="163.3" y1="350.0" x2="163.3" y2="356.0" /><text x="163.3" y="370.0" fill="#000" stroke="none" text-anchor="middle" font-size="12">10</text>
+<line x1="246.7" y1="350.0" x2="246.7" y2="356.0" /><text x="246.7" y="370.0" fill="#000" stroke="none" text-anchor="middle" font-size="12">15</text>
+<line x1="330.0" y1="350.0" x2="330.0" y2="356.0" /><text x="330.0" y="370.0" fill="#000" stroke="none" text-anchor="middle" font-size="12">20</text>
+<line x1="413.3" y1="350.0" x2="413.3" y2="356.0" /><text x="413.3" y="370.0" fill="#000" stroke="none" text-anchor="middle" font-size="12">25</text>
+<line x1="496.7" y1="350.0" x2="496.7" y2="356.0" /><text x="496.7" y="370.0" fill="#000" stroke="none" text-anchor="middle" font-size="12">30</text>
+<line x1="580.0" y1="350.0" x2="580.0" y2="356.0" /><text x="580.0" y="370.0" fill="#000" stroke="none" text-anchor="middle" font-size="12">35</text>
+<line x1="74.0" y1="350.0" x2="80.0" y2="350.0" /><text x="70.0" y="354.0" fill="#000" stroke="none" text-anchor="end" font-size="12">0</text>
+<line x1="74.0" y1="296.0" x2="80.0" y2="296.0" /><text x="70.0" y="300.0" fill="#000" stroke="none" text-anchor="end" font-size="12">20</text>
+<line x1="74.0" y1="242.0" x2="80.0" y2="242.0" /><text x="70.0" y="246.0" fill="#000" stroke="none" text-anchor="end" font-size="12">40</text>
+<line x1="74.0" y1="188.0" x2="80.0" y2="188.0" /><text x="70.0" y="192.0" fill="#000" stroke="none" text-anchor="end" font-size="12">60</text>
+<line x1="74.0" y1="134.0" x2="80.0" y2="134.0" /><text x="70.0" y="138.0" fill="#000" stroke="none" text-anchor="end" font-size="12">80</text>
+<line x1="74.0" y1="80.0" x2="80.0" y2="80.0" /><text x="70.0" y="84.0" fill="#000" stroke="none" text-anchor="end" font-size="12">100</text>
+<text x="330.0" y="392.0" fill="#000" stroke="none" text-anchor="middle" font-size="12">height of sprue top above the cavity top (cm)</text>
+<text x="22" y="215.0" fill="#000" stroke="none" transform="rotate(-90 22 215.0)" text-anchor="middle">uplift (kgf)</text>
+<polyline points="80.0,313.3 96.7,306.0 113.3,298.6 130.0,291.3 146.7,283.9 163.3,276.6 180.0,269.3 196.7,261.9 213.3,254.6 230.0,247.2 246.7,239.9 263.3,232.6 280.0,225.2 296.7,217.9 313.3,210.5 330.0,203.2 346.7,195.9 363.3,188.5 380.0,181.2 396.7,173.9 413.3,166.5 430.0,159.2 446.7,151.8 463.3,144.5 480.0,137.2 496.7,129.8 513.3,122.5 530.0,115.1 546.7,107.8 563.3,100.5 580.0,93.1"  stroke-width="2"/>
+<line x1="92.0" y1="96.0" x2="132.0" y2="96.0"  stroke-width="2"/><text x="138.0" y="100.0" fill="#000" stroke="none" text-anchor="start" font-size="12">bronze (8.0 g/cm3)</text>
+<polyline points="80.0,318.3 96.7,312.0 113.3,305.7 130.0,299.4 146.7,293.0 163.3,286.7 180.0,280.4 196.7,274.0 213.3,267.7 230.0,261.4 246.7,255.0 263.3,248.7 280.0,242.4 296.7,236.1 313.3,229.7 330.0,223.4 346.7,217.1 363.3,210.7 380.0,204.4 396.7,198.1 413.3,191.7 430.0,185.4 446.7,179.1 463.3,172.7 480.0,166.4 496.7,160.1 513.3,153.8 530.0,147.4 546.7,141.1 563.3,134.8 580.0,128.4" stroke-dasharray="8 4" stroke-width="2"/>
+<line x1="92.0" y1="114.0" x2="132.0" y2="114.0" stroke-dasharray="8 4" stroke-width="2"/><text x="138.0" y="118.0" fill="#000" stroke="none" text-anchor="start" font-size="12">grey iron (6.9)</text>
+<polyline points="80.0,339.1 96.7,336.9 113.3,334.7 130.0,332.5 146.7,330.3 163.3,328.2 180.0,326.0 196.7,323.8 213.3,321.6 230.0,319.4 246.7,317.2 263.3,315.1 280.0,312.9 296.7,310.7 313.3,308.5 330.0,306.3 346.7,304.1 363.3,302.0 380.0,299.8 396.7,297.6 413.3,295.4 430.0,293.2 446.7,291.0 463.3,288.9 480.0,286.7 496.7,284.5 513.3,282.3 530.0,280.1 546.7,277.9 563.3,275.8 580.0,273.6" stroke-dasharray="2 3" stroke-width="2"/>
+<line x1="92.0" y1="132.0" x2="132.0" y2="132.0" stroke-dasharray="2 3" stroke-width="2"/><text x="138.0" y="136.0" fill="#000" stroke="none" text-anchor="start" font-size="12">aluminium (2.4)</text>
+<line x1="80.0" y1="307.6" x2="580.0" y2="307.6" stroke-width="1" stroke-dasharray="1 4"/><text x="574.0" y="321.6" fill="#000" stroke="none" text-anchor="end" font-size="11">cope sand + flask about 15.7 kgf</text>
+<text x="80.0" y="54.0" fill="#000" stroke="none" text-anchor="start" font-size="11">Pulley mould, cope 300 x 300 x 100 mm, projected area 340 cm2.</text>
+<text x="80.0" y="69.0" fill="#000" stroke="none" text-anchor="start" font-size="11">Force = density x g x head x area (no safety factor).</text>
+</svg>

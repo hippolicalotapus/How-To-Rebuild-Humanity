@@ -1,0 +1,166 @@
+== 1. PATTERN ALLOWANCES (Original Part 3.2, R6.1, R6.2)
+A. Pattern size for a 200 mm finished dimension (add shrink %), and shrink-rule length for a nominal 1000 mm
+   aluminium   shrink 1.3 %  200 mm -> 202.60 mm   rule: 1000 nominal marked at 1013.0 mm
+   bronze      shrink 1.5 %  200 mm -> 203.00 mm   rule: 1000 nominal marked at 1015.0 mm
+   brass       shrink 1.5 %  200 mm -> 203.00 mm   rule: 1000 nominal marked at 1015.0 mm
+   grey iron   shrink 1.0 %  200 mm -> 202.00 mm   rule: 1000 nominal marked at 1010.0 mm
+   cast steel  shrink 2.0 %  200 mm -> 204.00 mm   rule: 1000 nominal marked at 1020.0 mm
+   NOTE 1/100 vs 1/99: a rule long by 1 % (x1.01) differs from dividing by 0.99 by 0.020 mm on 200 mm
+B. Draft: offset per 100 mm height = 100*tan(angle)
+   1 deg -> 1.75 mm per 100 mm
+   1.5 deg -> 2.62 mm per 100 mm
+   2 deg -> 3.49 mm per 100 mm
+   3 deg -> 5.24 mm per 100 mm
+   rim 32 mm deep at 2 deg: 1.12 mm at the parting plane (Original: about 1.1)
+C. Pulley 200 x 60 x 25 (R6.1)
+   machined OD 206 mm -> pattern 208.06 mm; width 64 (2 mm each face) -> pattern 64.64 mm; hub OD 50+2*0? Original 50 -> 50.50
+   bore: cast 19 mm leaves 3.0 mm per side to bore; core diameter 19.19 mm
+   CHECK pattern rim: 208.1 in [208.0,208.2] -> ok
+   CHECK pattern width: 64.64 in [64.6,64.7] -> ok
+   CHECK core: 19.19 in [19.19,19.2] -> ok
+D. Handwheel 150 (R6.2)
+   rim OD 150+6 = 156 -> 157.56 mm; bore cast 14 mm core 14.14 mm; finish bore 20: 3.0 mm per side
+
+== 2. WEIGHT CHECKS (cast iron 7.2 g/cm3, RECALLED; Original R6.1 'total about 3.1 kg')
+   rim 290 cm3 = 2.08 kg; hub 88 cm3 = 0.64 kg; spokes (avg section, length 67 mm) 35 cm3 = 0.25 kg
+   finished (machined bore 25) total 2.97 kg (crown ignored); Original 3.1 kg
+   as-cast (machining allowance 3 mm on the rim OD only, so the as-cast rim wall is 8+3 = 11 mm; rim ID stays 184; width 64; hub 50 x 64; bore 19): rim 3.11, hub 0.77
+   as-cast casting weight about 4.13 kg
+   CHECK pulley finished kg: 2.969 in [2.8,3.2] -> ok
+   pour weight with gating+risers adding 40-70 %: 5.8 to 7.0 kg (Original: about 5 kg, taken from the FINISHED 3.1 kg)
+   as-cast / finished weight = 1.39; Original pour weight low by 13 to 29 % ; working pour weight used below 6.4 kg
+   CHECK as-cast kg: 4.128 in [3.9,4.3] -> ok
+   casting yield (casting/poured) 0.59 to 0.71
+   handwheel (as cast approx): rim 0.32 + hub 0.12 + spokes 0.05 = 0.49 kg; poured at +40..70 %: 0.69 to 0.84 kg (Original: 0.7)
+   CHECK handwheel pour kg lo: 0.6908 in [0.4,0.9] -> ok
+   melt loss and charge: iron melt loss 3-5 % (ASSUMED): charge for 6.4 kg poured = 6.60 to 6.73 kg
+
+== 3. WOOD PATTERN MOVEMENT (pine, tangential, RECALLED ~0.20-0.25 % per 1 % moisture change)
+   board 208 mm wide, beta 0.2 %/%MC, MC swing 2 %: 0.83 mm  = 0.40 % of the width (iron shrink allowance is 1 %)
+   board 208 mm wide, beta 0.2 %/%MC, MC swing 4 %: 1.66 mm  = 0.80 % of the width (iron shrink allowance is 1 %)
+   board 208 mm wide, beta 0.2 %/%MC, MC swing 6 %: 2.50 mm  = 1.20 % of the width (iron shrink allowance is 1 %)
+   board 208 mm wide, beta 0.25 %/%MC, MC swing 2 %: 1.04 mm  = 0.50 % of the width (iron shrink allowance is 1 %)
+   board 208 mm wide, beta 0.25 %/%MC, MC swing 4 %: 2.08 mm  = 1.00 % of the width (iron shrink allowance is 1 %)
+   board 208 mm wide, beta 0.25 %/%MC, MC swing 6 %: 3.12 mm  = 1.50 % of the width (iron shrink allowance is 1 %)
+   conclusion: a pattern that swings 4-6 %MC across the width can move more than the whole shrink allowance; season, seal, laminate
+
+== 4. MELTING ENERGY (ideal, per kg metal; RECALLED cp, latent, melt points) and fuel
+   aluminium     ideal 1.09 MJ/kg (heat 608 + latent 397 + superheat 86 kJ/kg)
+       furnace efficiency    4 %: 0.94 kg charcoal per kg metal
+       furnace efficiency    8 %: 0.47 kg charcoal per kg metal
+       furnace efficiency   15 %: 0.25 kg charcoal per kg metal
+   bronze 88/12  ideal 0.63 MJ/kg (heat 372 + latent 190 + superheat 63 kJ/kg)
+       furnace efficiency    4 %: 0.54 kg charcoal per kg metal
+       furnace efficiency    8 %: 0.27 kg charcoal per kg metal
+       furnace efficiency   15 %: 0.14 kg charcoal per kg metal
+   brass 65/35   ideal 0.54 MJ/kg (heat 351 + latent 160 + superheat 34 kJ/kg)
+       furnace efficiency    4 %: 0.47 kg charcoal per kg metal
+       furnace efficiency    8 %: 0.23 kg charcoal per kg metal
+       furnace efficiency   15 %: 0.13 kg charcoal per kg metal
+   grey iron     ideal 1.26 MJ/kg (heat 870 + latent 230 + superheat 162 kJ/kg)
+       furnace efficiency    4 %: 1.09 kg charcoal per kg metal
+       furnace efficiency    8 %: 0.54 kg charcoal per kg metal
+       furnace efficiency   15 %: 0.29 kg charcoal per kg metal
+   CHECK Al ideal: 1.091 in [1.0,1.3] -> ok
+   CHECK iron ideal: 1.262 in [1.2,1.5] -> ok
+   batch: 6.4 kg of iron poured (+ melt loss 4 %) = 6.7 kg; at 8 % efficiency: 3.6 kg charcoal; at 4 %: 7.2 kg
+   batch: 3 kg aluminium at 8 %: 1.4 kg charcoal; 10 kg bronze at 8 %: 2.7 kg
+
+== 5. COPE UPLIFT (metallostatic force) = rho_m g h A_projected; plus core buoyancy
+   pulley projected area on parting plane (OD 208): 340 cm2
+   grey iron  head 10 cm above cavity top: force 230 N = 23.4 kgf
+   grey iron  head 15 cm above cavity top: force 345 N = 35.2 kgf
+   grey iron  head 25 cm above cavity top: force 575 N = 58.6 kgf
+   bronze     head 10 cm above cavity top: force 267 N = 27.2 kgf
+   bronze     head 15 cm above cavity top: force 400 N = 40.8 kgf
+   bronze     head 25 cm above cavity top: force 667 N = 68.0 kgf
+   aluminium  head 10 cm above cavity top: force 79 N = 8.1 kgf
+   aluminium  head 15 cm above cavity top: force 119 N = 12.1 kgf
+   aluminium  head 25 cm above cavity top: force 198 N = 20.2 kgf
+   cope 300 x 300 x 100 mm rammed sand 14.4 kg (less cavity share ~1.7 kg) = 12.7 kg; plus flask wood ~3 kg ASSUMED
+   iron, 15 cm head: extra weight needed about 19.5 kg (with safety factor 1.5 on force: 37.1 kg)
+   rule: weight (kgf) >= 1.5 x rho_m*h*A/1; run-out gives a mould with a thin fin or a lost pour
+   CHECK iron cope force kgf: 35.17 in [30,40] -> ok
+   bore core in the casting length: 18.7 cm3; net buoyancy (iron 6.9 - core 1.5) = 0.99 N (0.101 kgf): held by the two core prints
+   80 mm x 150 mm core: 754 cm3, buoyancy 40 N = 4.1 kgf; needs prints or chaplets
+
+== 6. GATING AND POUR TIME
+   Cd 0.5  choke 0.8 cm2 head 15 cm: v 0.86 m/s flow 0.07 L/s -> pour 6.4 kg iron in 13.5 s
+   Cd 0.5  choke 1.2 cm2 head 15 cm: v 0.86 m/s flow 0.10 L/s -> pour 6.4 kg iron in 9.0 s
+   Cd 0.5  choke 2.0 cm2 head 15 cm: v 0.86 m/s flow 0.17 L/s -> pour 6.4 kg iron in 5.4 s
+   Cd 0.8  choke 0.8 cm2 head 15 cm: v 1.37 m/s flow 0.11 L/s -> pour 6.4 kg iron in 8.4 s
+   Cd 0.8  choke 1.2 cm2 head 15 cm: v 1.37 m/s flow 0.16 L/s -> pour 6.4 kg iron in 5.6 s
+   Cd 0.8  choke 2.0 cm2 head 15 cm: v 1.37 m/s flow 0.27 L/s -> pour 6.4 kg iron in 3.4 s
+   sprue bottom (choke) diameter for 1.2 cm2: 12.4 mm
+   rule from Original: runner area about equal to sprue bottom area (1:1:1 ratio is the non-pressurised alternative 1:2:2 with runner and ingate larger)
+   sprue taper: top (head 2 cm, in basin) to bottom (head 15 cm): area ratio top/bottom for constant flow = sqrt(0.15/0.02) = 2.74; if the sprue is a straight tube, metal pulls away from the wall (air aspiration)
+   Reynolds-free note: free fall of metal over a 15 cm gives v = 1.72 m/s without friction
+
+== 7. SOLIDIFICATION TIME (Chvorinov t = B M^2, M = V/A cooling surface, cm) and riser tests
+ B = 2.0 min/cm2 (ASSUMED range for iron in green sand, RECALLED)
+   thin 8 mm plate/spoke  M=0.40 cm  t_solid = 19 s
+   pulley rim AS CAST 11 mm M=0.55 cm  t_solid = 36 s
+   handwheel rim 8 mm     M=0.40 cm  t_solid = 19 s
+   spoke 16x8 section (4 faces) M=0.27 cm  t_solid = 9 s
+   wall 12 mm             M=0.60 cm  t_solid = 43 s
+   bed web 25 mm          M=1.25 cm  t_solid = 188 s
+ B = 4.0 min/cm2 (ASSUMED range for iron in green sand, RECALLED)
+   thin 8 mm plate/spoke  M=0.40 cm  t_solid = 38 s
+   pulley rim AS CAST 11 mm M=0.55 cm  t_solid = 73 s
+   handwheel rim 8 mm     M=0.40 cm  t_solid = 38 s
+   spoke 16x8 section (4 faces) M=0.27 cm  t_solid = 17 s
+   wall 12 mm             M=0.60 cm  t_solid = 86 s
+   bed web 25 mm          M=1.25 cm  t_solid = 375 s
+   hub (50 x 60, bore 19): V 100.8 cm3, A 163.7 cm2, M = 0.62 cm ; solid hub M = 0.88 cm
+   hub t_solid B 2.0: 46 s (0.8 min)
+   hub t_solid B 4.0: 91 s (1.5 min)
+   Riser test 1 (modulus): riser must freeze later: M_riser >= 1.2 M_section. Cylinder riser H = D (top and side cooled; neck contact ignored): M_r = D/5
+   riser D=H=33 mm: M_r 0.66 cm ; ratio to hub 1.07 (need >= 1.2)
+   riser D=H=35 mm: M_r 0.70 cm ; ratio to hub 1.14 (need >= 1.2)
+   riser D=H=40 mm: M_r 0.80 cm ; ratio to hub 1.30 (need >= 1.2)
+   riser D=H=50 mm: M_r 1.00 cm ; ratio to hub 1.62 (need >= 1.2)
+   riser diameter for modulus rule: 37.0 mm = 0.74 x hub OD (Original: 2/3 = 0.67 x)
+   Riser test 2 (feed volume): feed need = volumetric shrink x V_section; sand riser delivers about 14 % of its volume (RECALLED)
+   aluminium  shrink 6.6 %: feed 6.7 cm3 -> riser volume 48 cm3 -> D=H 39 mm (0.79 x hub OD)
+   bronze     shrink 6.0 %: feed 6.0 cm3 -> riser volume 43 cm3 -> D=H 38 mm (0.76 x hub OD)
+   brass      shrink 5.5 %: feed 5.5 cm3 -> riser volume 40 cm3 -> D=H 37 mm (0.74 x hub OD)
+   grey iron  shrink 1.0 %: feed 1.0 cm3 -> riser volume 7 cm3 -> D=H 21 mm (0.42 x hub OD)
+   grey iron: graphite forms on freezing and offsets most shrink, so a small riser or a hot-spot pad is enough; non-ferrous hubs need the larger riser or the rim and spokes must feed them (RECALLED)
+   CHECK hub modulus: 0.6159 in [0.5,0.7] -> ok
+
+== 8. MOULDING SAND
+   flask 300 x 300 x (100+100) mm: 18 L, rammed sand 28.8 kg less cavity
+   minimum sand wall around the cavity 30-40 mm: a 208 mm pulley needs a flask >= 268 to 288 mm inside; 300 mm gives 46 mm
+   per 100 kg: sand 92 kg + clay 8 kg (dry basis) + water 3 kg (3-5 %) ; plus coal-dust facing for iron 2-5 %
+   per 100 kg: sand 90 kg + clay 10 kg (dry basis) + water 4 kg (3-5 %) ; plus coal-dust facing for iron 2-5 %
+   per 100 kg: sand 88 kg + clay 12 kg (dry basis) + water 5 kg (3-5 %) ; plus coal-dust facing for iron 2-5 %
+   moisture check by drying: 200 g green sand dried to 190 g -> 5.0 % water (wet basis); to dry basis 5.3 %
+   cavity face area ~1098 cm2; 5 mm skin sand 0.88 kg holds 35 g water at 4 %; at 100 C that is 60 L of steam (1.70 m3/kg)
+   vent: that gas (and air in the cavity, 2.2 L plus core gas) must leave in seconds; a 3 mm vent wire hole is 7 mm2: vent about every 25 mm over the cavity top
+   gas out of cavity per hole, 20 holes of 3 mm = 141 mm2; velocity for 60 L over 10 s = 42.4 m/s
+
+== 9. LADLE TEMPERATURE LOSS (radiation from the open surface only)
+   eps 0.3 T 1370 C ladle 5 kg iron, open area 100 cm2: loss 1.24 kW, 0.29 K/s = 17 K/min (surface only; wall losses and skin add)
+   eps 0.3 T 1370 C ladle 20 kg iron, open area 250 cm2: loss 3.10 kW, 0.18 K/s = 11 K/min (surface only; wall losses and skin add)
+   eps 0.5 T 1370 C ladle 5 kg iron, open area 100 cm2: loss 2.06 kW, 0.49 K/s = 29 K/min (surface only; wall losses and skin add)
+   eps 0.5 T 1370 C ladle 20 kg iron, open area 250 cm2: loss 5.16 kW, 0.30 K/s = 18 K/min (surface only; wall losses and skin add)
+   eps 0.7 T 1370 C ladle 5 kg iron, open area 100 cm2: loss 2.89 kW, 0.68 K/s = 41 K/min (surface only; wall losses and skin add)
+   eps 0.7 T 1370 C ladle 20 kg iron, open area 250 cm2: loss 7.23 kW, 0.43 K/s = 26 K/min (surface only; wall losses and skin add)
+   a slag cover typically cuts radiation by half or more (ASSUMED); pre-heated ladle adds no wall pull-down (cold ladle wall can take 50-100 K in a few seconds, ASSUMED)
+   available superheat for a thin rim: pour 1,370 minus liquidus (grey iron about 1,180-1,200) = 180 K
+
+== 10. ALLOY CHARGE ARITHMETIC
+   10 kg of 88/12 bronze: charge tin 1.22 kg, copper 8.89 kg (losses 2 % of tin, 1 % of copper, ASSUMED); total charge 10.11 kg
+   10 kg of 65/35 brass: charge zinc 3.80 kg (8 % loss ASSUMED), copper 6.57 kg; total 10.37 kg; zinc added last at about 1000C is over its boiling point (907 C): fume
+   ideal-mix density 88/12 bronze 8.72 g/cm3; 65/35 brass 8.23 g/cm3 (handbook about 8.4-8.5, so ideal mixing under-reads by about 3 %)
+   density sorts families (Al 2.7, brass 8.4-8.5, bronze 8.7-8.9, copper 8.9-9.0, iron 7.2-7.9, lead 11.3) but cannot give a composition to +-1 %
+   aluminium: 3 kg casting, gating and risers +50 %, melt loss 3-5 % (ASSUMED): charge 4.6 to 4.7 kg
+
+== 11. PRODUCTION PLAN FOR ONE CUPOLA OR CRUCIBLE HEAT
+   heat of 20 kg iron (4 pct loss): enough for 3.0 pulley moulds of 6.4 kg poured (~4 minutes pour interval = ~12 min of ladle work)
+   heat of 50 kg iron (4 pct loss): enough for 7.5 pulley moulds of 6.4 kg poured (~4 minutes pour interval = ~30 min of ladle work)
+   heat of 100 kg iron (4 pct loss): enough for 15.0 pulley moulds of 6.4 kg poured (~4 minutes pour interval = ~60 min of ladle work)
+   moulds must be CLOSED and weighted before the metal is tapped; at 45-90 min of two people's time per mould (ASSUMED) a heat of 20 kg needs 3 moulds = 2-5 person-hours before lighting
+   sand per heat: 3 flasks x about 29 kg = 86 kg, mostly reused after re-tempering
+
+ALL CHECKS PASSED
