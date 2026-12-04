@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="136.0mm" viewBox="0 0 1000 800" font-family="Arial, Helvetica, sans-serif" fill="#000">
+<title>Fig 1.7  Stranded vehicle in snow (side view)</title>
+<desc>Side view of a car stuck in deep snow. The snow is dug clear around the tailpipe. The window on the downwind side is open 2 to 3 cm. A bright cloth is tied to the aerial. A clock face has 10 minutes shaded to show the engine runs 10 minutes in each hour only.</desc>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width="2.4"/></pattern><pattern id="lhatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#fff"/><line x1="0" y1="0" x2="0" y2="10" stroke="#000" stroke-width="1"/></pattern><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#fff"/><circle cx="2" cy="2" r="1.1" fill="#000"/><circle cx="6" cy="6" r="1.1" fill="#000"/></pattern><pattern id="ldots" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#fff"/><circle cx="4" cy="4" r="1" fill="#000"/><circle cx="11" cy="11" r="1" fill="#000"/></pattern></defs>
+<rect x="0" y="0" width="1000" height="800" fill="#fff"/>
+<rect x="6" y="6" width="988" height="788" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="24" y="38" font-size="21" font-weight="bold">Fig 1.7  Stranded vehicle in snow (side view)</text>
+<circle cx="330.0" cy="500.0" r="46" fill="#fff" stroke="#000" stroke-width="3"/>
+<circle cx="330.0" cy="500.0" r="20" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="650.0" cy="500.0" r="46" fill="#fff" stroke="#000" stroke-width="3"/>
+<circle cx="650.0" cy="500.0" r="20" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M190,496 L190,430 Q192,408 240,402 L318,394 L384,318 L580,318 L654,394 L760,406 Q790,410 790,446 L790,496 L700,496 A50,50 0 0 0 600,496 L380,496 A50,50 0 0 0 280,496 Z" fill="#fff" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M394.0,330.0 L470.0,330.0 L470.0,392.0 L340.0,392.0 L394.0,330.0" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M486.0,330.0 L572.0,330.0 L630.0,392.0 L486.0,392.0 L486.0,330.0" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="489.0" y="333.0" width="84.0" height="0.0" rx="0" fill="none" stroke="#000" stroke-width="0"/>
+<path d="M489,340 L580,340" fill="none" stroke="#000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M489,333 L573,333" fill="none" stroke="#000" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="478.0" y1="318.0" x2="478.0" y2="496.0" stroke="#000" stroke-width="1.5"/>
+<line x1="262.0" y1="400.0" x2="236.0" y2="196.0" stroke="#000" stroke-width="2.5"/>
+<path d="M238,206 L300,196 L288,222 L306,244 L244,252 Z" fill="url(#hatch)" stroke="#000" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="170.0" y1="180.0" x2="266.0" y2="224.0" stroke="#000" stroke-width="1.2"/>
+<circle cx="266.0" cy="224.0" r="2.5" fill="#000" stroke="#000" stroke-width="0"/>
+<text x="40" y="176" font-size="15" font-weight="bold">bright cloth tied</text>
+<text x="40" y="195" font-size="15" font-weight="bold">to the aerial</text>
+<rect x="160.0" y="476.0" width="34.0" height="10.0" rx="0" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<circle cx="140.0" cy="470.0" r="7" fill="none" stroke="#000" stroke-width="1.3"/>
+<circle cx="122.0" cy="456.0" r="9" fill="none" stroke="#000" stroke-width="1.3"/>
+<circle cx="100.0" cy="440.0" r="11" fill="none" stroke="#000" stroke-width="1.3"/>
+<path d="M10,440 Q40,432 70,440 L92,446 L112,498 L196,500 L204,476 Q300,462 420,472 T640,468 T860,462 T990,470 L990,560 L10,560 Z" fill="#fff" stroke="#000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40" y="480" font-size="16">*</text>
+<text x="70" y="510" font-size="16">*</text>
+<text x="260" y="510" font-size="16">*</text>
+<text x="350" y="525" font-size="16">*</text>
+<text x="470" y="505" font-size="16">*</text>
+<text x="560" y="530" font-size="16">*</text>
+<text x="700" y="510" font-size="16">*</text>
+<text x="820" y="495" font-size="16">*</text>
+<text x="900" y="525" font-size="16">*</text>
+<text x="950" y="490" font-size="16">*</text>
+<text x="150" y="530" font-size="16">*</text>
+<text x="620" y="495" font-size="16">*</text>
+<text x="30" y="535" font-size="16">*</text>
+<text x="780" y="540" font-size="16">*</text>
+<line x1="10.0" y1="560.0" x2="990.0" y2="560.0" stroke="#000" stroke-width="1"/>
+<line x1="150.0" y1="596.0" x2="150.0" y2="502.0" stroke="#000" stroke-width="1.2"/>
+<circle cx="150.0" cy="502.0" r="2.5" fill="#000" stroke="#000" stroke-width="0"/>
+<text x="40" y="620" font-size="15" font-weight="bold">TAILPIPE DUG CLEAR of snow.</text>
+<text x="40" y="641" font-size="15" font-weight="bold">Check it each time before the engine runs.</text>
+<text x="40" y="662" font-size="15" font-weight="bold">Never idle with the tailpipe in a drift.</text>
+<line x1="560.0" y1="256.0" x2="540.0" y2="336.0" stroke="#000" stroke-width="1.2"/>
+<circle cx="540.0" cy="336.0" r="2.5" fill="#000" stroke="#000" stroke-width="0"/>
+<text x="486" y="226" font-size="15" font-weight="bold">Window on the DOWNWIND side</text>
+<text x="486" y="246" font-size="15" font-weight="bold">open 2 to 3 cm</text>
+<circle cx="860.0" cy="190.0" r="84" fill="#fff" stroke="#000" stroke-width="3"/>
+<path d="M860,190 L860,112 A78,78 0 0 1 927.5,151.0 Z" fill="#000"/>
+<line x1="860.0" y1="118.0" x2="860.0" y2="106.0" stroke="#000" stroke-width="3"/>
+<line x1="896.0" y1="127.6" x2="902.0" y2="117.3" stroke="#000" stroke-width="1.5"/>
+<line x1="922.4" y1="154.0" x2="932.7" y2="148.0" stroke="#000" stroke-width="1.5"/>
+<line x1="932.0" y1="190.0" x2="944.0" y2="190.0" stroke="#000" stroke-width="3"/>
+<line x1="922.4" y1="226.0" x2="932.7" y2="232.0" stroke="#000" stroke-width="1.5"/>
+<line x1="896.0" y1="252.4" x2="902.0" y2="262.7" stroke="#000" stroke-width="1.5"/>
+<line x1="860.0" y1="262.0" x2="860.0" y2="274.0" stroke="#000" stroke-width="3"/>
+<line x1="824.0" y1="252.4" x2="818.0" y2="262.7" stroke="#000" stroke-width="1.5"/>
+<line x1="797.6" y1="226.0" x2="787.3" y2="232.0" stroke="#000" stroke-width="1.5"/>
+<line x1="788.0" y1="190.0" x2="776.0" y2="190.0" stroke="#000" stroke-width="3"/>
+<line x1="797.6" y1="154.0" x2="787.3" y2="148.0" stroke="#000" stroke-width="1.5"/>
+<line x1="824.0" y1="127.6" x2="818.0" y2="117.3" stroke="#000" stroke-width="1.5"/>
+<circle cx="860.0" cy="190.0" r="4" fill="#000" stroke="#000" stroke-width="0"/>
+<text x="860" y="298" font-size="15" font-weight="bold" text-anchor="middle">Engine on 10 minutes</text>
+<text x="860" y="318" font-size="15" font-weight="bold" text-anchor="middle">in each hour only</text>
+<rect x="420.0" y="594.0" width="540.0" height="82.0" rx="0" fill="none" stroke="#000" stroke-width="2"/>
+<text x="434" y="618" font-size="15">STAY WITH THE VEHICLE. Do not leave unless shelter is in sight</text>
+<text x="434" y="639" font-size="15">within 100 m and you are dressed for the walk.</text>
+<text x="434" y="660" font-size="15">Fuel arithmetic: section 10.10.</text>
+<text x="24" y="728" font-size="15" font-weight="bold">Fig 1.7  Stranded in a vehicle. Tailpipe dug clear, downwind window open 2 to 3 cm, bright cloth on the aerial,</text>
+<text x="24" y="750" font-size="15">engine 10 minutes in each hour only (the black wedge on the clock).</text>
+<text x="24" y="784" font-size="12">A01 ch 1. Original monochrome drawing. NOT TO SCALE: use the written dimensions; do not measure the drawing. Source: section 9.1 and section 10.10.</text>
+</svg>

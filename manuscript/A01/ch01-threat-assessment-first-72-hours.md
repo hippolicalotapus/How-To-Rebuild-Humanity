@@ -983,22 +983,22 @@ Date | weather (temperature, wind, sky) | events | people (number, sick, injured
 
 ## 20. Figure list
 
-Plain descriptions for the illustrator. Old figure numbers from the development files are in brackets.
+Plain descriptions for the illustrator. Old figure numbers from the development files are in brackets. All 12 figures were drawn on 2026-12-04 by task X19 as original monochrome SVG (print width 170 mm) in `manuscript/A01/figures/`; the file name ends each row. The four drafts named below were used as layout references and redrawn, because they carried the old figure numbers, old section references and grey fills. The drawings carry only dimensions and amounts printed in this chapter.
 
 | Figure | What to draw |
 |---|---|
-| 1.1 (A01-F10) | First-hour flow chart on one card: Stop, Scan (eight questions), Rank (bands 5 to 1), Act (one person per hazard), Scan again at hours 6, 24, 48. Draft exists: `development/illustrations/A01/A01-F10-first-hour-triage-flow.svg` |
-| 1.2 (A01-F11) | Fallout decay curve on a grid with both scales logarithmic: hours since the explosion (1 to 343) against percent of the 1-hour rate (100 to 0.1). Mark 7 h 10 %, 49 h 1 %, 343 h 0.1 %. Shade the 24 and 48 hour shelter bands. Draft exists: `A01-F11-fallout-decay-curve.svg` |
-| 1.3 (A01-F12) | Wind chill chart: air temperature −5 to −40 °C across, wind chill up, one line for each wind speed 10, 20, 30, 50 km/h, with horizontal lines at −27 and −40. Draft exists: `A01-F12-wind-chill-chart.svg` |
-| 1.4 (A01-F13) | The 72-hour plan on one page: a bar for each task (safety, shelter, water, counting, watch, base, outward) against hours 0 to 72. Draft exists: `A01-F13-72-hour-plan-timeline.svg` |
-| 1.5 | Room within a room, plan view. A 3 m × 3.5 m room with one interior wall. Sleeping zone 2.0 × 2.5 m against the interior wall, on mattresses over 10 cm of cardboard. Blanket wall from ceiling to floor, two layers with a 5 cm air gap. Blanket over the door. Window with two layers of plastic and a curtain. False ceiling of sheet or tarp at 1.8 to 2.0 m. A labelled 5 cm vent gap, marked "always open when anything burns" |
-| 1.6 | Draining a water heater, side view. Numbered in order: 1 power or gas off, 2 cold inlet valve closed, 3 hot tap upstairs open, 4 hose from the bottom drain valve to a bucket. Label "150 to 225 L" and "discard the last 2 L" |
-| 1.7 | Stranded vehicle in snow, side view. Tailpipe dug clear, downwind window open 2 to 3 cm, bright cloth on the aerial, a clock face showing 10 minutes shaded in the hour |
-| 1.8 | Improvised tourniquet on a thigh: band at least 4 cm wide, 5 to 8 cm above the wound, not on the knee, stick twisted and tied off, time written on the band |
-| 1.9 | Shelter from fallout, cross-section of a house: best place (centre of basement), second best (interior room), poor (upper room under a thin roof). Arrows showing radiation from dust on the roof and ground. Thickness labels for 30 cm earth and 20 cm concrete |
-| 1.10 | Wildfire margin diagram: fire front, the person, near bare ground and far refuge, with the two times labelled; beside it a bare circle with the "4 × flame height" separation |
-| 1.11 | Gas shut-off valve: handle in line with the pipe (open) and crosswise (closed) |
-| 1.12 | Ice thickness bars drawn to scale beside a ruler: 15 cm person, 20 cm group, 25 cm snowmobile, 40 cm loaded team; a second set showing white ice doubled |
+| 1.1 (A01-F10) | First-hour flow chart on one card: Stop, Scan (eight questions), Rank (bands 5 to 1), Act (one person per hazard), Scan again at hours 6, 24, 48. Draft exists: `development/illustrations/A01/A01-F10-first-hour-triage-flow.svg`. File: `figures/ch01-fig01-first-hour-flow.svg` |
+| 1.2 (A01-F11) | Fallout decay curve on a grid with both scales logarithmic: hours since the explosion (1 to 343) against percent of the 1-hour rate (100 to 0.1). Mark 7 h 10 %, 49 h 1 %, 343 h 0.1 %. Shade the 24 and 48 hour shelter bands. Draft exists: `A01-F11-fallout-decay-curve.svg`. File: `figures/ch01-fig02-fallout-decay-curve.svg` |
+| 1.3 (A01-F12) | Wind chill chart: air temperature −5 to −40 °C across, wind chill up, one line for each wind speed 10, 20, 30, 50 km/h, with horizontal lines at −27 and −40. Draft exists: `A01-F12-wind-chill-chart.svg`. File: `figures/ch01-fig03-wind-chill-chart.svg` |
+| 1.4 (A01-F13) | The 72-hour plan on one page: a bar for each task (safety, shelter, water, counting, watch, base, outward) against hours 0 to 72. Draft exists: `A01-F13-72-hour-plan-timeline.svg`. File: `figures/ch01-fig04-72-hour-plan-timeline.svg` |
+| 1.5 | Room within a room, plan view. A 3 m × 3.5 m room with one interior wall. Sleeping zone 2.0 × 2.5 m against the interior wall, on mattresses over 10 cm of cardboard. Blanket wall from ceiling to floor, two layers with a 5 cm air gap. Blanket over the door. Window with two layers of plastic and a curtain. False ceiling of sheet or tarp at 1.8 to 2.0 m. A labelled 5 cm vent gap, marked "always open when anything burns". File: `figures/ch01-fig05-room-within-a-room.svg` |
+| 1.6 | Draining a water heater, side view. Numbered in order: 1 power or gas off, 2 cold inlet valve closed, 3 hot tap upstairs open, 4 hose from the bottom drain valve to a bucket. Label "150 to 225 L" and "discard the last 2 L". File: `figures/ch01-fig06-draining-a-water-heater.svg` |
+| 1.7 | Stranded vehicle in snow, side view. Tailpipe dug clear, downwind window open 2 to 3 cm, bright cloth on the aerial, a clock face showing 10 minutes shaded in the hour. File: `figures/ch01-fig07-stranded-vehicle-in-snow.svg` |
+| 1.8 | Improvised tourniquet on a thigh: band at least 4 cm wide, 5 to 8 cm above the wound, not on the knee, stick twisted and tied off, time written on the band. File: `figures/ch01-fig08-improvised-tourniquet.svg` |
+| 1.9 | Shelter from fallout, cross-section of a house: best place (centre of basement), second best (interior room), poor (upper room under a thin roof). Arrows showing radiation from dust on the roof and ground. Thickness labels for 30 cm earth and 20 cm concrete. File: `figures/ch01-fig09-fallout-shelter-cross-section.svg` |
+| 1.10 | Wildfire margin diagram: fire front, the person, near bare ground and far refuge, with the two times labelled; beside it a bare circle with the "4 × flame height" separation. File: `figures/ch01-fig10-wildfire-margin.svg` |
+| 1.11 | Gas shut-off valve: handle in line with the pipe (open) and crosswise (closed). File: `figures/ch01-fig11-gas-shut-off-valve.svg` |
+| 1.12 | Ice thickness bars drawn to scale beside a ruler: 15 cm person, 20 cm group, 25 cm snowmobile, 40 cm loaded team; a second set showing white ice doubled. File: `figures/ch01-fig12-ice-thickness-bars.svg` |
 
 ## 21. Verification notes
 

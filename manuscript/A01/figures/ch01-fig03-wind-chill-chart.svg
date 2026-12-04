@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="153.0mm" viewBox="0 0 1000 900" font-family="Arial, Helvetica, sans-serif" fill="#000">
+<title>Fig 1.3  Wind chill for bare skin</title>
+<desc>Line graph. Across: air temperature from minus 5 to minus 40 degrees Celsius. Up: wind chill from 0 to minus 70. Four lines for winds of 10, 20, 30 and 50 kilometres an hour. Horizontal lines at wind chill minus 27 and minus 40.</desc>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width="2.4"/></pattern><pattern id="lhatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#fff"/><line x1="0" y1="0" x2="0" y2="10" stroke="#000" stroke-width="1"/></pattern><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#fff"/><circle cx="2" cy="2" r="1.1" fill="#000"/><circle cx="6" cy="6" r="1.1" fill="#000"/></pattern><pattern id="ldots" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#fff"/><circle cx="4" cy="4" r="1" fill="#000"/><circle cx="11" cy="11" r="1" fill="#000"/></pattern></defs>
+<rect x="0" y="0" width="1000" height="900" fill="#fff"/>
+<rect x="6" y="6" width="988" height="888" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="24" y="38" font-size="21" font-weight="bold">Fig 1.3  Wind chill for bare skin</text>
+<line x1="130.0" y1="80.0" x2="130.0" y2="690.0" stroke="#000" stroke-width="1.2"/>
+<line x1="149.1" y1="80.0" x2="149.1" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="168.3" y1="80.0" x2="168.3" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="187.4" y1="80.0" x2="187.4" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="206.6" y1="80.0" x2="206.6" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="225.7" y1="80.0" x2="225.7" y2="690.0" stroke="#000" stroke-width="1.2"/>
+<line x1="244.9" y1="80.0" x2="244.9" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="264.0" y1="80.0" x2="264.0" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="283.1" y1="80.0" x2="283.1" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="302.3" y1="80.0" x2="302.3" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="321.4" y1="80.0" x2="321.4" y2="690.0" stroke="#000" stroke-width="1.2"/>
+<line x1="340.6" y1="80.0" x2="340.6" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="359.7" y1="80.0" x2="359.7" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="378.9" y1="80.0" x2="378.9" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="398.0" y1="80.0" x2="398.0" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="417.1" y1="80.0" x2="417.1" y2="690.0" stroke="#000" stroke-width="1.2"/>
+<line x1="436.3" y1="80.0" x2="436.3" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="455.4" y1="80.0" x2="455.4" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="474.6" y1="80.0" x2="474.6" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="493.7" y1="80.0" x2="493.7" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="512.9" y1="80.0" x2="512.9" y2="690.0" stroke="#000" stroke-width="1.2"/>
+<line x1="532.0" y1="80.0" x2="532.0" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="551.1" y1="80.0" x2="551.1" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="570.3" y1="80.0" x2="570.3" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="589.4" y1="80.0" x2="589.4" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="608.6" y1="80.0" x2="608.6" y2="690.0" stroke="#000" stroke-width="1.2"/>
+<line x1="627.7" y1="80.0" x2="627.7" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="646.9" y1="80.0" x2="646.9" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="666.0" y1="80.0" x2="666.0" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="685.1" y1="80.0" x2="685.1" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="704.3" y1="80.0" x2="704.3" y2="690.0" stroke="#000" stroke-width="1.2"/>
+<line x1="723.4" y1="80.0" x2="723.4" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="742.6" y1="80.0" x2="742.6" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="761.7" y1="80.0" x2="761.7" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="780.9" y1="80.0" x2="780.9" y2="690.0" stroke="#000" stroke-width="0.4"/>
+<line x1="800.0" y1="80.0" x2="800.0" y2="690.0" stroke="#000" stroke-width="1.2"/>
+<line x1="130.0" y1="80.0" x2="800.0" y2="80.0" stroke="#000" stroke-width="1.2"/>
+<line x1="130.0" y1="97.4" x2="800.0" y2="97.4" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="114.9" x2="800.0" y2="114.9" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="132.3" x2="800.0" y2="132.3" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="149.7" x2="800.0" y2="149.7" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="167.1" x2="800.0" y2="167.1" stroke="#000" stroke-width="1.2"/>
+<line x1="130.0" y1="184.6" x2="800.0" y2="184.6" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="202.0" x2="800.0" y2="202.0" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="219.4" x2="800.0" y2="219.4" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="236.9" x2="800.0" y2="236.9" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="254.3" x2="800.0" y2="254.3" stroke="#000" stroke-width="1.2"/>
+<line x1="130.0" y1="271.7" x2="800.0" y2="271.7" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="289.1" x2="800.0" y2="289.1" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="306.6" x2="800.0" y2="306.6" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="324.0" x2="800.0" y2="324.0" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="341.4" x2="800.0" y2="341.4" stroke="#000" stroke-width="1.2"/>
+<line x1="130.0" y1="358.9" x2="800.0" y2="358.9" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="376.3" x2="800.0" y2="376.3" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="393.7" x2="800.0" y2="393.7" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="411.1" x2="800.0" y2="411.1" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="428.6" x2="800.0" y2="428.6" stroke="#000" stroke-width="1.2"/>
+<line x1="130.0" y1="446.0" x2="800.0" y2="446.0" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="463.4" x2="800.0" y2="463.4" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="480.9" x2="800.0" y2="480.9" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="498.3" x2="800.0" y2="498.3" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="515.7" x2="800.0" y2="515.7" stroke="#000" stroke-width="1.2"/>
+<line x1="130.0" y1="533.1" x2="800.0" y2="533.1" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="550.6" x2="800.0" y2="550.6" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="568.0" x2="800.0" y2="568.0" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="585.4" x2="800.0" y2="585.4" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="602.9" x2="800.0" y2="602.9" stroke="#000" stroke-width="1.2"/>
+<line x1="130.0" y1="620.3" x2="800.0" y2="620.3" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="637.7" x2="800.0" y2="637.7" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="655.1" x2="800.0" y2="655.1" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="672.6" x2="800.0" y2="672.6" stroke="#000" stroke-width="0.4"/>
+<line x1="130.0" y1="690.0" x2="800.0" y2="690.0" stroke="#000" stroke-width="1.2"/>
+<rect x="130.0" y="80.0" width="670.0" height="610.0" rx="0" fill="none" stroke="#000" stroke-width="2.5"/>
+<text x="130.0" y="714" font-size="16" font-weight="bold" text-anchor="middle">−5</text>
+<text x="225.71428571428572" y="714" font-size="16" font-weight="bold" text-anchor="middle">−10</text>
+<text x="321.42857142857144" y="714" font-size="16" font-weight="bold" text-anchor="middle">−15</text>
+<text x="417.14285714285717" y="714" font-size="16" font-weight="bold" text-anchor="middle">−20</text>
+<text x="512.8571428571429" y="714" font-size="16" font-weight="bold" text-anchor="middle">−25</text>
+<text x="608.5714285714286" y="714" font-size="16" font-weight="bold" text-anchor="middle">−30</text>
+<text x="704.2857142857143" y="714" font-size="16" font-weight="bold" text-anchor="middle">−35</text>
+<text x="800.0" y="714" font-size="16" font-weight="bold" text-anchor="middle">−40</text>
+<text x="120" y="86.0" font-size="16" font-weight="bold" text-anchor="end">0</text>
+<text x="120" y="173.14285714285714" font-size="16" font-weight="bold" text-anchor="end">−10</text>
+<text x="120" y="260.2857142857143" font-size="16" font-weight="bold" text-anchor="end">−20</text>
+<text x="120" y="347.42857142857144" font-size="16" font-weight="bold" text-anchor="end">−30</text>
+<text x="120" y="434.57142857142856" font-size="16" font-weight="bold" text-anchor="end">−40</text>
+<text x="120" y="521.7142857142858" font-size="16" font-weight="bold" text-anchor="end">−50</text>
+<text x="120" y="608.8571428571429" font-size="16" font-weight="bold" text-anchor="end">−60</text>
+<text x="120" y="696.0" font-size="16" font-weight="bold" text-anchor="end">−70</text>
+<text x="465.0" y="742" font-size="16" font-weight="bold" text-anchor="middle">Air temperature (°C)</text>
+<text x="52" y="385.0" font-size="16" font-weight="bold" text-anchor="middle" transform="rotate(-90 52 385.0)">Wind chill</text>
+<path d="M130.0,160.9 L149.1,171.3 L168.3,181.8 L187.4,192.2 L206.6,202.6 L225.7,213.0 L244.9,223.4 L264.0,233.8 L283.1,244.2 L302.3,254.6 L321.4,265.0 L340.6,275.4 L359.7,285.9 L378.9,296.3 L398.0,306.7 L417.1,317.1 L436.3,327.5 L455.4,337.9 L474.6,348.3 L493.7,358.7 L512.9,369.1 L532.0,379.6 L551.1,390.0 L570.3,400.4 L589.4,410.8 L608.6,421.2 L627.7,431.6 L646.9,442.0 L666.0,452.4 L685.1,462.8 L704.3,473.2 L723.4,483.7 L742.6,494.1 L761.7,504.5 L780.9,514.9 L800.0,525.3" fill="none" stroke="#000" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="810" y="531.2941174860155" font-size="16" font-weight="bold">10 km/h</text>
+<path d="M130.0,180.7 L149.1,191.7 L168.3,202.7 L187.4,213.7 L206.6,224.6 L225.7,235.6 L244.9,246.6 L264.0,257.6 L283.1,268.6 L302.3,279.6 L321.4,290.6 L340.6,301.6 L359.7,312.6 L378.9,323.6 L398.0,334.6 L417.1,345.6 L436.3,356.6 L455.4,367.6 L474.6,378.6 L493.7,389.6 L512.9,400.6 L532.0,411.6 L551.1,422.6 L570.3,433.6 L589.4,444.6 L608.6,455.6 L627.7,466.6 L646.9,477.6 L666.0,488.6 L685.1,499.5 L704.3,510.5 L723.4,521.5 L742.6,532.5 L761.7,543.5 L780.9,554.5 L800.0,565.5" fill="none" stroke="#000" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="14 6"/>
+<text x="810" y="571.5222456893396" font-size="16" font-weight="bold">20 km/h</text>
+<path d="M130.0,193.3 L149.1,204.6 L168.3,216.0 L187.4,227.4 L206.6,238.7 L225.7,250.1 L244.9,261.5 L264.0,272.8 L283.1,284.2 L302.3,295.6 L321.4,307.0 L340.6,318.3 L359.7,329.7 L378.9,341.1 L398.0,352.4 L417.1,363.8 L436.3,375.2 L455.4,386.5 L474.6,397.9 L493.7,409.3 L512.9,420.7 L532.0,432.0 L551.1,443.4 L570.3,454.8 L589.4,466.1 L608.6,477.5 L627.7,488.9 L646.9,500.2 L666.0,511.6 L685.1,523.0 L704.3,534.4 L723.4,545.7 L742.6,557.1 L761.7,568.5 L780.9,579.8 L800.0,591.2" fill="none" stroke="#000" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/>
+<text x="810" y="597.2073398704927" font-size="16" font-weight="bold">30 km/h</text>
+<path d="M130.0,210.3 L149.1,222.2 L168.3,234.1 L187.4,246.0 L206.6,257.8 L225.7,269.7 L244.9,281.6 L264.0,293.5 L283.1,305.4 L302.3,317.2 L321.4,329.1 L340.6,341.0 L359.7,352.9 L378.9,364.7 L398.0,376.6 L417.1,388.5 L436.3,400.4 L455.4,412.2 L474.6,424.1 L493.7,436.0 L512.9,447.9 L532.0,459.8 L551.1,471.6 L570.3,483.5 L589.4,495.4 L608.6,507.3 L627.7,519.1 L646.9,531.0 L666.0,542.9 L685.1,554.8 L704.3,566.6 L723.4,578.5 L742.6,590.4 L761.7,602.3 L780.9,614.2 L800.0,626.0" fill="none" stroke="#000" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="16 5 3 5"/>
+<text x="810" y="632.03146928345" font-size="16" font-weight="bold">50 km/h</text>
+<text x="810" y="503.29411748601547" font-size="15">Wind:</text>
+<line x1="130.0" y1="315.3" x2="800.0" y2="315.3" stroke="#000" stroke-width="3.5"/>
+<line x1="130.0" y1="428.6" x2="800.0" y2="428.6" stroke="#000" stroke-width="3.5"/>
+<rect x="450.0" y="267.3" width="342.0" height="40.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="458" y="284.2857142857143" font-size="14">Above −27: low risk for a dressed, dry person.</text>
+<text x="458" y="301.2857142857143" font-size="14">−27 line. Below it the risk rises: cover all skin.</text>
+<rect x="138.0" y="436.6" width="300.0" height="24.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="146" y="453.57142857142856" font-size="14">−40 line. Below it the risk is high.</text>
+<circle cx="417.1" cy="363.8" r="7" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<line x1="412.1" y1="369.8" x2="300.0" y2="560.0" stroke="#000" stroke-width="1.2"/>
+<rect x="150.0" y="560.0" width="236.0" height="44.0" rx="0" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="158" y="578" font-size="14">Worked example: −20 °C air,</text>
+<text x="158" y="596" font-size="14">30 km/h wind: wind chill −32.6</text>
+<rect x="140.0" y="756.0" width="720.0" height="34.0" rx="0" fill="none" stroke="#000" stroke-width="1"/>
+<line x1="152.0" y1="773.0" x2="222.0" y2="773.0" stroke="#000" stroke-width="3.2"/>
+<text x="230" y="778" font-size="14">10 km/h</text>
+<line x1="328.0" y1="773.0" x2="398.0" y2="773.0" stroke="#000" stroke-width="3.2" stroke-dasharray="14 6"/>
+<text x="406" y="778" font-size="14">20 km/h</text>
+<line x1="504.0" y1="773.0" x2="574.0" y2="773.0" stroke="#000" stroke-width="3.2" stroke-dasharray="4 5"/>
+<text x="582" y="778" font-size="14">30 km/h</text>
+<line x1="680.0" y1="773.0" x2="750.0" y2="773.0" stroke="#000" stroke-width="3.2" stroke-dasharray="16 5 3 5"/>
+<text x="758" y="778" font-size="14">50 km/h</text>
+<text x="24" y="806" font-size="15" font-weight="bold">Fig 1.3  Wind chill: the still-air temperature that would cool bare skin as fast. Find the air temperature across,</text>
+<text x="24" y="828" font-size="15">go down to the line for the wind, read the wind chill at the left. Holds for wind above about 5 km/h, bare skin only.</text>
+<text x="24" y="850" font-size="15">Wind chill cannot cool a pipe, a vehicle or a water bucket below the air temperature. Table and formula: section 10.1.</text>
+<text x="24" y="884" font-size="12">A01 ch 1. Original monochrome drawing. Read values from the scales. Source: section 10.1 (lines computed from the chapter formula).</text>
+</svg>
