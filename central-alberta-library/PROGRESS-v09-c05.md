@@ -1,0 +1,9 @@
+# PROGRESS — V9C5 (run "Rebuild Humanity 53/60")
+
+- book/v09-c05-mechanized-farming-fertilizer.md — pass 1 written earlier; revision pass 2 completed (~14k words, unchanged, nothing cut).
+- Revision pass 3 completed 2026-12-02 as `book/v09-c05-mechanized-farming-fertilizer-pass3-addendum.md` (~7.9k words, §16–§29). Project tool replaces whole files, so passes 3+ are addenda; fold corrections into the main text at print time.
+- **Revision pass 4 completed 2026-12-02** as `book/v09-c05-mechanized-farming-fertilizer-pass4-addendum.md` (~6.5k words, §30–§37). COMPLETE.md not present at run time, so the chapter was revised.
+- Pass 4 corrections (whole-village cross-check): horse oats had no field (cereal 224 ha not 181; Option A puts oats in the pea field, peas 47 ha); binders 3→4; hay mowing 215 ha (not 120), 3 mowers, labour +240 pd; binder twine ~3 kg/ha (was 1–1.5), twine-vs-hand-tying rule; 4-horse sweep thresher ~1 t/day; mill season 6–8 months → 2–4 stone pairs, winter flour storage; bins incl. peas/oats (9–10) and strap-lap bolt rule; humanure N is mostly urine; bone P for calves; calories at 75% vs 95% extraction; revised labour budget (~6,300–6,900 pd, 25–28 FTE).
+- Pass 4 additions: §31 urine/humanure at village scale (7 g N/L, 5 m³/ha ≈ 35 kg N/ha); §32 tractor fault-finding table; §33 clover seed field, weed seed bank, screenings; §34 root-crop storage and labour vs hay; mistakes 29–41; verification table.
+- Still to verify: Alberta moisture limits, hot-water times, ASAE draft/sweep figures, clover N, WUE constants, canola gel, gypsum rate, ground-squirrel timing; twine ropewalk trial; strap-lap test; baler twine in binder knotters; urine field dilution; diagrams; Vol/Ch cross-reference check.
+- Deliberately omitted: nitrate extraction/purification and any non-plant-food use of nitrates; ammonium nitrate gets storage-safety warning only. No explosives or weapons content.
