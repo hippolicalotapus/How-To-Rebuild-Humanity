@@ -18,18 +18,18 @@ Chapters 2 (water wheels and the grist mill), 3 (windmills and pumps) and 4 (sha
 ## 1. Safety warnings (read first)
 
 1. **Cold water kills faster than any machine in this volume.** In cold water a person has about 1 minute to get breathing under control, about 10 minutes of useful movement, and about 1 hour before unconsciousness `[UNVERIFIED]`. Never survey, wade or work at a creek alone. Keep on the bank: 20 to 30 m of rope with a float tied to the end, a long pole, dry clothes, a blanket and the means to light a fire.
-2. **If someone falls in: reach, throw, do not go.** Shout for help. Reach with a pole, branch or ladder, lying flat if you are on ice. Throw the rope and float and tell the person to hold on and kick. Do not jump in after them. On ice, the person kicks their legs up level, pulls out onto the ice and rolls away from the hole without standing. Once out: shelter, wet clothes off gently, dry layers and blankets, insulation under the body, head covered, warm sweet drink only if fully awake. No rubbing of limbs and no hot bath for a very cold casualty. If there is no breathing, start rescue breaths and chest compressions and keep going (A01 and A03 hold the full methods).
-3. **Ice.** Stay off ice until there is at least 15 cm of clear, hard ice for one person on foot and 20 cm for a group. A horse and sled needs 25 to 30 cm and a loaded team 40 cm or more `[UNVERIFIED]`. Measure in several places. White ice, grey ice, snow-ice, ice over moving water, ice near inlets, springs, weirs, racks and tailraces, and ice on a pond that has just been drawn down are all much weaker. Treat them as unsafe at any thickness.
+2. **If someone falls in: reach, throw, do not go.** Shout for help. Reach with a pole, branch or ladder, lying flat if you are on ice. Throw the rope and float and tell the person to hold on and kick. Do not jump in after them. On ice, the person kicks their legs up level, pulls out onto the ice and rolls away from the hole without standing. Once out: shelter, wet clothes off gently, dry layers and blankets, insulation under the body, head covered, warm sweet drink only if fully awake. No rubbing of limbs and no hot bath for a very cold casualty. If there is no breathing, start rescue breaths and chest compressions and keep going (A01 ch 7 holds the full resuscitation method and A01 ch 8 the full care of a cold casualty).
+3. **Ice.** Stay off ice until there is at least 15 cm of clear, hard ice for one person on foot and 20 cm for a group. A horse and sled needs 25 to 30 cm and a loaded team 40 cm or more `[UNVERIFIED]`. These are the figures of the full table in A01 ch 1 section 10.11; planned crossings are in A01 ch 11 and A05 ch 11. Measure in several places. White ice, grey ice, snow-ice, ice over moving water, ice near inlets, springs, weirs, racks and tailraces, and ice on a pond that has just been drawn down are all much weaker. Treat them as unsafe at any thickness.
 4. **Do not wade in fast water.** If the water is above your knees and moving faster than a slow walk, measure from the bank or from a plank bridge. Never wade during spring melt.
 5. **A dam can drown people who never saw it.** Do not build any dam or weir above houses, a road crossing or a camp. Keep the crest to about 1.5 m above the stream bed or less. Anything higher, anything holding back a pond that could sweep a person away if it let go, and any dam with people living below it needs a person with dam-building experience, and belongs to A06.
 6. **Never stand on or below a weir at spring melt or during a flood.** Failure is sudden. Inspect from the bank.
 7. **Banks collapse.** Undercut banks, snow cornices and the edges of moving ice give way without warning. Keep people, and above all children, back from the edge at breakup.
-8. **The creek is also drinking water.** Put the mill and the weir upstream of every latrine, midden and livestock yard. Put the drinking-water intake upstream of the mill tailrace. Water from a mill pond is not safe to drink untreated (A01 for treatment).
+8. **The creek is also drinking water.** Put the mill and the weir upstream of every latrine, midden and livestock yard. Put the drinking-water intake upstream of the mill tailrace. Water from a mill pond is not safe to drink untreated (A01 ch 3 for treatment).
 9. **Closed drums, tanks and cylinders found as salvage are not building material** until they are known to be empty, opened and washed out. Never cut, heat or drill a closed container. Never take salvage from wires that may be live.
 
 ## 2. Prerequisites and cross-references
 
-You need the arithmetic of A07 ch 2 (multiplying, dividing, averages, squares and cubes from a table) and the levelling methods of A07 ch 5. The principles of work, energy and power are in A07 ch 6; this chapter repeats what it uses.
+You need the arithmetic of A07 ch 2 (multiplying, dividing, averages, squares and cubes from a table) and the levelling methods of A07 ch 5. The principles of work, energy and power are in A07 ch 6; this chapter repeats what it uses. A07 ch 1 explains why every reading here is taken more than once, and how far to trust the average.
 
 | For | Go to |
 |---|---|
@@ -41,8 +41,11 @@ You need the arithmetic of A07 ch 2 (multiplying, dividing, averages, squares an
 | Draft animals, harness, feed | A05 ch 11 and A02 |
 | Dams higher than the low weir here, mill buildings, wells, cisterns, roads, bridges | A06 |
 | Timber, rot-resistant species, clay puddle, lime, rope, hand tools | A04 |
-| Cold-water rescue, hypothermia, resuscitation | A01, A03 |
-| Latrine siting and safe water | A01, A03 |
+| Cold-water rescue, hypothermia, resuscitation | A01 ch 7 and ch 8 |
+| Ice thickness table; planned ice crossings | A01 ch 1 section 10.11; A01 ch 11 and A05 ch 11 |
+| Latrine siting and safe water | A03 ch 5 (latrines); A01 ch 2 and ch 3 (water supply and treatment) |
+| Repeated readings, averages and measurement error | A07 ch 1 |
+| The seconds pendulum and making a metre | A07 ch 4 |
 | Mill tolls, water rights and duties to downstream neighbours | A08 |
 
 ## 3. Materials and tools, with substitutes and how to make them
@@ -51,7 +54,7 @@ You need the arithmetic of A07 ch 2 (multiplying, dividing, averages, squares an
 |---|---|---|
 | Bucket of known volume | Bucket flow test | Fill any pail from a marked 1 L container and count. Scratch the volume on the pail. Any pot works |
 | Watch with a seconds hand | Timing | A pendulum: a small weight on a thread 0.994 m long from the pivot to the middle of the weight swings from one side to the other in 1 second. Counting "one thousand and one" is a poor third choice; check your count against the pendulum. Pulse counting is too variable |
-| Cord 30 m with a knot every metre | Reach length, widths | Knot it against a measured stick (A07 ch 1 for making a metre) |
+| Cord 30 m with a knot every metre | Reach length, widths | Knot it against a measured stick (A07 ch 4 for making a metre) |
 | Measuring stick 2 m, marked in centimetres | Depths, heights | A straight lath marked from a rule |
 | Floats | Float flow test | An orange, or a corked bottle half full of water so it rides low and the wind does not push it |
 | Clear hose, 5 to 10 m | Hose level for head | A long straight board with a level: a clear bottle two thirds full of water laid on its side, bubble centred, for steps under 2 m |
@@ -701,6 +704,7 @@ Plain descriptions for the illustrator. An earlier drawing exists for the first:
 - Pondage arithmetic (baseline §10.3) is used in section 10 for budgeting; running the mill through winter stays in ch 2.
 - Design-worksheet lines for the wheel, shaft, gears and stone (baseline §14 lines 2 to 7) move to ch 2 and ch 4; Form 2 here covers the survey, power, budget, spillway and site.
 - Cross-references converted to the 44-volume numbering. A06, A02 and A04 had no chapter plans in the manuscript folder at the time of writing and are cited by volume only.
+- Editor pass (task X17, 2026-12-04): open citations given chapter numbers (A01 ch 1, 2, 3, 7, 8 and 11; A03 ch 5; A07 ch 1 and ch 4); "A07 ch 1 for making a metre" corrected to A07 ch 4; the ice figures tied to the authoritative table in A01 ch 1 section 10.11, which they already matched. No number or instruction was changed.
 
 ## Chapter summary
 

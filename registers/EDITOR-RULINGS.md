@@ -64,7 +64,46 @@ Trap: the library has two files numbered Vol 1 Ch 1 (`v01-c01-threat-assessment-
 | latrine for a dug pit or trench; toilet for bucket and compost systems | privy, outhouse (except when describing an existing building) | A03 ch 5 is the home for definitions. |
 | "central Alberta" label on place-dependent numbers | "local", "here" | Both plans' regional notes. |
 
-## 3. Open for later runs
+## 3. Rulings: A05 Energy and mechanics and A07 Science and education (read 2026-12-04: A05 ch 1 and A07 ch 1 in full, both plans, and every citation of A05 or A07 in the other written chapters)
+
+| No. | Subject | Authoritative home | What the other volume does | Basis |
+|---|---|---|---|---|
+| R-010 | Ice thickness table (person, group, snowmobile, horse and sled, loaded team) | A01 ch 1 section 10.11 for the table; A01 ch 11 for planned crossings on foot; A05 ch 11 for sleds, horses and teams | A05 ch 1 prints the figures it needs at the creek, the same numbers, and points to A01 ch 1. A01 ch 2 section 9.3 already cites the table. A05 ch 2, A05 ch 11 and B01 ch 6 copy the table and do not use the baseline text's 10 cm figure. | A01 ch 1 and A05 ch 1 agree as written: 15 cm, 20 cm, 25 to 30 cm, 40 cm or more. The horse and team rows stay `[UNVERIFIED]` in both. This settles the open item from the first run for the A volumes; A10 and B01 ch 6 follow when written. |
+| R-011 | White, grey and snow ice | A01 ch 1 section 10.11: about half as strong, double every figure | A05 ch 1 keeps its stricter rule (unsafe at any thickness) for ice at a weir, intake, rack, spillway and tailrace and on a drawn-down pond. The two rules apply in different places and both stand. | Not a contradiction once the place is stated. |
+| R-012 | Cold-water rescue, the cold-water time rule, hypothermia care, resuscitation | A01 ch 7 (resuscitation) and A01 ch 8 (cold injury), as R-008 | A05 ch 1 keeps its complete short card in section 1, because the survey puts people beside cold water, and cites A01 ch 7 and ch 8. The 1 minute, 10 minutes, 1 hour rule is printed so far only in A05 ch 1 and is `[UNVERIFIED]`; A01 ch 8 should carry it with a source once X18 has checked it. | A05 ch 1 cited "A01 and A03"; A03 does not reprint first aid (R-008). Citation fixed in the chapter. |
+| R-013 | Planning power of a person, horse, ox, wheel and windmill | A05 ch 1 section 4.1 | A07 ch 6 teaches work, energy and power as principles and cites that table; it uses 75 W for a person in examples. A05 ch 3, 4 and 11, D01 and D04 use the same figures. | Only A05 ch 1 prints them so far. All `[UNVERIFIED]`. |
+| R-014 | Work, energy, power and torque as principles; friction values; safe loads for rope and chain | A07 ch 6 | A05 ch 1 section 5 repeats only the formulas it uses, with the same constants (9.81 N per kg, 746 W per horsepower). | Both plans. A07 ch 1 and A05 ch 1 both use 9.81. |
+| R-015 | Repeated readings, averaging, the 95 % band, deciding between two materials, the record page | A07 ch 1 | Other chapters say how many readings to take for their own job and cite A07 ch 1. A05 ch 1 (three bucket tests, five float runs, head measured twice) now cites it. | B04, B07 and C01 ch 1 already cite A07 ch 1 correctly. |
+| R-016 | Seconds pendulum (0.994 m), the metre, the litre and the kilogram from water | A07 ch 4 | A05 ch 1 section 3 prints the pendulum length for timing and cites A07 ch 4. A07 ch 1 section 4.5 prints the water rule and cites ch 4. | A05 ch 1 cited "A07 ch 1 for making a metre"; corrected to ch 4. |
+| R-017 | Levelling instruments: hose (water) level, A-frame level, and their checks | A07 ch 5 | A05 ch 1 section 9 keeps its working steps for measuring head. A07 ch 5 must print the same leg-swap check and the same bubble and kink warnings. A01 ch 2 cites A07 ch 5 for laying out a ditch. | A07 ch 5 is not written yet; note placed in the A07 plan. |
+| R-018 | Stream flow by bucket, float and V-notch; head; weir and spillway sizing | A05 ch 1 | A06 (dams, when planned) starts from A05 ch 1 Table 3 and its freeboard rule and does not reprint the baseline spillway rule, which A05 ch 1 shows to be wrong by a factor of about 1.8. | A05 ch 1 section 13 and section 23. |
+| R-019 | Lathes | A09 ch 7 for building a metal lathe, acceptance and alignment tests, threads | A05 ch 10 keeps the pole lathe, the treadle-lathe outline, speeds and feeds and safe operation, and cites A09 ch 7 for building and alignment. | Question raised in the A05 plan. B v09-c02 holds the Mk 2 specification and tests (R8); B v05-c04 Part 6 is the shorter text. |
+| R-020 | Printing | A05 ch 12 for letterpress: press, type, casting, shop equipment. A07 ch 12 for copying, proof-reading, error control and the simple methods | Each cites the other and prints no second version. | Question raised in the A05 plan. B v05-c06 section 9 (8 subsections) is the fuller letterpress text; B v07-c06 section 9 is copying and simple methods. |
+
+### Citations checked this run
+
+Every citation of an A05 or A07 chapter in the written chapters of A01, A03, A09, B01, B04, B07, B10, C01 and C04 was read against the two plans. All point to the right chapter. Corrected inside the pair: A05 ch 1 "A07 ch 1 for making a metre" (now ch 4), and A05 ch 1 citations of "A01" and "A03" by volume only (now A01 ch 1, 2, 3, 7, 8, 11 and A03 ch 5).
+
+### Smaller points
+
+| No. | Where | Point | Ruling |
+|---|---|---|---|
+| X-005 | A07 ch 1 section 4.1 against A05 ch 1 section 3 | A07 listed a counted pulse among ways to keep time; A05 says pulse counting is too variable for a flow test. | A07 ch 1 now says a counted pulse is the roughest method and is not for timing a test. |
+| X-006 | A01 ch 6 against A05 ch 5 (neither written) | Both plans cover stoves, chimneys and carbon monoxide. | A05 ch 5 is the full version for a permanent installation; A01 ch 6 the emergency version. Same clearances and carbon monoxide thresholds in both. To be checked when both exist. |
+| X-007 | `manuscript/A01/PLAN.md` chapter table, row 2 | The row has an empty extra cell before the status (as A07 row 1 had). | `build_master_status.py` now reads the status correctly either way. A07 fixed; A01 to be fixed when A01 is next in the pair. |
+
+### Terms (added to the table in section 2)
+
+| Use | Not | Note |
+|---|---|---|
+| head (gross head, net head) | fall, drop (as the name of the quantity) | A05 ch 1 section 9. "Fall" is fine for a channel's slope. |
+| weir for the low overflow structure of A05 ch 1; dam for anything higher or storing water (A06) | dam (for both) | A05 ch 1 section 12.1. |
+| spread (with "standard deviation" in brackets on first use in a chapter) | scatter and spread used as two different things | A07 ch 1 section 6. |
+| mean on first use, then average | | A05 ch 1 and A07 ch 1 use both for the same thing; either is accepted. |
+| kgf only for a pull or load a person feels; newtons in formulas; always state 1 kgf = 9.81 N once | kg for a force | A07 ch 1 section 14. |
+
+## 4. Open for later runs
 
 - B01 asks the editor to convert its Vol 1 to Vol 6, Vol 8 and Vol 10 citations once each A plan is fixed (`manuscript/B01/PLAN.md`, Prerequisites). A01, A03, A05, A07 and A09 are fixed; A02, A04, A06, A08 and A10 are not.
-- Library-wide ice thickness table: A01 ch 11, B01 ch 6 and A10 all carry one. To be ruled when A01 and B01 are read together.
+- Ice thickness: ruled for the A volumes (R-010). B01 ch 6 and A10 to be checked against A01 ch 1 section 10.11 when written.
+- A01 ch 6 against A05 ch 5 (X-006), and the cold-water time rule (R-012), when those chapters exist.

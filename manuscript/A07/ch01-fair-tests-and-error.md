@@ -44,6 +44,7 @@ Nothing is needed to begin except reading, the four operations of arithmetic and
 - Beams, posts and structures: A07 ch 7. Chemistry and recipe arithmetic: A07 ch 8.
 - Teaching these tests to learners: A07 ch 11. Keeping the workshop book, copying it and check digits: A07 ch 12.
 - Making the measuring tools themselves (rules, squares, volume measures, gauges): A04. Building machines: A05. Building structures: A06.
+- A field use of these methods, with repeated readings, a second method and a record form: the stream-flow and head survey in A05 ch 1 sections 8, 9 and 21.
 
 Readers of the older central Alberta text: this chapter replaces and extends Vol 7 ch 2 sections 1, 2.2, 13 and 16, Vol 7 ch 3 section 3.11, and Vol 7 ch 1 pass 3 part F.
 
@@ -69,9 +70,9 @@ Readers of the older central Alberta text: this chapter replaces and extends Vol
 | Length | Marked stick, knotted cord, dividers | Agree a standard, copy it exactly, and keep one master stick safe (A07 ch 4). |
 | Mass | Equal-arm balance: a beam with a pivot at the centre and two pans | Compare against known masses. A litre of fresh water is 1 kg. |
 | Volume | Marked containers | 1 litre = 1,000 cm³ = a cube 10 cm on a side. |
-| Time | Pendulum, sand glass, water clock, counted pulse | A07 ch 4 and ch 10. |
-| Angle and slope | Plumb line with a triangle, water level | Water in a clear tube or a trough finds level exactly. |
-| Temperature | Feel, the colours of hot iron, the melting of known materials | Crude only. A07 ch 7. |
+| Time | Pendulum, sand glass, water clock, counted pulse | A07 ch 4 and ch 10. A counted pulse is the roughest of these: do not time a test with it. |
+| Angle and slope | Plumb line with a triangle, water level | Water in a clear tube or a trough finds level exactly. Levelling instruments and their checks: A07 ch 5. |
+| Temperature | Feel, the colours of hot iron, the melting of known materials | Crude only. A07 ch 4 (temperature as a standard) and ch 7 (heat). |
 
 ### 4.2 Kit for the tests in this chapter
 
@@ -732,6 +733,8 @@ Plain descriptions for the illustrator. All monochrome line drawings.
 | Weigh the handful | "once" | At least 9 weighings | One weighing does not fix a variable unit |
 
 No arithmetic error was found in the central Alberta sections folded in here.
+
+**Editor pass (task X17, 2026-12-04).** Cross-references added to A05 ch 1 (section 2), A07 ch 5 and A07 ch 4 (section 4.1), and the note that a counted pulse is not for timing a test, so that this chapter and A05 ch 1 section 3 agree. No number or instruction was changed.
 
 ## 23. Sources folded into this chapter
 

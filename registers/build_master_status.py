@@ -64,7 +64,13 @@ def plan_rows(path):
             if not r.startswith("|"):
                 break
             c = [x.strip() for x in r.strip().strip("|").split("|")]
-            out.append(c[si] if si < len(c) else "?")
+            # A stray extra "|" in a row shifts the columns: if the Status cell does not
+            # hold a status word, take the last cell that does.
+            cell = c[si] if si < len(c) else "?"
+            if not re.match(r"(TODO|PART|DONE)", cell, re.I):
+                hits = [x for x in c if re.match(r"(TODO|PART \d|DONE)\b", x, re.I)]
+                cell = hits[-1] if hits else cell
+            out.append(cell)
     return out
 
 
