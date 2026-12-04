@@ -43,6 +43,9 @@ Chapter standard: purpose and when to use it; safety warnings first; prerequisit
 - X19 illustrator: each run, draw the figures listed in one finished chapter as original monochrome SVG with dimensions and labels, under `manuscript/<VOL>/figures/`, and add the file names to the chapter's figure list.
 - X20 assembler and judge: each run, take one volume marked DONE and compile `books/<VOL>.md`: title page, how to use, safety page, contents, the chapters in order, glossary, index of terms, list of figures, open verification items. When all 44 books are compiled and MASTER-STATUS shows every volume DONE, write `COMPLETE.md` (date, volume list, known open items) at the repo root.
 
+## Web lookups (Firecrawl and web search)
+Lookups cost credits, so do not repeat them. Before any search or scrape, check `registers/SOURCE-CACHE.md` and `registers/VERIFICATION-LOG.md`: if the same query or URL is already there, use the recorded result and do not look it up again. After a new lookup, append one line to `registers/SOURCE-CACHE.md` (date, query or URL, the fact found, your task ID). Never run the same query or scrape the same URL twice in one run. At most 5 Firecrawl calls per run for writer, editor, illustrator and assembler tasks, and 15 for the verifier. Prefer the plain web search and fetch tools over Firecrawl when they can answer. All tasks may append to SOURCE-CACHE.md.
+
 ## Honesty
 Never invent a source, a test result or a verification. If a number was not checked this run, mark it `[UNVERIFIED]`. The log says what was actually written, not what is planned.
 
