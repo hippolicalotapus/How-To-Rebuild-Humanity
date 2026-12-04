@@ -1,0 +1,36 @@
+grain per person per year: 214.7 kg eaten, 238.6 kg in store
+grain per person per day from store: 654 g
+seed rate at germination 0.95: 125.0 kg/ha
+seed rate at germination 0.90: 131.9 kg/ha
+seed rate at germination 0.80: 148.4 kg/ha
+seed rate at germination 0.70: 169.6 kg/ha
+seed rate at germination 0.60: 197.9 kg/ha
+-- seed share and return ratio
+yield 3484: seed share 3.8 %, return 26.4 to 1, ha/person 0.071
+yield 2500: seed share 5.3 %, return 18.9 to 1, ha/person 0.101
+yield 2000: seed share 6.6 %, return 15.2 to 1, ha/person 0.128
+yield 1500: seed share 8.8 %, return 11.4 to 1, ha/person 0.174
+yield 1000: seed share 13.2 %, return 7.6 to 1, ha/person 0.275
+yield 600: seed share 22.0 %, return 4.5 to 1, ha/person 0.510
+-- example 1: days of supply, household of 5
+seed wheat 66 kg, seed peas 100 kg, edible 684 kg, days 209
+gap to a harvest 300 days away: 91 days
+if the seed were eaten too: 260 days
+-- example 2: sowings in hand
+rate at 0.70: 169.6; 90 kg sows 0.53 ha; sowings of 1 ha: 0.53
+-- example 3: return ratio over three harvests, 66 kg sown on 0.5 ha
+harvest 990: yield 1980 kg/ha, return 15.0
+harvest 840: yield 1680 kg/ha, return 12.7, change -15 %
+harvest 700: yield 1400 kg/ha, return 10.6, change -17 %
+-- example 4: least yield that feeds the people on the land they have
+0.5 ha/person: yield must exceed 609 kg/ha
+0.3 ha/person: yield must exceed 927 kg/ha
+0.2 ha/person: yield must exceed 1325 kg/ha
+0.15 ha/person: yield must exceed 1722 kg/ha
+0.1 ha/person: yield must exceed 2518 kg/ha
+-- example 5: feed in animal-days; catch per effort
+4000 kg hay, 2 cows, 12 kg each per day: 167 days
+catch per net-night (12, 9, 6): fall 50 % over two seasons
+-- input cliff (draft Table 3 and 10.6)
+year-1 N-limited wheat 2025 of 3484 = 58 %
+frame cut: 290 g/m2 = 2900 kg/ha
