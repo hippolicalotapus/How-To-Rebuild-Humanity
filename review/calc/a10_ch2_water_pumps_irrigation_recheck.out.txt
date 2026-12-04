@@ -1,0 +1,100 @@
+== 1. Hand pump (s14.4): rod load = bore area x depth x 0.1 kg per cm2 per m ==
+bore 63 mm area 31.17 cm2; load 24.9-24.9 kg (+10-20% rod/friction: 27.4-29.9); swept 0.623 L/stroke, ideal 18.7 L/min, Vol10 15 -> implied vol. efficiency 80 %
+   hydraulic power at 8 m, 15 L/min: 19.6 W
+   hydraulic power at 8 m, 15 L/min: 19.6 W
+bore 50 mm area 19.63 cm2; load 19.6-29.5 kg (+10-20% rod/friction: 21.6-35.3); swept 0.393 L/stroke, ideal 11.8 L/min, Vol10 9 -> implied vol. efficiency 76 %
+   hydraulic power at 10 m, 9 L/min: 14.7 W
+   hydraulic power at 15 m, 9 L/min: 22.1 W
+bore 40 mm area 12.57 cm2; load 25.1-31.4 kg (+10-20% rod/friction: 27.6-37.7); swept 0.251 L/stroke, ideal 7.5 L/min, Vol10 6 -> implied vol. efficiency 80 %
+   hydraulic power at 20 m, 6 L/min: 19.6 W
+   hydraulic power at 25 m, 6 L/min: 24.5 W
+bore 38 mm area 11.34 cm2; load 28.4-34.0 kg (+10-20% rod/friction: 31.2-40.8); swept 0.227 L/stroke, ideal 6.8 L/min, Vol10 5 -> implied vol. efficiency 73 %
+   hydraulic power at 25 m, 5 L/min: 20.4 W
+   hydraulic power at 30 m, 5 L/min: 24.5 W
+== 2. Hydraulic ram (s14.5) ==
+delivered = supply*fall/lift*0.6 = 3.5999999999999996 L/min
+  fall 2 m lift 4 m (ratio 2.0): 9.00 L/min = 12960 L/day; waste flow 21.0
+  fall 2 m lift 6 m (ratio 3.0): 6.00 L/min = 8640 L/day; waste flow 24.0
+  fall 2 m lift 10 m (ratio 5.0): 3.60 L/min = 5184 L/day; waste flow 26.4
+  fall 2 m lift 15 m (ratio 7.5): 2.40 L/min = 3456 L/day; waste flow 27.6
+  fall 2 m lift 20 m (ratio 10.0): 1.80 L/min = 2592 L/day; waste flow 28.2
+  energy check: delivered power vs input power at eta 0.6: out = Qd*rho*g*lift ; in = Qs*rho*g*fall
+  lift 4: out/in = 0.60 (uses whole supply as drive flow)
+  lift 10: out/in = 0.60 (uses whole supply as drive flow)
+  drive pipe 5-10 x fall: fall 1 m -> 5 - 10 m (min 3 m); fall 2 m -> 10 - 20 m
+== 3. Ditch (s14.7): Manning V=(1/n) R^(2/3) S^(1/2) ==
+ rectangular b0.3 y0.15 n0.02 S0.1%: A 0.0450 m2 V 0.28 m/s Q 12.7 L/s
+ rectangular b0.3 y0.15 n0.02 S0.2%: A 0.0450 m2 V 0.40 m/s Q 17.9 L/s
+ rectangular b0.3 y0.15 n0.02 S0.3%: A 0.0450 m2 V 0.49 m/s Q 21.9 L/s
+ rectangular b0.3 y0.15 n0.025 S0.1%: A 0.0450 m2 V 0.22 m/s Q 10.1 L/s
+ rectangular b0.3 y0.15 n0.025 S0.2%: A 0.0450 m2 V 0.32 m/s Q 14.3 L/s
+ rectangular b0.3 y0.15 n0.025 S0.3%: A 0.0450 m2 V 0.39 m/s Q 17.5 L/s
+ rectangular b0.3 y0.15 n0.03 S0.1%: A 0.0450 m2 V 0.19 m/s Q 8.4 L/s
+ rectangular b0.3 y0.15 n0.03 S0.2%: A 0.0450 m2 V 0.27 m/s Q 11.9 L/s
+ rectangular b0.3 y0.15 n0.03 S0.3%: A 0.0450 m2 V 0.32 m/s Q 14.6 L/s
+ side slope 1:1 b0.3 y0.15 n0.02 S0.1%: A 0.0675 m2 V 0.33 m/s Q 21.9 L/s
+ side slope 1:1 b0.3 y0.15 n0.02 S0.2%: A 0.0675 m2 V 0.46 m/s Q 31.0 L/s
+ side slope 1:1 b0.3 y0.15 n0.02 S0.3%: A 0.0675 m2 V 0.56 m/s Q 38.0 L/s
+ side slope 1:1 b0.3 y0.15 n0.025 S0.1%: A 0.0675 m2 V 0.26 m/s Q 17.6 L/s
+ side slope 1:1 b0.3 y0.15 n0.025 S0.2%: A 0.0675 m2 V 0.37 m/s Q 24.8 L/s
+ side slope 1:1 b0.3 y0.15 n0.025 S0.3%: A 0.0675 m2 V 0.45 m/s Q 30.4 L/s
+ side slope 1:1 b0.3 y0.15 n0.03 S0.1%: A 0.0675 m2 V 0.22 m/s Q 14.6 L/s
+ side slope 1:1 b0.3 y0.15 n0.03 S0.2%: A 0.0675 m2 V 0.31 m/s Q 20.7 L/s
+ side slope 1:1 b0.3 y0.15 n0.03 S0.3%: A 0.0675 m2 V 0.38 m/s Q 25.3 L/s
+  Vol10 '25 L/s' needs V = 0.556 m/s rectangular or 0.37 m/s at 1:1 slopes
+== 4. Irrigation arithmetic (s11, s14.7) ==
+1 L/s = 86.4 m3/day; on 1 ha = 8.64 mm/day
+garden 25 L/m2/wk = 3.5714285714285716 mm/day (L/m2/day)
+ 1 L/s, 24 h, efficiency 1.0: area 24192 m2 = 2.42 ha
+ 1 L/s, 24 h, efficiency 0.6: area 14515 m2 = 1.45 ha
+ 1 L/s, 24 h, efficiency 0.5: area 12096 m2 = 1.21 ha
+  0.1 L/s for 8 h/day on 7 days: 20160 L/wk -> 806 m2 at 100 %, 484 m2 at 60 %
+  0.1 L/s for 12 h/day on 7 days: 30240 L/wk -> 1210 m2 at 100 %, 726 m2 at 60 %
+  0.3 L/s for 8 h/day on 7 days: 60480 L/wk -> 2419 m2 at 100 %, 1452 m2 at 60 %
+  0.3 L/s for 12 h/day on 7 days: 90720 L/wk -> 3629 m2 at 100 %, 2177 m2 at 60 %
+  0.5 L/s for 8 h/day on 7 days: 100800 L/wk -> 4032 m2 at 100 %, 2419 m2 at 60 %
+  0.5 L/s for 12 h/day on 7 days: 151200 L/wk -> 6048 m2 at 100 %, 3629 m2 at 60 %
+  1.0 L/s for 8 h/day on 7 days: 201600 L/wk -> 8064 m2 at 100 %, 4838 m2 at 60 %
+  1.0 L/s for 12 h/day on 7 days: 302400 L/wk -> 12096 m2 at 100 %, 7258 m2 at 60 %
+ border strip 15 m wide x 150 m, 1-2 L/s per m width: 15 - 30 L/s; time to give 50 mm (=50 L/m2) over 2250 m2: [2.08, 1.04] h
+== 5. Roof water (s11, s14.3): L = A x mm x 0.8 ==
+100 m2 roof, 1 mm rain: 80.0 L
+  annual 250 mm liquid on 100 m2 roof: 20000 L/yr = 55 L/day average
+  annual 350 mm liquid on 100 m2 roof: 28000 L/yr = 77 L/day average
+  annual 450 mm liquid on 100 m2 roof: 36000 L/yr = 99 L/day average
+  annual 500 mm liquid on 100 m2 roof: 40000 L/yr = 110 L/day average
+  annual precip needed for 100 L/day per 100 m2: 456.25 mm
+ tank for dry spell: 80 people x 15 L/day x days; 4 people x 15 L/day x 90 days = 5400 L
+== 6. Suction limit (s14.3) ==
+ elevation 0 m: pressure 101.3 kPa, ideal suction lift 10.33 m; with 15 C water (Pv 1.71 kPa) 10.15 m; 5 C 10.24 m
+ elevation 670 m: pressure 93.5 kPa, ideal suction lift 9.53 m; with 15 C water (Pv 1.71 kPa) 9.36 m; 5 C 9.45 m
+ elevation 1000 m: pressure 89.9 kPa, ideal suction lift 9.16 m; with 15 C water (Pv 1.71 kPa) 8.99 m; 5 C 9.07 m
+ elevation 1500 m: pressure 84.6 kPa, ideal suction lift 8.62 m; with 15 C water (Pv 1.71 kPa) 8.45 m; 5 C 8.53 m
+ elevation 2000 m: pressure 79.5 kPa, ideal suction lift 8.10 m; with 15 C water (Pv 1.71 kPa) 7.93 m; 5 C 8.01 m
+ elevation 3000 m: pressure 70.1 kPa, ideal suction lift 7.15 m; with 15 C water (Pv 1.71 kPa) 6.97 m; 5 C 7.06 m
+== 7. Boiling point rule 100 - h/300 vs pressure model (Magnus-type inverse) ==
+ 0 m: rule 100.0 C, model 100.0 C
+ 670 m: rule 97.8 C, model 97.8 C
+ 1000 m: rule 96.7 C, model 96.7 C
+ 2000 m: rule 93.3 C, model 93.3 C
+ 3000 m: rule 90.0 C, model 90.0 C
+== 8. Wind-pump tank, hot-water tank (s14.2-14.3) ==
+ 490 L/day x 5-7 d = 2.45 - 3.43 m3
+ mill pumping 2-6 m3/day vs household 15 L x 4 = 60 L/day
+== 9. Water for N people at 15 L/day (cross-check R10-05) ==
+ 4: 60 L/day; 7 days 0.42 m3
+ 20: 300 L/day; 7 days 2.10 m3
+ 80: 1200 L/day; 7 days 8.40 m3
+== 3b. Worked ditch example 0.4 m bottom, 0.2 m deep, 1:1, S 0.2 %, n 0.025 ==
+A 0.120 V 0.45 m/s Q 53.5 L/s
+== 6b. Rod-load depth limit at 35 kg with 20 % allowance ==
+ 63 mm: 9.4 m; vs Vol10 band top: 8 m
+ 50 mm: 14.9 m; vs Vol10 band top: 15 m
+ 40 mm: 23.2 m; vs Vol10 band top: 25 m
+ 38 mm: 25.7 m; vs Vol10 band top: 30 m
+== 6c. Suction lift with 60 C water at 670 m ==
+ Pv(60 C) 19.9 kPa; ideal lift 7.50 m
+== 5b. Garden example: 6 L/min 2 h/day x 7 days ==
+ 5040 L/wk -> 202 m2 at 100 %, 121 m2 at 60 %
+== 6d. Pump example 40 mm at 18 m ==
+ load 22.6 kg, +20 % 27.1 kg; 6 L/min power 17.7 W

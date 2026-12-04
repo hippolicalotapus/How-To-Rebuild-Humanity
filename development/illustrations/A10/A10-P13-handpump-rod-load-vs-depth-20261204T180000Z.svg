@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" font-family="sans-serif" font-size="12">
+<rect width="720" height="480" fill="#fff"/>
+<text x="20" y="22" font-size="14" font-weight="bold">A10-P13  Hand-pump rod load vs depth to piston (Vol10 s14.4)</text>
+<text x="20" y="40">Load = bore area (cm2) x depth (m) x 0.1 kg; dashed = +20 % rod weight and friction. Draft, calculation-checked.</text>
+<line x1="70.0" y1="70" x2="70.0" y2="380" stroke="#bbb" stroke-dasharray="2,3"/><text x="64.0" y="396">0</text>
+<line x1="166.875" y1="70" x2="166.875" y2="380" stroke="#bbb" stroke-dasharray="2,3"/><text x="160.875" y="396">5</text>
+<line x1="263.75" y1="70" x2="263.75" y2="380" stroke="#bbb" stroke-dasharray="2,3"/><text x="257.75" y="396">10</text>
+<line x1="360.625" y1="70" x2="360.625" y2="380" stroke="#bbb" stroke-dasharray="2,3"/><text x="354.625" y="396">15</text>
+<line x1="457.5" y1="70" x2="457.5" y2="380" stroke="#bbb" stroke-dasharray="2,3"/><text x="451.5" y="396">20</text>
+<line x1="554.375" y1="70" x2="554.375" y2="380" stroke="#bbb" stroke-dasharray="2,3"/><text x="548.375" y="396">25</text>
+<line x1="651.25" y1="70" x2="651.25" y2="380" stroke="#bbb" stroke-dasharray="2,3"/><text x="645.25" y="396">30</text>
+<line x1="70" y1="380.0" x2="690" y2="380.0" stroke="#bbb" stroke-dasharray="2,3"/><text x="44" y="384.0">0</text>
+<line x1="70" y1="345.55555555555554" x2="690" y2="345.55555555555554" stroke="#bbb" stroke-dasharray="2,3"/><text x="44" y="349.55555555555554">5</text>
+<line x1="70" y1="311.1111111111111" x2="690" y2="311.1111111111111" stroke="#bbb" stroke-dasharray="2,3"/><text x="44" y="315.1111111111111">10</text>
+<line x1="70" y1="276.6666666666667" x2="690" y2="276.6666666666667" stroke="#bbb" stroke-dasharray="2,3"/><text x="44" y="280.6666666666667">15</text>
+<line x1="70" y1="242.22222222222223" x2="690" y2="242.22222222222223" stroke="#bbb" stroke-dasharray="2,3"/><text x="44" y="246.22222222222223">20</text>
+<line x1="70" y1="207.77777777777777" x2="690" y2="207.77777777777777" stroke="#bbb" stroke-dasharray="2,3"/><text x="44" y="211.77777777777777">25</text>
+<line x1="70" y1="173.33333333333334" x2="690" y2="173.33333333333334" stroke="#bbb" stroke-dasharray="2,3"/><text x="44" y="177.33333333333334">30</text>
+<line x1="70" y1="138.88888888888889" x2="690" y2="138.88888888888889" stroke="#bbb" stroke-dasharray="2,3"/><text x="44" y="142.88888888888889">35</text>
+<line x1="70" y1="104.44444444444446" x2="690" y2="104.44444444444446" stroke="#bbb" stroke-dasharray="2,3"/><text x="44" y="108.44444444444446">40</text>
+<line x1="70" y1="70.0" x2="690" y2="70.0" stroke="#bbb" stroke-dasharray="2,3"/><text x="44" y="74.0">45</text>
+<text x="320" y="416">depth to piston, m</text><text x="12" y="62">rod load, kg</text>
+<line x1="70" y1="138.88888888888889" x2="690" y2="138.88888888888889" stroke="#000" stroke-width="2"/><text x="76" y="132.88888888888889">35 kg: top of Vol10 one-adult range</text>
+<line x1="70" y1="207.77777777777777" x2="690" y2="207.77777777777777" stroke="#000" stroke-width="1"/><text x="76" y="221.77777777777777">25 kg</text>
+<line x1="70.0" y1="380.0" x2="225.0" y2="208.20514733109573" stroke="#000" stroke-width="2" stroke-dasharray=""/>
+<line x1="70.0" y1="380.0" x2="225.0" y2="173.8461767973149" stroke="#000" stroke-width="1" stroke-dasharray="4,3"/>
+<circle cx="225.0" cy="208.20514733109573" r="4" fill="#000"/><circle cx="225.0" cy="173.8461767973149" r="4" fill="#fff" stroke="#000"/>
+<text x="217.0" y="164.8461767973149">63</text>
+<line x1="70.0" y1="380.0" x2="360.625" y2="177.1054744556592" stroke="#000" stroke-width="2" stroke-dasharray=""/>
+<line x1="70.0" y1="380.0" x2="360.625" y2="136.52656934679104" stroke="#000" stroke-width="1" stroke-dasharray="4,3"/>
+<circle cx="360.625" cy="177.1054744556592" r="4" fill="#000"/><circle cx="360.625" cy="136.52656934679104" r="4" fill="#fff" stroke="#000"/>
+<text x="352.625" y="127.52656934679104">50</text>
+<line x1="70.0" y1="380.0" x2="554.375" y2="163.5791727527031" stroke="#000" stroke-width="2" stroke-dasharray=""/>
+<line x1="70.0" y1="380.0" x2="554.375" y2="120.29500730324378" stroke="#000" stroke-width="1" stroke-dasharray="4,3"/>
+<circle cx="554.375" cy="163.5791727527031" r="4" fill="#000"/><circle cx="554.375" cy="120.29500730324378" r="4" fill="#fff" stroke="#000"/>
+<text x="546.375" y="111.29500730324378">40</text>
+<line x1="70.0" y1="380.0" x2="651.25" y2="145.61624409117746" stroke="#000" stroke-width="2" stroke-dasharray=""/>
+<line x1="70.0" y1="380.0" x2="651.25" y2="98.73949290941295" stroke="#000" stroke-width="1" stroke-dasharray="4,3"/>
+<circle cx="651.25" cy="145.61624409117746" r="4" fill="#000"/><circle cx="651.25" cy="98.739492909413" r="4" fill="#fff" stroke="#000"/>
+<text x="643.25" y="89.739492909413">38</text>
+<text x="70" y="438">63 mm bore: 24.9 kg (load) / 29.9 kg (+20 %) at 8 m</text>
+<text x="370" y="438">50 mm bore: 29.5 kg (load) / 35.3 kg (+20 %) at 15 m</text>
+<text x="70" y="454">40 mm bore: 31.4 kg (load) / 37.7 kg (+20 %) at 25 m</text>
+<text x="370" y="454">38 mm bore: 34.0 kg (load) / 40.8 kg (+20 %) at 30 m</text>
+<text x="70" y="468">Solid = load; dashed = +20 %. Rows 3 and 4 exceed 35 kg with the allowance (37.7 and 40.8 kg).</text>
+</svg>
