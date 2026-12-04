@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" font-family="sans-serif" font-size="12" fill="none" stroke="#000" stroke-width="1.5">
+<title>A06-P17 Masonry chimney section</title>
+<rect width="800" height="620" fill="#fff" stroke="none"/>
+<text x="20" y="24" font-size="14" fill="#000" stroke="none" text-anchor="start" font-weight="bold">A06-P17  Masonry chimney through a wood-frame house: section (not to scale; dimensions in mm)</text>
+<line x1="40" y1="500" x2="560" y2="500" stroke-width="2"/><text x="44" y="494" font-size="11" fill="#000" stroke="none" text-anchor="start">ground</text>
+<rect x="160" y="530" width="340" height="60"/><text x="330" y="565" font-size="11" fill="#000" stroke="none" text-anchor="middle">own footing: 600 mm wider each side than stack</text>
+<line x1="160" y1="590" x2="500" y2="590"/><line x1="40" y1="590" x2="160" y2="590" stroke-dasharray="4 3"/><text x="44" y="584" font-size="11" fill="#000" stroke="none" text-anchor="start">below frost depth</text>
+<rect x="260" y="100" width="140" height="430"/><rect x="295" y="100" width="70" height="430" stroke-dasharray="3 3"/><text x="330" y="330" font-size="11" fill="#000" stroke="none" text-anchor="middle">liner</text>
+<line x1="60" y1="470" x2="230" y2="470"/><line x1="430" y1="470" x2="560" y2="470"/><text x="64" y="464" font-size="11" fill="#000" stroke="none" text-anchor="start">floor (on plinth)</text>
+<line x1="60" y1="330" x2="230" y2="330"/><line x1="430" y1="330" x2="560" y2="330"/><text x="64" y="324" font-size="11" fill="#000" stroke="none" text-anchor="start">ceiling / loft floor</text>
+<line x1="230" y1="470" x2="230" y2="330" stroke-dasharray="1 4"/><line x1="60" y1="250" x2="230" y2="180"/><line x1="430" y1="180" x2="560" y2="250"/><text x="64" y="244" font-size="11" fill="#000" stroke="none" text-anchor="start">roof</text>
+<line x1="230" y1="330" x2="230" y2="180"/><line x1="430" y1="330" x2="430" y2="180"/><text x="225" y="255" font-size="10" fill="#000" stroke="none" text-anchor="end">50 mm open</text>
+<text x="225" y="267" font-size="10" fill="#000" stroke="none" text-anchor="end">air gap</text>
+<line x1="230" y1="320" x2="260" y2="320" stroke-width="4"/><line x1="400" y1="320" x2="430" y2="320" stroke-width="4"/><text x="438" y="324" font-size="10" fill="#000" stroke="none" text-anchor="start">metal fire-stop, non-combustible</text>
+<rect x="245" y="82" width="170" height="18"/><text x="425" y="96" font-size="11" fill="#000" stroke="none" text-anchor="start">cap with drip edge</text>
+<rect x="160" y="470" width="130" height="30"/><text x="225" y="490" font-size="11" fill="#000" stroke="none" text-anchor="middle">hearth</text>
+<path d="M 260 470 L 260 400 L 220 400 L 220 470" /><text x="60" y="436" font-size="10" fill="#000" stroke="none" text-anchor="start">stove pipe thimble</text>
+<rect x="400" y="440" width="36" height="30"/><text x="442" y="460" font-size="10" fill="#000" stroke="none" text-anchor="start">cleanout door</text>
+<line x1="540" y1="180" x2="540" y2="100"/><text x="548" y="144" font-size="10" fill="#000" stroke="none" text-anchor="start">0.91 m min above roof</text>
+<line x1="535" y1="100" x2="545" y2="100"/><line x1="535" y1="180" x2="545" y2="180"/><text x="600" y="80" font-size="11" fill="#000" stroke="none" text-anchor="start" font-weight="bold">Height rule (IRC R1003.9 excerpt):</text>
+<text x="600" y="96" font-size="11" fill="#000" stroke="none" text-anchor="start">0.91 m above roof exit and</text>
+<text x="600" y="112" font-size="11" fill="#000" stroke="none" text-anchor="start">0.61 m above anything within</text>
+<text x="600" y="128" font-size="11" fill="#000" stroke="none" text-anchor="start">3.05 m horizontally</text>
+<text x="600" y="200" font-size="11" fill="#000" stroke="none" text-anchor="start" font-weight="bold">Flue and wall:</text>
+<text x="600" y="216" font-size="11" fill="#000" stroke="none" text-anchor="start">liner continuous, plumb, smooth</text>
+<text x="600" y="232" font-size="11" fill="#000" stroke="none" text-anchor="start">wall 110 mm brick min (220 exposed)</text>
+<text x="600" y="248" font-size="11" fill="#000" stroke="none" text-anchor="start">1 cm sand or ash gap liner to brick</text>
+<text x="600" y="280" font-size="11" fill="#000" stroke="none" text-anchor="start" font-weight="bold">Draft test:</text>
+<text x="600" y="296" font-size="11" fill="#000" stroke="none" text-anchor="start">small dry fires 3-5 days first</text>
+<text x="600" y="312" font-size="11" fill="#000" stroke="none" text-anchor="start">then damp-straw smoke test</text>
+<text x="20" y="610" font-size="10" fill="#000" stroke="none" text-anchor="start">Clearance 50 mm air space is the code value (IRC R1003.18 excerpt); the original gives 50 mm, use 100 mm if unsure. Not to scale. Not specialist-reviewed.</text>
+</svg>

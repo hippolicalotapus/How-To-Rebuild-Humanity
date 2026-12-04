@@ -1,0 +1,263 @@
+
+==============================================================================
+1. Stack draft: formula, check against the 3460 form, height table
+==============================================================================
+g p0 / R = 3463 Pa K per m (published form uses 3460; fetched excerpt, mbtek.com 2026-12-04)
+PASS  coefficient 3460 reproduced within 2 % at sea level
+site pressure at 650 m = 93.8 kPa  (0.925 of sea level)
+
+Draft (Pa) at the flue base, mean flue gas temperature over the height:
+H(m) | out C | gas 80C | gas 120C | gas 200C
+ 3.0 |    15 |     6.1 |     8.9 |    13.0
+ 4.5 |    15 |     9.2 |    13.4 |    19.6
+ 6.0 |    15 |    12.3 |    17.8 |    26.1
+ 3.0 |   -10 |     9.3 |    12.1 |    16.2
+ 4.5 |   -10 |    14.0 |    18.1 |    24.3
+ 6.0 |   -10 |    18.6 |    24.2 |    32.4
+ 3.0 |   -33 |    12.8 |    15.6 |    19.7
+ 4.5 |   -33 |    19.2 |    23.4 |    29.6
+ 6.0 |   -33 |    25.6 |    31.2 |    39.4
+re-check of Ch3B at sea-level pressure: H=3 16.8-21.3 Pa; H=4.5 25.3-32.0 Pa
+PASS  Ch3B 17-21 Pa at 3 m reproduced at sea level
+PASS  Ch3B 25-32 Pa at 4.5 m reproduced at sea level
+same at 650 m: H=3 15.6-19.7 Pa (7.5 % less)
+PASS  altitude lowers draft in proportion to pressure
+required draft at the collar 0.05-0.10 in w.c. = 12.5-25.0 Pa (1 in w.c. = 249 Pa)
+
+==============================================================================
+2. Flue gas flow from firing rate (planning values)
+==============================================================================
+fuel  5 kW, excess air 100 %: m = 4.13 g/s,  m cp = 4.5 W/K
+fuel  5 kW, excess air 200 %: m = 6.03 g/s,  m cp = 6.6 W/K
+fuel 10 kW, excess air 100 %: m = 8.27 g/s,  m cp = 9.1 W/K
+fuel 10 kW, excess air 200 %: m = 12.07 g/s,  m cp = 13.3 W/K
+fuel 20 kW, excess air 100 %: m = 16.53 g/s,  m cp = 18.2 W/K
+fuel 20 kW, excess air 200 %: m = 24.13 g/s,  m cp = 26.5 W/K
+PASS  10 kW, 100 % excess air (2 x stoichiometric): m cp about 9.1 W/K
+
+==============================================================================
+3. Cooling of the flue gas up the chimney, and the draft that survives
+==============================================================================
+U P in W per metre per K; decay length L = m cp /(U P)
+
+--- fuel 5 kW (m cp = 4.5 W/K), stove exit 250 C, chimney 4.5 m, exterior cases use -33 C air
+bare steel pipe indoors (room 15 C)                L= 1.19 m  top   20.3 C  mean   75.7 C  draft  17.6 Pa
+bare steel pipe outdoors (wind, -33 C)             L= 0.68 m  top  -32.6 C  mean    9.7 C  draft   7.0 Pa
+1-wythe brick + clay liner, inside heated house    L= 1.58 m  top   28.5 C  mean   92.6 C  draft  19.7 Pa
+1-wythe brick + clay liner, exterior at -33 C      L= 1.22 m  top  -25.8 C  mean   42.0 C  draft  12.2 Pa
+2-wythe brick + liner, exterior at -33 C           L= 1.52 m  top  -18.2 C  mean   57.8 C  draft  14.6 Pa
+insulated metal (25 mm mineral wool) exterior      L= 5.80 m  top   97.2 C  mean  163.8 C  draft  26.7 Pa
+
+--- fuel 10 kW (m cp = 9.1 W/K), stove exit 250 C, chimney 4.5 m, exterior cases use -33 C air
+bare steel pipe indoors (room 15 C)                L= 2.38 m  top   50.4 C  mean  120.5 C  draft  22.7 Pa
+bare steel pipe outdoors (wind, -33 C)             L= 1.36 m  top  -22.7 C  mean   49.3 C  draft  13.4 Pa
+1-wythe brick + clay liner, inside heated house    L= 3.15 m  top   71.4 C  mean  140.1 C  draft  24.6 Pa
+1-wythe brick + clay liner, exterior at -33 C      L= 2.45 m  top   12.0 C  mean   96.4 C  draft  19.8 Pa
+2-wythe brick + liner, exterior at -33 C           L= 3.05 m  top   31.7 C  mean  114.9 C  draft  22.0 Pa
+insulated metal (25 mm mineral wool) exterior      L=11.59 m  top  159.0 C  mean  201.5 C  draft  29.6 Pa
+
+--- fuel 20 kW (m cp = 18.2 W/K), stove exit 250 C, chimney 4.5 m, exterior cases use -33 C air
+bare steel pipe indoors (room 15 C)                L= 4.76 m  top  106.2 C  mean  166.9 C  draft  27.0 Pa
+bare steel pipe outdoors (wind, -33 C)             L= 2.72 m  top   21.0 C  mean  105.3 C  draft  20.9 Pa
+1-wythe brick + clay liner, inside heated house    L= 6.30 m  top  130.1 C  mean  183.0 C  draft  28.3 Pa
+1-wythe brick + clay liner, exterior at -33 C      L= 4.89 m  top   79.8 C  mean  152.1 C  draft  25.7 Pa
+2-wythe brick + liner, exterior at -33 C           L= 6.10 m  top  102.3 C  mean  167.1 C  draft  27.0 Pa
+insulated metal (25 mm mineral wool) exterior      L=23.19 m  top  200.1 C  mean  224.2 C  draft  31.0 Pa
+PASS  10 kW, bare steel outdoors: top of flue below 60 C (creosote and condensation territory)
+PASS  10 kW, 1-wythe brick inside the house: top gas 60-100 C, still below the 120 C creosote threshold (first-run expectation of >100 C was wrong)
+PASS  more fuel flow = hotter top
+PASS  insulating the exterior flue keeps the top warmer than bare steel
+PASS  indoor steel draft above 12.5 Pa at 5, 10 and 20 kW
+PASS  5 kW bare steel pipe outdoors at -33 C: draft below 12.5 Pa
+PASS  10 kW insulated exterior metal: top above 120 C
+PASS  20 kW interior brick: top above 120 C
+
+Cases with draft below 12.5 Pa (lower end of 0.05-0.10 in w.c.):
+  5 kW: bare steel pipe outdoors (wind, -33 C): 7.0 Pa
+  5 kW: 1-wythe brick + clay liner, exterior at -33 C: 12.2 Pa
+
+==============================================================================
+4. Chimney warm-up: heat to bring a cold exterior masonry stack up to temperature
+==============================================================================
+stack outer 0.40 m square, liner outer 0.18 m: wall area 0.1276 m2, mass 230 kg per metre
+heat to warm 4.5 m by 80 K = 69.5 MJ = 19.3 kWh
+fuel  5 kW: available to the stack (60 % of gas enthalpy above ambient) 0.77 kW -> warm-up 25.0 h
+fuel 10 kW: available to the stack (60 % of gas enthalpy above ambient) 1.54 kW -> warm-up 12.5 h
+fuel 20 kW: available to the stack (60 % of gas enthalpy above ambient) 3.09 kW -> warm-up 6.2 h
+PASS  10 kW fire needs more than 4 h to warm a cold exterior masonry stack (first-order upper bound)
+interior stack (starts 15 C, mean rise 35 K): 30.4 MJ, 6.6 h at 10 kW
+PASS  interior stack warms faster than exterior
+
+==============================================================================
+5. Flue areas: collar, fireplace one-tenth rule, and what a fireplace pulls from the room
+==============================================================================
+15 cm round = 176.7 cm2; 6 in (15.24 cm) = 182.4 cm2; original says about 180 cm2
+PASS  6 in collar is 182 cm2
+PASS  original 180 cm2 reproduces within 3 %
+fireplace opening 0.9 x 0.7 m = 0.630 m2; 1/10 rule gives 630 cm2 flue = round 28.3 cm, or square 25.1 cm
+
+Fireplace, flue 0.0625 m2 (25 cm square), K = 3 (ASSUMED), f = 0.03 (ASSUMED), outdoor -33 C
+H(m) T_mix(C) | draft Pa | v m/s | room air kg/s | m3/h of 15 C air | face velocity m/s | heat loss kW (15 C to -33 C)
+ 4.5    60     |   16.8  |  3.14 |   0.192      |      610         |  0.27             |   9.3
+ 4.5   100     |   21.4  |  3.75 |   0.205      |      651         |  0.29             |   9.9
+ 4.5   150     |   26.0  |  4.40 |   0.212      |      674         |  0.30             |  10.2
+ 6.0    60     |   22.3  |  3.54 |   0.217      |      689         |  0.30             |  10.5
+ 6.0   100     |   28.5  |  4.23 |   0.232      |      736         |  0.32             |  11.2
+ 6.0   150     |   34.6  |  4.97 |   0.240      |      761         |  0.34             |  11.6
+PASS  fireplace at 4.5 m, 100 C mix: sucks more than 5 kW of heat out of a house (design load of the 5 x 6 m room is 2.0 kW)
+PASS  fireplace air heating loss exceeds 2.5 x the room's design heat load
+ratio to the Ch3 room design load of 1.997 kW: 5.0
+air changes per hour in a 72 m3 room if the fireplace takes air from it: 9.0
+
+==============================================================================
+6. Does stove draft exceed the room's leakage? Back-draft margin for a house at 0.5 ACH
+==============================================================================
+leak area 75 cm2, room under-pressure   1.0 Pa ->   20.9 m3/h = 0.29 ACH
+leak area 75 cm2, room under-pressure   3.0 Pa ->   36.2 m3/h = 0.50 ACH
+leak area 75 cm2, room under-pressure  10.0 Pa ->   66.1 m3/h = 0.92 ACH
+leak area 75 cm2, room under-pressure  12.5 Pa ->   73.9 m3/h = 1.03 ACH
+stove at 10 kW takes about 26 m3/h (flue gas as air-equivalent at 15 C)
+under-pressure the leaks alone must give to feed it: 1.58 Pa
+PASS  a 75 cm2 leak supplies the 10 kW stove at under 3 Pa: room starves only if sealed tighter
+tight house 15 cm2: room under-pressure needed = 39.4 Pa (vs draft available 12.5-30 Pa)
+PASS  a tight house needs several Pa: the air-supply duct is then essential
+
+==============================================================================
+7. Wall surface temperature of a masonry chimney, and what a CLOSED gap does to wood beside it
+==============================================================================
+Free-standing stack in a room: Ts = T_room + (T_gas - T_room) x R_out/(R_in + R_wall + R_out); R_in 0.10 and R_out 0.10 m2K/W (ASSUMED, h about 10 outside).
+gas  150 C  11 cm brick + 1.5 cm clay liner   outer face   51.3 C  (steady upper bound; a chimney fire lasts 10-30 min)
+gas  150 C  22 cm brick + 1.5 cm liner        outer face   40.5 C  (steady upper bound; a chimney fire lasts 10-30 min)
+gas  200 C  11 cm brick + 1.5 cm clay liner   outer face   64.7 C  (steady upper bound; a chimney fire lasts 10-30 min)
+gas  200 C  22 cm brick + 1.5 cm liner        outer face   50.0 C  (steady upper bound; a chimney fire lasts 10-30 min)
+gas  300 C  11 cm brick + 1.5 cm clay liner   outer face   91.6 C  (steady upper bound; a chimney fire lasts 10-30 min)
+gas  300 C  22 cm brick + 1.5 cm liner        outer face   68.8 C  (steady upper bound; a chimney fire lasts 10-30 min)
+gas  400 C  11 cm brick + 1.5 cm clay liner   outer face  118.5 C  (steady upper bound; a chimney fire lasts 10-30 min)
+gas  400 C  22 cm brick + 1.5 cm liner        outer face   87.7 C  (steady upper bound; a chimney fire lasts 10-30 min)
+gas 1000 C  11 cm brick + 1.5 cm clay liner   outer face  279.7 C  (steady upper bound; a chimney fire lasts 10-30 min)
+gas 1000 C  22 cm brick + 1.5 cm liner        outer face  201.1 C  (steady upper bound; a chimney fire lasts 10-30 min)
+PASS  an 11 cm brick stack with 200 C gas has an outer face above 60 C: too hot to touch for long
+PASS  22 cm brick runs cooler outside than 11 cm
+PASS  chimney-fire gas at 1000 C: outer face of an 11 cm wall passes 250 C in steady state (upper bound)
+
+Closed gap, gas 200 C, wood backed by an insulated wall (RSI 3.5) or bare plank (0.1 m wood):
+11 cm brick + 1.5 cm clay liner  gap   5 cm  back insulated : wall face  186.8  wood face  184.2 C
+11 cm brick + 1.5 cm clay liner  gap   5 cm  back bare plank: wall face  161.3  wood face  152.0 C
+11 cm brick + 1.5 cm clay liner  gap  10 cm  back insulated : wall face  186.8  wood face  184.2 C
+11 cm brick + 1.5 cm clay liner  gap  10 cm  back bare plank: wall face  161.3  wood face  151.9 C
+22 cm brick + 1.5 cm liner       gap   5 cm  back insulated : wall face  180.1  wood face  177.4 C
+22 cm brick + 1.5 cm liner       gap   5 cm  back bare plank: wall face  145.8  wood face  136.6 C
+22 cm brick + 1.5 cm liner       gap  10 cm  back insulated : wall face  180.1  wood face  177.4 C
+22 cm brick + 1.5 cm liner       gap  10 cm  back bare plank: wall face  145.9  wood face  136.5 C
+PASS  closed 5 cm gap with insulation behind the wood: wood face above the 90 C screening limit at 200 C gas (model overstates)
+PASS  the wood face rides close to the wall face when the gap is closed and the wood is backed by insulation: the wood is the weak sink
+Conclusion used in the chapter: the gap must be open top and bottom so room air can carry heat away, the wood must be able to lose heat to the room, and the clearance values come from tested codes (2 in / 51 mm air space, IRC R1003.18), not from this screening model, which is not validated.
+time constant of an 11 cm brick wall, rho c L^2/(pi^2 k) = 44 min
+PASS  wall time constant between 10 and 60 min
+
+==============================================================================
+8. Carbon monoxide: a small leak from a smouldering fire, steady state in a closed room
+==============================================================================
+fuel 10 kW burning slowly (excess air 50 %); flue CO 10,000-30,000 ppm (ASSUMED; smouldering stoves; unverified)
+leak fraction | CO in flue | ACH | room CO ppm
+  0.1 %       |  10000     | 0.25 |    11.4
+  0.1 %       |  10000     | 0.50 |     5.7
+  0.1 %       |  30000     | 0.25 |    34.3
+  0.1 %       |  30000     | 0.50 |    17.1
+  1.0 %       |  10000     | 0.25 |   114.3
+  1.0 %       |  10000     | 0.50 |    57.1
+  1.0 %       |  30000     | 0.25 |   342.9
+  1.0 %       |  30000     | 0.50 |   171.4
+  5.0 %       |  10000     | 0.25 |   571.4
+  5.0 %       |  10000     | 0.50 |   285.7
+  5.0 %       |  30000     | 0.25 |  1714.3
+  5.0 %       |  30000     | 0.50 |   857.1
+PASS  a 1 % leak of smouldering gas in a 0.25 ACH room exceeds 35 ppm
+PASS  a 0.1 % leak with moderate CO stays below 35 ppm
+no ventilation: CO rises 1.43 ppm per minute; 35 ppm in 25 min; 200 ppm in 140 min
+PASS  35 ppm reached inside one hour with a 1 % leak and no ventilation
+Exposure thresholds (35 ppm one-hour recommended limit; 200 ppm headache in 2-3 h; 1,200 ppm immediately dangerous) are recalled values; unverified, see chapter.
+
+==============================================================================
+9. Mortar quantities: brick, stone, adobe, plaster, lime (original Addendum B)
+==============================================================================
+22 x 11 x 6.5 cm, 1 wythe: mortar 17.1 % of wall = 0.171 m3/m3; bricks per m3 527; mortar per 100 bricks 32 L (no waste)
+22 x 11 x 6.5 cm, 2 wythe: mortar 20.7 % of wall = 0.207 m3/m3; bricks per m3 504; mortar per 100 bricks 41 L (no waste)
+20 x 10 x 6 cm, 1 wythe: mortar 18.4 % of wall = 0.184 m3/m3; bricks per m3 680; mortar per 100 bricks 27 L (no waste)
+20 x 10 x 6 cm, 2 wythe: mortar 22.3 % of wall = 0.223 m3/m3; bricks per m3 648; mortar per 100 bricks 34 L (no waste)
+25 x 12 x 7 cm, 1 wythe: mortar 15.9 % of wall = 0.159 m3/m3; bricks per m3 401; mortar per 100 bricks 40 L (no waste)
+25 x 12 x 7 cm, 2 wythe: mortar 19.2 % of wall = 0.192 m3/m3; bricks per m3 385; mortar per 100 bricks 50 L (no waste)
+PASS  10 mm joints give 0.15-0.22 m3 mortar per m3 of brick wall (before waste)
+original 0.25-0.30 m3/m3 is 1.21-1.75 times the geometric need: it implies 40-80 % waste, thicker joints (15 mm) or frogs filled
+joint 10 mm, 2 wythes, 22 x 11 x 6.5 cm: 0.207 m3/m3; with 25 % waste 0.259
+joint 15 mm, 2 wythes, 22 x 11 x 6.5 cm: 0.288 m3/m3; with 25 % waste 0.360
+joint 20 mm, 2 wythes, 22 x 11 x 6.5 cm: 0.357 m3/m3; with 25 % waste 0.447
+PASS  10 mm joints, two wythes, 25 % waste give 0.26 m3/m3: inside the original 0.25-0.30
+PASS  mortar need is very sensitive to joint thickness: 15 mm joints need 39 % more than 10 mm
+original '40 L per 100 bricks' vs geometry 27-32 L single wythe, 34-41 L two wythes: sound once waste is added
+PASS  40 L per 100 bricks lies between single and two-wythe geometry
+stone cabin 4 x 5 m outside, 0.45 m thick, 2.4 m high: wall 17.5 m3, mortar 4.4-6.1 m3
+stone cabin 4 x 5 m outside, 0.60 m thick, 2.4 m high: wall 23.4 m3, mortar 5.8-8.2 m3
+PASS  stone cabin 0.45 m: mortar low bound above 3.5 m3
+PASS  stone cabin 0.60 m: mortar upper bound above 7 m3 (original 'about 5 m3' is the low case)
+5.0 m3 of 1:3 lime mortar: putty 1.50 m3 -> quicklime 750-1000 kg (1 kg gives 1.5-2 L putty)
+7.5 m3 of 1:3 lime mortar: putty 2.25 m3 -> quicklime 1125-1500 kg (1 kg gives 1.5-2 L putty)
+PASS  1.5 m3 putty = 750-1000 kg quicklime; original says 800-1000
+1 m3 sand, voids 35 %: putty about 0.40 m3 gives a 1:3 mix-ish of about 1.0 m3 mortar -> 0.40 m3 putty per m3 mortar
+3-coat 25 mm lime plaster: 0.025 m3 per m2 = 40 m2 per m3 (original 40)
+PASS  40 m2 per m3 reproduces
+4 x 5 m room interior plaster area about 39 m2 -> 0.97 m3 per coat set, and the same outside
+adobe mud mortar 0.10-0.15 m3 per m3: single-wythe 36 x 18 x 10 cm brick (wall thickness 18 cm), bed and head joints 15 mm:
+mortar fraction 0.165; 30 mm joints 0.290
+10 mm joints: 0.115
+PASS  original 0.10-0.15 holds for joints of 10 mm or thinner; 15 mm joints give 0.165 (above the original range)
+
+==============================================================================
+10. Earth walls: heat resistance, heat storage depth, drying time
+==============================================================================
+R-0.2/in -> k = 0.72 W/mK; a 45 cm wall is R-3.5, RSI 0.62
+R-0.25/in -> k = 0.58 W/mK; a 45 cm wall is R-4.4, RSI 0.78
+PASS  original 'R-3.5 to R-4.5' for 45 cm reproduces
+U for 45 cm earth wall (k 0.64, films 0.17) = 1.15 W/m2K; insulated R-20 wall U = 0.27; ratio 4.2
+PASS  earth wall loses more than three times the heat per square metre of an R-20 wall
+diffusivity 4.19e-07 m2/s; daily thermal penetration depth sqrt(alpha P/pi) = 10.7 cm; 3 depths = 32 cm
+PASS  daily penetration depth 8-16 cm
+inner 12 cm of earth wall, 10 K swing: 0.51 kWh per m2; 20 m2 of interior wall gives 10.2 kWh
+
+Drying time of a monolithic wall, evaporation from both faces:
+water content 15 % of dry mass: 101 kg/m2 wall, evaporation 0.5 kg/m2/day/face -> 81 days
+water content 15 % of dry mass: 101 kg/m2 wall, evaporation 1.0 kg/m2/day/face -> 40 days
+water content 15 % of dry mass: 101 kg/m2 wall, evaporation 2.0 kg/m2/day/face -> 20 days
+water content 20 % of dry mass: 135 kg/m2 wall, evaporation 0.5 kg/m2/day/face -> 115 days
+water content 20 % of dry mass: 135 kg/m2 wall, evaporation 1.0 kg/m2/day/face -> 57 days
+water content 20 % of dry mass: 135 kg/m2 wall, evaporation 2.0 kg/m2/day/face -> 29 days
+PASS  18 % water at 1 kg/m2/day/face: 40-80 days (original 6-12+ weeks for cob)
+walls finished 2027-08-15 + 45 days = 2027-09-29
+walls finished 2027-08-15 + 63 days = 2027-10-17
+walls finished 2027-08-15 + 90 days = 2027-11-13
+PASS  a wall finished 15 August is still drying in mid-September to October
+Central Alberta first autumn frost is usually early-to-mid September (recalled, unverified): a wall finished mid-August may not be dry before frost.
+
+==============================================================================
+11. Chimney height and wind: cap height rule and wind back-pressure scale
+==============================================================================
+3-2-10 rule (IRC R1003.9, fetched excerpt 2026-12-04): 3 ft = 0.914 m above roof penetration; 2 ft = 0.610 m above anything within 10 ft = 3.048 m
+PASS  feet to metres
+PASS  IRC 2 in air clearance = 51 mm; original 5 cm agrees
+wind 10 km/h: dynamic pressure 4.6 Pa; compare 12.5-25 Pa needed at the collar
+wind 20 km/h: dynamic pressure 18.5 Pa; compare 12.5-25 Pa needed at the collar
+wind 40 km/h: dynamic pressure 74.1 Pa; compare 12.5-25 Pa needed at the collar
+PASS  a 40 km/h wind has more dynamic pressure than the whole stove draft
+
+==============================================================================
+12. Home-made draft gauge: water manometer, vertical and inclined
+==============================================================================
+  5.0 Pa = 0.51 mm of water vertically; on a 1:10 incline (sin = 0.1) the liquid moves 5.1 mm along the tube; 1:5 incline 2.6 mm
+ 12.5 Pa = 1.28 mm of water vertically; on a 1:10 incline (sin = 0.1) the liquid moves 12.8 mm along the tube; 1:5 incline 6.4 mm
+ 25.0 Pa = 2.55 mm of water vertically; on a 1:10 incline (sin = 0.1) the liquid moves 25.5 mm along the tube; 1:5 incline 12.8 mm
+PASS  12.5 Pa is 1.28 mm of water
+PASS  1:10 incline magnifies 12.5 Pa to 12.8 mm
+1 in w.c. = 25.4 mm = 249 Pa
+PASS  1 in w.c. is 249 Pa
+
+ALL CHECKS PASSED
