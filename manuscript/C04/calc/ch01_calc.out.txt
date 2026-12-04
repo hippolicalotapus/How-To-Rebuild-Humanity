@@ -1,0 +1,27 @@
+light time: 499 s = 8.32 min
+CME 400 km/s: 103.9 h = 4.33 d
+CME 800 km/s: 51.9 h = 2.16 d
+CME 1200 km/s: 34.6 h = 1.44 d
+CME 1600 km/s: 26.0 h = 1.08 d
+CME 2000 km/s: 20.8 h = 0.87 d
+CME 2400 km/s: 17.3 h = 0.72 d
+speed for 17.6 h: 2361 km/s
+30 m cord: E=1 V/km -> 0.03 V
+30 m cord: E=5 V/km -> 0.15 V
+30 m cord: E=20 V/km -> 0.6 V
+100 m yard line: E=1 V/km -> 0.1 V
+100 m yard line: E=5 V/km -> 0.5 V
+100 m yard line: E=20 V/km -> 2 V
+2 km fence: E=1 V/km -> 2 V
+2 km fence: E=5 V/km -> 10 V
+2 km fence: E=20 V/km -> 40 V
+200 km line: E=1 V/km -> 200 V
+200 km line: E=5 V/km -> 1000 V
+200 km line: E=20 V/km -> 4000 V
+200 km, 5 V/km, 20 ohm: 50.0 A
+ratio 200 km / 30 m: 6666.666666666667
+G5 4 days per cycle = 0.10 % of days; about 1 day in 1004
+G4 60 days per cycle = 1.49 % of days; about 1 day in 67
+G3 130 days per cycle = 3.24 % of days; about 1 day in 31
+G2 360 days per cycle = 8.96 % of days; about 1 day in 11
+G1 900 days per cycle = 22.40 % of days; about 1 day in 4
