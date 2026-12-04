@@ -1,0 +1,154 @@
+
+=== T1 Recheck of original Vol07 Ch2 numbers (sections 2, 2.1, 13) ===
+weight of 70 kg = 686.7 N
+100 kg pushed with 200 N: a = 2.0
+sledge pull 0.4x300 kgf = 120.0 kgf = 1177.2 N
+on rollers 0.05x300 = 15.0 kgf
+chain 0.95^5 = 0.7738
+two 90% backups independent: 0.99
+rule of three 3/20 = 0.15
+exact one-sided 95% upper bound after 20 clean trials = 0.1391
+
+=== T2 Unequal-arm balance: double weighing ===
+arm ratio 1.001: w1=0.99900 w2=1.00100 geometric=1.000000 arithmetic=1.000000 arithmetic error=0.0000 %  single weighing error=-0.10 %
+arm ratio 1.01: w1=0.99010 w2=1.01000 geometric=1.000000 arithmetic=1.000050 arithmetic error=0.0050 %  single weighing error=-0.99 %
+arm ratio 1.05: w1=0.95238 w2=1.05000 geometric=1.000000 arithmetic=1.001190 arithmetic error=0.1190 %  single weighing error=-4.76 %
+arm ratio 1.1: w1=0.90909 w2=1.10000 geometric=1.000000 arithmetic=1.004545 arithmetic error=0.4545 %  single weighing error=-9.09 %
+exact identity (r-1)^2/(2r) = 0.0011904761904761925 vs 0.0011904761904761862
+arm ratio giving 0.1 % single-weighing error: 1.001001001001001 ; arithmetic-mean error 0.1 % needs r-1 = 0.044721359549995794
+
+=== T3 Sensitivity of a stick balance: tan(theta) = dm*a/(Mb*h) ===
+dm=0.1 g -> tilt 1.15 deg
+dm=0.5 g -> tilt 5.71 deg
+dm=1 g -> tilt 11.31 deg
+dm=5 g -> tilt 45.00 deg
+dm=10 g -> tilt 63.43 deg
+a=0.5 m, Mb=0.5 kg, h=5 mm
+mass difference giving 1 deg = 0.087 g
+  pivot-to-centre-of-mass gap h=2 mm: 1 deg per 0.035 g
+  pivot-to-centre-of-mass gap h=5 mm: 1 deg per 0.087 g
+  pivot-to-centre-of-mass gap h=10 mm: 1 deg per 0.175 g
+  pivot-to-centre-of-mass gap h=20 mm: 1 deg per 0.349 g
+hangers 1 mm ABOVE the pivot line (d=-1mm) 5 kg each side: effective Mb*h = 0.0125
+  hangers 0.0 mm above pivot line with 5 kg each side: restoring term 0.00250 (stable if >0)
+  hangers 0.5 mm above pivot line with 5 kg each side: restoring term -0.00250 (stable if >0)
+  hangers 1.0 mm above pivot line with 5 kg each side: restoring term -0.00750 (stable if >0)
+  critical height above pivot line at 5 kg per pan = 0.25 mm (beyond this the beam tips over)
+
+=== T4 Standard error and the 95% multiplier against n ===
+ n  t(0.975,n-1)  95% half-width in sd units
+  2   12.706    8.985
+  3    4.303    2.484
+  4    3.182    1.591
+  5    2.776    1.242
+  6    2.571    1.049
+  8    2.365    0.836
+ 10    2.262    0.715
+ 15    2.145    0.554
+ 20    2.093    0.468
+ 30    2.045    0.373
+ 50    2.010    0.284
+to halve the uncertainty need ~4x readings (large n): n=5 hw 1.242 n=20 hw 0.468
+
+=== T5 Friction by tilted board: what is measured ===
+mu=0.2: angle 11.31 deg; rise/run=0.2; rise/board length (sin)=0.1961 -> underestimate 1.9 %
+mu=0.4: angle 21.80 deg; rise/run=0.4; rise/board length (sin)=0.3714 -> underestimate 7.2 %
+mu=0.6: angle 30.96 deg; rise/run=0.6; rise/board length (sin)=0.5145 -> underestimate 14.3 %
+mu=0.8: angle 38.66 deg; rise/run=0.8; rise/board length (sin)=0.6247 -> underestimate 21.9 %
+mu from rise 0.4 m over run 1.0 m: 0.4
+rise reading error 2 mm on 0.400 m rise (run 1.000 m): mu error 0.002
+run measured instead along sloped board (1.000 m board): run = 0.9285  mu if misused: 0.4 true mu for rise 0.4 over board 1.0: 0.4364
+mu=0.3 sd angle 0.5 deg -> sd mu 0.0095
+mu=0.3 sd angle 1.0 deg -> sd mu 0.0190
+mu=0.3 sd angle 2.0 deg -> sd mu 0.0380
+mu=0.4 sd angle 0.5 deg -> sd mu 0.0101
+mu=0.4 sd angle 1.0 deg -> sd mu 0.0202
+mu=0.4 sd angle 2.0 deg -> sd mu 0.0405
+mu=0.6 sd angle 0.5 deg -> sd mu 0.0119
+mu=0.6 sd angle 1.0 deg -> sd mu 0.0237
+mu=0.6 sd angle 2.0 deg -> sd mu 0.0475
+readings for +-0.02 at 95% with sd 1.0 deg (t for 10): 5.2
+smallest n for +-0.02: 7
+
+=== T6 Pull angle: best rope angle and the saving ===
+mu=0.1: best angle 5.7 deg above horizontal; pull = 0.0995 W instead of 0.1 W (saves 0.5 %)
+mu=0.2: best angle 11.3 deg above horizontal; pull = 0.1961 W instead of 0.2 W (saves 1.9 %)
+mu=0.4: best angle 21.8 deg above horizontal; pull = 0.3714 W instead of 0.4 W (saves 7.2 %)
+mu=0.6: best angle 31.0 deg above horizontal; pull = 0.5145 W instead of 0.6 W (saves 14.3 %)
+300 kg sledge mu 0.4 at 21.8 deg: 111.4 kgf vs 120
+pull at 45 deg: 0.4041 W
+
+=== T7 Fair-test sample size (two materials, difference of means) ===
+ASSUMED trial scatter sd of mu = 0.03
+difference 0.05: detection rate by n per group
+  n= 3: 0.274   (no true difference, false alarm 0.034)
+  n= 5: 0.610   (no true difference, false alarm 0.043)
+  n= 8: 0.865   (no true difference, false alarm 0.049)
+  n=10: 0.939   (no true difference, false alarm 0.050)
+  n=15: 0.991   (no true difference, false alarm 0.046)
+  n=20: 0.999   (no true difference, false alarm 0.049)
+  n=30: 1.000   (no true difference, false alarm 0.050)
+normal-approx n for 80% power d=0.05: 5.65
+  d=0.1: normal n = 1.4
+  d=0.05: normal n = 5.7
+  d=0.025: normal n = 22.6
+
+=== T8 'Ranges do not overlap' as a decision rule (no true difference) ===
+n=2: exact false-alarm 2/C(2n,n) = 0.3333   simulated 0.3334
+n=3: exact false-alarm 2/C(2n,n) = 0.1000   simulated 0.0990
+n=4: exact false-alarm 2/C(2n,n) = 0.0286   simulated 0.0282
+n=5: exact false-alarm 2/C(2n,n) = 0.0079   simulated 0.0081
+n=6: exact false-alarm 2/C(2n,n) = 0.0022   simulated 0.0021
+n=8: exact false-alarm 2/C(2n,n) = 0.0002   simulated 0.0001
+detection of 0.05 difference at n=5 per group using the no-overlap rule (sd 0.03):
+  n=3: 0.502
+  n=5: 0.244
+  n=8: 0.076
+
+=== T9 Risk arithmetic of section 13 ===
+5 steps each 0.95: 0.7738
+5 steps each 0.99: 0.9510
+20 steps each 0.99: 0.8179
+20 steps each 0.95: 0.3585
+5 steps each 0.9: 0.5905
+per-step reliability for 90% over 5 steps: 0.9791 ; over 10 steps 0.9895
+two safeguards each fail 0.1: common-cause share beta 0.0: both fail 0.0100 -> reliability 0.9900
+two safeguards each fail 0.1: common-cause share beta 0.05: both fail 0.0140 -> reliability 0.9860
+two safeguards each fail 0.1: common-cause share beta 0.1: both fail 0.0181 -> reliability 0.9819
+two safeguards each fail 0.1: common-cause share beta 0.2: both fail 0.0264 -> reliability 0.9736
+two safeguards each fail 0.1: common-cause share beta 0.5: both fail 0.0525 -> reliability 0.9475
+ n clean  exact 95% upper  3/n
+    5  0.4507  0.6000
+   10  0.2589  0.3000
+   20  0.1391  0.1500
+   29  0.0981  0.1034
+   30  0.0950  0.1000
+   59  0.0495  0.0508
+  100  0.0295  0.0300
+  299  0.0100  0.0100
+clean trials to claim <10% failure at 95%: 29
+clean trials to claim <1% failure at 95%: 299
+clean trials to claim <5%: 59
+probability 20 clean trials if the true failure rate were 10%: 0.1216  5%: 0.3585  15%: 0.0388
+with 1 failure in 20, exact 95% upper bound (Clopper-Pearson): 0.2161
+
+=== T10 Calibrating a 'handful' and a 'spoon' ===
+cv 0.12: handfuls needed to know the mean to +-10 %: 9
+cv 0.12: handfuls needed to know the mean to +-5 %: 25
+cv 0.12: handfuls needed to know the mean to +-3 %: 64
+a single handful is within +-24 % of its mean 95% of the time (cv 12 %): scatter of a recipe that uses 3 handfuls: 6.9 % sd
+
+=== T11 Reading a graduated scale and the 'twice, from opposite ends' rule ===
+worn end 3.0 mm: readings 615.0 and 609.0; mean 612.0 (true 612.0)
+
+=== T12 Exercise answers ===
+E1 true mass 2.3999 kg; arm ratio 1.0101; arithmetic mean 2.4000
+E2 mean 0.4000 sd 0.0216 half-width 0.0200; rise 0.35/run 0.90 = 0.3889
+E3 0.97^8 = 0.7837  per-step for 90% = 0.98692
+E4 12 clean: 0.2209
+E5 straight 157.5 kgf; best angle 19.29 deg pull 148.7 kgf; saving 5.6 %
+E6 tilt for 0.5 g: 3.58 deg; 1 deg = 0.1396 g
+E7 cv 0.15 to +-10 %: 12
+E8 pairs of ranges n=4 per group false alarm: 0.0286
+
+PASS 36  FAIL 0
