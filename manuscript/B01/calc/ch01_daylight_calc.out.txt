@@ -1,0 +1,38 @@
+lat | shortest day | usable light shortest day (sun above -6) | longest day | days sun never rises | days sun never sets | days no civil twilight
+50 | 8 h 04 | 9 h 21 | 16 h 22 | 0 | 0 | 0
+53 | 7 h 34 | 8 h 58 | 16 h 56 | 0 | 0 | 0
+55 | 7 h 10 | 8 h 41 | 17 h 22 | 0 | 0 | 0
+58 | 6 h 27 | 8 h 11 | 18 h 11 | 0 | 0 | 0
+60 | 5 h 52 | 7 h 48 | 18 h 52 | 0 | 0 | 0
+62 | 5 h 09 | 7 h 20 | 19 h 45 | 0 | 0 | 0
+64 | 4 h 12 | 6 h 48 | 21 h 01 | 0 | 0 | 0
+66 | 2 h 46 | 6 h 09 | 24 | 0 | 18 | 0
+68 | 0 | 5 h 18 | 24 | 26 | 52 | 0
+70 | 0 | 4 h 07 | 24 | 55 | 71 | 0
+72 | 0 | 2 h 00 | 24 | 74 | 87 | 0
+75 | 0 | 0 | 24 | 96 | 107 | 53
+78 | 0 | 0 | 24 | 115 | 125 | 81
+80 | 0 | 0 | 24 | 127 | 136 | 95
+
+Noon sun height above horizon (deg) = 90 - lat + declination
+50 midwinter 16.6 equinox 40.0 midsummer 63.4
+53 midwinter 13.6 equinox 37.0 midsummer 60.4
+55 midwinter 11.6 equinox 35.0 midsummer 58.4
+58 midwinter 8.6 equinox 32.0 midsummer 55.4
+60 midwinter 6.6 equinox 30.0 midsummer 53.4
+62 midwinter 4.6 equinox 28.0 midsummer 51.4
+64 midwinter 2.6 equinox 26.0 midsummer 49.4
+66 midwinter 0.6 equinox 24.0 midsummer 47.4
+68 midwinter -1.4 equinox 22.0 midsummer 45.4
+70 midwinter -3.4 equinox 20.0 midsummer 43.4
+72 midwinter -5.4 equinox 18.0 midsummer 41.4
+75 midwinter -8.4 equinox 15.0 midsummer 38.4
+78 midwinter -11.4 equinox 12.0 midsummer 35.4
+80 midwinter -13.4 equinox 10.0 midsummer 33.4
+
+Worked example lat 68, midwinter: cosH = 1.031
+Worked example lat 62, midwinter: cosH = 0.7817 5 h 09
+stick 100 shadow 173: sun height 30.0, lat at equinox 60.0
+stick 100 shadow 290: sun height 19.0, lat at equinox 71.0
+FDD example: 3597 days 206
+TDD example: 935 days 132
