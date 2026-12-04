@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="119.3mm" viewBox="0 0 1000 702" font-family="Arial, Helvetica, sans-serif" fill="#000">
+<title>Fig 2.13  Lifting water without power: well sweep and windlass</title>
+<desc>Left: a well sweep, a long pole pivoted on a post with a weight on the short end, standing over a covered well with the bucket hanging on its hook. Right: a windlass, a drum with a crank on two posts over a covered well, with the bucket hanging on its hook.</desc>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width="2.4"/></pattern><pattern id="lhatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#fff"/><line x1="0" y1="0" x2="0" y2="10" stroke="#000" stroke-width="1"/></pattern><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#fff"/><circle cx="2" cy="2" r="1.1" fill="#000"/><circle cx="6" cy="6" r="1.1" fill="#000"/></pattern><pattern id="ldots" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#fff"/><circle cx="4" cy="4" r="1" fill="#000"/><circle cx="11" cy="11" r="1" fill="#000"/></pattern><pattern id="water" width="22" height="12" patternUnits="userSpaceOnUse"><rect width="22" height="12" fill="#fff"/><line x1="2" y1="3" x2="12" y2="3" stroke="#000" stroke-width="1"/><line x1="13" y1="9" x2="21" y2="9" stroke="#000" stroke-width="1"/></pattern><pattern id="gravel" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#fff"/><circle cx="4" cy="5" r="3" fill="#fff" stroke="#000" stroke-width="1"/><circle cx="12" cy="11" r="3.4" fill="#fff" stroke="#000" stroke-width="1"/></pattern></defs>
+<rect x="0" y="0" width="1000" height="702" fill="#fff"/>
+<rect x="6" y="6" width="988" height="690" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="24" y="38" font-size="21" font-weight="bold">Fig 2.13  Lifting water without power: well sweep and windlass</text>
+<line x1="30" y1="520" x2="970" y2="520" stroke="#000" stroke-width="3"/>
+<line x1="40" y1="520" x2="30" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="66" y1="520" x2="56" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="92" y1="520" x2="82" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="118" y1="520" x2="108" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="144" y1="520" x2="134" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="170" y1="520" x2="160" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="196" y1="520" x2="186" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="222" y1="520" x2="212" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="248" y1="520" x2="238" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="274" y1="520" x2="264" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="300" y1="520" x2="290" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="326" y1="520" x2="316" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="352" y1="520" x2="342" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="378" y1="520" x2="368" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="404" y1="520" x2="394" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="430" y1="520" x2="420" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="456" y1="520" x2="446" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="482" y1="520" x2="472" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="508" y1="520" x2="498" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="534" y1="520" x2="524" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="560" y1="520" x2="550" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="586" y1="520" x2="576" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="612" y1="520" x2="602" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="638" y1="520" x2="628" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="664" y1="520" x2="654" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="690" y1="520" x2="680" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="716" y1="520" x2="706" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="742" y1="520" x2="732" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="768" y1="520" x2="758" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="794" y1="520" x2="784" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="820" y1="520" x2="810" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="846" y1="520" x2="836" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="872" y1="520" x2="862" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="898" y1="520" x2="888" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="924" y1="520" x2="914" y2="532" stroke="#000" stroke-width="1.2"/>
+<line x1="950" y1="520" x2="940" y2="532" stroke="#000" stroke-width="1.2"/>
+<rect x="120" y="472" width="96" height="48" fill="url(#lhatch)" stroke="#000" stroke-width="2.5"/>
+<rect x="110" y="462" width="116" height="10" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="320" y="262" width="16" height="258" fill="url(#lhatch)" stroke="#000" stroke-width="2.5"/>
+<line x1="168" y1="176.2" x2="452" y2="328.5" stroke="#000" stroke-width="8"/>
+<circle cx="328" cy="262" r="6" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<rect x="432" y="324.5" width="40" height="44" fill="url(#hatch)" stroke="#000" stroke-width="2.5"/>
+<line x1="168" y1="176.2" x2="168" y2="386" stroke="#000" stroke-width="2"/>
+<path d="M 168 386 q 0 10 6 10" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 150 404 Q 168 380 186 404" fill="none" stroke="#000" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="150,404 186,404 182,444 154,444" fill="#fff" stroke="#000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="250" y="96" font-size="16" font-weight="bold" text-anchor="middle">WELL SWEEP</text>
+<text x="250" y="116" font-size="13" text-anchor="middle">to about 6 m. Old and dependable. Little effort.</text>
+<line x1="240" y1="215" x2="125.8" y2="245.4" stroke="#000" stroke-width="1"/>
+<circle cx="240" cy="215" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<text x="60" y="250" font-size="13">long pole</text>
+<line x1="328" y1="262" x2="365" y2="216.8" stroke="#000" stroke-width="1"/>
+<circle cx="328" cy="262" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<text x="370" y="220" font-size="13">pivot on a post</text>
+<line x1="452" y1="344" x2="457.9" y2="405.9" stroke="#000" stroke-width="1"/>
+<circle cx="452" cy="344" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<text x="380" y="420" font-size="13">weight on the</text>
+<text x="380" y="436.2" font-size="13">short end</text>
+<line x1="168" y1="462" x2="90.5" y2="433" stroke="#000" stroke-width="1"/>
+<circle cx="168" cy="462" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<text x="60" y="420" font-size="13" font-weight="bold" text-anchor="middle">well</text>
+<text x="60" y="436.2" font-size="13" font-weight="bold" text-anchor="middle">COVERED</text>
+<line x1="184" y1="424" x2="227" y2="413" stroke="#000" stroke-width="1"/>
+<circle cx="184" cy="424" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<text x="232" y="400" font-size="13">bucket hangs</text>
+<text x="232" y="416.2" font-size="13">on its hook</text>
+<line x1="530" y1="80" x2="530" y2="500" stroke="#000" stroke-width="1" stroke-dasharray="4 6"/>
+<rect x="690" y="472" width="110" height="48" fill="url(#lhatch)" stroke="#000" stroke-width="2.5"/>
+<rect x="680" y="462" width="130" height="10" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="660" y="290" width="14" height="230" fill="url(#lhatch)" stroke="#000" stroke-width="2.5"/>
+<rect x="816" y="290" width="14" height="230" fill="url(#lhatch)" stroke="#000" stroke-width="2.5"/>
+<rect x="674" y="308" width="142" height="26" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<line x1="700" y1="308" x2="700" y2="334" stroke="#000" stroke-width="1.5"/>
+<line x1="707" y1="308" x2="707" y2="334" stroke="#000" stroke-width="1.5"/>
+<line x1="714" y1="308" x2="714" y2="334" stroke="#000" stroke-width="1.5"/>
+<line x1="721" y1="308" x2="721" y2="334" stroke="#000" stroke-width="1.5"/>
+<line x1="728" y1="308" x2="728" y2="334" stroke="#000" stroke-width="1.5"/>
+<line x1="735" y1="308" x2="735" y2="334" stroke="#000" stroke-width="1.5"/>
+<line x1="742" y1="308" x2="742" y2="334" stroke="#000" stroke-width="1.5"/>
+<line x1="749" y1="308" x2="749" y2="334" stroke="#000" stroke-width="1.5"/>
+<line x1="756" y1="308" x2="756" y2="334" stroke="#000" stroke-width="1.5"/>
+<line x1="763" y1="308" x2="763" y2="334" stroke="#000" stroke-width="1.5"/>
+<line x1="770" y1="308" x2="770" y2="334" stroke="#000" stroke-width="1.5"/>
+<line x1="777" y1="308" x2="777" y2="334" stroke="#000" stroke-width="1.5"/>
+<line x1="784" y1="308" x2="784" y2="334" stroke="#000" stroke-width="1.5"/>
+<polyline points="830,321 868,321 868,366 896,366" fill="none" stroke="#000" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="745" y1="334" x2="745" y2="388" stroke="#000" stroke-width="2"/>
+<path d="M 745 388 q 0 10 6 10" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 727 406 Q 745 382 763 406" fill="none" stroke="#000" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="727,406 763,406 759,446 731,446" fill="#fff" stroke="#000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="745" y="96" font-size="16" font-weight="bold" text-anchor="middle">WINDLASS</text>
+<text x="745" y="116" font-size="13" text-anchor="middle">bucket and rope, to about 20 m. Simple and slow.</text>
+<line x1="700" y1="308" x2="677.9" y2="282.5" stroke="#000" stroke-width="1"/>
+<circle cx="700" cy="308" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<text x="600" y="260" font-size="13">drum with the</text>
+<text x="600" y="276.2" font-size="13">rope wound on</text>
+<line x1="880" y1="366" x2="910" y2="326.2" stroke="#000" stroke-width="1"/>
+<circle cx="880" cy="366" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<text x="900" y="320" font-size="13">crank</text>
+<line x1="690" y1="466" x2="636.5" y2="433" stroke="#000" stroke-width="1"/>
+<circle cx="690" cy="466" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<text x="606" y="420" font-size="13" font-weight="bold" text-anchor="middle">well</text>
+<text x="606" y="436.2" font-size="13" font-weight="bold" text-anchor="middle">COVERED</text>
+<line x1="761" y1="426" x2="855" y2="425.4" stroke="#000" stroke-width="1"/>
+<circle cx="761" cy="426" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<text x="860" y="430" font-size="13">bucket hangs</text>
+<text x="860" y="446.2" font-size="13">on its hook</text>
+<rect x="54.5" y="547.4" width="891.1" height="16.8" fill="#fff" stroke="none"/>
+<text x="500" y="560" font-size="14" font-weight="bold" text-anchor="middle">The bucket is kept for the well alone, kept clean and hung on its hook. Its rope must never touch the ground.</text>
+<rect x="226.7" y="572.3" width="546.5" height="15.6" fill="#fff" stroke="none"/>
+<text x="500" y="584" font-size="13" text-anchor="middle">A hand pump or a closed bucket system is better than an open bucket and rope.</text>
+<text x="24" y="630" font-size="15" font-weight="bold">Fig 2.13  Two simple lifts. The sweep suits water within about 6 m; the windlass reaches to about 20 m. Rope pumps, piston</text>
+<text x="24" y="652" font-size="15">hand pumps and windmill pumps are covered in A06 and A05 ch 3.</text>
+<text x="24" y="686" font-size="12">A01 ch 2. Original monochrome drawing. NOT TO SCALE: use the written dimensions; do not measure the drawing. Source: sections 19 and 16.1.</text>
+</svg>

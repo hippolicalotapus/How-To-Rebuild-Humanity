@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="162.2mm" viewBox="0 0 1000 954" font-family="Arial, Helvetica, sans-serif" fill="#000">
+<title>Fig 2.8  Distances at a well or spring (plan, uphill at the top)</title>
+<desc>Plan view with uphill at the top. A curved diversion ditch lies above the well. Round the well are an apron 1 to 2 m wide and a fence 3 to 5 m out. A trough and a wash place lie downhill outside the fence. A long arrow marked 30 m or more, 60 m or more in sand or gravel, leads down to a barn, a manure heap, a fuel tank and a latrine.</desc>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width="2.4"/></pattern><pattern id="lhatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#fff"/><line x1="0" y1="0" x2="0" y2="10" stroke="#000" stroke-width="1"/></pattern><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#fff"/><circle cx="2" cy="2" r="1.1" fill="#000"/><circle cx="6" cy="6" r="1.1" fill="#000"/></pattern><pattern id="ldots" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#fff"/><circle cx="4" cy="4" r="1" fill="#000"/><circle cx="11" cy="11" r="1" fill="#000"/></pattern><pattern id="water" width="22" height="12" patternUnits="userSpaceOnUse"><rect width="22" height="12" fill="#fff"/><line x1="2" y1="3" x2="12" y2="3" stroke="#000" stroke-width="1"/><line x1="13" y1="9" x2="21" y2="9" stroke="#000" stroke-width="1"/></pattern><pattern id="gravel" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#fff"/><circle cx="4" cy="5" r="3" fill="#fff" stroke="#000" stroke-width="1"/><circle cx="12" cy="11" r="3.4" fill="#fff" stroke="#000" stroke-width="1"/></pattern></defs>
+<rect x="0" y="0" width="1000" height="954" fill="#fff"/>
+<rect x="6" y="6" width="988" height="942" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="24" y="38" font-size="21" font-weight="bold">Fig 2.8  Distances at a well or spring (plan, uphill at the top)</text>
+<line x1="80" y1="190" x2="80" y2="90" stroke="#000" stroke-width="4"/>
+<polygon points="80,90 85.6,101.8 74.4,101.8" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="216" font-size="15" font-weight="bold" text-anchor="middle">UPHILL</text>
+<line x1="80" y1="660" x2="80" y2="760" stroke="#000" stroke-width="4"/>
+<polygon points="80,760 74.4,748.2 85.6,748.2" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="650" font-size="15" font-weight="bold" text-anchor="middle">DOWNHILL</text>
+<path d="M 300 235 Q 500 60 700 235" fill="none" stroke="#000" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="14 7"/>
+<line x1="300" y1="235" x2="286" y2="256" stroke="#000" stroke-width="2.5"/>
+<polygon points="286,256 287.7,244.6 295.9,250.1" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="700" y1="235" x2="714" y2="256" stroke="#000" stroke-width="2.5"/>
+<polygon points="714,256 704.1,250.1 712.3,244.6" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="500" y="110" font-size="14" font-weight="bold" text-anchor="middle">DIVERSION DITCH above the well leads runoff round it</text>
+<circle cx="500" cy="310" r="125" fill="#fff" stroke="#000" stroke-width="2.5" stroke-dasharray="8 6"/>
+<circle cx="500" cy="310" r="58" fill="url(#lhatch)" stroke="#000" stroke-width="2"/>
+<circle cx="500" cy="310" r="16" fill="#fff" stroke="#000" stroke-width="4"/>
+<rect x="481.9" y="272.3" width="36.2" height="15.6" fill="#fff" stroke="none"/>
+<text x="500" y="284" font-size="13" font-weight="bold" text-anchor="middle">WELL</text>
+<line x1="516" y1="310" x2="625" y2="310" stroke="#000" stroke-width="1.2"/>
+<polygon points="625,310 616.9,313.8 616.9,306.2" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="516,310 524.1,306.2 524.1,313.8" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="596" y1="310" x2="675" y2="311.4" stroke="#000" stroke-width="1"/>
+<circle cx="596" cy="310" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<text x="680" y="316" font-size="13" font-weight="bold">FENCE 3 to 5 m out from the well</text>
+<line x1="442" y1="340" x2="484" y2="340" stroke="#000" stroke-width="1.2"/>
+<polygon points="484,340 475.9,343.8 475.9,336.2" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="442,340 450.1,336.2 450.1,343.8" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="460" y1="340" x2="335" y2="345.4" stroke="#000" stroke-width="1"/>
+<circle cx="460" cy="340" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<text x="330" y="350" font-size="13" font-weight="bold" text-anchor="end">APRON 1 to 2 m wide,</text>
+<text x="330" y="366.2" font-size="13" font-weight="bold" text-anchor="end">sloping away</text>
+<rect x="480.8" y="409.2" width="38.4" height="14.4" fill="#fff" stroke="none"/>
+<text x="500" y="420" font-size="12" font-style="italic" text-anchor="middle">fence</text>
+<rect x="300" y="470" width="100" height="34" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<text x="350" y="492" font-size="13" font-weight="bold" text-anchor="middle">trough</text>
+<rect x="600" y="466" width="110" height="44" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<text x="655" y="493" font-size="13" font-weight="bold" text-anchor="middle">wash place</text>
+<text x="500" y="540" font-size="13" text-anchor="middle">No washing, no watering of animals and no spills at the well head: trough and wash place go downhill.</text>
+<line x1="500" y1="552" x2="500" y2="672" stroke="#000" stroke-width="5"/>
+<polygon points="500,672 494,659.3 506,659.3" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="330" y="566" width="340" height="62" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<text x="500" y="592" font-size="16" font-weight="bold" text-anchor="middle">30 m or more</text>
+<text x="500" y="614" font-size="16" font-weight="bold" text-anchor="middle">60 m or more in sand or gravel</text>
+<rect x="150" y="700" width="150" height="80" fill="#fff" stroke="#000" stroke-width="3"/>
+<line x1="150" y1="740" x2="300" y2="740" stroke="#000" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="225" y="806" font-size="14" font-weight="bold" text-anchor="middle">BARN</text>
+<ellipse cx="430" cy="745" rx="60" ry="34" fill="url(#dots)" stroke="#000" stroke-width="2.5"/>
+<text x="430" y="806" font-size="14" font-weight="bold" text-anchor="middle">MANURE</text>
+<rect x="560" y="716" width="110" height="50" rx="24" fill="#fff" stroke="#000" stroke-width="3"/>
+<text x="615" y="806" font-size="14" font-weight="bold" text-anchor="middle">FUEL TANK</text>
+<rect x="760" y="716" width="54" height="54" fill="#fff" stroke="#000" stroke-width="3"/>
+<circle cx="787" cy="743" r="10" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="787" y="806" font-size="14" font-weight="bold" text-anchor="middle">LATRINE</text>
+<text x="860" y="716" font-size="13">also septic</text>
+<text x="860" y="732.2" font-size="13">fields and</text>
+<text x="860" y="748.5" font-size="13">pesticide</text>
+<text x="860" y="764.8" font-size="13">stores</text>
+<text x="770" y="400" font-size="13" font-style="italic">Never site a well in</text>
+<text x="770" y="416.2" font-size="13" font-style="italic">a hollow where</text>
+<text x="770" y="432.5" font-size="13" font-style="italic">runoff gathers.</text>
+<text x="24" y="860" font-size="15" font-weight="bold">Fig 2.8  Plan of a protected well head. Runoff is turned aside by a ditch above; the apron and fence keep spills and</text>
+<text x="24" y="882" font-size="15">animals away; everything that can foul the water lies downhill and at least 30 m off, 60 m or more in sand or gravel, and</text>
+<text x="24" y="904" font-size="15">farther if in doubt.</text>
+<text x="24" y="938" font-size="12">A01 ch 2. Original monochrome drawing. NOT TO SCALE: use the written dimensions; do not measure the drawing. Source: sections 15.1 and 16.1.</text>
+</svg>

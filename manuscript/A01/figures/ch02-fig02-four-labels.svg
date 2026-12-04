@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="123.1mm" viewBox="0 0 1000 724" font-family="Arial, Helvetica, sans-serif" fill="#000">
+<title>Fig 2.2  The four labels: one letter and one word on every container</title>
+<desc>Four lidded water containers in a row on a shelf, each marked with a large letter and a word: P safe, B boil, N not for drinking, X hold. A long-handled dipper hangs on a hook above the P container.</desc>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width="2.4"/></pattern><pattern id="lhatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#fff"/><line x1="0" y1="0" x2="0" y2="10" stroke="#000" stroke-width="1"/></pattern><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#fff"/><circle cx="2" cy="2" r="1.1" fill="#000"/><circle cx="6" cy="6" r="1.1" fill="#000"/></pattern><pattern id="ldots" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#fff"/><circle cx="4" cy="4" r="1" fill="#000"/><circle cx="11" cy="11" r="1" fill="#000"/></pattern><pattern id="water" width="22" height="12" patternUnits="userSpaceOnUse"><rect width="22" height="12" fill="#fff"/><line x1="2" y1="3" x2="12" y2="3" stroke="#000" stroke-width="1"/><line x1="13" y1="9" x2="21" y2="9" stroke="#000" stroke-width="1"/></pattern><pattern id="gravel" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#fff"/><circle cx="4" cy="5" r="3" fill="#fff" stroke="#000" stroke-width="1"/><circle cx="12" cy="11" r="3.4" fill="#fff" stroke="#000" stroke-width="1"/></pattern></defs>
+<rect x="0" y="0" width="1000" height="724" fill="#fff"/>
+<rect x="6" y="6" width="988" height="712" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="24" y="38" font-size="21" font-weight="bold">Fig 2.2  The four labels: one letter and one word on every container</text>
+<line x1="40" y1="96" x2="960" y2="96" stroke="#000" stroke-width="4"/>
+<text x="952" y="86" font-size="12" font-style="italic" text-anchor="end">wall</text>
+<path d="M 150 96 L 150 112 Q 150 124 160 124 Q 170 124 170 114" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="170" y1="118" x2="170" y2="226" stroke="#000" stroke-width="4"/>
+<rect x="152" y="226" width="36" height="26" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<line x1="176" y1="170" x2="245" y2="171.5" stroke="#000" stroke-width="1"/>
+<circle cx="176" cy="170" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<text x="250" y="140" font-size="14">Long-handled DIPPER, used for nothing else,</text>
+<text x="250" y="157.5" font-size="14">hung up clean on a hook above the P water.</text>
+<text x="250" y="175" font-size="14">No hands and no cups in the water.</text>
+<line x1="40" y1="480" x2="960" y2="480" stroke="#000" stroke-width="4"/>
+<polygon points="58,290 242,290 228,480 72,480" fill="#fff" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="52" y="276" width="196" height="16" rx="4" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<path d="M 120 276 Q 150 250 180 276" fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="150" y="392" font-size="92" font-weight="bold" text-anchor="middle">P</text>
+<text x="150" y="440" font-size="26" font-weight="bold" text-anchor="middle">safe</text>
+<text x="150" y="512" font-size="14" text-anchor="middle">Known safe to drink,</text>
+<text x="150" y="529.5" font-size="14" text-anchor="middle">with the reason</text>
+<text x="150" y="547" font-size="14" text-anchor="middle">written down</text>
+<polygon points="291,290 475,290 461,480 305,480" fill="#fff" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="285" y="276" width="196" height="16" rx="4" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<path d="M 353 276 Q 383 250 413 276" fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="383" y="392" font-size="92" font-weight="bold" text-anchor="middle">B</text>
+<text x="383" y="440" font-size="26" font-weight="bold" text-anchor="middle">boil</text>
+<text x="383" y="512" font-size="14" text-anchor="middle">Germs are the only</text>
+<text x="383" y="529.5" font-size="14" text-anchor="middle">worry. Boil or treat</text>
+<text x="383" y="547" font-size="14" text-anchor="middle">before drinking</text>
+<polygon points="525,290 709,290 695,480 539,480" fill="#fff" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="519" y="276" width="196" height="16" rx="4" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<path d="M 587 276 Q 617 250 647 276" fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="617" y="378" font-size="92" font-weight="bold" text-anchor="middle">N</text>
+<text x="617" y="416" font-size="22" font-weight="bold" text-anchor="middle">not for</text>
+<text x="617" y="442" font-size="22" font-weight="bold" text-anchor="middle">drinking</text>
+<text x="617" y="512" font-size="14" text-anchor="middle">Other uses allowed:</text>
+<text x="617" y="529.5" font-size="14" text-anchor="middle">the use is written</text>
+<text x="617" y="547" font-size="14" text-anchor="middle">on the label</text>
+<polygon points="758,290 942,290 928,480 772,480" fill="#fff" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="752" y="276" width="196" height="16" rx="4" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<path d="M 820 276 Q 850 250 880 276" fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="850" y="392" font-size="92" font-weight="bold" text-anchor="middle">X</text>
+<text x="850" y="440" font-size="26" font-weight="bold" text-anchor="middle">hold</text>
+<text x="850" y="512" font-size="14" text-anchor="middle">Unknown or</text>
+<text x="850" y="529.5" font-size="14" text-anchor="middle">dangerous.</text>
+<text x="850" y="547" font-size="14" text-anchor="middle">Do not use</text>
+<text x="500" y="586" font-size="14" font-weight="bold" text-anchor="middle">A container marked P that loses its history (nobody remembers when or how it was filled) goes back to X or B.</text>
+<text x="24" y="630" font-size="15" font-weight="bold">Fig 2.2  Four containers labelled P safe, B boil, N not for drinking, X hold. Write the letter and the word large on every</text>
+<text x="24" y="652" font-size="15">container and every source card, with the date and the treatment. The dipper is kept for drinking water alone and hangs on</text>
+<text x="24" y="674" font-size="15">its hook.</text>
+<text x="24" y="708" font-size="12">A01 ch 2. Original monochrome drawing. NOT TO SCALE: use the written dimensions; do not measure the drawing. Source: sections 7.2 and 13.2.</text>
+</svg>

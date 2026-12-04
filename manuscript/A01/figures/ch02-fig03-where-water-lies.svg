@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="133.3mm" viewBox="0 0 1000 784" font-family="Arial, Helvetica, sans-serif" fill="#000">
+<title>Fig 2.3  Where water lies on a hillside (cross-section)</title>
+<desc>Cross-section of a slope running down from left to right. The water table, drawn dashed, meets the surface part-way down at a seep that ices over in winter and at a spring line marked by willows and cattails. A dug well stands in the low ground. A barn and a latrine are downhill of the well, and a creek runs at the lowest point.</desc>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width="2.4"/></pattern><pattern id="lhatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#fff"/><line x1="0" y1="0" x2="0" y2="10" stroke="#000" stroke-width="1"/></pattern><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#fff"/><circle cx="2" cy="2" r="1.1" fill="#000"/><circle cx="6" cy="6" r="1.1" fill="#000"/></pattern><pattern id="ldots" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#fff"/><circle cx="4" cy="4" r="1" fill="#000"/><circle cx="11" cy="11" r="1" fill="#000"/></pattern><pattern id="water" width="22" height="12" patternUnits="userSpaceOnUse"><rect width="22" height="12" fill="#fff"/><line x1="2" y1="3" x2="12" y2="3" stroke="#000" stroke-width="1"/><line x1="13" y1="9" x2="21" y2="9" stroke="#000" stroke-width="1"/></pattern><pattern id="gravel" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#fff"/><circle cx="4" cy="5" r="3" fill="#fff" stroke="#000" stroke-width="1"/><circle cx="12" cy="11" r="3.4" fill="#fff" stroke="#000" stroke-width="1"/></pattern></defs>
+<rect x="0" y="0" width="1000" height="784" fill="#fff"/>
+<rect x="6" y="6" width="988" height="772" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="24" y="38" font-size="21" font-weight="bold">Fig 2.3  Where water lies on a hillside (cross-section)</text>
+<polygon points="30,170 140,185 260,225 360,272 450,330 520,372 600,398 700,412 790,422 850,436 880,470 900,486 935,486 952,466 980,452 980,630 30,630" fill="url(#ldots)" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="30,170 140,185 260,225 360,272 450,330 520,372 600,398 700,412 790,422 850,436 880,470 900,486 935,486 952,466 980,452" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="884,474 949,474 935,486 900,486" fill="url(#water)" stroke="#000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="884" y1="474" x2="949" y2="474" stroke="#000" stroke-width="2"/>
+<polyline points="30,258 200,262 360,273 450,331 540,393 590,432 790,462 884,476" fill="none" stroke="#000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 6"/>
+<rect x="117" y="287.4" width="168.4" height="16.8" fill="#fff" stroke="none"/>
+<text x="120" y="300" font-size="14" font-weight="bold">water table (dashed)</text>
+<rect x="179.6" y="578.3" width="300.8" height="15.6" fill="#fff" stroke="none"/>
+<text x="330" y="590" font-size="13" font-style="italic" text-anchor="middle">water-bearing ground below the dashed line</text>
+<polyline points="340,262 352,262 364,270 380,280 392,292" fill="none" stroke="#000" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="362" y1="266" x2="374.8" y2="139" stroke="#000" stroke-width="1"/>
+<circle cx="362" cy="266" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<text x="270" y="84" font-size="13">SEEP: a wet patch on the slope.</text>
+<text x="270" y="100.2" font-size="13">In winter it shows as an icy</text>
+<text x="270" y="116.5" font-size="13">patch (the flow keeps it</text>
+<text x="270" y="132.8" font-size="13">from freezing evenly).</text>
+<path d="M 432 325 Q 425 290 416 278" fill="none" stroke="#000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 432 325 Q 429 290 426 268" fill="none" stroke="#000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 432 325 Q 434 290 437 267" fill="none" stroke="#000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 432 325 Q 438 290 447 277" fill="none" stroke="#000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 446 333 Q 439 290 430 278" fill="none" stroke="#000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 446 333 Q 443 290 440 268" fill="none" stroke="#000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 446 333 Q 448 290 451 267" fill="none" stroke="#000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 446 333 Q 452 290 461 277" fill="none" stroke="#000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 460 341 Q 453 290 444 278" fill="none" stroke="#000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 460 341 Q 457 290 454 268" fill="none" stroke="#000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 460 341 Q 462 290 465 267" fill="none" stroke="#000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 460 341 Q 466 290 475 277" fill="none" stroke="#000" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="486" y1="352" x2="486" y2="302" stroke="#000" stroke-width="1.6"/>
+<ellipse cx="486" cy="308" rx="3.2" ry="9" fill="#000" stroke="#000" stroke-width="1"/>
+<line x1="500" y1="360.4" x2="500" y2="310.4" stroke="#000" stroke-width="1.6"/>
+<ellipse cx="500" cy="316.4" rx="3.2" ry="9" fill="#000" stroke="#000" stroke-width="1"/>
+<line x1="514" y1="368.8" x2="514" y2="318.8" stroke="#000" stroke-width="1.6"/>
+<ellipse cx="514" cy="324.8" rx="3.2" ry="9" fill="#000" stroke="#000" stroke-width="1"/>
+<line x1="470" y1="300" x2="555" y2="165.5" stroke="#000" stroke-width="1"/>
+<circle cx="470" cy="300" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<text x="560" y="120" font-size="13">SPRING LINE: where the water table</text>
+<text x="560" y="136.2" font-size="13">meets the surface. Look for willow clumps,</text>
+<text x="560" y="152.5" font-size="13">cattails, sedges, horsetail, or a green</text>
+<text x="560" y="168.8" font-size="13">patch in a dry season.</text>
+<rect x="574" y="372" width="32" height="128" fill="#fff" stroke="none"/>
+<rect x="574" y="432" width="32" height="68" fill="url(#water)" stroke="none"/>
+<line x1="574" y1="372" x2="574" y2="500" stroke="#000" stroke-width="3"/>
+<line x1="606" y1="372" x2="606" y2="500" stroke="#000" stroke-width="3"/>
+<rect x="568" y="366" width="44" height="7" fill="#000" stroke="#000" stroke-width="1"/>
+<line x1="574" y1="432" x2="606" y2="432" stroke="#000" stroke-width="1.5"/>
+<line x1="590" y1="500" x2="588.3" y2="526" stroke="#000" stroke-width="1"/>
+<circle cx="590" cy="500" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<rect x="395.2" y="528.3" width="209.6" height="15.6" fill="#fff" stroke="none"/>
+<text x="500" y="540" font-size="13" font-weight="bold" text-anchor="middle">DUG WELL in the low ground,</text>
+<rect x="399" y="544.5" width="202" height="15.6" fill="#fff" stroke="none"/>
+<text x="500" y="556.2" font-size="13" font-weight="bold" text-anchor="middle">uphill of barn and latrine</text>
+<polygon points="735,416 735,372 772,348 810,372 810,424" fill="#fff" stroke="#000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="762" y="392" width="20" height="28" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="772" y="338" font-size="13" font-weight="bold" text-anchor="middle">barn</text>
+<polygon points="834,432 834,398 846,388 858,398 858,438" fill="#fff" stroke="#000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="846" y="378" font-size="13" font-weight="bold" text-anchor="middle">latrine</text>
+<line x1="590" y1="306" x2="735" y2="306" stroke="#000" stroke-width="1.2"/>
+<polygon points="735,306 726.9,309.8 726.9,302.2" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="590,306 598.1,302.2 598.1,309.8" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="590" y1="300" x2="590" y2="360" stroke="#000" stroke-width="0.8"/>
+<line x1="735" y1="300" x2="735" y2="366" stroke="#000" stroke-width="0.8"/>
+<rect x="614.3" y="288.3" width="96.5" height="15.6" fill="#fff" stroke="none"/>
+<text x="662.5" y="300" font-size="13" font-weight="bold" text-anchor="middle">30 m or more</text>
+<text x="662" y="276" font-size="12" text-anchor="middle">(60 m or more in sand or gravel)</text>
+<line x1="916" y1="474" x2="900" y2="534" stroke="#000" stroke-width="1"/>
+<circle cx="916" cy="474" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<rect x="802.8" y="536.3" width="194.5" height="15.6" fill="#fff" stroke="none"/>
+<text x="900" y="548" font-size="13" font-weight="bold" text-anchor="middle">CREEK at the lowest point</text>
+<line x1="70" y1="140" x2="190" y2="172" stroke="#000" stroke-width="2.5"/>
+<polygon points="190,172 178.7,174.1 181.2,164.6" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40" y="100" font-size="14" font-style="italic">water runs downhill and</text>
+<text x="40" y="117.5" font-size="14" font-style="italic">gathers in low places</text>
+<rect x="37" y="593.4" width="54.7" height="16.8" fill="#fff" stroke="none"/>
+<text x="40" y="606" font-size="14" font-weight="bold">UPHILL</text>
+<rect x="904" y="593.4" width="71" height="16.8" fill="#fff" stroke="none"/>
+<text x="972" y="606" font-size="14" font-weight="bold" text-anchor="end">DOWNHILL</text>
+<text x="24" y="690" font-size="15" font-weight="bold">Fig 2.3  Reading the land. Water lies under the slope and comes to the surface as seeps and springs: look for a change in</text>
+<text x="24" y="712" font-size="15">vegetation, a green patch in a dry season, or ice on a hillside in winter. Dig in the low ground near these signs, but</text>
+<text x="24" y="734" font-size="15">keep the well uphill of, and at least 30 m from, barn, manure and latrine.</text>
+<text x="24" y="768" font-size="12">A01 ch 2. Original monochrome drawing. NOT TO SCALE: use the written dimensions; do not measure the drawing. Source: sections 8.3 and 15.1.</text>
+</svg>

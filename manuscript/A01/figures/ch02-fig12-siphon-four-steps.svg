@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="148.2mm" viewBox="0 0 1000 872" font-family="Arial, Helvetica, sans-serif" fill="#000">
+<title>Fig 2.12  Starting a siphon (four steps)</title>
+<desc>Four panels. 1: the whole hose lies under water in the upper pot until no bubbles rise. 2: both ends are plugged with thumbs or corks. 3: one end is lifted out and carried to the lower pot, below the level of the source water. 4: the lower end is unplugged, then the upper, and water runs.</desc>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width="2.4"/></pattern><pattern id="lhatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#fff"/><line x1="0" y1="0" x2="0" y2="10" stroke="#000" stroke-width="1"/></pattern><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#fff"/><circle cx="2" cy="2" r="1.1" fill="#000"/><circle cx="6" cy="6" r="1.1" fill="#000"/></pattern><pattern id="ldots" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#fff"/><circle cx="4" cy="4" r="1" fill="#000"/><circle cx="11" cy="11" r="1" fill="#000"/></pattern><pattern id="water" width="22" height="12" patternUnits="userSpaceOnUse"><rect width="22" height="12" fill="#fff"/><line x1="2" y1="3" x2="12" y2="3" stroke="#000" stroke-width="1"/><line x1="13" y1="9" x2="21" y2="9" stroke="#000" stroke-width="1"/></pattern><pattern id="gravel" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#fff"/><circle cx="4" cy="5" r="3" fill="#fff" stroke="#000" stroke-width="1"/><circle cx="12" cy="11" r="3.4" fill="#fff" stroke="#000" stroke-width="1"/></pattern></defs>
+<rect x="0" y="0" width="1000" height="872" fill="#fff"/>
+<rect x="6" y="6" width="988" height="860" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="24" y="38" font-size="21" font-weight="bold">Fig 2.12  Starting a siphon (four steps)</text>
+<rect x="30" y="60" width="455" height="340" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="54" cy="86" r="13" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="54" y="92" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff">1</text>
+<line x1="70" y1="260" x2="280" y2="260" stroke="#000" stroke-width="4"/>
+<line x1="86" y1="260" x2="86" y2="330" stroke="#000" stroke-width="3"/>
+<line x1="264" y1="260" x2="264" y2="330" stroke="#000" stroke-width="3"/>
+<line x1="50" y1="330" x2="465" y2="330" stroke="#000" stroke-width="2.5"/>
+<rect x="102" y="184" width="136" height="74" fill="url(#water)" stroke="none"/>
+<polyline points="102,166 102,258 238,258 238,166" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="102" y1="184" x2="238" y2="184" stroke="#000" stroke-width="1.5"/>
+<polyline points="330,268 330,328 440,328 440,268" fill="#fff" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="257" y="356" font-size="13" font-weight="bold" text-anchor="middle">Lay the whole hose under water in the</text>
+<text x="257" y="373" font-size="13" font-weight="bold" text-anchor="middle">source until no bubbles rise.</text>
+<ellipse cx="170" cy="228" rx="48" ry="18" fill="none" stroke="#000" stroke-width="5"/>
+<ellipse cx="170" cy="228" rx="48" ry="18" fill="none" stroke="#fff" stroke-width="2.2"/>
+<polyline points="130,220 126,200" fill="none" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="130,220 126,200" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="212,220 216,200" fill="none" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="212,220 216,200" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="150" cy="194" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<circle cx="180" cy="200" r="2.5" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<circle cx="190" cy="188" r="3.5" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<circle cx="162" cy="206" r="2" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<line x1="190" y1="188" x2="275" y2="147" stroke="#000" stroke-width="1"/>
+<circle cx="190" cy="188" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<text x="280" y="150" font-size="12">bubbles: air still in the hose</text>
+<rect x="515" y="60" width="455" height="340" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="539" cy="86" r="13" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="539" y="92" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff">2</text>
+<line x1="555" y1="260" x2="765" y2="260" stroke="#000" stroke-width="4"/>
+<line x1="571" y1="260" x2="571" y2="330" stroke="#000" stroke-width="3"/>
+<line x1="749" y1="260" x2="749" y2="330" stroke="#000" stroke-width="3"/>
+<line x1="535" y1="330" x2="950" y2="330" stroke="#000" stroke-width="2.5"/>
+<rect x="587" y="184" width="136" height="74" fill="url(#water)" stroke="none"/>
+<polyline points="587,166 587,258 723,258 723,166" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="587" y1="184" x2="723" y2="184" stroke="#000" stroke-width="1.5"/>
+<polyline points="815,268 815,328 925,328 925,268" fill="#fff" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="742" y="356" font-size="13" font-weight="bold" text-anchor="middle">Plug both ends with thumbs or corks.</text>
+<text x="742" y="373" font-size="13" font-weight="bold" text-anchor="middle"></text>
+<ellipse cx="655" cy="228" rx="48" ry="18" fill="none" stroke="#000" stroke-width="5"/>
+<ellipse cx="655" cy="228" rx="48" ry="18" fill="none" stroke="#fff" stroke-width="2.2"/>
+<polyline points="615,220 611,200" fill="none" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="615,220 611,200" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="697,220 701,200" fill="none" stroke="#000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="697,220 701,200" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="605" y="190" width="12" height="10" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="695" y="190" width="12" height="10" fill="#000" stroke="#000" stroke-width="1"/>
+<line x1="611" y1="192" x2="610.4" y2="146.2" stroke="#000" stroke-width="1"/>
+<circle cx="611" cy="192" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<text x="625" y="140" font-size="13" font-weight="bold" text-anchor="end">plug</text>
+<line x1="701" y1="192" x2="740" y2="136.8" stroke="#000" stroke-width="1"/>
+<circle cx="701" cy="192" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<text x="745" y="140" font-size="13" font-weight="bold">plug</text>
+<rect x="30" y="415" width="455" height="340" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="54" cy="441" r="13" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="54" y="447" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff">3</text>
+<line x1="70" y1="615" x2="280" y2="615" stroke="#000" stroke-width="4"/>
+<line x1="86" y1="615" x2="86" y2="685" stroke="#000" stroke-width="3"/>
+<line x1="264" y1="615" x2="264" y2="685" stroke="#000" stroke-width="3"/>
+<line x1="50" y1="685" x2="465" y2="685" stroke="#000" stroke-width="2.5"/>
+<rect x="102" y="539" width="136" height="74" fill="url(#water)" stroke="none"/>
+<polyline points="102,521 102,613 238,613 238,521" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="102" y1="539" x2="238" y2="539" stroke="#000" stroke-width="1.5"/>
+<polyline points="330,623 330,683 440,683 440,623" fill="#fff" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="257" y="711" font-size="13" font-weight="bold" text-anchor="middle">Lift one end out and carry it to the lower</text>
+<text x="257" y="728" font-size="13" font-weight="bold" text-anchor="middle">container, below the level of the source water.</text>
+<path d="M 140 595 C 180 475 280 465 320 545 S 360 615 382 651" fill="none" stroke="#000" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 140 595 C 180 475 280 465 320 545 S 360 615 382 651" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="132" y="591" width="12" height="10" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="377" y="647" width="12" height="10" fill="#000" stroke="#000" stroke-width="1"/>
+<line x1="238" y1="539" x2="470" y2="539" stroke="#000" stroke-width="1.2" stroke-dasharray="7 5"/>
+<text x="470" y="531" font-size="12" font-style="italic" text-anchor="end">level of the source water</text>
+<line x1="430" y1="545" x2="430" y2="615" stroke="#000" stroke-width="1.5"/>
+<polygon points="430,615 425.5,605.5 434.5,605.5" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="424" y="585" font-size="12" font-style="italic" text-anchor="end">below</text>
+<text x="220" y="455" font-size="12" font-style="italic" text-anchor="middle">both ends still plugged</text>
+<rect x="515" y="415" width="455" height="340" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="539" cy="441" r="13" fill="#000" stroke="#000" stroke-width="1"/>
+<text x="539" y="447" font-size="17" font-weight="bold" text-anchor="middle" fill="#fff">4</text>
+<line x1="555" y1="615" x2="765" y2="615" stroke="#000" stroke-width="4"/>
+<line x1="571" y1="615" x2="571" y2="685" stroke="#000" stroke-width="3"/>
+<line x1="749" y1="615" x2="749" y2="685" stroke="#000" stroke-width="3"/>
+<line x1="535" y1="685" x2="950" y2="685" stroke="#000" stroke-width="2.5"/>
+<rect x="587" y="539" width="136" height="74" fill="url(#water)" stroke="none"/>
+<polyline points="587,521 587,613 723,613 723,521" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="587" y1="539" x2="723" y2="539" stroke="#000" stroke-width="1.5"/>
+<polyline points="815,623 815,683 925,683 925,623" fill="#fff" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="742" y="711" font-size="13" font-weight="bold" text-anchor="middle">Unplug the lower end, then the upper. Water runs</text>
+<text x="742" y="728" font-size="13" font-weight="bold" text-anchor="middle">until the levels are equal or air gets in.</text>
+<rect x="817" y="661" width="106" height="21" fill="url(#water)" stroke="none"/>
+<line x1="817" y1="661" x2="923" y2="661" stroke="#000" stroke-width="1.5"/>
+<path d="M 625 595 C 665 475 765 465 805 545 S 845 615 867 651" fill="none" stroke="#000" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 625 595 C 665 475 765 465 805 545 S 845 615 867 651" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="665" y1="485" x2="705" y2="463" stroke="#000" stroke-width="2"/>
+<polygon points="705,463 698.6,471.9 694,463.7" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="815" y1="511" x2="837" y2="565" stroke="#000" stroke-width="2"/>
+<polygon points="837,565 828.9,557.6 837.6,554" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="869" y1="655" x2="871" y2="677" stroke="#000" stroke-width="1.5" stroke-dasharray="3 3"/>
+<line x1="723" y1="539" x2="955" y2="539" stroke="#000" stroke-width="1.2" stroke-dasharray="7 5"/>
+<text x="815" y="455" font-size="13" font-weight="bold">water running</text>
+<text x="24" y="800" font-size="15" font-weight="bold">Fig 2.12  A siphon moves water over the rim of a container to any point lower than the surface it started from. The hose</text>
+<text x="24" y="822" font-size="15">must be full of water, with no air in it, before the lower end is opened.</text>
+<text x="24" y="856" font-size="12">A01 ch 2. Original monochrome drawing. NOT TO SCALE: use the written dimensions; do not measure the drawing. Source: section 12.4.</text>
+</svg>

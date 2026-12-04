@@ -898,23 +898,23 @@ End = start + received + released from hold − used − lost − newly held. Ta
 
 ## 27. Figure list
 
-Plain descriptions for the illustrator.
+Plain descriptions for the illustrator. All 13 figures were drawn on 2026-12-04 by task X19 as original monochrome SVG (print width 170 mm) in `manuscript/A01/figures/`; the file name ends each row. Figure 2.1 is the figure 1.6 drawing relabelled for this chapter. The drawings carry only dimensions and amounts printed in this chapter; values marked `[UNVERIFIED]` in the text are marked the same on figure 2.7.
 
 | Figure | What to draw |
 |---|---|
-| 2.1 | Draining a water heater, side view, numbered 1 to 5: power or gas off, cold inlet closed, hot tap upstairs open, hose from the drain valve to a pot, last 2 L discarded. Same drawing as figure 1.6, which may be reused |
-| 2.2 | Four containers in a row labelled with large letters and words: P safe, B boil, N not for drinking, X hold. A dipper hanging on a hook above the P container |
-| 2.3 | Cross-section of a hillside showing where water lies: spring line with willows and cattails, a seep icing over in winter, a dug well in the low ground, a creek, with a barn and latrine drawn downhill of the well |
-| 2.4 | Water hole in ice, cross-section: ice thickness with a ruler and the hooked measuring stick, small hole, pail on a rope, plank and straw cover lying beside it, two brush poles as markers, two roped people with ice picks |
-| 2.5 | Rain catch on a shed: metal roof, meshed gutter, downspout, upright first-flush pipe 100 mm across with a capped bottom and a 3 mm drain hole, branch to a lidded barrel with screened inlet, tap 10 cm above the bottom, overflow led away from the wall. Label "first 1 to 2 L per square metre goes to waste" |
-| 2.6 | Bailer, cut-away: pipe 1.5 m long and 50 to 100 mm across, hinged flap valve on a seat at the bottom shown open (sinking) and shut (lifting), weight collar, wire bail and rope at the top with a stopper knot |
-| 2.7 | Lifting tripod over a drilled well, side view with dimensions: three 4 m poles, feet 2.5 m apart, top at 3.7 m, lashing, four-part tackle, windlass with a 15 cm drum, 40 cm crank and ratchet framed to the legs, pipe clamp across two planks on the casing, people standing outside the legs. A small inset of the light bailer tripod with a single pulley |
-| 2.8 | Plan of distances at a well or spring, uphill at the top: diversion ditch above, fenced circle of 3 to 5 m, apron 1 to 2 m wide, arrow marked "30 m or more, 60 m in sand or gravel" down to the barn, manure, fuel tank and latrine. Trough and wash place downhill of the well |
-| 2.9 | Spring box, cross-section: hillside, diversion ditch above, clay cap, lid, box with gravel floor, screened overflow, spout pipe to a pail on a stone slab, fence |
-| 2.10 | Well head, cross-section: lining raised 30 to 60 cm, sloping apron, clay packed behind the top 3 m, locking cover, hand pump, the 3 mm weep hole at 2.7 m and the water level below it. Beside it the shallow-well case with an insulated box of straw round the pump head |
-| 2.11 | Shoulder yoke with two pails and floating wooden discs. Beside it a toboggan carrying four lashed 20 L cans |
-| 2.12 | Siphon in four small panels: hose sunk in the upper pot, both ends plugged, one end carried to the lower pot, water running |
-| 2.13 | Well sweep and windlass side by side, each over a covered well, with the bucket hanging on its hook |
+| 2.1 | Draining a water heater, side view, numbered 1 to 5: power or gas off, cold inlet closed, hot tap upstairs open, hose from the drain valve to a pot, last 2 L discarded. Same drawing as figure 1.6, which may be reused. File: `figures/ch02-fig01-draining-a-water-heater.svg` |
+| 2.2 | Four containers in a row labelled with large letters and words: P safe, B boil, N not for drinking, X hold. A dipper hanging on a hook above the P container. File: `figures/ch02-fig02-four-labels.svg` |
+| 2.3 | Cross-section of a hillside showing where water lies: spring line with willows and cattails, a seep icing over in winter, a dug well in the low ground, a creek, with a barn and latrine drawn downhill of the well. File: `figures/ch02-fig03-where-water-lies.svg` |
+| 2.4 | Water hole in ice, cross-section: ice thickness with a ruler and the hooked measuring stick, small hole, pail on a rope, plank and straw cover lying beside it, two brush poles as markers, two roped people with ice picks. File: `figures/ch02-fig04-water-hole-in-ice.svg` |
+| 2.5 | Rain catch on a shed: metal roof, meshed gutter, downspout, upright first-flush pipe 100 mm across with a capped bottom and a 3 mm drain hole, branch to a lidded barrel with screened inlet, tap 10 cm above the bottom, overflow led away from the wall. Label "first 1 to 2 L per square metre goes to waste". File: `figures/ch02-fig05-rain-catch-first-flush.svg` |
+| 2.6 | Bailer, cut-away: pipe 1.5 m long and 50 to 100 mm across, hinged flap valve on a seat at the bottom shown open (sinking) and shut (lifting), weight collar, wire bail and rope at the top with a stopper knot. File: `figures/ch02-fig06-bailer-cut-away.svg` |
+| 2.7 | Lifting tripod over a drilled well, side view with dimensions: three 4 m poles, feet 2.5 m apart, top at 3.7 m, lashing, four-part tackle, windlass with a 15 cm drum, 40 cm crank and ratchet framed to the legs, pipe clamp across two planks on the casing, people standing outside the legs. A small inset of the light bailer tripod with a single pulley. File: `figures/ch02-fig07-lifting-tripod.svg` |
+| 2.8 | Plan of distances at a well or spring, uphill at the top: diversion ditch above, fenced circle of 3 to 5 m, apron 1 to 2 m wide, arrow marked "30 m or more, 60 m in sand or gravel" down to the barn, manure, fuel tank and latrine. Trough and wash place downhill of the well. File: `figures/ch02-fig08-well-distances-plan.svg` |
+| 2.9 | Spring box, cross-section: hillside, diversion ditch above, clay cap, lid, box with gravel floor, screened overflow, spout pipe to a pail on a stone slab, fence. File: `figures/ch02-fig09-spring-box.svg` |
+| 2.10 | Well head, cross-section: lining raised 30 to 60 cm, sloping apron, clay packed behind the top 3 m, locking cover, hand pump, the 3 mm weep hole at 2.7 m and the water level below it. Beside it the shallow-well case with an insulated box of straw round the pump head. File: `figures/ch02-fig10-well-head-and-frost.svg` |
+| 2.11 | Shoulder yoke with two pails and floating wooden discs. Beside it a toboggan carrying four lashed 20 L cans. File: `figures/ch02-fig11-yoke-and-toboggan.svg` |
+| 2.12 | Siphon in four small panels: hose sunk in the upper pot, both ends plugged, one end carried to the lower pot, water running. File: `figures/ch02-fig12-siphon-four-steps.svg` |
+| 2.13 | Well sweep and windlass side by side, each over a covered well, with the bucket hanging on its hook. File: `figures/ch02-fig13-well-sweep-and-windlass.svg` |
 
 ## 28. Verification notes
 

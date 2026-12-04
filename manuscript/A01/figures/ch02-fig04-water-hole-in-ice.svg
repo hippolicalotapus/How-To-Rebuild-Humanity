@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="129.9mm" viewBox="0 0 1000 764" font-family="Arial, Helvetica, sans-serif" fill="#000">
+<title>Fig 2.4  A water hole in the ice (cross-section)</title>
+<desc>Cross-section of a lake edge in winter. Two roped people stand on the ice with ice picks on cords round their necks; one carries a pole crosswise, the other lowers a pail on a rope into a small hole. A tall brush pole stands each side of the hole and a plank-and-straw cover lies beside it. Farther out a stick with a nail across its end is hooked under the ice in a test hole to measure the thickness.</desc>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#000" stroke-width="2.4"/></pattern><pattern id="lhatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#fff"/><line x1="0" y1="0" x2="0" y2="10" stroke="#000" stroke-width="1"/></pattern><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#fff"/><circle cx="2" cy="2" r="1.1" fill="#000"/><circle cx="6" cy="6" r="1.1" fill="#000"/></pattern><pattern id="ldots" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#fff"/><circle cx="4" cy="4" r="1" fill="#000"/><circle cx="11" cy="11" r="1" fill="#000"/></pattern><pattern id="water" width="22" height="12" patternUnits="userSpaceOnUse"><rect width="22" height="12" fill="#fff"/><line x1="2" y1="3" x2="12" y2="3" stroke="#000" stroke-width="1"/><line x1="13" y1="9" x2="21" y2="9" stroke="#000" stroke-width="1"/></pattern><pattern id="gravel" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#fff"/><circle cx="4" cy="5" r="3" fill="#fff" stroke="#000" stroke-width="1"/><circle cx="12" cy="11" r="3.4" fill="#fff" stroke="#000" stroke-width="1"/></pattern></defs>
+<rect x="0" y="0" width="1000" height="764" fill="#fff"/>
+<rect x="6" y="6" width="988" height="752" fill="none" stroke="#000" stroke-width="1.5"/>
+<text x="24" y="38" font-size="21" font-weight="bold">Fig 2.4  A water hole in the ice (cross-section)</text>
+<polygon points="30,320 190,320 250,340 420,470 700,560 970,580 970,630 30,630" fill="url(#ldots)" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="268,372 970,372 970,580 700,560 420,470 292,372" fill="url(#water)" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="30,320 190,320 250,340 420,470 700,560 970,580" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="67" y="337.4" width="46.6" height="16.8" fill="#fff" stroke="none"/>
+<text x="70" y="350" font-size="14" font-weight="bold">SHORE</text>
+<rect x="240" y="340" width="290" height="32" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="570" y="340" width="223" height="32" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="807" y="340" width="163" height="32" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="385" y="362" font-size="14" font-weight="bold" text-anchor="middle">ICE</text>
+<text x="740" y="362" font-size="14" font-weight="bold" text-anchor="middle">ICE</text>
+<rect x="776.7" y="517.4" width="46.6" height="16.8" fill="#fff" stroke="none"/>
+<text x="800" y="530" font-size="14" font-weight="bold" text-anchor="middle">WATER</text>
+<line x1="520" y1="340" x2="520" y2="170" stroke="#000" stroke-width="3"/>
+<line x1="520" y1="186" x2="506" y2="170" stroke="#000" stroke-width="1.5"/>
+<line x1="520" y1="186" x2="534" y2="170" stroke="#000" stroke-width="1.5"/>
+<line x1="520" y1="200" x2="506" y2="184" stroke="#000" stroke-width="1.5"/>
+<line x1="520" y1="200" x2="534" y2="184" stroke="#000" stroke-width="1.5"/>
+<line x1="520" y1="214" x2="506" y2="198" stroke="#000" stroke-width="1.5"/>
+<line x1="520" y1="214" x2="534" y2="198" stroke="#000" stroke-width="1.5"/>
+<line x1="520" y1="228" x2="506" y2="212" stroke="#000" stroke-width="1.5"/>
+<line x1="520" y1="228" x2="534" y2="212" stroke="#000" stroke-width="1.5"/>
+<line x1="520" y1="242" x2="506" y2="226" stroke="#000" stroke-width="1.5"/>
+<line x1="520" y1="242" x2="534" y2="226" stroke="#000" stroke-width="1.5"/>
+<line x1="580" y1="340" x2="580" y2="170" stroke="#000" stroke-width="3"/>
+<line x1="580" y1="186" x2="566" y2="170" stroke="#000" stroke-width="1.5"/>
+<line x1="580" y1="186" x2="594" y2="170" stroke="#000" stroke-width="1.5"/>
+<line x1="580" y1="200" x2="566" y2="184" stroke="#000" stroke-width="1.5"/>
+<line x1="580" y1="200" x2="594" y2="184" stroke="#000" stroke-width="1.5"/>
+<line x1="580" y1="214" x2="566" y2="198" stroke="#000" stroke-width="1.5"/>
+<line x1="580" y1="214" x2="594" y2="198" stroke="#000" stroke-width="1.5"/>
+<line x1="580" y1="228" x2="566" y2="212" stroke="#000" stroke-width="1.5"/>
+<line x1="580" y1="228" x2="594" y2="212" stroke="#000" stroke-width="1.5"/>
+<line x1="580" y1="242" x2="566" y2="226" stroke="#000" stroke-width="1.5"/>
+<line x1="580" y1="242" x2="594" y2="226" stroke="#000" stroke-width="1.5"/>
+<polygon points="538,346 562,346 559,372 541,372" fill="#fff" stroke="#000" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 538 346 Q 550 326 562 346" fill="none" stroke="#000" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="550" y1="334" x2="478" y2="250" stroke="#000" stroke-width="1.8"/>
+<circle cx="450" cy="164.2" r="14.2" fill="#fff" stroke="#000" stroke-width="3"/>
+<line x1="450" y1="178.5" x2="450" y2="250.7" stroke="#000" stroke-width="4"/>
+<line x1="450" y1="250.7" x2="432.9" y2="340" stroke="#000" stroke-width="3"/>
+<line x1="450" y1="250.7" x2="467.1" y2="340" stroke="#000" stroke-width="3"/>
+<polyline points="450,186.1 438,224.8 426,252" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="450,186.1 464,223.8 478,250" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="300" cy="164.2" r="14.2" fill="#fff" stroke="#000" stroke-width="3"/>
+<line x1="300" y1="178.5" x2="300" y2="250.7" stroke="#000" stroke-width="4"/>
+<line x1="300" y1="250.7" x2="282.9" y2="340" stroke="#000" stroke-width="3"/>
+<line x1="300" y1="250.7" x2="317.1" y2="340" stroke="#000" stroke-width="3"/>
+<polyline points="300,186.1 286,224.8 272,252" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="300,186.1 314,224.8 328,252" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="212" y1="252" x2="388" y2="252" stroke="#000" stroke-width="4"/>
+<path d="M 300 244 Q 375 290 450 244" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 291 186 L 300 212 L 309 186" fill="none" stroke="#000" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="295" y1="212.1" x2="295" y2="226.1" stroke="#000" stroke-width="3"/>
+<line x1="305" y1="212.1" x2="305" y2="226.1" stroke="#000" stroke-width="3"/>
+<path d="M 441 186 L 450 212 L 459 186" fill="none" stroke="#000" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="445" y1="212.1" x2="445" y2="226.1" stroke="#000" stroke-width="3"/>
+<line x1="455" y1="212.1" x2="455" y2="226.1" stroke="#000" stroke-width="3"/>
+<text x="375" y="328" font-size="12" font-style="italic" text-anchor="middle">roped together</text>
+<rect x="606" y="314" width="100" height="16" fill="url(#dots)" stroke="#000" stroke-width="1.5"/>
+<rect x="600" y="330" width="112" height="8" fill="#000" stroke="#000" stroke-width="1"/>
+<line x1="800" y1="250" x2="800" y2="376" stroke="#000" stroke-width="4"/>
+<line x1="793" y1="376" x2="820" y2="376" stroke="#000" stroke-width="3"/>
+<line x1="800" y1="262" x2="809" y2="262" stroke="#000" stroke-width="1.2"/>
+<line x1="800" y1="276" x2="809" y2="276" stroke="#000" stroke-width="1.2"/>
+<line x1="800" y1="290" x2="809" y2="290" stroke="#000" stroke-width="1.2"/>
+<line x1="800" y1="304" x2="809" y2="304" stroke="#000" stroke-width="1.2"/>
+<line x1="800" y1="318" x2="809" y2="318" stroke="#000" stroke-width="1.2"/>
+<line x1="800" y1="332" x2="809" y2="332" stroke="#000" stroke-width="1.2"/>
+<line x1="860" y1="340" x2="860" y2="372" stroke="#000" stroke-width="1.2"/>
+<polygon points="860,372 856.2,363.9 863.8,363.9" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="860,340 863.8,348.1 856.2,348.1" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="807" y1="340" x2="870" y2="340" stroke="#000" stroke-width="0.8"/>
+<line x1="820" y1="372" x2="870" y2="372" stroke="#000" stroke-width="0.8"/>
+<line x1="550" y1="376" x2="550" y2="510" stroke="#000" stroke-width="1.2"/>
+<polygon points="550,510 546.2,501.9 553.8,501.9" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="550,376 553.8,384.1 546.2,384.1" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="557" y="458.3" width="141.7" height="15.6" fill="#fff" stroke="none"/>
+<text x="560" y="470" font-size="13" font-weight="bold">at least knee deep</text>
+<line x1="300" y1="220.1" x2="266.6" y2="134.8" stroke="#000" stroke-width="1"/>
+<circle cx="300" cy="220.1" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<text x="40" y="96" font-size="13">TWO PEOPLE, ROPED, never alone.</text>
+<text x="40" y="112.2" font-size="13">Ice picks on a cord round the neck.</text>
+<text x="40" y="128.5" font-size="13">One carries a pole crosswise.</text>
+<line x1="580" y1="200" x2="566.3" y2="134.8" stroke="#000" stroke-width="1"/>
+<circle cx="580" cy="200" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<text x="360" y="96" font-size="13">Tall BRUSH POLE each side:</text>
+<text x="360" y="112.2" font-size="13">finds the hole after snow, stops</text>
+<text x="360" y="128.5" font-size="13">anyone stepping into it</text>
+<line x1="656" y1="314" x2="630" y2="134.8" stroke="#000" stroke-width="1"/>
+<circle cx="656" cy="314" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<text x="620" y="96" font-size="13">COVER: plank and a thick layer of</text>
+<text x="620" y="112.2" font-size="13">straw or spruce boughs. On whenever</text>
+<text x="620" y="128.5" font-size="13">the hole is not in use.</text>
+<line x1="800" y1="262" x2="801.5" y2="234.8" stroke="#000" stroke-width="1"/>
+<circle cx="800" cy="262" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<text x="690" y="196" font-size="13">STICK with a nail across the end:</text>
+<text x="690" y="212.2" font-size="13">hook it under the ice and read</text>
+<text x="690" y="228.5" font-size="13">the thickness</text>
+<line x1="552" y1="360" x2="635" y2="405.4" stroke="#000" stroke-width="1"/>
+<circle cx="552" cy="360" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<rect x="637" y="398.3" width="251.7" height="15.6" fill="#fff" stroke="none"/>
+<text x="640" y="410" font-size="13">HOLE just wide enough for the pail,</text>
+<rect x="637" y="414.6" width="223.6" height="15.6" fill="#fff" stroke="none"/>
+<text x="640" y="426.2" font-size="13">near the shore, away from weeds</text>
+<rect x="637" y="430.8" width="146.4" height="15.6" fill="#fff" stroke="none"/>
+<text x="640" y="442.5" font-size="13">and animal crossings</text>
+<line x1="860" y1="356" x2="881.9" y2="321.2" stroke="#000" stroke-width="1"/>
+<circle cx="860" cy="356" r="2.4" fill="#000" stroke="#000" stroke-width="0.5"/>
+<text x="962" y="250" font-size="13" font-weight="bold" text-anchor="end">Clear, hard, blue ice:</text>
+<text x="962" y="266.2" font-size="13" font-weight="bold" text-anchor="end">15 cm or more for</text>
+<text x="962" y="282.5" font-size="13" font-weight="bold" text-anchor="end">one person on foot;</text>
+<text x="962" y="298.8" font-size="13" font-weight="bold" text-anchor="end">20 cm for a group in</text>
+<text x="962" y="315" font-size="13" font-weight="bold" text-anchor="end">single file, 5 m apart</text>
+<rect x="122.9" y="598.5" width="754.2" height="18" fill="#fff" stroke="none"/>
+<text x="500" y="612" font-size="15" font-weight="bold" text-anchor="middle">White or snow-covered ice: double every figure.   Grey ice: stay off at any thickness.</text>
+<text x="24" y="670" font-size="15" font-weight="bold">Fig 2.4  Cutting and keeping a winter water hole. Chisel a test hole every few steps from the shore and measure before</text>
+<text x="24" y="692" font-size="15">going on. Keep the hole small, mark it with two brush poles, cover it when not in use, and re-chop it every day at the</text>
+<text x="24" y="714" font-size="15">same time. At -30 °C an open hole freezes shut in hours.</text>
+<text x="24" y="748" font-size="12">A01 ch 2. Original monochrome drawing. NOT TO SCALE: use the written dimensions; do not measure the drawing. Source: section 9.3 and section 2 warning 5.</text>
+</svg>
