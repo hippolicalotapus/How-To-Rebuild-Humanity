@@ -1,0 +1,143 @@
+== 1. Lidocaine ceiling (Original 5.2): 2% = 20 mg/mL, cartridge 1.8 mL ==
+CHECK ok   cartridge mg: got 36.0000 want 36
+kg | plain 4.5 mg/kg: mg, mL(2%), cartridges | with epi 7 mg/kg: mg, mL, cartridges
+ 15 |   67.5   3.4  1.88 |  105.0   5.2  2.92
+ 20 |   90.0   4.5  2.50 |  140.0   7.0  3.89
+ 30 |  135.0   6.8  3.75 |  210.0  10.5  5.83
+ 50 |  225.0  11.2  6.25 |  350.0  17.5  9.72
+ 70 |  315.0  15.8  8.75 |  490.0  24.5 13.61
+ 90 |  405.0  20.2 11.25 |  630.0  31.5 17.50
+child 15 kg at 4 mg/kg: mg 60  mL 2% 3.0  cartridges 1.67
+CHECK ok   15 kg child 4 mg/kg in cartridges (Original says 'near 1.5'): got 1.6667 want 1.6667
+1% vial 20 mL = mg 200  ; 70 kg plain ceiling mL of 1% = 31.5
+CHECK ok   70 kg plain ceiling mg: got 315.0000 want 315
+CHECK ok   70 kg epi ceiling mg: got 490.0000 want 490
+Heart patient 2 cartridges epi-containing 2% = mg 72.0  (epinephrine 1:100,000 = 0.01 mg/mL x1.8 x2 = 0.036000000000000004 mg ASSUMED strength)
+
+== 2. Antibiotic course counts, adult (Original 4.8) ==
+amoxicillin 500 x3/d x5 d: 15 tablets/capsules of 500 mg = 7.5 g
+amoxicillin 500 x3/d x7 d: 21 tablets/capsules of 500 mg = 10.5 g
+penicillin V 500 x4/d x5 d: 20 tablets/capsules of 500 mg = 10.0 g
+penicillin V 500 x4/d x7 d: 28 tablets/capsules of 500 mg = 14.0 g
+cephalexin 500 x4/d x5 d: 20 tablets/capsules of 500 mg = 10.0 g
+cephalexin 500 x4/d x7 d: 28 tablets/capsules of 500 mg = 14.0 g
+metronidazole 500 x3/d x5 d: 15 tablets/capsules of 500 mg = 7.5 g
+metronidazole 500 x3/d x7 d: 21 tablets/capsules of 500 mg = 10.5 g
+clindamycin 300 x4/d x5 d: 20 tablets/capsules of 300 mg = 6.0 g
+clindamycin 300 x4/d x7 d: 28 tablets/capsules of 300 mg = 8.4 g
+CHECK ok   amox 7 d tablets: got 21.0000 want 21
+Amoxicillin + metronidazole 7 d adult = 42 tablets
+CHECK ok   combo: got 42.0000 want 42
+prophylaxis amoxicillin 2 g = 4 x 500 mg tablets 4.0
+
+== 3. Child weight table (Original mg/kg/day; label governs) ==
+Amoxicillin 40 mg/kg/day in 3 doses, cap 500 mg/dose
+kg | mg/day | mg/dose | capped | 250mg/5mL susp mL/dose | 250 mg caps/dose
+  8.0 |    320 |  106.7 |  106.7 |   2.1 | 0.43
+ 10.0 |    400 |  133.3 |  133.3 |   2.7 | 0.53
+ 15.0 |    600 |  200.0 |  200.0 |   4.0 | 0.80
+ 20.0 |    800 |  266.7 |  266.7 |   5.3 | 1.07
+ 25.0 |   1000 |  333.3 |  333.3 |   6.7 | 1.33
+ 30.0 |   1200 |  400.0 |  400.0 |   8.0 | 1.60
+ 37.5 |   1500 |  500.0 |  500.0 |  10.0 | 2.00
+ 40.0 |   1600 |  533.3 |  500.0 |  10.0 | 2.00
+CHECK ok   cap reached at kg: got 37.5000 want 37.5
+Metronidazole 30 mg/kg/day in 3 doses (adult 1500 mg/day cap):  cap at kg 50.0
+  10 kg: 300 mg/day, 100 mg/dose
+  20 kg: 600 mg/day, 200 mg/dose
+  30 kg: 900 mg/day, 300 mg/dose
+Child 20 kg, 7-day amoxicillin total mg: 5600  = 250 mg-equivalents 22.4
+
+== 4. Pain relief: daily ceilings (Original) ==
+CHECK ok   ibuprofen adult 400 q8 = 1200: got 1200.0000 want 1200
+ibuprofen 400 q6h =  1600 mg/day exceeds 1200 cap by 400
+acetaminophen 1000 q8h = 3000; q6h 4 doses = 4000 exceeds 3000 cap by 1000
+acetaminophen 500-1000 mg every 6-8h: max doses per day at 1000 mg = 3
+Child: acetaminophen 15 mg/kg q6h x4 = 60 mg/kg/day; Ch4 table 5 doses x15 = 75 (= 75 mg/kg/day)
+Child: ibuprofen 10 mg/kg q8h x3 = 30 mg/kg/day vs table 40 mg/kg/day ceiling
+Combined adult day plan: ibuprofen 400 at 06,14,22; acetaminophen 1000 at 08,16,24 -> ibu 1200 acet 3000
+Child 20 kg: ibuprofen dose 200 mg; acetaminophen dose 300 mg; acet daily 1200
+Liquid volume example: acetaminophen 160 mg/5 mL, 300 mg dose = 9.375 mL (ASSUMED strength; read label)
+Liquid volume example: ibuprofen 100 mg/5 mL, 200 mg dose = 10.0 mL (ASSUMED strength; read label)
+
+== 5. Salt rinse and salt intake ==
+1/2 tsp salt ~3 g in 240 mL = 1.25 % w/v; physiological saline 0.9 % -> 1.39 x
+Rinse volume per day, 5 rinses x 120 mL = 600 mL; salt per day = 7.5 g; 5 days = 37.5 g
+1 tsp salt ~6 g NaCl -> sodium = 2.36 g (NaCl 39.3 % Na)
+CHECK ok   sodium fraction of NaCl: got 0.3934 want 0.3934
+Per 100 people at 1 tsp/day (Original ceiling): salt kg/yr = 219.0
+
+== 6. Glucose rescue (Original 10.5: 15 g) ==
+sugar tsp for 15 g = 3.57 ; Original '3 tsp' gives 12.6 g
+honey tbsp: sugars = 17.2 g (ASSUMED 21 g/tbsp, 82 % sugars)
+juice half cup 120 mL at ~10 g/100 mL (ASSUMED) = 12 g; for 15 g need 150 mL
+Three rounds of 15 g = 45 g; sugar tsp per 3 rounds = 10.7
+Community rescue stock: 10 people at risk x 2 episodes/month x 15 g x 12 mo = 3.6 kg sugar
+CHECK ok   rescue sugar kg: got 3.6000 want 3.6
+
+== 7. Insulin runway (U-100: 100 units/mL) ==
+10 mL vial = 1000 units; 3 mL cartridge = 300
+Total dose/day  | days per vial | vials per year | in-use vial 28-day label limit wastes units?
+  10 u/d |  100.0 d |   3.6 | units unused at day 28:   720 (72 %)
+  20 u/d |   50.0 d |   7.3 | units unused at day 28:   440 (44 %)
+  30 u/d |   33.3 d |  10.9 | units unused at day 28:   160 (16 %)
+  40 u/d |   25.0 d |  14.6 | units unused at day 28:     0 (0 %)
+  50 u/d |   20.0 d |  18.2 | units unused at day 28:     0 (0 %)
+CHECK ok   28 d x 36 u = 1008 = a vial: got 1008.0000 want 1008
+TDD that exactly uses a 1000-unit vial in 28 days = 35.7 u/day
+Weight-based planning (ASSUMED 0.5 u/kg/day typical start; clinician sets real dose)
+  20 kg: 10 u/d; vials/yr 3.6
+  40 kg: 20 u/d; vials/yr 7.3
+  60 kg: 30 u/d; vials/yr 10.9
+  70 kg: 35 u/d; vials/yr 12.8
+Community: ASSUMED type 1 prevalence 0.4 % of 500 people = 2.0 persons
+2 persons x 30 u/d x 365 = 21900 units = 21.9 vials per year
+Stock of 20 vials, 2 people at 30 u/d: runway days = 333.3333333333333 = years 0.91
+Reduce to survival-minimum 70 % of dose: runway 476 d (clinician must judge; risk of ketoacidosis rises)
+Syringe reuse: 2 persons x 4 injections/day x 365 = 2920 injections; at 3 uses each -> 974 syringes (Original allows 'a few'; unverified)
+
+== 8. Inhaler (salbutamol) counting ==
+200-dose canister, 0.5 puffs/day -> 400 days
+200-dose canister, 2 puffs/day -> 100 days
+200-dose canister, 8 puffs/day -> 25 days
+200-dose canister, 20 puffs/day -> 10 days
+100-dose canister, 0.5 puffs/day -> 200 days
+100-dose canister, 2 puffs/day -> 50 days
+100-dose canister, 8 puffs/day -> 12 days
+100-dose canister, 20 puffs/day -> 5 days
+Severe attack 10 puffs = 5 percent of a 200-dose canister: 5.0 %
+Original step: 2-4 puffs q20 min x3 =  6 to 12 puffs in first hour
+Prednisone 40 mg x 5 d = 200 mg; with 5 mg tablets 40.0 ; with 20 mg tablets 10.0
+Prednisone 50 mg x 5 d = 250 mg; 5 mg tablets 50.0
+Child 20 kg 1-2 mg/kg =  20 to 40 mg/day (max 40) x 5 d = 100 - 200 mg
+
+== 9. Community medicine planning (ASSUMED prevalence; recalled, not looked up) ==
+  type 2 diabetes                    8.0 % ->  40.0 people
+  type 1 diabetes                    0.4 % ->   2.0 people
+  hypertension (adults treated)     15.0 % ->  75.0 people
+  asthma                             8.0 % ->  40.0 people
+  epilepsy                           0.6 % ->   3.0 people
+  hypothyroid                        3.0 % ->  15.0 people
+  heart failure                      1.5 % ->   7.5 people
+  COPD                               3.0 % ->  15.0 people
+Daily tablets for one hypertension patient 1/day; 75 persons x 365 = 27375 tablets/yr
+Levothyroxine 15 persons x 365 = 5475 tablets/yr
+Half-tablet strategy halves count:  13687.5
+Alternate-day dosing average daily fraction = 0.5; 90 tablets last 180 days
+Tablet runway: stock S, users n, 1 tablet/d: S/n days; e.g. 2000/75 = 26.7
+Stock-out calendar: ordering lead time unknown; reorder trigger = runway - rationing decision time; example runway 90 d, decision 30 d -> trigger at 60 d
+
+== 10. Storage and cold chain arithmetic ==
+Cellar 5-15 C; Alberta winter outdoors -30 C => insulin freezing hazard
+Heat loss through cupboard: no calc (assumption-heavy); rule is 'inside heated house, away from outer wall'
+10 L water buffer: energy per K = 41.86 kJ/K; at 20 W leak to -30 C outside, time to fall 5 K = 2.9 h (ASSUMED 20 W leak)
+Diabetic foot check: 2 min/day x 365 = 12.166666666666666 h/yr per person
+
+== 11. Dental triage clock and emergency numbers ==
+Fever 39 C =  102.2 F
+Draining with 1 cm incision: area approx 0.7853981633974483 cm2 ... no calc needed
+Dental kit extractions per year ASSUMED 2 per 100 people/yr -> 10.0 extractions for 500
+Cartridges for 10 extractions x 2 cartridges = 20 ; lidocaine mg = 720
+Two-visit rule: recheck 48 h for two suspect teeth = 48 h
+
+FAILS: 0
