@@ -1,0 +1,61 @@
+A. Body current I = V / R, in mA (skin figures: dry 100,000 ohm, wet 1,000 ohm, as read from the source)
+    12 V  dry    0.12 mA   wet      12 mA
+    24 V  dry    0.24 mA   wet      24 mA
+    48 V  dry    0.48 mA   wet      48 mA
+    50 V  dry    0.50 mA   wet      50 mA
+   120 V  dry    1.20 mA   wet     120 mA
+   240 V  dry    2.40 mA   wet     240 mA
+B. Ohm's law and power
+  60 W lamp on 12 V: I = 5.00 A, R = 2.40 ohm, check I^2R = 60.0 W, V^2/R = 60.0 W
+  same 60 W on 120 V: I = 0.50 A; on 240 V: I = 0.250 A
+  bad joint 0.05 ohm at 30 A: drop 1.50 V, heat 45 W; at 60 A heat 180 W
+  line 0.4 ohm loop at 5 A: drop 2.0 V = 16.7 % of 12 V, loss 10 W
+C. Series and divider: 12.0 V across 100 + 220 + 680 ohm
+  R total 1000 ohm, I = 12.0 mA, drops 1.20 V, 2.64 V, 8.16 V, sum 12.00 V
+D. Parallel: 12.0 V across 6, 12 and 4 ohm
+  branch currents 2.0 A, 1.0 A, 3.0 A, total 6.0 A, R = 2.00 ohm, power 72 W
+  two equal 8 ohm in parallel: 4.0 ohm; 10 and 1000 ohm in parallel: 9.90 ohm
+E. Internal resistance: 12.6 V open, 12.0 V at 20 A
+  r = 0.030 ohm, dead-short current = 420 A, short power 5292 W
+  example of a large healthy battery, r = 0.006 ohm: 2100 A
+F. Kirchhoff: two batteries in parallel on a 1.0 ohm load
+  node V = 12.254 V, I1 = 17.32 A, I2 = -5.07 A, load = 12.25 A, check I1+I2 = 12.25 A
+  load removed: circulating current 8.57 A from the fuller battery into the other, heat 5.1 W
+  loop check 1: E1 - I1 r1 - IL RL = 0.0000; loop 2: E2 - I2 r2 - IL RL = 0.0000
+G. Energy
+  100 Ah x 12 V = 1200 Wh = 4.32 MJ; 6 W x 4 h = 24 Wh; 1 kWh = 3600000 J
+  300 Wh a day from 12 V = 25 Ah a day
+H. Alternating current
+  120 V r.m.s. -> peak 169.7 V, peak-to-peak 339 V
+  230 V r.m.s. -> peak 325.3 V, peak-to-peak 651 V
+  240 V r.m.s. -> peak 339.4 V, peak-to-peak 679 V
+  50 Hz: period 20.00 ms
+  60 Hz: period 16.67 ms
+  2 poles at 3600 rev/min: f = 60.0 Hz
+  4 poles at 1800 rev/min: f = 60.0 Hz
+  4 poles at 1500 rev/min: f = 50.0 Hz
+  6 poles at 1000 rev/min: f = 50.0 Hz
+  12 poles at 500 rev/min: f = 50.0 Hz
+  4-pole machine meant for 60 Hz turning at 1650 rev/min: 55.0 Hz
+I. Reactance
+  50 Hz: X_L of 0.1 H = 31.4 ohm; X_C of 100 uF = 31.8 ohm
+  60 Hz: X_L of 0.1 H = 37.7 ohm; X_C of 100 uF = 26.5 ohm
+  coil 30 ohm + 0.1 H at 60 Hz: Z = 48.2 ohm, on 120 V I = 2.49 A, pf = 0.623, angle 51.5 deg; on 120 V d.c. I = 4.0 A
+J. Power factor: motor 240 V, 8.0 A, 1,340 W, 60 Hz
+  S = 1920 VA, pf = 0.698, angle 45.7 deg, Q = 1375 var
+  to reach pf 0.95: Q wanted 440 var, capacitor 935 var, C = 43 uF, new current 5.88 A
+  line heat falls to 54 % of before
+  same capacitor at 50 Hz, 240 V gives 779 var
+K. Three-phase
+  phase 120 V -> line 208 V
+  phase 230 V -> line 398 V
+  phase 240 V -> line 416 V
+  phase 277 V -> line 480 V
+  phase 347 V -> line 601 V
+  400 V line, 10 A, pf 0.8: P = 5543 W; same power single-phase 230 V pf 0.8: I = 30.1 A
+L. Capacitor stored charge
+  470 uF at 340 V: energy 27.2 J; 10 kohm bleed: tau = 4.7 s, below 50 V after 9.0 s, below 5 V after 19.8 s, 5 tau = 23.5 s
+  resistor peak power 11.6 W, peak current 34 mA
+  0.1 F at 48 V: 115 J; through 100 ohm tau = 10 s, 5 tau = 50 s, peak 23 W
+M. Shock duration example read from the source: 100 mA x 3 s and 900 mA x 0.03 s (no arithmetic)
+N. CPR: 2 in = 5.1 cm; 30 compressions at 100-120 a minute take 15 to 18 s
