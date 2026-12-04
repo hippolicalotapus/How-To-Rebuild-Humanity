@@ -1,0 +1,69 @@
+1. Distance to the sea horizon, geometric: d = sqrt(2 R h)
+   factor = 3.570 km per sqrt(metre)
+   eye   0.5 m ->    2.5 km
+   eye   1.6 m ->    4.5 km
+   eye     3 m ->    6.2 km
+   eye     5 m ->    8.0 km
+   eye    10 m ->   11.3 km
+   eye    20 m ->   16.0 km
+   eye    30 m ->   19.6 km
+   eye    50 m ->   25.2 km
+   eye   100 m ->   35.7 km
+   eye   200 m ->   50.5 km
+   object of height H just visible from eye height h: d = factor*(sqrt(h)+sqrt(H))
+   eye 1.6 m, top 10 m ->   15.8 km
+   eye 1.6 m, top 50 m ->   29.8 km
+   eye 1.6 m, top 200 m ->   55.0 km
+   eye 10 m, top 50 m ->   36.5 km
+   eye 10 m, top 200 m ->   61.8 km
+   eye 30 m, top 200 m ->   70.0 km
+2. Eye-height levelling against the sea horizon: dip of the horizon
+   eye 1.4 m: dip 0.663 mrad = 2.28 arcmin; low by 7 mm at 10 m; low by 13 mm at 20 m; low by 33 mm at 50 m
+   eye 1.5 m: dip 0.686 mrad = 2.36 arcmin; low by 7 mm at 10 m; low by 14 mm at 20 m; low by 34 mm at 50 m
+   eye 1.6 m: dip 0.709 mrad = 2.44 arcmin; low by 7 mm at 10 m; low by 14 mm at 20 m; low by 35 mm at 50 m
+   eye 1.7 m: dip 0.731 mrad = 2.51 arcmin; low by 7 mm at 10 m; low by 15 mm at 20 m; low by 37 mm at 50 m
+3. Worked levelling example: eye height 1.55 m
+   low-water edge to fresh weed line: 2 eye-heights + 0.60 m = 3.70 m; running total 3.70 m
+   fresh weed line to old dry wrack: 0 eye-heights + 0.90 m = 0.90 m; running total 4.60 m
+   old wrack to storm debris and log line: 1 eye-heights + 0.35 m = 1.90 m; running total 6.50 m
+   first-night line at least 3 m above storm debris: 9.50 m above the low-water edge seen
+4. Daily lag of high water from two log entries
+   14:10 day 0 and 16:38 day 3: 148 min in 3 days = 49.3 min per day
+   expected from the Moon: lunar day 24.841 h, lag 50.5 min per day, high waters 745.2 min apart = 12 h 25.2 min
+5. Worked log example: range and mid level
+   HW 3.9 LW 0.9 range 3.0 mid 2.40
+   HW 4.1 LW 0.7 range 3.4 mid 2.40
+   HW 4.3 LW 0.5 range 3.8 mid 2.40
+   HW 4.4 LW 0.5 range 3.9 mid 2.45
+6. Swell: deep-water wave length, speed and travel per day
+   period  4 s: length    25 m, crest speed   6.2 m/s (  22 km/h), energy speed   11 km/h =   270 km per day
+   period  6 s: length    56 m, crest speed   9.4 m/s (  34 km/h), energy speed   17 km/h =   405 km per day
+   period  8 s: length   100 m, crest speed  12.5 m/s (  45 km/h), energy speed   22 km/h =   540 km per day
+   period 10 s: length   156 m, crest speed  15.6 m/s (  56 km/h), energy speed   28 km/h =   674 km per day
+   period 12 s: length   225 m, crest speed  18.7 m/s (  67 km/h), energy speed   34 km/h =   809 km per day
+   period 14 s: length   306 m, crest speed  21.9 m/s (  79 km/h), energy speed   39 km/h =   944 km per day
+   period 16 s: length   400 m, crest speed  25.0 m/s (  90 km/h), energy speed   45 km/h =  1079 km per day
+   period 20 s: length   625 m, crest speed  31.2 m/s ( 112 km/h), energy speed   56 km/h =  1349 km per day
+   counting example: 11 crests in 2 min 10 s -> period 13.0 s
+7. Tsunami and shallow-water wave speed c = sqrt(g d)
+   depth 4000 m: 198.1 m/s =  713 km/h
+   depth 1000 m:  99.0 m/s =  357 km/h
+   depth  100 m:  31.3 m/s =  113 km/h
+   depth   10 m:   9.9 m/s =   36 km/h
+   source 20 km away in 4000 m water:     2 min
+   source 100 km away in 4000 m water:     8 min
+   source 500 km away in 4000 m water:    42 min
+   source 2000 km away in 4000 m water:   168 min
+8. Fresh-water lens (D2, USGS 1:40): z = 40 h
+   water table 0.1 m above mean sea level -> up to 4 m of fresh water below sea level
+   water table 0.2 m above mean sea level -> up to 8 m of fresh water below sea level
+   water table 0.4 m above mean sea level -> up to 16 m of fresh water below sea level
+   water table 1.0 m above mean sea level -> up to 40 m of fresh water below sea level
+9. Pressure and sea level (D1): 1 hPa = 0.99 cm
+   1000 hPa: +0.13 m
+   980 hPa: +0.33 m
+   960 hPa: +0.53 m
+10. Beach walking window, simple rule: pass a headland only in the 2 h before low water
+    (planning rule stated in the text, no arithmetic)
+11. Sea water needed to make water taste salty (D2): 250 mg/L chloride / 19350 = 1.29 %
+    in a 10 L bucket: 129 mL
