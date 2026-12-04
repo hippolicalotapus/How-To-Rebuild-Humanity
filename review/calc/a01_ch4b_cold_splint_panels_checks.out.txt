@@ -1,0 +1,187 @@
+
+T1 Body heat storage and rewarming rate: dT/dt = (P_net)/(m c)  [c range SRC; m ASSUMED 70 kg]
+  c = 2.98 kJ/kg/K -> body heat capacity 208.6 kJ/K = 57.9 Wh/K
+  c = 3.47 kJ/kg/K -> body heat capacity 242.9 kJ/K = 67.5 Wh/K
+  [ok] capacity at 3.47: got 242.9, expected 242.9
+  [ok] capacity at 2.98: got 208.6, expected 208.6
+  net heat gain W | rate degC/h (c=3.47) | rate degC/h (c=2.98) | hours to raise 3 K (3.47) | (2.98)
+      10 |   0.15 |   0.17 |  20.2 |  17.4
+      20 |   0.30 |   0.35 |  10.1 |   8.7
+      40 |   0.59 |   0.69 |   5.1 |   4.3
+      60 |   0.89 |   1.04 |   3.4 |   2.9
+      80 |   1.19 |   1.38 |   2.5 |   2.2
+     100 |   1.48 |   1.73 |   2.0 |   1.7
+  [ok] 40 W -> degC/h at 3.47: got 0.59284, expected 0.5929
+  [ok] energy to raise 70 kg by 3 K at 3.47 (kJ): got 728.7, expected 728.7
+  [ok] same, in Wh: got 202.42, expected 202.4
+  [ok] percent difference of c values: got 14.121, expected 14.12
+  Rate spread from the two constants is the same 16 percent (3.47/2.98 = 1.164).
+  [ok] ratio of the two constants: got 1.1644, expected 1.1644
+
+T2 Warm bottles: usable heat per litre and body temperature gained
+  fill degC | usable kJ per L down to skin 35 | bottles (1 L) per 1 degC of body (c=3.47)
+       40 |     20.9 |   11.6
+       45 |     41.9 |    5.8
+       50 |     62.8 |    3.9
+       55 |     83.7 |    2.9
+  [ok] 1 L at 45 degC down to 35 (kJ): got 41.86, expected 41.86
+  [ok] 4 L at 45 degC -> body degC (c=3.47): got 0.68934, expected 0.6893
+  [ok] 4 L at 45 degC -> body degC (c=2.98): got 0.80268, expected 0.8026
+  heat to bring 4 L from 5 to 45 degC: 669.8 kJ
+  [ok] heat 4 L 5->45 (kJ): got 669.76, expected 669.8
+  wood eff 0.10: 447 g dry wood
+  wood eff 0.15: 298 g dry wood
+  wood eff 0.25: 179 g dry wood
+  [ok] wood g at 15 percent: got 297.67, expected 297.7
+  bottle at 45 degC fully giving its usable heat over 2 h: 5.8 W
+  [ok] bottle W over 2 h: got 5.8139, expected 5.814
+
+T3 Insulation needed to hold a resting casualty in balance: R = A (Tskin - Ta)/P ; 1 clo = 0.155 m2K/W
+  Ta degC | P=60 W (hypothermic, ASSUMED) | P=80 W (resting) | P=120 W | R in clo
+      10 |  0.69 m2K/W =   4.5 clo |  0.52 m2K/W =   3.3 clo |  0.34 m2K/W =   2.2 clo
+       5 |  0.84 m2K/W =   5.4 clo |  0.63 m2K/W =   4.1 clo |  0.42 m2K/W =   2.7 clo
+       0 |  0.99 m2K/W =   6.4 clo |  0.74 m2K/W =   4.8 clo |  0.49 m2K/W =   3.2 clo
+     -10 |  1.29 m2K/W =   8.3 clo |  0.97 m2K/W =   6.2 clo |  0.65 m2K/W =   4.2 clo
+     -20 |  1.59 m2K/W =  10.3 clo |  1.19 m2K/W =   7.7 clo |  0.80 m2K/W =   5.1 clo
+     -30 |  1.89 m2K/W =  12.2 clo |  1.42 m2K/W =   9.1 clo |  0.95 m2K/W =   6.1 clo
+  [ok] R at -20 C, 80 W: got 1.1925, expected 1.1925
+  [ok] clo at -20 C, 80 W: got 7.6935, expected 7.69
+  [ok] R at +5 C, 60 W: got 0.84, expected 0.84
+  [ok] clo at +5, 60 W: got 5.4194, expected 5.419
+   3 clo, Ta   5: loss  108.4 W
+   3 clo, Ta -20: loss  205.2 W
+   5 clo, Ta   5: loss   65.0 W
+   5 clo, Ta -20: loss  123.1 W
+   8 clo, Ta   5: loss   40.6 W
+   8 clo, Ta -20: loss   76.9 W
+  10 clo, Ta   5: loss   32.5 W
+  10 clo, Ta -20: loss   61.5 W
+  [ok] loss 5 clo, -20 C: got 123.1, expected 123.1
+  [ok] loss 8 clo, +5 C: got 40.645, expected 40.6
+
+T4 Time to lose 3 K of mean body temperature vs net loss; 1-10-1 is SRC (csbc.ca excerpt) with caveat (coldwatersafety.org)
+  net loss W | min to lose 3 K (c=3.47) | (c=2.98)
+        50 |  242.9 |  208.6
+       100 |  121.5 |  104.3
+       200 |   60.7 |   52.1
+       400 |   30.4 |   26.1
+       800 |   15.2 |   13.0
+  [ok] 200 W -> minutes for 3 K, c=3.47: got 60.725, expected 60.7
+  [ok] 800 W -> minutes for 3 K, c=2.98: got 13.037, expected 13.04
+
+T5 Frostbite rapid-rewarm bath: heat absorbed by a thawing foot and bath temperature drop. SRC: WMS 37-39 degC, about 30 min
+  one foot: sensible 132.0 kJ + latent 108.5 kJ = 240.6 kJ
+  [ok] sensible kJ: got 132, expected 132
+  [ok] latent kJ: got 108.55, expected 108.55
+  [ok] foot total kJ: got 240.55, expected 240.55
+  bath litres | drop for 1 foot (K) | drop for 2 feet (K) | drop for hand (0.45 kg) (K)
+  [ok] hand total kJ: got 108.25, expected 108.2
+         5 |  11.5 |  23.0 |   5.2
+        10 |   5.7 |  11.5 |   2.6
+        15 |   3.8 |   7.7 |   1.7
+        20 |   2.9 |   5.7 |   1.3
+        30 |   1.9 |   3.8 |   0.9
+  [ok] 10 L, one foot, K drop: got 5.7465, expected 5.747
+  [ok] 20 L, two feet, K drop: got 5.7465, expected 5.747
+  surface loss at bath 38.0 degC, room 5.0 degC: 82.5 W
+  surface loss at bath 34.0 degC, room 5.0 degC: 72.5 W
+  [ok] bucket loss at 38 degC: got 82.5, expected 82.5
+  30 min of surface loss from 10 L: 148 kJ -> 3.5 K
+  [ok] surface drop 10 L over 30 min: got 3.5475, expected 3.543
+  10 L, one foot, 30 min: total drop without top-up 9.3 K (38.5 -> 29.2)
+  10 L bath at 33 degC topped to 38.5 with 60 degC water: remove then add 2.04 L
+  [ok] topup litres: got 2.037, expected 2.037
+  [ok] mix balance: got 38.5, expected 38.5
+  heat 20 L 5->40 degC: 2930 kJ; at 2 kW to the water: 24.4 min; wood at 15 percent: 1302 g
+  [ok] heat 20 L kJ: got 2930.2, expected 2930.2
+  [ok] minutes at 2 kW: got 24.418, expected 24.42
+  mixing 100 degC and 5 degC water to 38.5: hot fraction 0.353 -> 7.1 L hot in 20 L
+  [ok] hot fraction: got 0.35263, expected 0.3526
+
+T6 Check interval vs the original's frostbite clock (ORIG Vol01 Ch2 s1.3; interval rule tau <= t_low/2 ASSUMED)
+  WC -10 to -27: low risk; glance every 30 min
+  WC -28 to -39: earliest 10 min -> check at least every 5 min (or work in pairs facing each other); original says 15-30 min: NOT ENOUGH
+  WC -40 to -47: earliest 5 min -> check at least every 2.5 min (or work in pairs facing each other); original says 15-30 min: NOT ENOUGH
+  WC -48 to -54: earliest 2 min -> check at least every 1 min (or work in pairs facing each other); original says 15-30 min: NOT ENOUGH
+  WC -55 and colder: earliest under 2 min -> no safe check interval exists; cover every patch of skin or stay in
+  [ok] interval at WC -28..-39: got 5, expected 5
+  [ok] interval at WC -40..-47: got 2.5, expected 2.5
+
+T7 Heat stroke cooling: energy and time from 41 to 38.5 degC. Rates SRC (naemsp.org excerpt): min 0.15, practical 0.22, ideal 0.35 degC/min
+  c=2.98: Q = 522 kJ = 145 Wh
+  c=3.47: Q = 607 kJ = 169 Wh
+  [ok] Q at 3.47: got 607.25, expected 607.25
+  [ok] Q at 2.98: got 521.5, expected 521.5
+  rate 0.35 degC/min (ideal immersion):   7.1 min; equivalent power 1417 W (c=3.47)
+  rate 0.22 degC/min (practical immersion):  11.4 min; equivalent power 891 W (c=3.47)
+  rate 0.15 degC/min (minimum acceptable):  16.7 min; equivalent power 607 W (c=3.47)
+  [ok] minutes at 0.15: got 16.667, expected 16.67
+  [ok] minutes at 0.22: got 11.364, expected 11.36
+  [ok] minutes at 0.35: got 7.1429, expected 7.143
+  [ok] power at 0.22 degC/min: got 890.63, expected 890.6
+  evaporative cooling over 30 min: heat to remove 877 kJ -> 0.36 kg water must EVAPORATE (not drip), mean removal 487 W
+  evaporative cooling over 60 min: heat to remove 1147 kJ -> 0.47 kg water must EVAPORATE (not drip), mean removal 319 W
+  [ok] water to evaporate, 30 min: got 0.36101, expected 0.361
+  tub of 150 L absorbs 607 kJ: rise 0.97 K (stays cold)
+  [ok] tub rise: got 0.96711, expected 0.9672
+  ice to absorb 607 kJ (334 kJ/kg): 1.82 kg
+  [ok] ice kg: got 1.8181, expected 1.818
+
+T8 Splint lengths by body height (Drillis-Contini style segment fractions of height H; REC, not re-read)
+  H (m) | forearm | upper arm | knee-to-ankle | thigh | outer leg splint (armpit ~0.72H to ankle) | inner leg (groin 0.47H to ankle)
+   1.00 |  14.6 |  18.6 |  24.6 |  24.5 |  68.1 |  43.1 cm
+   1.20 |  17.5 |  22.3 |  29.5 |  29.4 |  81.7 |  51.7 cm
+   1.50 |  21.9 |  27.9 |  36.9 |  36.8 | 102.1 |  64.6 cm
+   1.70 |  24.8 |  31.6 |  41.8 |  41.6 | 115.8 |  73.3 cm
+   1.85 |  27.0 |  34.4 |  45.5 |  45.3 | 126.0 |  79.7 cm
+  [ok] thigh 1.70 m (cm): got 41.65, expected 41.65
+  [ok] outer splint 1.70 (cm): got 115.77, expected 115.8
+  [ok] inner splint 1.70 (cm): got 73.27, expected 73.3
+  [ok] knee-ankle 1.70 (cm): got 41.82, expected 41.8
+  [ok] hip-to-knee fractions consistent (hip-knee vs thigh frac): got 0.245, expected 0.245
+
+T9 Splint stiffness. Board load check and folded-trough second moment of area. E and strengths REC/ASSUMED
+  board 89x19 mm, span 1.0 m, load 15.0 kg: M 18.39 N m, Z 5.355e-06 m3, stress 3.43 MPa, margin to 40 MPa 11.6, deflection 4.18 mm
+  [ok] M: got 18.394, expected 18.39
+  [ok] Z: got 5.3548e-06, expected 5.355e-06
+  [ok] stress MPa: got 3.435, expected 3.434
+  [ok] I: got 5.0871e-08, expected 5.087e-08
+  [ok] deflection mm: got 4.1849, expected 4.18
+  flat card 140 mm wide: I 3.150e-10 m4 ; trough (60 mm floor, 2 x 40 mm walls): I 7.968e-08 m4 ; ratio 253
+  [ok] flat I: got 3.15e-10, expected 3.15e-10
+  [ok] trough centroid y (m): got 0.013786, expected 0.013786
+  trough EI 39.84 N m2 vs flat EI 0.158 N m2
+  midspan 20 N on 0.45 m: flat deflects 241 mm, trough 1.0 mm
+  [ok] flat deflection mm: got 241.07, expected 241.1
+  [ok] deflection ratio equals I ratio: got 252.95, expected 252.95
+
+T10 Reassessment schedule for a splinted or tourniquetted casualty: checks per 24 h and watcher minutes
+  q15 for 1 h, q30 for next 3 h, hourly to 24 h: 30 checks; at 3 min each = 90 min = 1.5 h of watcher time per casualty
+  [ok] checks: got 30, expected 30
+  [ok] watcher hours at 3 min each: got 1.5, expected 1.5
+  1 casualties: 1.5 watcher-hours per 24 h
+  4 casualties: 6.0 watcher-hours per 24 h
+  10 casualties: 15.0 watcher-hours per 24 h
+
+T11 Pendulum metronome. Beat on both extremes: beat interval = T/2. L = g T^2/(4 pi^2). g=9.81 (Alberta about 9.81, REC)
+  rate /min | beat s | period T s | length L cm
+       100 | 0.600 | 1.200 |   35.8
+       110 | 0.545 | 1.091 |   29.6
+       120 | 0.500 | 1.000 |   24.8
+  [ok] L at 110/min (cm): got 29.572, expected 29.57
+  [ok] L at 100/min (cm): got 35.783, expected 35.78
+  [ok] L at 120/min (cm): got 24.849, expected 24.85
+  +1 cm of string: rate 110.0 -> 108.2 per min
+  [ok] rate shift for +1 cm (per min): got 1.8142, expected 1.819
+  compressions per 2-min shift at 110/min, no pauses: 220
+  [ok] pushes per 2 min: got 220, expected 220
+  rescue breaths, 1 breath per 5-6 s: 10-12 per min
+  [ok] breaths per min at 6 s: got 10, expected 10
+
+T12 Afterdrop-safe handling budget: time to cut off wet clothes and wrap while exposed (ASSUMED loss rates)
+  extra loss 250 W for 3 min: 45 kJ = 0.19 K of body temperature
+  extra loss 250 W for 6 min: 90 kJ = 0.37 K of body temperature
+  extra loss 500 W for 3 min: 90 kJ = 0.37 K of body temperature
+  [ok] 250 W for 3 min -> K: got 0.18526, expected 0.1853
+
+68 checks, 0 fail

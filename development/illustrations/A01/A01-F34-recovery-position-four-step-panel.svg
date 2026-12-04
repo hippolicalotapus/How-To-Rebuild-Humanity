@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="302.4pt" viewBox="0 0 864 302.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T02:05:49.525214</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 302.4 
+L 864 302.4 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 112.05 101.892238 
+C 116.411833 101.892238 120.595604 99.870434 123.679886 96.272105 
+C 126.764168 92.673777 128.497143 87.79271 128.497143 82.703905 
+C 128.497143 77.615099 126.764168 72.734033 123.679886 69.135704 
+C 120.595604 65.537375 116.411833 63.515571 112.05 63.515571 
+C 107.688167 63.515571 103.504396 65.537375 100.420114 69.135704 
+C 97.335832 72.734033 95.602857 77.615099 95.602857 82.703905 
+C 95.602857 87.79271 97.335832 92.673777 100.420114 96.272105 
+C 103.504396 99.870434 107.688167 101.892238 112.05 101.892238 
+z
+" clip-path="url(#pd8d2894be3)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 112.05 164.939619 
+L 112.05 101.892238 
+" clip-path="url(#pd8d2894be3)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 101.085238 164.939619 
+L 123.014762 164.939619 
+" clip-path="url(#pd8d2894be3)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 103.826429 164.939619 
+L 98.344048 269.104857 
+" clip-path="url(#pd8d2894be3)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 120.273571 164.939619 
+L 125.755952 269.104857 
+" clip-path="url(#pd8d2894be3)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 109.30881 110.11581 
+L 32.555476 110.11581 
+" clip-path="url(#pd8d2894be3)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 32.555476 110.11581 
+L 32.555476 79.962714 
+" clip-path="url(#pd8d2894be3)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 114.79119 110.11581 
+L 153.167857 143.010095 
+" clip-path="url(#pd8d2894be3)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 6.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="24.331905" y="280.069619" transform="rotate(-0 24.331905 280.069619)">casualty on back; rescuer on the left</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 84.638095 85.819608 
+Q 84.638095 96.408192 84.638095 106.996777 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 82.638095 89.819608 
+L 84.638095 85.819608 
+L 86.638095 89.819608 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+    <path d="M 86.638095 102.996777 
+L 84.638095 106.996777 
+L 82.638095 102.996777 
+" style="fill: none; stroke: #000000; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="90.120476" y="93.668667" transform="rotate(-0 90.120476 93.668667)">90</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(42.834102 39.089676)">1  Kneel beside. Near arm out at</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(68.115625 49.292)">90 degrees, palm up</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_4">
+    <path d="M 325.35 101.892238 
+C 329.711833 101.892238 333.895604 99.870434 336.979886 96.272105 
+C 340.064168 92.673777 341.797143 87.79271 341.797143 82.703905 
+C 341.797143 77.615099 340.064168 72.734033 336.979886 69.135704 
+C 333.895604 65.537375 329.711833 63.515571 325.35 63.515571 
+C 320.988167 63.515571 316.804396 65.537375 313.720114 69.135704 
+C 310.635832 72.734033 308.902857 77.615099 308.902857 82.703905 
+C 308.902857 87.79271 310.635832 92.673777 313.720114 96.272105 
+C 316.804396 99.870434 320.988167 101.892238 325.35 101.892238 
+z
+" clip-path="url(#p5227eeb93f)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 325.35 164.939619 
+L 325.35 101.892238 
+" clip-path="url(#p5227eeb93f)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 314.385238 164.939619 
+L 336.314762 164.939619 
+" clip-path="url(#p5227eeb93f)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 317.126429 164.939619 
+L 311.644048 269.104857 
+" clip-path="url(#p5227eeb93f)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 333.573571 164.939619 
+L 339.055952 269.104857 
+" clip-path="url(#p5227eeb93f)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 322.60881 110.11581 
+L 270.52619 90.927476 
+" clip-path="url(#p5227eeb93f)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 328.09119 110.11581 
+L 350.020714 143.010095 
+" clip-path="url(#p5227eeb93f)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 6.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="237.631905" y="280.069619" transform="rotate(-0 237.631905 280.069619)">casualty on back; rescuer on the left</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="330.832381" y="60.774381" transform="rotate(-0 330.832381 60.774381)">hand under cheek</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(274.488789 39.089676)">2  Far arm across chest;</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(255.667266 49.292)">back of hand against near cheek</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_5">
+    <path d="M 538.65 101.892238 
+C 543.011833 101.892238 547.195604 99.870434 550.279886 96.272105 
+C 553.364168 92.673777 555.097143 87.79271 555.097143 82.703905 
+C 555.097143 77.615099 553.364168 72.734033 550.279886 69.135704 
+C 547.195604 65.537375 543.011833 63.515571 538.65 63.515571 
+C 534.288167 63.515571 530.104396 65.537375 527.020114 69.135704 
+C 523.935832 72.734033 522.202857 77.615099 522.202857 82.703905 
+C 522.202857 87.79271 523.935832 92.673777 527.020114 96.272105 
+C 530.104396 99.870434 534.288167 101.892238 538.65 101.892238 
+z
+" clip-path="url(#pacbc45052b)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 538.65 164.939619 
+L 538.65 101.892238 
+" clip-path="url(#pacbc45052b)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 527.685238 164.939619 
+L 549.614762 164.939619 
+" clip-path="url(#pacbc45052b)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 530.426429 164.939619 
+L 524.944048 269.104857 
+" clip-path="url(#pacbc45052b)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 546.873571 164.939619 
+L 552.355952 269.104857 
+" clip-path="url(#pacbc45052b)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 535.90881 110.11581 
+L 483.82619 90.927476 
+" clip-path="url(#pacbc45052b)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 552.355952 164.939619 
+L 577.026667 203.316286 
+L 577.026667 269.104857 
+" clip-path="url(#pacbc45052b)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 6.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="450.931905" y="280.069619" transform="rotate(-0 450.931905 280.069619)">casualty on back; rescuer on the left</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="566.061905" y="175.904381" transform="rotate(-0 566.061905 175.904381)">knee up</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(487.566328 39.089676)">3  Far knee up, foot flat;</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(494.991875 49.292)">hold hand AND knee</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_6">
+    <path d="M 694.385 167.68081 
+C 698.746833 167.68081 702.930604 165.947835 706.014886 162.863553 
+C 709.099168 159.779271 710.832143 155.5955 710.832143 151.233667 
+C 710.832143 146.871833 709.099168 142.688062 706.014886 139.60378 
+C 702.930604 136.519499 698.746833 134.786524 694.385 134.786524 
+C 690.023167 134.786524 685.839396 136.519499 682.755114 139.60378 
+C 679.670832 142.688062 677.937857 146.871833 677.937857 151.233667 
+C 677.937857 155.5955 679.670832 159.779271 682.755114 162.863553 
+C 685.839396 165.947835 690.023167 167.68081 694.385 167.68081 
+z
+" clip-path="url(#pa692e3e82b)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 710.832143 162.198429 
+L 784.844286 162.198429 
+" clip-path="url(#pa692e3e82b)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 784.844286 162.198429 
+L 828.703333 129.304143 
+L 828.703333 79.962714 
+" clip-path="url(#pa692e3e82b)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 784.844286 162.198429 
+L 817.738571 222.504619 
+" clip-path="url(#pa692e3e82b)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 724.538095 162.198429 
+L 688.902619 195.092714 
+L 697.12619 167.68081 
+" clip-path="url(#pa692e3e82b)" style="fill: none; stroke: #000000; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'" transform="translate(754.69119 68.219473)">top knee ~90 deg,</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'" transform="translate(754.69119 77.221524)">resting on floor</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'" transform="translate(658.749524 106.59614)">head tilted back,</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'" transform="translate(658.749524 115.59819)">mouth lowest</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="658.749524" y="277.328429" transform="rotate(-0 658.749524 277.328429)">recheck breathing every minute</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(675.861719 39.089676)">4  Roll toward you. Top knee 90 deg</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'" transform="translate(674.30582 49.292)">to the floor, head back, mouth down</text>
+   </g>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="432" y="13.266516" transform="rotate(-0 432 13.266516)">A01-F34  Recovery position, four steps (schematic panel; original Vol 1 Ch4 s6.2). Not for suspected spine injury: log-roll with helpers</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 6.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="8.64" y="300.888" transform="rotate(-0 8.64 300.888)">Draft schematic, not to scale; not print-proofed; not clinician-checked. Hand-drawn style by script review/calc/a01_ch4b_make_figures.py</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd8d2894be3">
+   <rect x="16.108333" y="55.292" width="191.883333" height="230.26"/>
+  </clipPath>
+  <clipPath id="p5227eeb93f">
+   <rect x="229.408333" y="55.292" width="191.883333" height="230.26"/>
+  </clipPath>
+  <clipPath id="pacbc45052b">
+   <rect x="442.708333" y="55.292" width="191.883333" height="230.26"/>
+  </clipPath>
+  <clipPath id="pa692e3e82b">
+   <rect x="656.008333" y="55.292" width="191.883333" height="230.26"/>
+  </clipPath>
+ </defs>
+</svg>
