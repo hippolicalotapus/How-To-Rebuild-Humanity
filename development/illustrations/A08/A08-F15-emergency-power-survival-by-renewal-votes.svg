@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#000">
+<rect width="760" height="520" fill="#fff"/>
+<text x="380.0" y="24" text-anchor="middle" font-size="16" font-weight="bold">Figure A08-F15. How long emergency power lasts if each renewal vote must pass</text>
+<text x="380.0" y="43" text-anchor="middle" font-size="12">Chance power is still in force after r weekly renewals = p^r (independent votes assumed). Day = 7 x (r + 1).</text>
+<line x1="90" y1="440.0" x2="720" y2="440.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="444.0" text-anchor="end">0%</text>
+<line x1="90" y1="368.0" x2="720" y2="368.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="372.0" text-anchor="end">20%</text>
+<line x1="90" y1="296.0" x2="720" y2="296.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="300.0" text-anchor="end">40%</text>
+<line x1="90" y1="224.0" x2="720" y2="224.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="228.0" text-anchor="end">60%</text>
+<line x1="90" y1="152.0" x2="720" y2="152.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="156.0" text-anchor="end">80%</text>
+<line x1="90" y1="80.0" x2="720" y2="80.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="84.0" text-anchor="end">100%</text>
+<text x="90.0" y="458" text-anchor="middle">0</text>
+<text x="186.9" y="458" text-anchor="middle">4</text>
+<text x="283.8" y="458" text-anchor="middle">8</text>
+<text x="380.8" y="458" text-anchor="middle">12</text>
+<text x="477.7" y="458" text-anchor="middle">16</text>
+<text x="574.6" y="458" text-anchor="middle">20</text>
+<text x="671.5" y="458" text-anchor="middle">24</text>
+<line x1="90" y1="80" x2="90" y2="440" stroke="#000" stroke-width="1.5"/><line x1="90" y1="440" x2="720" y2="440" stroke="#000" stroke-width="1.5"/>
+<polyline points="90.0,80.0 114.2,224.0 138.5,310.4 162.7,362.2 186.9,393.3 211.2,412.0 235.4,423.2 259.6,429.9 283.8,434.0 308.1,436.4 332.3,437.8 356.5,438.7 380.8,439.2 405.0,439.5 429.2,439.7 453.5,439.8 477.7,439.9 501.9,439.9 526.2,440.0 550.4,440.0 574.6,440.0 598.8,440.0 623.1,440.0 647.3,440.0 671.5,440.0 695.8,440.0 720.0,440.0" fill="none" stroke="#000" stroke-width="2.5"/>
+<polyline points="90.0,80.0 114.2,152.0 138.5,209.6 162.7,255.7 186.9,292.5 211.2,322.0 235.4,345.6 259.6,364.5 283.8,379.6 308.1,391.7 332.3,401.3 356.5,409.1 380.8,415.3 405.0,420.2 429.2,424.2 453.5,427.3 477.7,429.9 501.9,431.9 526.2,433.5 550.4,434.8 574.6,435.8 598.8,436.7 623.1,437.3 647.3,437.9 671.5,438.3 695.8,438.6 720.0,438.9" fill="none" stroke="#000" stroke-width="2.5" stroke-dasharray="9 5"/>
+<polyline points="90.0,80.0 114.2,116.0 138.5,148.4 162.7,177.6 186.9,203.8 211.2,227.4 235.4,248.7 259.6,267.8 283.8,285.0 308.1,300.5 332.3,314.5 356.5,327.0 380.8,338.3 405.0,348.5 429.2,357.6 453.5,365.9 477.7,373.3 501.9,380.0 526.2,386.0 550.4,391.4 574.6,396.2 598.8,400.6 623.1,404.5 647.3,408.1 671.5,411.3 695.8,414.2 720.0,416.7" fill="none" stroke="#000" stroke-width="2.5" stroke-dasharray="2 4"/>
+<line x1="405.0" y1="116.0" x2="465.5769230769231" y2="116.0" stroke="#000" stroke-width="2.5"/>
+<text x="477.6923076923077" y="120.0" font-size="12" font-weight="bold">p = 0.6 that each renewal vote passes</text>
+<line x1="405.0" y1="136.0" x2="465.5769230769231" y2="136.0" stroke="#000" stroke-width="2.5" stroke-dasharray="9 5"/>
+<text x="477.6923076923077" y="140.0" font-size="12" font-weight="bold">p = 0.8 that each renewal vote passes</text>
+<line x1="405.0" y1="156.0" x2="465.5769230769231" y2="156.0" stroke="#000" stroke-width="2.5" stroke-dasharray="2 4"/>
+<text x="477.6923076923077" y="160.0" font-size="12" font-weight="bold">p = 0.9 that each renewal vote passes</text>
+<line x1="380.8" y1="80" x2="380.8" y2="440" stroke="#000" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="376.7692307692308" y="92" text-anchor="end" font-size="11" stroke="#fff" stroke-width="3" paint-order="stroke">90 days</text>
+<line x1="695.8" y1="80" x2="695.8" y2="440" stroke="#000" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="691.7692307692307" y="92" text-anchor="end" font-size="11" stroke="#fff" stroke-width="3" paint-order="stroke">six months (Rome)</text>
+<text x="405.0" y="482" text-anchor="middle">Renewal votes passed so far (r)</text>
+<text transform="translate(22 260.0) rotate(-90)" text-anchor="middle">Chance power is still in force</text>
+<text x="720" y="241.99999999999997" text-anchor="end" font-size="11" stroke="#fff" stroke-width="3" paint-order="stroke">p^25 at p = 0.9 is still 7%:</text>
+<text x="720" y="257.0" text-anchor="end" font-size="11" stroke="#fff" stroke-width="3" paint-order="stroke">a keen majority can extend power for ever.</text>
+</svg>

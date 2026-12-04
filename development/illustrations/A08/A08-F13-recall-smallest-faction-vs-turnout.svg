@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#000">
+<rect width="760" height="520" fill="#fff"/>
+<text x="380.0" y="24" text-anchor="middle" font-size="16" font-weight="bold">Figure A08-F13. Smallest faction that can force a recall</text>
+<text x="380.0" y="43" text-anchor="middle" font-size="12">Faction attends in full; everyone else attends at rate a. Removal needs yes votes of the stated share of votes cast.</text>
+<line x1="90" y1="440.0" x2="720" y2="440.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="444.0" text-anchor="end">0%</text>
+<line x1="90" y1="368.0" x2="720" y2="368.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="372.0" text-anchor="end">20%</text>
+<line x1="90" y1="296.0" x2="720" y2="296.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="300.0" text-anchor="end">40%</text>
+<line x1="90" y1="224.0" x2="720" y2="224.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="228.0" text-anchor="end">60%</text>
+<line x1="90" y1="152.0" x2="720" y2="152.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="156.0" text-anchor="end">80%</text>
+<line x1="90" y1="80.0" x2="720" y2="80.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="84.0" text-anchor="end">100%</text>
+<text x="90.0" y="458" text-anchor="middle">0</text>
+<text x="247.5" y="458" text-anchor="middle">0.25</text>
+<text x="405.0" y="458" text-anchor="middle">0.5</text>
+<text x="562.5" y="458" text-anchor="middle">0.75</text>
+<text x="720.0" y="458" text-anchor="middle">1</text>
+<line x1="90" y1="80" x2="90" y2="440" stroke="#000" stroke-width="1.5"/><line x1="90" y1="440" x2="720" y2="440" stroke="#000" stroke-width="1.5"/>
+<polyline points="90.0,440.0 102.6,426.2 115.2,413.3 127.8,401.4 140.4,390.3 153.0,380.0 165.6,370.3 178.2,361.2 190.8,352.7 203.4,344.7 216.0,337.1 228.6,330.0 241.2,323.2 253.8,316.8 266.4,310.8 279.0,305.0 291.6,299.5 304.2,294.3 316.8,289.3 329.4,284.5 342.0,280.0 354.6,275.7 367.2,271.5 379.8,267.5 392.4,263.7 405.0,260.0 417.6,256.5 430.2,253.1 442.8,249.8 455.4,246.7 468.0,243.6 480.6,240.7 493.2,237.9 505.8,235.2 518.4,232.5 531.0,230.0 543.6,227.5 556.2,225.2 568.8,222.9 581.4,220.6 594.0,218.5 606.6,216.4 619.2,214.3 631.8,212.4 644.4,210.4 657.0,208.6 669.6,206.8 682.2,205.0 694.8,203.3 707.4,201.6 720.0,200.0" fill="none" stroke="#000" stroke-width="2.5"/>
+<polyline points="90.0,440.0 102.6,432.9 115.2,426.2 127.8,419.6 140.4,413.3 153.0,407.3 165.6,401.4 178.2,395.8 190.8,390.3 203.4,385.1 216.0,380.0 228.6,375.1 241.2,370.3 253.8,365.7 266.4,361.2 279.0,356.9 291.6,352.7 304.2,348.7 316.8,344.7 329.4,340.9 342.0,337.1 354.6,333.5 367.2,330.0 379.8,326.6 392.4,323.2 405.0,320.0 417.6,316.8 430.2,313.8 442.8,310.8 455.4,307.8 468.0,305.0 480.6,302.2 493.2,299.5 505.8,296.9 518.4,294.3 531.0,291.8 543.6,289.3 556.2,286.9 568.8,284.5 581.4,282.2 594.0,280.0 606.6,277.8 619.2,275.7 631.8,273.5 644.4,271.5 657.0,269.5 669.6,267.5 682.2,265.6 694.8,263.7 707.4,261.8 720.0,260.0" fill="none" stroke="#000" stroke-width="2.5" stroke-dasharray="9 5"/>
+<line x1="90" y1="296.0" x2="720" y2="296.0" stroke="#000" stroke-width="1.5" stroke-dasharray="2 4"/>
+<text x="108.9" y="105.19999999999999" text-anchor="start" font-size="11" stroke="#fff" stroke-width="3" paint-order="stroke">dotted line at 40%: proposed floor on yes votes, as a share of ALL eligible voters</text>
+<text x="108.9" y="152.0" text-anchor="start" font-size="12" font-weight="bold" stroke="#fff" stroke-width="3" paint-order="stroke">solid: 2/3 of votes cast,  f = 2a/(1+2a)</text>
+<text x="373.5" y="355.2" text-anchor="start" font-size="12" font-weight="bold" stroke="#fff" stroke-width="3" paint-order="stroke">dashed: simple majority of votes cast  f = a/(1+a)</text>
+<text x="108.9" y="130.39999999999998" text-anchor="start" font-size="11" stroke="#fff" stroke-width="3" paint-order="stroke">at a = 0.25, one voter in three suffices under 2/3-of-cast</text>
+<text x="405.0" y="482" text-anchor="middle">a = attendance rate of everyone outside the faction (0 to 1)</text>
+<text transform="translate(22 260.0) rotate(-90)" text-anchor="middle">Faction as a share of all voters</text>
+</svg>
