@@ -1,0 +1,206 @@
+== 1. TILT HAMMER
+lift h(m) | free-fall t(s) | max strokes/min (period = 2*t_fall: lift time = fall time, ASSUMED) | tip speed v=sqrt(2gh) (m/s) | E=m g h (J)
+ 0.05 | 0.101 |   297 | 0.99 |   49.1
+ 0.10 | 0.143 |   210 | 1.40 |   98.1
+ 0.15 | 0.175 |   172 | 1.72 |  147.2
+ 0.20 | 0.202 |   149 | 1.98 |  196.2
+ 0.30 | 0.247 |   121 | 2.43 |  294.3
+ 0.40 | 0.286 |   105 | 2.80 |  392.4
+ spm 100: period 0.60 s, max free-fall lift 0.441 m, E for 100 kg 433 J
+ spm 150: period 0.40 s, max free-fall lift 0.196 m, E for 100 kg 192 J
+ spm 200: period 0.30 s, max free-fall lift 0.110 m, E for 100 kg 108 J
+
+Draft per blow: dh = eta * E / (sigma_f * A_c * f_fric); bar 25 mm square, die width 60 mm so A_c = 25x60 mm2, f_fric 1.3 ASSUMED
+ sigma_f 60 MPa, E   49.0 J, anvil/head  3 (eta 0.75): draft 0.31 mm per blow
+ sigma_f 60 MPa, E   49.0 J, anvil/head 10 (eta 0.91): draft 0.38 mm per blow
+ sigma_f 60 MPa, E   98.1 J, anvil/head  3 (eta 0.75): draft 0.63 mm per blow
+ sigma_f 60 MPa, E   98.1 J, anvil/head 10 (eta 0.91): draft 0.76 mm per blow
+ sigma_f 60 MPa, E  147.2 J, anvil/head  3 (eta 0.75): draft 0.94 mm per blow
+ sigma_f 60 MPa, E  147.2 J, anvil/head 10 (eta 0.91): draft 1.14 mm per blow
+ sigma_f 60 MPa, E  196.2 J, anvil/head  3 (eta 0.75): draft 1.26 mm per blow
+ sigma_f 60 MPa, E  196.2 J, anvil/head 10 (eta 0.91): draft 1.52 mm per blow
+ sigma_f 100 MPa, E   49.0 J, anvil/head  3 (eta 0.75): draft 0.19 mm per blow
+ sigma_f 100 MPa, E   49.0 J, anvil/head 10 (eta 0.91): draft 0.23 mm per blow
+ sigma_f 100 MPa, E   98.1 J, anvil/head  3 (eta 0.75): draft 0.38 mm per blow
+ sigma_f 100 MPa, E   98.1 J, anvil/head 10 (eta 0.91): draft 0.46 mm per blow
+ sigma_f 100 MPa, E  147.2 J, anvil/head  3 (eta 0.75): draft 0.57 mm per blow
+ sigma_f 100 MPa, E  147.2 J, anvil/head 10 (eta 0.91): draft 0.69 mm per blow
+ sigma_f 100 MPa, E  196.2 J, anvil/head  3 (eta 0.75): draft 0.75 mm per blow
+ sigma_f 100 MPa, E  196.2 J, anvil/head 10 (eta 0.91): draft 0.91 mm per blow
+anvil mass fraction: eta = Ma/(Ma+Mh): Ma/Mh = 1:0.50, 3:0.75, 5:0.833, 10:0.909, 20:0.952
+
+Lift power P = m g h f /eta_cam ; eta_cam 0.6 ASSUMED, helve self-weight ignored
+ head 50 kg, h 0.15 m, 150/min: 0.31 kW at the shaft
+ head 100 kg, h 0.15 m, 150/min: 0.61 kW at the shaft
+ head 150 kg, h 0.15 m, 150/min: 0.92 kW at the shaft
+ head 100 kg, h 0.1 m, 200/min: 0.55 kW at the shaft
+ head 100 kg, h 0.2 m, 120/min: 0.65 kW at the shaft
+Water wheel: P = eta_w rho g Q H; eta_w 0.6 ASSUMED; Q for the 100 kg, 0.15 m, 150 per min case (0.61 kW at the shaft)
+ H 1.5 m: Q = 69 L/s
+ H 2 m: Q = 52 L/s
+ H 3 m: Q = 35 L/s
+ H 5 m: Q = 21 L/s
+cam: head lift = cam lift * R_head/r_cam: cam lift 0.08 m, r_cam 0.4, R_head 1.2 -> 0.24 m
+
+== 2. ROLLING MILL
+max draft dh = R(1-cos(atan mu)) ~ mu^2 R /2... R(mm) mu: dh(mm)
+ roll dia 150 mm: mu 0.2: 1.46  mu 0.3: 3.16  mu 0.4: 5.36
+ roll dia 200 mm: mu 0.2: 1.94  mu 0.3: 4.22  mu 0.4: 7.15
+ roll dia 250 mm: mu 0.2: 2.43  mu 0.3: 5.27  mu 0.4: 8.94
+allowed % of thickness per pass, R=100 mm: mu 0.3 -> dh 4.22 mm; mu 0.4 -> 7.15 mm
+ t0 5 mm: mu.3 max  84.3 %, mu.4 max 143.0 %  (Original 10-20 % feasible? 10%: yes, 20%: yes)
+ t0 10 mm: mu.3 max  42.2 %, mu.4 max  71.5 %  (Original 10-20 % feasible? 10%: yes, 20%: yes)
+ t0 20 mm: mu.3 max  21.1 %, mu.4 max  35.8 %  (Original 10-20 % feasible? 10%: yes, 20%: yes)
+ t0 40 mm: mu.3 max  10.5 %, mu.4 max  17.9 %  (Original 10-20 % feasible? 10%: yes, 20%: NO)
+
+Roll force and power example: width 60 mm, 20 -> 17 mm, R 100 mm, plane-strain hot flow stress 100 MPa ASSUMED (range 50-150), f 1.2 ASSUMED
+ contact length 17.3 mm, force 125 kN, total torque both rolls 2160 N m, 20 rpm: 4.52 kW, surface speed 0.21 m/s
+ contact length 17.3 mm, force 125 kN, total torque both rolls 2160 N m, 30 rpm: 6.79 kW, surface speed 0.31 m/s
+ contact length 17.3 mm, force 125 kN, total torque both rolls 2160 N m, 40 rpm: 9.05 kW, surface speed 0.42 m/s
+ Original 'reduction 10-20 %' with this width: force scales with sqrt(dh): dh 2 mm F 102 kN; dh 4 mm F 144 kN
+water flow for the 30 rpm case: P_shaft/ (0.6*rho*g*H): 
+ H 2 m: shaft power with 0.8 drive efficiency 8.48 kW, Q 721 L/s
+ H 3 m: shaft power with 0.8 drive efficiency 8.48 kW, Q 480 L/s
+ H 5 m: shaft power with 0.8 drive efficiency 8.48 kW, Q 288 L/s
+people-equivalents at 75 W: 113
+
+Roll neck bending and bearing pressure (formula recalled; arm 60 mm from roll body edge to bearing centre ASSUMED; total force 125 kN shared by two necks)
+ neck 50 mm: M 3.75 kN m, bending stress 306 MPa, bearing pressure on dia x length(=dia) 25.0 MPa
+ neck 60 mm: M 3.75 kN m, bending stress 177 MPa, bearing pressure on dia x length(=dia) 17.4 MPa
+ neck 80 mm: M 3.75 kN m, bending stress 75 MPa, bearing pressure on dia x length(=dia) 9.8 MPa
+ neck 100 mm: M 3.75 kN m, bending stress 38 MPa, bearing pressure on dia x length(=dia) 6.2 MPa
+Treadle hammer: 50 kg, 0.15 m, 100/min, eta_c 0.6: 204 W at the shaft = 2.7 people at 75 W
+Hand sledge energy 3 kg and 5 kg at 2 m/s: 6 J and 10 J
+
+Number of passes n = ln(t_f/t_0)/ln(1-r)
+ 20->5 mm: r 0.1: 13.16 -> 14, r 0.15: 8.53 -> 9, r 0.2: 6.21 -> 7
+ 20->10 mm: r 0.1: 6.58 -> 7, r 0.15: 4.27 -> 5, r 0.2: 3.11 -> 4
+ 10->3 mm: r 0.1: 11.43 -> 12, r 0.15: 7.41 -> 8, r 0.2: 5.40 -> 6
+
+Plate cooling in air, both faces, T0 1150 C: dT/dt = -(2/(rho c t)) [eps sigma (T^4-Ta^4) + h (T-Ta)], c 650 J/kg/K, eps 0.8, h 15 W/m2/K ASSUMED; time to fall from 1150 to 900 C
+ t  2 mm:    9.1 s ; passes per heat if each pass+return takes 10 s: 0
+ t  3 mm:   13.7 s ; passes per heat if each pass+return takes 10 s: 1
+ t  5 mm:   22.8 s ; passes per heat if each pass+return takes 10 s: 2
+ t 10 mm:   45.6 s ; passes per heat if each pass+return takes 10 s: 4
+ t 20 mm:   91.2 s ; passes per heat if each pass+return takes 10 s: 9
+ t 40 mm:  182.4 s ; passes per heat if each pass+return takes 10 s: 18
+
+Heats for 20 -> 3 mm at 15 % per pass, 10 s per pass, reheat when the pass would end after the 1150->900 C window of the plate at the pass start
+ passes 12, heats 6; thickness after each pass: [17.0, 14.45, 12.28, 10.44, 8.87, 7.54, 6.41, 5.45, 4.63, 3.94, 3.35, 2.84]
+ 20 mm to 5 mm at 15 %: heats needed ~ passes / passes per heat (thin stage dominates)
+
+== 3. WIRE DRAWING
+annealed yield sf(0) = 243 MPa; UTS proxy after eps 0.5: 454, 1.0: 537, 2.0: 639 MPa
+die semi-angle 6 deg, mu 0.10 (tallow/soap, ASSUMED): friction factor 1+mu cot(a) = 1.95; redundant-work factor not added
+draw | d_in -> d_out (mm) | area red % | eps_cum | sigma_d (MPa) | exit strength proxy (MPa) | ratio | force (N)
+  1 | 6.00 -> 5.30 | 22 | 0.25 |   160 |   387 | 0.41 |   3530
+  2 | 5.30 -> 4.68 | 22 | 0.50 |   205 |   453 | 0.45 |   3524
+  3 | 4.68 -> 4.13 | 22 | 0.75 |   231 |   499 | 0.46 |   3105
+  4 | 4.13 -> 3.65 | 22 | 0.99 |   251 |   536 | 0.47 |   2630
+  5 | 3.65 -> 3.22 | 22 | 1.24 |   267 |   567 | 0.47 |   2183
+  6 | 3.22 -> 2.85 | 22 | 1.49 |   281 |   593 | 0.47 |   1791
+  7 | 2.85 -> 2.51 | 22 | 1.74 |   293 |   617 | 0.48 |   1457
+  8 | 2.51 -> 2.22 | 22 | 1.99 |   304 |   638 | 0.48 |   1178
+  9 | 2.22 -> 1.96 | 22 | 2.24 |   314 |   657 | 0.48 |    949
+ 10 | 1.96 -> 1.73 | 22 | 2.48 |   323 |   675 | 0.48 |    761
+ 11 | 1.73 -> 1.53 | 22 | 2.73 |   331 |   692 | 0.48 |    609
+ 12 | 1.53 -> 1.35 | 22 | 2.98 |   339 |   707 | 0.48 |    486
+ 13 | 1.35 -> 1.19 | 22 | 3.23 |   346 |   722 | 0.48 |    387
+ 14 | 1.19 -> 1.05 | 22 | 3.48 |   353 |   736 | 0.48 |    308
+ 15 | 1.05 -> 0.93 | 22 | 3.73 |   360 |   749 | 0.48 |    245
+draws to 1.0 mm from 6.0 mm: 15 (ideal count ln(36)/ln(1/0.78)= 14.42)
+ anneal every 2 draws: anneals needed (not counting the last) = 7; cumulative area reduction between anneals = 39 %
+ anneal every 3 draws: anneals needed (not counting the last) = 4; cumulative area reduction between anneals = 53 %
+ anneal every 4 draws: anneals needed (not counting the last) = 3; cumulative area reduction between anneals = 63 %
+ anneal every 5 draws: anneals needed (not counting the last) = 2; cumulative area reduction between anneals = 71 %
+ ratio sigma_d/exit strength is about constant ~0.45 (0.7 is the usual practical ceiling, ASSUMED), so draw force alone does not demand annealing; ductility does (not modelled)
+
+Hand-cranked limit: 150 N at the handle (75 W / 0.5 m/s), crank 0.40 m, drum radius 0.10 m: wire pull = 150*0.40/0.10 = 600 N; with a 2:1 gear in addition 1200 N
+ wire pull limit 600 N: first draw within the limit is draw 12 (1.53 -> 1.35 mm, 486 N); every earlier (thicker) draw needs more than 600 N
+ wire pull limit 1200 N: first draw within the limit is draw 8 (2.51 -> 2.22 mm, 1178 N); every earlier (thicker) draw needs more than 1200 N
+ wire speed at 0.5 m/s handle with 0.4/0.1: 0.125 m/s -> 1 m takes 8 s; 100 m of wire per draw takes 13.3 min
+ break-load check: exit wire breaking load (proxy strength x area) against draw force:
+   draw 1: exit 5.30 mm breaks at 8536 N vs draw force 3530 N
+   draw 4: exit 3.65 mm breaks at 5609 N vs draw force 2630 N
+   draw 8: exit 2.22 mm breaks at 2471 N vs draw force 1178 N
+   draw 12: exit 1.35 mm breaks at 1014 N vs draw force 486 N
+   draw 15: exit 0.93 mm breaks at 509 N vs draw force 245 N
+ anneal energy 1 kg wire to 700 C: 0.41 MJ
+
+== 4. THREE-PLATE SCRAPING MODEL (toy; mirror/flip effects ignored; random seed fixed)
+cycle | THREE-plate: rms A, B, C (um) and A+B mismatch | TWO-plate only: rms A, B (um) and A+B mismatch
+   0 | 12.70  3.36  4.52 | mismatch 14.16 || 12.70  3.36 | mismatch 14.16
+   5 | 10.38  3.12  4.24 | mismatch  9.98 || 11.71  3.04 | mismatch 12.18
+  10 |  5.65  3.68  3.68 | mismatch  3.49 ||  9.29  3.81 | mismatch  7.57
+  20 |  2.09  1.95  1.72 | mismatch  0.53 ||  6.04  6.01 | mismatch  0.88
+  40 |  0.56  0.55  0.57 | mismatch  0.62 ||  6.04  6.01 | mismatch  0.88
+  60 |  0.57  0.55  0.58 | mismatch  0.65 ||  6.04  6.01 | mismatch  0.88
+  90 |  0.57  0.55  0.58 | mismatch  0.65 ||  6.04  6.01 | mismatch  0.88
+ 120 |  0.57  0.55  0.58 | mismatch  0.65 ||  6.04  6.01 | mismatch  0.88
+ (rms of plate surface about its own best plane, micrometres; random initial plates, ~12 um rms; surface fields 24x24; points within 3 um of the rest plane count as spots; each spot loses 1.5 um per bite)
+cycles until all three plates are below 2 um / 1 um rms (3 seeds), and two-plate floor (rms of A, B at cycle 120):
+  seed 3: three-plate first <2 um at cycle 21, <1 um at cycle 26, final rms 0.58 um; two-plate final rms A 6.04, B 6.01, mismatch 0.88 um; start rms 12.7 um
+  seed 4: three-plate first <2 um at cycle 32, <1 um at cycle 38, final rms 0.57 um; two-plate final rms A 3.84, B 3.86, mismatch 0.85 um; start rms 8.2 um
+  seed 5: three-plate first <2 um at cycle 28, <1 um at cycle 34, final rms 0.57 um; two-plate final rms A 4.83, B 4.81, mismatch 0.84 um; start rms 10.1 um
+each cycle = four scraping steps (A+B, C, B, A) = 5 plate-scrapings; one bite 1.5 um: a plate 12 um out needs at least 12/1.5 = 8 bites at every spot even in the ideal case
+ spot spacing from spot density N per 25 mm square: pitch = 25/sqrt(N)
+  N 10: pitch 7.9 mm, spots on a 300x300 mm plate: 1440
+  N 12: pitch 7.2 mm, spots on a 300x300 mm plate: 1728
+  N 15: pitch 6.5 mm, spots on a 300x300 mm plate: 2160
+  N 20: pitch 5.6 mm, spots on a 300x300 mm plate: 2880
+  N 25: pitch 5.0 mm, spots on a 300x300 mm plate: 3600
+
+== 5. THERMAL EQUALISATION and EXPANSION
+steel growth, 100 mm per 10 C: 0.0117 mm (Original says 0.012: right); per 1 C per 100 mm: 0.00117 mm; cast iron 10.5e-6: 0.0105 mm per 100 mm per 10 C
+100 mm part 5 C vs 25 C: 0.0234 mm (Original ~0.024)
+300 mm straight edge 1 C gradient top to bottom: bow ~ alpha dT L^2/(8 h) with h=30 mm: 0.0044 mm
+Lumped cube soak: tau = rho c V/(h A); h 8 W/m2K (still air, ASSUMED), steel c 470; cast iron c 500. time to bring a 5 C offset to 0.5 C = tau*ln 10, to 0.1 C = tau*ln 50
+ cube  10 mm: tau   12.8 min, 5->0.5 C   29.5 min, 5->0.1 C   50.1 min, Bi 0.0003
+ cube  25 mm: tau   32.0 min, 5->0.5 C   73.7 min, 5->0.1 C  125.3 min, Bi 0.0007
+ cube  50 mm: tau   64.1 min, 5->0.5 C  147.5 min, 5->0.1 C  250.6 min, Bi 0.0013
+ cube 100 mm: tau  128.1 min, 5->0.5 C  295.0 min, 5->0.1 C  501.2 min, Bi 0.0027
+ cube 200 mm: tau  256.2 min, 5->0.5 C  590.0 min, 5->0.1 C 1002.3 min, Bi 0.0053
+ plate 300x300x30 mm cast iron (rho 7200, c 500, both big faces + edges): tau = rho c t/(2h)(approx, faces only)= 112 min; 5->0.5 C 259 min
+ hand hold, 25 mm steel cube, contact h 100 W/m2K on one face ASSUMED, hand 33 C vs part 20 C: contact time constant 922 s; after 1 min bulk rise 0.8 C -> growth on 100 mm 1.0 um; decay back to 0.5 C takes tau*ln(rise/0.5) = 16 min (tau 32 min, still air)
+ hand hold, 25 mm steel cube, contact h 100 W/m2K on one face ASSUMED, hand 33 C vs part 20 C: contact time constant 922 s; after 5 min bulk rise 3.6 C -> growth on 100 mm 4.2 um; decay back to 0.5 C takes tau*ln(rise/0.5) = 63 min (tau 32 min, still air)
+ hand hold, 25 mm steel cube, contact h 100 W/m2K on one face ASSUMED, hand 33 C vs part 20 C: contact time constant 922 s; after 10 min bulk rise 6.2 C -> growth on 100 mm 7.3 um; decay back to 0.5 C takes tau*ln(rise/0.5) = 81 min (tau 32 min, still air)
+
+== 6. LATHE ACCEPTANCE LIMITS: consistency of R8
+Tail offset d between centres of bar length Lb gives diameter taper over length l: dd = 2 d l / Lb
+ Lb 300, l 200, taper limit 0.02 mm: allowed offset 15.0 um (0.0150 mm)
+ Lb 500, l 200, taper limit 0.02 mm: allowed offset 25.0 um (0.0250 mm)
+ Lb 700, l 300, taper limit 0.02 mm: allowed offset 23.3 um (0.0233 mm)
+R8 test 6: bar in chuck, indicator on carriage, radial change 0.02 mm per 300 mm (horizontal plane).
+  turning in the chuck over 200 mm: radius change 0.0133 mm -> diametral taper 0.0267 mm (R8 test 7 limit 0.02 over 200): exceeds
+  radial reading limit that gives <= 0.02 mm diametral taper over 200 mm: 0.0150 mm per 300 mm
+Vertical axis error: radial error ~ theta^2 L^2 /(2 r)... For tool height error e (mm) above/below centre on bar radius r: radial error = e^2/(2r):
+   e 0.2 mm, r 12.5 mm: 0.00160 mm on radius, 0.00320 mm on diameter
+   e 0.5 mm, r 12.5 mm: 0.01000 mm on radius, 0.02000 mm on diameter
+   e 1.0 mm, r 12.5 mm: 0.04000 mm on radius, 0.08000 mm on diameter
+   e 0.5 mm, r 5.0 mm: 0.02500 mm on radius, 0.05000 mm on diameter
+   e 0.5 mm, r 2.0 mm: 0.06250 mm on radius, 0.12500 mm on diameter
+Facing concavity limit 0.02 mm over 100-150 mm, and cross-slide squareness 0.03 per 100 mm = 62 arc-seconds (0.3 mrad)
+Cross-slide squareness error 0.03/100 on a 100 mm face: face dish (cone) = 0.015 mm per 100 mm of diameter radius
+R8 test 1 twist 0.05 per 300 mm = 34 arc-s; 0.02 mm/300 = 14 arc-s (67 urad)
+Vial radius needed to show the R8 test-1 twist limit (167 urad) as a 0.25 mm bubble shift: Rv = 0.25 mm / theta = 1.50 m; water-level tube read to +-0.25 mm over a 1 m baseline resolves 250 urad (limit is 167 urad)
+Spirit-level reversal: a level with error e reads +e one way and -e reversed; true slope = half the difference (formula only)
+
+== 7. LEADSCREW SHEET (R9)
+R9 example: cumulative error slope 0.00260 mm/turn (867 ppm of 3 mm pitch), intercept 0.0060; residual after line: [-0.006 -0.002  0.022 -0.014]
+  extrapolated to 300 mm (100 turns): 0.26 mm if the trend were linear (acceptance 0.10 general, 0.03 precision)
+  actual example: 0.08 mm over 60 mm = 0.400 mm per 300 mm; 0.07 over 90 mm = 0.233 mm per 300 mm
+Reading resolution: reading position against a rule with lens at +-0.1 mm per reading gives error on a difference of two readings sqrt(2)*0.1 = 0.14 mm: cannot see 0.03 mm; a dial/lever indicator at 0.01 mm resolution needed (R8/P2.9 instruments)
+Acceptance 0.10 mm per 300 mm = 333 ppm; 0.03/300 = 100 ppm
+Thread pitch error effect: 1.5 mm pitch over 25 mm engagement with screw-pitch error 333 ppm: 0.0083 mm
+Change-gear search: ratio target 1.000333 (to cancel +333 ppm); best a*c/(b*d) with 20<=teeth<=127, step 1
+  33/79 x 91/38 = 1.0003331  error 0.19 ppm
+  39/38 x 77/79 = 1.0003331  error 0.19 ppm
+  66/79 x 91/76 = 1.0003331  error 0.19 ppm
+  77/79 x 117/114 = 1.0003331  error 0.19 ppm
+  78/76 x 77/79 = 1.0003331  error 0.19 ppm
+single pair a/b nearest 1.0003333 with a,b<=127 (not equal): 
+  127/126 = 1.007937, error 7601 ppm
+  126/125 = 1.008000, error 7664 ppm
+  125/124 = 1.008065, error 7729 ppm
+one tooth in 60 changes ratio by 1.67 % = 16,667 ppm: so an error of a few hundred ppm cannot be corrected by swapping one gear
+DONE
