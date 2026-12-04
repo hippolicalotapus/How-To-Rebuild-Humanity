@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 620" width="980" height="620" font-family="serif" font-size="13">
+<title>A10-P10 Safe internal cooking temperatures: Vol10 against Health Canada</title>
+<desc>Dot plot per food: Vol10 Ch2 value (open circle) and Health Canada 2024-06-04 value (filled circle) in degrees C, with degrees F.</desc>
+<rect x="0" y="0" width="980" height="620" fill="#fff"/>
+<text x="490.0" y="24.0" font-size="15" text-anchor="middle" font-weight="bold" >Figure A10-P10. Safe internal temperature: Vol10 Ch2 4.1 against the Health Canada chart</text>
+<text x="490.0" y="43.0" font-size="12" text-anchor="middle" font-weight="normal" >Read the thickest part, not touching bone. Where the open circle is left of the filled one, use the filled value.</text>
+<line x1="400.0" y1="104.0" x2="720.0" y2="104.0" stroke="#000" stroke-width="1"/>
+<line x1="400.0" y1="104.0" x2="400.0" y2="110.0" stroke="#000" stroke-width="1"/>
+<text x="400.0" y="98.0" font-size="11" text-anchor="middle" font-weight="normal" >140 °F</text>
+<line x1="464.0" y1="104.0" x2="464.0" y2="110.0" stroke="#000" stroke-width="1"/>
+<text x="464.0" y="98.0" font-size="11" text-anchor="middle" font-weight="normal" >149 °F</text>
+<line x1="528.0" y1="104.0" x2="528.0" y2="110.0" stroke="#000" stroke-width="1"/>
+<text x="528.0" y="98.0" font-size="11" text-anchor="middle" font-weight="normal" >158 °F</text>
+<line x1="592.0" y1="104.0" x2="592.0" y2="110.0" stroke="#000" stroke-width="1"/>
+<text x="592.0" y="98.0" font-size="11" text-anchor="middle" font-weight="normal" >167 °F</text>
+<line x1="656.0" y1="104.0" x2="656.0" y2="110.0" stroke="#000" stroke-width="1"/>
+<text x="656.0" y="98.0" font-size="11" text-anchor="middle" font-weight="normal" >176 °F</text>
+<line x1="720.0" y1="104.0" x2="720.0" y2="110.0" stroke="#000" stroke-width="1"/>
+<text x="720.0" y="98.0" font-size="11" text-anchor="middle" font-weight="normal" >185 °F</text>
+<line x1="400.0" y1="484.0" x2="720.0" y2="484.0" stroke="#000" stroke-width="1"/>
+<line x1="400.0" y1="484.0" x2="400.0" y2="490.0" stroke="#000" stroke-width="1"/>
+<text x="400.0" y="505.0" font-size="12" text-anchor="middle" font-weight="normal" >60</text>
+<line x1="400.0" y1="104.0" x2="400.0" y2="484.0" stroke="#000" stroke-width="0.6" stroke-dasharray="1,5"/>
+<line x1="464.0" y1="484.0" x2="464.0" y2="490.0" stroke="#000" stroke-width="1"/>
+<text x="464.0" y="505.0" font-size="12" text-anchor="middle" font-weight="normal" >65</text>
+<line x1="464.0" y1="104.0" x2="464.0" y2="484.0" stroke="#000" stroke-width="0.6" stroke-dasharray="1,5"/>
+<line x1="528.0" y1="484.0" x2="528.0" y2="490.0" stroke="#000" stroke-width="1"/>
+<text x="528.0" y="505.0" font-size="12" text-anchor="middle" font-weight="normal" >70</text>
+<line x1="528.0" y1="104.0" x2="528.0" y2="484.0" stroke="#000" stroke-width="0.6" stroke-dasharray="1,5"/>
+<line x1="592.0" y1="484.0" x2="592.0" y2="490.0" stroke="#000" stroke-width="1"/>
+<text x="592.0" y="505.0" font-size="12" text-anchor="middle" font-weight="normal" >75</text>
+<line x1="592.0" y1="104.0" x2="592.0" y2="484.0" stroke="#000" stroke-width="0.6" stroke-dasharray="1,5"/>
+<line x1="656.0" y1="484.0" x2="656.0" y2="490.0" stroke="#000" stroke-width="1"/>
+<text x="656.0" y="505.0" font-size="12" text-anchor="middle" font-weight="normal" >80</text>
+<line x1="656.0" y1="104.0" x2="656.0" y2="484.0" stroke="#000" stroke-width="0.6" stroke-dasharray="1,5"/>
+<line x1="720.0" y1="484.0" x2="720.0" y2="490.0" stroke="#000" stroke-width="1"/>
+<text x="720.0" y="505.0" font-size="12" text-anchor="middle" font-weight="normal" >85</text>
+<line x1="720.0" y1="104.0" x2="720.0" y2="484.0" stroke="#000" stroke-width="0.6" stroke-dasharray="1,5"/>
+<text x="560.0" y="524.0" font-size="12" text-anchor="middle" font-weight="normal" >Internal temperature, °C (scale along the top: °F, converted from the °C tick)</text>
+<rect x="20" y="118.0" width="940" height="36.0" fill="#f0f0f0"/>
+<text x="30.0" y="136.0" font-size="12" text-anchor="start" font-weight="normal" >1  Whole poultry, whole game birds</text>
+<line x1="579.2" y1="132.0" x2="681.6" y2="132.0" stroke="#000" stroke-width="2.5"/>
+<circle cx="579.2" cy="132.0" r="6" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="681.6" cy="132.0" r="6" fill="#000" stroke="#000"/>
+<text x="693.6" y="136.0" font-size="11" text-anchor="start" font-weight="bold"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">82 °C (180 °F)</text>
+<text x="800.0" y="136.0" font-size="12" text-anchor="start" font-weight="bold" >Vol10 low by 8 °C</text>
+<text x="30.0" y="172.0" font-size="12" text-anchor="start" font-weight="normal" >2  Fish</text>
+<line x1="438.4" y1="168.0" x2="528.0" y2="168.0" stroke="#000" stroke-width="2.5"/>
+<circle cx="438.4" cy="168.0" r="6" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="528.0" cy="168.0" r="6" fill="#000" stroke="#000"/>
+<text x="540.0" y="172.0" font-size="11" text-anchor="start" font-weight="bold"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">70 °C (158 °F)</text>
+<text x="800.0" y="172.0" font-size="12" text-anchor="start" font-weight="bold" >Vol10 low by 7 °C</text>
+<rect x="20" y="190.0" width="940" height="36.0" fill="#f0f0f0"/>
+<text x="30.0" y="208.0" font-size="12" text-anchor="start" font-weight="normal" >3  Whole cuts of game (deer, moose, bison, small game)</text>
+<line x1="540.8" y1="204.0" x2="579.2" y2="204.0" stroke="#000" stroke-width="2.5"/>
+<circle cx="540.8" cy="204.0" r="6" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="579.2" cy="204.0" r="6" fill="#000" stroke="#000"/>
+<text x="591.2" y="208.0" font-size="11" text-anchor="start" font-weight="bold"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">74 °C (165 °F)</text>
+<text x="800.0" y="208.0" font-size="12" text-anchor="start" font-weight="bold" >Vol10 low by 3 °C</text>
+<text x="30.0" y="244.0" font-size="12" text-anchor="start" font-weight="normal" >4  Poultry pieces, ground poultry, stuffing</text>
+<circle cx="579.2" cy="240.0" r="6" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="579.2" cy="240.0" r="6" fill="#000" stroke="#000"/>
+<text x="591.2" y="244.0" font-size="11" text-anchor="start" font-weight="normal"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">74 °C (165 °F)</text>
+<text x="800.0" y="244.0" font-size="11" text-anchor="start" font-weight="normal" >agrees</text>
+<rect x="20" y="262.0" width="940" height="36.0" fill="#f0f0f0"/>
+<text x="30.0" y="280.0" font-size="12" text-anchor="start" font-weight="normal" >5  Ground meat, sausage (beef, pork)</text>
+<circle cx="540.8" cy="276.0" r="6" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="540.8" cy="276.0" r="6" fill="#000" stroke="#000"/>
+<text x="552.8" y="280.0" font-size="11" text-anchor="start" font-weight="normal"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">71 °C (160 °F)</text>
+<text x="800.0" y="280.0" font-size="11" text-anchor="start" font-weight="normal" >agrees</text>
+<text x="30.0" y="316.0" font-size="12" text-anchor="start" font-weight="normal" >6  Ground game (wild)</text>
+<circle cx="579.2" cy="312.0" r="6" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="579.2" cy="312.0" r="6" fill="#000" stroke="#000"/>
+<text x="591.2" y="316.0" font-size="11" text-anchor="start" font-weight="normal"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">74 °C (165 °F)</text>
+<text x="800.0" y="316.0" font-size="11" text-anchor="start" font-weight="normal" >agrees</text>
+<rect x="20" y="334.0" width="940" height="36.0" fill="#f0f0f0"/>
+<text x="30.0" y="352.0" font-size="12" text-anchor="start" font-weight="normal" >7  Bear and other large game</text>
+<circle cx="579.2" cy="348.0" r="6" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="579.2" cy="348.0" r="6" fill="#000" stroke="#000"/>
+<text x="591.2" y="352.0" font-size="11" text-anchor="start" font-weight="normal"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">74 °C (165 °F)</text>
+<text x="800.0" y="352.0" font-size="11" text-anchor="start" font-weight="normal" >agrees</text>
+<text x="30.0" y="388.0" font-size="12" text-anchor="start" font-weight="normal" >8  Pork pieces and whole cuts</text>
+<circle cx="540.8" cy="384.0" r="6" fill="#000" stroke="#000"/>
+<text x="552.8" y="388.0" font-size="11" text-anchor="start" font-weight="bold"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">71 °C (160 °F)</text>
+<text x="800.0" y="388.0" font-size="11" text-anchor="start" font-weight="normal" >Vol10: not given</text>
+<rect x="20" y="406.0" width="940" height="36.0" fill="#f0f0f0"/>
+<text x="30.0" y="424.0" font-size="12" text-anchor="start" font-weight="normal" >9  Leftovers</text>
+<circle cx="579.2" cy="420.0" r="6" fill="#000" stroke="#000"/>
+<text x="591.2" y="424.0" font-size="11" text-anchor="start" font-weight="bold"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">74 °C (165 °F)</text>
+<text x="800.0" y="424.0" font-size="11" text-anchor="start" font-weight="normal" >Vol10: 'steaming hot'</text>
+<text x="30.0" y="460.0" font-size="12" text-anchor="start" font-weight="normal" >10  Egg dishes</text>
+<circle cx="579.2" cy="456.0" r="6" fill="#000" stroke="#000"/>
+<text x="591.2" y="460.0" font-size="11" text-anchor="start" font-weight="bold"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">74 °C (165 °F)</text>
+<text x="800.0" y="460.0" font-size="11" text-anchor="start" font-weight="normal" >Vol10: not given</text>
+<circle cx="40" cy="548.0" r="6" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="54.0" y="552.0" font-size="12" text-anchor="start" font-weight="normal" >Vol10 Ch2 section 4.1 as written</text>
+<circle cx="40" cy="572.0" r="6" fill="#000"/>
+<text x="54.0" y="576.0" font-size="12" text-anchor="start" font-weight="normal" >Health Canada, Safe cooking temperatures, 2024-06-04 (read 2026-12-03)</text>
+<text x="966.0" y="610.0" font-size="10" text-anchor="end" font-weight="normal" >Status: draft; values from A10 Ch2 supplement B Table 9.1 and its script; no specialist review; no print proof. Colour does not prove a safe temperature.</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 610" width="840" height="610" font-family="serif" font-size="13">
+<title>A10-P12 Staple cropland per person against wheat yield</title>
+<desc>Hectares of wheat per person for 2400 kcal per day, with and without the 1.375 loss and reserve factor, against the Vol10 band 0.10 to 0.15 ha.</desc>
+<rect x="0" y="0" width="840" height="610" fill="#fff"/>
+<text x="420.0" y="24.0" font-size="15" text-anchor="middle" font-weight="bold" >Figure A10-P12. Wheat cropland needed per person against yield (2,400 kcal/day, 3,400 kcal/kg)</text>
+<text x="420.0" y="43.0" font-size="12" text-anchor="middle" font-weight="normal" >A = (E x 365 x L) / (Y x d).  L = 1 is a best case; L = 1.375 adds milling, storage loss and carry-over reserve (A10 supp B, 7.2).</text>
+<defs><pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="1"/></pattern></defs>
+<rect x="90.0" y="345.0" width="570.0" height="35.0" fill="url(#h)" stroke="#000" stroke-width="1"/>
+<rect x="104.0" y="400.0" width="330" height="22" fill="#fff" stroke="#000"/>
+<text x="112.0" y="415.0" font-size="12" text-anchor="start" font-weight="normal" >Hatched band: Vol10 s.2.4 figure, 0.10-0.15 ha</text>
+<line x1="90.0" y1="450.0" x2="660.0" y2="450.0" stroke="#000" stroke-width="0.6" stroke-dasharray="1,5"/>
+<text x="82.0" y="454.0" font-size="12" text-anchor="end" font-weight="normal" >0.0</text>
+<line x1="90.0" y1="380.0" x2="660.0" y2="380.0" stroke="#000" stroke-width="0.6" stroke-dasharray="1,5"/>
+<text x="82.0" y="384.0" font-size="12" text-anchor="end" font-weight="normal" >0.1</text>
+<line x1="90.0" y1="310.0" x2="660.0" y2="310.0" stroke="#000" stroke-width="0.6" stroke-dasharray="1,5"/>
+<text x="82.0" y="314.0" font-size="12" text-anchor="end" font-weight="normal" >0.2</text>
+<line x1="90.0" y1="240.0" x2="660.0" y2="240.0" stroke="#000" stroke-width="0.6" stroke-dasharray="1,5"/>
+<text x="82.0" y="244.0" font-size="12" text-anchor="end" font-weight="normal" >0.3</text>
+<line x1="90.0" y1="170.0" x2="660.0" y2="170.0" stroke="#000" stroke-width="0.6" stroke-dasharray="1,5"/>
+<text x="82.0" y="174.0" font-size="12" text-anchor="end" font-weight="normal" >0.4</text>
+<line x1="90.0" y1="100.0" x2="660.0" y2="100.0" stroke="#000" stroke-width="0.6" stroke-dasharray="1,5"/>
+<text x="82.0" y="104.0" font-size="12" text-anchor="end" font-weight="normal" >0.5</text>
+<line x1="147.0" y1="450.0" x2="147.0" y2="456.0" stroke="#000" stroke-width="1"/>
+<text x="147.0" y="471.0" font-size="12" text-anchor="middle" font-weight="normal" >1,000</text>
+<line x1="261.0" y1="450.0" x2="261.0" y2="456.0" stroke="#000" stroke-width="1"/>
+<text x="261.0" y="471.0" font-size="12" text-anchor="middle" font-weight="normal" >1,400</text>
+<line x1="375.0" y1="450.0" x2="375.0" y2="456.0" stroke="#000" stroke-width="1"/>
+<text x="375.0" y="471.0" font-size="12" text-anchor="middle" font-weight="normal" >1,800</text>
+<line x1="489.0" y1="450.0" x2="489.0" y2="456.0" stroke="#000" stroke-width="1"/>
+<text x="489.0" y="471.0" font-size="12" text-anchor="middle" font-weight="normal" >2,200</text>
+<line x1="603.0" y1="450.0" x2="603.0" y2="456.0" stroke="#000" stroke-width="1"/>
+<text x="603.0" y="471.0" font-size="12" text-anchor="middle" font-weight="normal" >2,600</text>
+<line x1="90.0" y1="88.0" x2="660.0" y2="88.0" stroke="#000" stroke-width="1"/>
+<line x1="149.5" y1="88.0" x2="149.5" y2="94.0" stroke="#000" stroke-width="1"/>
+<text x="149.5" y="82.0" font-size="12" text-anchor="middle" font-weight="normal" >15</text>
+<line x1="245.3" y1="88.0" x2="245.3" y2="94.0" stroke="#000" stroke-width="1"/>
+<text x="245.3" y="82.0" font-size="12" text-anchor="middle" font-weight="normal" >20</text>
+<line x1="341.2" y1="88.0" x2="341.2" y2="94.0" stroke="#000" stroke-width="1"/>
+<text x="341.2" y="82.0" font-size="12" text-anchor="middle" font-weight="normal" >25</text>
+<line x1="437.0" y1="88.0" x2="437.0" y2="94.0" stroke="#000" stroke-width="1"/>
+<text x="437.0" y="82.0" font-size="12" text-anchor="middle" font-weight="normal" >30</text>
+<line x1="532.8" y1="88.0" x2="532.8" y2="94.0" stroke="#000" stroke-width="1"/>
+<text x="532.8" y="82.0" font-size="12" text-anchor="middle" font-weight="normal" >35</text>
+<line x1="628.6" y1="88.0" x2="628.6" y2="94.0" stroke="#000" stroke-width="1"/>
+<text x="628.6" y="82.0" font-size="12" text-anchor="middle" font-weight="normal" >40</text>
+<text x="90.0" y="68.0" font-size="12" text-anchor="start" font-weight="normal" >bu/ac</text>
+<line x1="90.0" y1="100.0" x2="90.0" y2="450.0" stroke="#000" stroke-width="1.5"/>
+<line x1="90.0" y1="450.0" x2="660.0" y2="450.0" stroke="#000" stroke-width="1.5"/>
+<text x="375.0" y="494.0" font-size="13" text-anchor="middle" font-weight="normal" >Wheat yield Y, kg per hectare (top scale: bushels per acre, 1 bu/ac = 67.25 kg/ha)</text>
+<text transform="translate(30 275.0) rotate(-90)" font-size="13" text-anchor="middle">Cropland per person, hectares</text>
+<polyline points="90.0,140.0 97.1,149.4 104.2,158.3 111.4,166.6 118.5,174.5 125.6,181.9 132.8,189.0 139.9,195.7 147.0,202.0 154.1,208.1 161.2,213.8 168.4,219.3 175.5,224.6 182.6,229.6 189.8,234.4 196.9,238.9 204.0,243.3 211.1,247.6 218.2,251.6 225.4,255.5 232.5,259.2 239.6,262.8 246.8,266.3 253.9,269.6 261.0,272.9 268.1,276.0 275.2,279.0 282.4,281.9 289.5,284.7 296.6,287.4 303.8,290.0 310.9,292.5 318.0,295.0 325.1,297.4 332.2,299.7 339.4,301.9 346.5,304.1 353.6,306.2 360.8,308.3 367.9,310.3 375.0,312.2 382.1,314.1 389.2,316.0 396.4,317.7 403.5,319.5 410.6,321.2 417.8,322.8 424.9,324.4 432.0,326.0 439.1,327.5 446.2,329.0 453.4,330.5 460.5,331.9 467.6,333.3 474.8,334.7 481.9,336.0 489.0,337.3 496.1,338.5 503.2,339.8 510.4,341.0 517.5,342.2 524.6,343.3 531.8,344.5 538.9,345.6 546.0,346.7 553.1,347.7 560.2,348.8 567.4,349.8 574.5,350.8 581.6,351.8 588.8,352.8 595.9,353.7 603.0,354.6 610.1,355.5 617.2,356.4 624.4,357.3 631.5,358.2 638.6,359.0 645.8,359.8 652.9,360.6 660.0,361.4" fill="none" stroke="#000" stroke-width="3"/>
+<polyline points="90.0,224.6 97.1,231.4 104.2,237.8 111.4,243.9 118.5,249.6 125.6,255.0 132.8,260.2 139.9,265.0 147.0,269.6 154.1,274.0 161.2,278.2 168.4,282.2 175.5,286.0 182.6,289.7 189.8,293.2 196.9,296.5 204.0,299.7 211.1,302.8 218.2,305.7 225.4,308.5 232.5,311.3 239.6,313.9 246.8,316.4 253.9,318.8 261.0,321.2 268.1,323.4 275.2,325.6 282.4,327.7 289.5,329.8 296.6,331.7 303.8,333.6 310.9,335.5 318.0,337.3 325.1,339.0 332.2,340.7 339.4,342.3 346.5,343.9 353.6,345.4 360.8,346.9 367.9,348.4 375.0,349.8 382.1,351.2 389.2,352.5 396.4,353.8 403.5,355.1 410.6,356.3 417.8,357.5 424.9,358.7 432.0,359.8 439.1,360.9 446.2,362.0 453.4,363.1 460.5,364.1 467.6,365.1 474.8,366.1 481.9,367.1 489.0,368.0 496.1,368.9 503.2,369.8 510.4,370.7 517.5,371.6 524.6,372.4 531.8,373.3 538.9,374.1 546.0,374.9 553.1,375.6 560.2,376.4 567.4,377.1 574.5,377.9 581.6,378.6 588.8,379.3 595.9,380.0 603.0,380.6 610.1,381.3 617.2,381.9 624.4,382.6 631.5,383.2 638.6,383.8 645.8,384.4 652.9,385.0 660.0,385.6" fill="none" stroke="#000" stroke-width="2.5" stroke-dasharray="9,4"/>
+<circle cx="149.6" cy="204.2" r="5" fill="#000"/>
+<text x="158.6" y="196.2" font-size="12" text-anchor="start" font-weight="bold" >15 bu/ac: 0.351 ha</text>
+<circle cx="245.3" cy="265.6" r="5" fill="#000"/>
+<text x="254.3" y="257.6" font-size="12" text-anchor="start" font-weight="bold" >20 bu/ac: 0.263 ha</text>
+<circle cx="437.1" cy="327.1" r="5" fill="#000"/>
+<text x="446.1" y="319.1" font-size="12" text-anchor="start" font-weight="bold" >30 bu/ac: 0.176 ha</text>
+<circle cx="245.3" cy="315.9" r="5" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="236.3" y="335.9" font-size="12" text-anchor="end" font-weight="normal"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">20 bu/ac: 0.192 ha</text>
+<circle cx="437.1" cy="360.6" r="5" fill="#fff" stroke="#000" stroke-width="2"/>
+<line x1="437.1" y1="366.6" x2="437.1" y2="388.0" stroke="#000" stroke-width="1"/>
+<text x="441.1" y="402.0" font-size="12" text-anchor="start" font-weight="normal"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">30 bu/ac: 0.128 ha</text>
+<line x1="680.0" y1="118.0" x2="720.0" y2="118.0" stroke="#000" stroke-width="3"/>
+<text x="726.0" y="122.0" font-size="12" text-anchor="start" font-weight="normal" >L = 1.375</text>
+<line x1="680.0" y1="140.0" x2="720.0" y2="140.0" stroke="#000" stroke-width="2.5" stroke-dasharray="9,4"/>
+<text x="726.0" y="144.0" font-size="12" text-anchor="start" font-weight="normal" >L = 1.0</text>
+<text x="30.0" y="528.0" font-size="12" text-anchor="start" font-weight="normal" >To fit inside 0.15 ha per person a wheat-only plan needs at least 1,718 kg/ha (25.5 bu/ac) with L = 1, or 2,362 kg/ha (35.1 bu/ac) with L = 1.375.</text>
+<text x="30.0" y="546.0" font-size="12" text-anchor="start" font-weight="normal" >The band is therefore reached only at about 26 bu/ac or more with no reserve,</text>
+<text x="30.0" y="564.0" font-size="12" text-anchor="start" font-weight="normal" >or 35 bu/ac or more with the reserve factor (correction C-A10-6). Potato and mixed-crop yields were not checked.</text>
+<text x="826.0" y="600.0" font-size="10" text-anchor="end" font-weight="normal" >Status: draft; points recomputed in code; yields are the chapter's stated examples, not measurements; no print proof.</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 560" width="840" height="560" font-family="serif" font-size="13">
+<title>A10-P11 Dew-point rule minus Magnus formula against relative humidity</title>
+<desc>Error in degrees C of the rule dew point = T - (100-RH)/5 against the Magnus formula, for T 5 to 25 C and RH 40 to 100 percent.</desc>
+<rect x="0" y="0" width="840" height="560" fill="#fff"/>
+<text x="420.0" y="24.0" font-size="15" text-anchor="middle" font-weight="bold" >Figure A10-P11. Error of the dew-point rule T - (100 - RH)/5 against the Magnus formula</text>
+<text x="420.0" y="43.0" font-size="12" text-anchor="middle" font-weight="normal" >Positive error = the rule gives a dew point that is too high = a false 'no frost' signal (the unsafe direction).</text>
+<line x1="90.0" y1="440.0" x2="640.0" y2="440.0" stroke="#000" stroke-width="0.6" stroke-dasharray="1,5"/>
+<text x="82.0" y="444.0" font-size="12" text-anchor="end" font-weight="normal" >-1</text>
+<line x1="90.0" y1="352.5" x2="640.0" y2="352.5" stroke="#000" stroke-width="0.6" stroke-dasharray="1,5"/>
+<text x="82.0" y="356.5" font-size="12" text-anchor="end" font-weight="normal" >0</text>
+<line x1="90.0" y1="265.0" x2="640.0" y2="265.0" stroke="#000" stroke-width="0.6" stroke-dasharray="1,5"/>
+<text x="82.0" y="269.0" font-size="12" text-anchor="end" font-weight="normal" >+1</text>
+<line x1="90.0" y1="177.5" x2="640.0" y2="177.5" stroke="#000" stroke-width="0.6" stroke-dasharray="1,5"/>
+<text x="82.0" y="181.5" font-size="12" text-anchor="end" font-weight="normal" >+2</text>
+<line x1="90.0" y1="90.0" x2="640.0" y2="90.0" stroke="#000" stroke-width="0.6" stroke-dasharray="1,5"/>
+<text x="82.0" y="94.0" font-size="12" text-anchor="end" font-weight="normal" >+3</text>
+<line x1="90.0" y1="440.0" x2="90.0" y2="446.0" stroke="#000" stroke-width="1"/>
+<text x="90.0" y="461.0" font-size="12" text-anchor="middle" font-weight="normal" >40</text>
+<line x1="181.7" y1="440.0" x2="181.7" y2="446.0" stroke="#000" stroke-width="1"/>
+<text x="181.7" y="461.0" font-size="12" text-anchor="middle" font-weight="normal" >50</text>
+<line x1="273.3" y1="440.0" x2="273.3" y2="446.0" stroke="#000" stroke-width="1"/>
+<text x="273.3" y="461.0" font-size="12" text-anchor="middle" font-weight="normal" >60</text>
+<line x1="365.0" y1="440.0" x2="365.0" y2="446.0" stroke="#000" stroke-width="1"/>
+<text x="365.0" y="461.0" font-size="12" text-anchor="middle" font-weight="normal" >70</text>
+<line x1="456.7" y1="440.0" x2="456.7" y2="446.0" stroke="#000" stroke-width="1"/>
+<text x="456.7" y="461.0" font-size="12" text-anchor="middle" font-weight="normal" >80</text>
+<line x1="548.3" y1="440.0" x2="548.3" y2="446.0" stroke="#000" stroke-width="1"/>
+<text x="548.3" y="461.0" font-size="12" text-anchor="middle" font-weight="normal" >90</text>
+<line x1="640.0" y1="440.0" x2="640.0" y2="446.0" stroke="#000" stroke-width="1"/>
+<text x="640.0" y="461.0" font-size="12" text-anchor="middle" font-weight="normal" >100</text>
+<line x1="90.0" y1="90.0" x2="90.0" y2="440.0" stroke="#000" stroke-width="1.5"/>
+<line x1="90.0" y1="440.0" x2="640.0" y2="440.0" stroke="#000" stroke-width="1.5"/>
+<line x1="90.0" y1="352.5" x2="640.0" y2="352.5" stroke="#000" stroke-width="1.5"/>
+<text x="365.0" y="484.0" font-size="13" text-anchor="middle" font-weight="normal" >Relative humidity RH, %</text>
+<text transform="translate(30 265.0) rotate(-90)" font-size="13" text-anchor="middle">Rule minus Magnus, °C</text>
+<line x1="90.0" y1="265.0" x2="640.0" y2="265.0" stroke="#000" stroke-width="1.5" stroke-dasharray="10,4"/>
+<text x="636.0" y="259.0" font-size="12" text-anchor="end" font-weight="normal" >+1 °C limit</text>
+<line x1="90.0" y1="440.0" x2="640.0" y2="440.0" stroke="#000" stroke-width="1.5" stroke-dasharray="10,4"/>
+<text x="636.0" y="434.0" font-size="12" text-anchor="end" font-weight="normal" >-1 °C limit</text>
+<line x1="181.7" y1="90.0" x2="181.7" y2="440.0" stroke="#000" stroke-width="2"/>
+<text x="187.7" y="104.0" font-size="12" text-anchor="start" font-weight="normal" >RH 50 %: use the rule only</text>
+<text x="187.7" y="119.0" font-size="12" text-anchor="start" font-weight="normal" >at or to the right of here</text>
+<polyline points="90.0,308.3 108.3,328.8 126.7,347.0 145.0,363.1 163.3,377.2 181.7,389.5 200.0,400.2 218.3,409.4 236.7,417.1 255.0,423.5 273.3,428.6 291.7,432.6 310.0,435.4 328.3,437.3 346.7,438.1 365.0,438.1 383.3,437.1 401.7,435.4 420.0,432.8 438.3,429.5 456.7,425.5 475.0,420.8 493.3,415.4 511.7,409.5 530.0,402.9 548.3,395.8 566.7,388.2 585.0,380.0 603.3,371.3 621.7,362.1 640.0,352.5" fill="none" stroke="#000" stroke-width="2.5"/>
+<polyline points="90.0,265.0 108.3,287.6 126.7,307.8 145.0,325.9 163.3,341.9 181.7,356.1 200.0,368.6 218.3,379.4 236.7,388.8 255.0,396.9 273.3,403.6 291.7,409.1 310.0,413.5 328.3,416.8 346.7,419.0 365.0,420.4 383.3,420.8 401.7,420.3 420.0,419.1 438.3,417.0 456.7,414.3 475.0,410.8 493.3,406.7 511.7,401.9 530.0,396.5 548.3,390.5 566.7,383.9 585.0,376.8 603.3,369.2 621.7,361.1 640.0,352.5" fill="none" stroke="#000" stroke-width="2.5" stroke-dasharray="9,4"/>
+<polyline points="90.0,220.8 108.3,245.6 126.7,267.9 145.0,288.0 163.3,305.9 181.7,322.0 200.0,336.3 218.3,349.0 236.7,360.1 255.0,369.7 273.3,378.1 291.7,385.2 310.0,391.1 328.3,395.8 346.7,399.6 365.0,402.3 383.3,404.1 401.7,405.0 420.0,405.1 438.3,404.4 456.7,402.9 475.0,400.6 493.3,397.7 511.7,394.1 530.0,389.9 548.3,385.0 566.7,379.6 585.0,373.6 603.3,367.1 621.7,360.0 640.0,352.5" fill="none" stroke="#000" stroke-width="2.5" stroke-dasharray="3,3"/>
+<polyline points="90.0,175.8 108.3,202.8 126.7,227.3 145.0,249.4 163.3,269.3 181.7,287.3 200.0,303.5 218.3,317.9 236.7,330.8 255.0,342.1 273.3,352.1 291.7,360.8 310.0,368.2 328.3,374.5 346.7,379.7 365.0,383.9 383.3,387.1 401.7,389.4 420.0,390.8 438.3,391.4 456.7,391.2 475.0,390.2 493.3,388.6 511.7,386.2 530.0,383.1 548.3,379.5 566.7,375.2 585.0,370.3 603.3,364.9 621.7,359.0 640.0,352.5" fill="none" stroke="#000" stroke-width="2.5" stroke-dasharray="12,3,2,3"/>
+<polyline points="90.0,130.0 108.3,159.3 126.7,185.9 145.0,210.1 163.3,232.1 181.7,252.0 200.0,270.0 218.3,286.3 236.7,300.9 255.0,314.0 273.3,325.7 291.7,336.0 310.0,345.0 328.3,352.8 346.7,359.5 365.0,365.2 383.3,369.8 401.7,373.5 420.0,376.3 438.3,378.2 456.7,379.4 475.0,379.7 493.3,379.2 511.7,378.1 530.0,376.3 548.3,373.8 566.7,370.7 585.0,367.0 603.3,362.7 621.7,357.9 640.0,352.5" fill="none" stroke="#000" stroke-width="3.5" stroke-dasharray="1,4"/>
+<text x="218.3" y="402.4" font-size="12" text-anchor="start" font-weight="normal"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">5 °C</text>
+<text x="218.3" y="372.4" font-size="12" text-anchor="start" font-weight="normal"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">10 °C</text>
+<text x="218.3" y="342.0" font-size="12" text-anchor="start" font-weight="normal"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">15 °C</text>
+<text x="218.3" y="310.9" font-size="12" text-anchor="start" font-weight="normal"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">20 °C</text>
+<text x="218.3" y="279.3" font-size="12" text-anchor="start" font-weight="normal"  stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">25 °C</text>
+<text x="664.0" y="102.0" font-size="12" text-anchor="start" font-weight="bold" >Air temperature T</text>
+<line x1="664.0" y1="124.0" x2="708.0" y2="124.0" stroke="#000" stroke-width="2.5"/>
+<text x="716.0" y="128.0" font-size="12" text-anchor="start" font-weight="normal" >5 °C</text>
+<line x1="664.0" y1="146.0" x2="708.0" y2="146.0" stroke="#000" stroke-width="2.5" stroke-dasharray="9,4"/>
+<text x="716.0" y="150.0" font-size="12" text-anchor="start" font-weight="normal" >10 °C</text>
+<line x1="664.0" y1="168.0" x2="708.0" y2="168.0" stroke="#000" stroke-width="2.5" stroke-dasharray="3,3"/>
+<text x="716.0" y="172.0" font-size="12" text-anchor="start" font-weight="normal" >15 °C</text>
+<line x1="664.0" y1="190.0" x2="708.0" y2="190.0" stroke="#000" stroke-width="2.5" stroke-dasharray="12,3,2,3"/>
+<text x="716.0" y="194.0" font-size="12" text-anchor="start" font-weight="normal" >20 °C</text>
+<line x1="664.0" y1="212.0" x2="708.0" y2="212.0" stroke="#000" stroke-width="3.5" stroke-dasharray="1,4"/>
+<text x="716.0" y="216.0" font-size="12" text-anchor="start" font-weight="normal" >25 °C</text>
+<text x="664.0" y="256.0" font-size="12" text-anchor="start" font-weight="bold" >Chapter Table 8.4:</text>
+<text x="664.0" y="274.0" font-size="12" text-anchor="start" font-weight="normal" >20 °C, RH 40 %: +2.0</text>
+<text x="664.0" y="290.0" font-size="12" text-anchor="start" font-weight="normal" >25 °C, RH 40 %: +2.5</text>
+<text x="664.0" y="306.0" font-size="12" text-anchor="start" font-weight="normal" >5 °C, RH 80 %: -0.8</text>
+<text x="30.0" y="518.0" font-size="12" text-anchor="start" font-weight="normal" >Within ±1 °C for RH 60 % and above at all five temperatures tested (script check). Below RH 50 % subtract 1 to 2 °C from the rule dew point (correction C-A10-8).</text>
+<text x="30.0" y="536.0" font-size="12" text-anchor="start" font-weight="normal" >Magnus constants a = 17.62, b = 243.12 (Vol10 rule is the Lawrence 2005 approximation, reported good to 1 °C for 0-30 °C and RH 50-100 %).</text>
+<text x="826.0" y="552.0" font-size="10" text-anchor="end" font-weight="normal" >Status: draft; every plotted point recomputed in code (review/calc/AX2_make_figures_20261204T014059Z.py); no print proof.</text>
+</svg>
