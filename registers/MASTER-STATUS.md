@@ -1,16 +1,16 @@
 # Master status: 44 volumes
 
-Rebuilt 2026-12-04T06:52Z by task X17 with `registers/build_master_status.py`. Do not edit by hand: the next run overwrites it.
+Rebuilt 2026-12-04T06:53Z by task X17 with `registers/build_master_status.py`. Do not edit by hand: the next run overwrites it.
 
 How to read it. Planned = chapter rows in `manuscript/<VOL>/PLAN.md`. Written = `chNN-*.md` chapter files present (part files not counted). Part = chapters whose plan status is PART n. DONE = chapters whose plan status is DONE. Volume status is DONE only when PLAN.md carries the line `VOLUME STATUS: DONE`. Last progress = latest commit under `manuscript/<VOL>/` (UTC). Writer = the task whose `status/W*.md` heading names the volume.
 
-Totals: 15 of 44 volumes planned, 0 DONE. Chapters: 180 planned, 0 written, 0 in parts, 0 DONE.
+Totals: 16 of 44 volumes planned, 0 DONE. Chapters: 192 planned, 0 written, 0 in parts, 0 DONE.
 
 | Vol | Title | Writer | Planned | Written | Part | DONE | Volume status | Last progress |
 |---|---|---|---|---|---|---|---|---|
-| A01 | Survival | W01 | 12 | 0 | 0 | 0 | PLANNED | 2026-12-04T06:19Z |
+| A01 | Survival | W01 | 12 | 0 | 0 | 0 | PLANNED | 2026-12-04T06:53Z |
 | A02 | Agriculture | W01 | 0 | 0 | 0 | 0 | NO PLAN | - |
-| A03 | Medicine | W02 | 12 | 0 | 0 | 0 | PLANNED | 2026-12-04T06:18Z |
+| A03 | Medicine | W02 | 12 | 0 | 0 | 0 | PLANNED | 2026-12-04T06:53Z |
 | A04 | Materials and tools | W02 | 0 | 0 | 0 | 0 | NO PLAN | - |
 | A05 | Energy and mechanics | W03 | 12 | 0 | 0 | 0 | PLANNED | 2026-12-04T06:19Z |
 | A06 | Construction | W03 | 0 | 0 | 0 | 0 | NO PLAN | - |
@@ -48,17 +48,13 @@ Totals: 15 of 44 volumes planned, 0 DONE. Chapters: 180 planned, 0 written, 0 in
 | D04 | Engineering | W15 | 12 | 0 | 0 | 0 | PLANNED | 2026-12-04T06:45Z |
 | D05 | Agriculture | W15 | 0 | 0 | 0 | 0 | NO PLAN | - |
 | D06 | Industrial manufacturing | W15 | 0 | 0 | 0 | 0 | NO PLAN | - |
-| D07 | Recovery atlas | not logged | 0 | 0 | 0 | 0 | NO PLAN | - |
-| D08 | Pocket manual | not logged | 0 | 0 | 0 | 0 | NO PLAN | - |
-| D09 | Education and apprenticeship | not logged | 0 | 0 | 0 | 0 | NO PLAN | - |
-| D10 | Community planning | not logged | 0 | 0 | 0 | 0 | NO PLAN | - |
+| D07 | Recovery atlas | W16 | 12 | 0 | 0 | 0 | PLANNED | 2026-12-04T06:49Z |
+| D08 | Pocket manual | W16 | 0 | 0 | 0 | 0 | NO PLAN | - |
+| D09 | Education and apprenticeship | W16 | 0 | 0 | 0 | 0 | NO PLAN | - |
+| D10 | Community planning | W16 | 0 | 0 | 0 | 0 | NO PLAN | - |
 
 ## Stalled
 
 A volume is listed when its writer task exists and nothing has been committed under its folder for 6 hours while it is not DONE.
 
 None this run.
-
-## No writer log yet
-
-No `status/W*.md` heading names these volumes, so no writer task is known to exist for them: D07, D08, D09, D10.
