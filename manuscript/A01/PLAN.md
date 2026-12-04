@@ -78,3 +78,12 @@ Status values: TODO, PART n, DONE.
 - Each chapter follows the chapter standard in `registers/COMPLETION-RUN-RULES.md`: purpose, safety first, prerequisites, materials with substitutions, numbered steps, numbers with one worked example, tests, failure modes, maintenance, the standard, resource-constrained and emergency variants, figure list, verification notes.
 - Figure numbers used in the D files (F10 to F30) are renumbered per chapter in the figure list, with the old number given in brackets so the illustrator can trace them.
 - Safety-critical numbers to flag first for the verifier: chlorine doses and contact times (ch 3), boiling rule (ch 3), carbon monoxide limits and clearances (ch 6), tourniquet and CPR figures (ch 7), rewarming and cooling temperatures (ch 8), oral rehydration mix (ch 8), ice thickness (ch 11), meat cooling and drying times (ch 10).
+
+## Editor notes (X17)
+Added 2026-12-04 by the editor task. Full rulings, with the source lines behind them: `registers/EDITOR-RULINGS.md` section 2. Nothing above is changed.
+- A03 chapter numbers for the "Cite A03" entries: ch 3 cites A03 ch 5 (sanitation systems), A03 ch 4 (outbreaks, sick-room) and A03 ch 1 (disinfectant strengths). Ch 8 cites A03 ch 2 (wounds), ch 3 (infection), ch 4 (rehydration) and ch 6 (doses).
+- This volume is the home for drinking-water treatment (ch 3) and for first aid (ch 7, ch 8). A03 points here and prints no second water-dose table.
+- A03 is the home for: surface and hand disinfectant strengths (A03 ch 1), the full hand-washing method (A03 ch 1), home oral rehydration solution (A03 ch 4), all drug dose tables (A03 ch 6), the wound close-or-leave-open decision (A03 ch 2). Chapters 3 and 8 print the short version a first-aider needs, with the same numbers, and point there.
+- Ch 8 pain-control table (B v01-c04 §18): apply corrections C-A03-13 and C-A03-14 from `registers/CORRECTION-REGISTER.md`. "Every 6–8 hours" at the top dose breaks the stated daily maximum. Print at most 3 doses of 400 mg ibuprofen and at most 3 doses of 1,000 mg acetaminophen in 24 hours. Keep `[UNVERIFIED]`.
+- Ch 8 wounds: print "tape closed only if clean, straight and under 6 hours old; otherwise leave open". The source leaves 6 to 12 hours undefined and A03 sources differ on longer windows (ruling X-003).
+- Ch 8 oral rehydration: same recipe as A03 ch 4, with the spoon ranges of C-A03-1. Use the name "oral rehydration solution (ORS)".

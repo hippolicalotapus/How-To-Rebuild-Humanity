@@ -95,3 +95,12 @@ These corrections were logged as proposals and none has had specialist review. T
 - The D files each contain a "20 elements" checklist and repeated front matter. Fold in their content, tables and worked examples, not their scaffolding.
 - Figures already drawn for the D files (A03-fig numbers in their illustration sections) are listed in the chapter figure list by description. X19 owns the drawings.
 - Order of work: chapters 1 to 12 in number order.
+
+## Editor notes (X17)
+Added 2026-12-04 by the editor task. Full rulings, with the source lines behind them: `registers/EDITOR-RULINGS.md` section 2. Nothing above is changed.
+- A01 chapter numbers (A01 plan fixed 2026-12-04): water treatment, bleach drops and boiling for drinking water = A01 ch 3; water supply and storage = A01 ch 2; emergency sanitation in the first 72 hours = A01 ch 3; bleeding, airway, shock, CPR = A01 ch 7; splints, burns, cold and heat injury, first-aid pain control = A01 ch 8. Source text that says "Vol 1 Ch 1" for water becomes A01 ch 3 (treatment) or A01 ch 2 (supply).
+- A01 ch 3 is the home for the drinking-water dose table. This volume prints no second one (the source already removed it from Vol 3 Ch 1 for that reason).
+- Boiling times disagree between two sources of this volume (ruling X-002). The disinfection ladder going to ch 1 says 5 to 10 minutes for "cloths, dishes, instruments, small items". The instrument procedure going to ch 2 says 20 minutes from a full rolling boil. Ch 2 is the home for instruments and dressings (20 minutes). Ch 1 keeps the shorter time for dishes and household cloths only and points to ch 2. Both `[UNVERIFIED]`.
+- Wound closure window (ruling X-003): the sources give under 6 hours, 6 to 8 hours, and 12 or 24 hours for the face. Ch 2 holds the one decision table. Ch 10 follows it. A01 ch 8 prints only "under 6 hours".
+- Child acetaminophen (ruling X-004): ch 6 prints the safer rule of pass-2 addendum part G (15 mg per kg at most every 6 hours, 4 doses in 24 hours) as the instruction, with 5 doses as the ceiling. Ch 8 and ch 9 copy ch 6.
+- Corrections C-A03-13 and C-A03-14 are also applied in A01 ch 8, which carries the same adult dose lines.
