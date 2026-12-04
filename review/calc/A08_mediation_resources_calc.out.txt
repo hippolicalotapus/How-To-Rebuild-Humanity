@@ -1,0 +1,182 @@
+== S1. Mediator pool k; each mediator independently conflicted (kin, ally, debtor of a party) with chance q ==
+P(at least 1 free) = 1 - q^k ; P(at least 2 free) = binomial
+ q     k=3    k=4    k=5    k=7  | at least 2 free: k=3   k=4   k=5   k=7
+ 10%  0.999  1.000  1.000  1.000   |   0.972  0.996  1.000  1.000
+ 20%  0.992  0.998  1.000  1.000   |   0.896  0.973  0.993  1.000
+ 30%  0.973  0.992  0.998  1.000   |   0.784  0.916  0.969  0.996
+ 40%  0.936  0.974  0.990  0.998   |   0.648  0.821  0.913  0.981
+ 50%  0.875  0.938  0.969  0.992   |   0.500  0.688  0.812  0.938
+ 60%  0.784  0.870  0.922  0.972   |   0.352  0.525  0.663  0.841
+enumeration check k=4,q=0.4 (>=2 free): 0.821 OK
+
+-- share of the other adults who are conflicted when party A has cA and party B has cB close adults (disjoint)
+ N   c=2,2   c=3,3   c=4,4   c=6,6   (conflicted share of the N-2 others)
+  8  0.67  1.00  all  all
+ 12  0.40  0.60  0.80  all
+ 15  0.31  0.46  0.62  0.92
+ 20  0.22  0.33  0.44  0.67
+ 30  0.14  0.21  0.29  0.43
+ 60  0.07  0.10  0.14  0.21
+
+== S2. Mediator hours per case (planning minutes; every duration is an assumption) ==
+session minutes: 91 = 1.52 h
+one mediator: prep 50 + setup 20 + session 91 + write-up 20 + follow-ups 70 = 251 min = 4.18 h
+co-mediated (2 in the room):  342 min = 5.70 mediator-hours
+-- circle of n people, three questions, t minutes each (Vol08 Ch2 s6.11)
+ n   t=2    t=3    t=5   (minutes for 3 rounds)  | 2 breaks of 10 min needed if > 90 min
+  4    24    36    60
+  6    36    54    90
+  8    48    72   120
+ 10    60    90   150
+ 12    72   108   180
+-- break rule: a break of 10 min after every 60 min; total elapsed for a 150-min circle: 170
+
+-- case queue: teams c, cases arrive lam per week, each case needs h elapsed team-hours of which a team gives H hours a week
+case = 5.70 team-hours, team gives 4.0 h/week -> service rate mu = 0.702 cases/week per team
+ teams  lam(cases/wk)   rho   P(wait)   mean wait (weeks)
+ 1       0.2         0.29   0.285     0.57
+ 1       0.4         0.57   0.570     1.89
+ 1       0.6         0.85   0.855     8.40
+ 1       0.8        >=1    queue grows without limit
+ 2       0.2         0.14   0.036     0.03
+ 2       0.4         0.29   0.126     0.13
+ 2       0.6         0.43   0.256     0.32
+ 2       0.8         0.57   0.414     0.69
+ 3       0.2         0.10   0.003     0.00
+ 3       0.4         0.19   0.022     0.01
+ 3       0.6         0.29   0.062     0.04
+ 3       0.8         0.38   0.125     0.10
+M/M/1 identity check OK
+seeded simulation c=2 lam=0.6: 0.33 weeks vs formula 0.32
+
+== S3. Water rota (Vol08 Ch2 s7.7 and R15) ==
+R15 check: drinking 300 hygiene 720 livestock 600 total 1620 share 0.270 left 4380
+-- allocation by priority tier at different flows (L/day), village of 60, 12 cattle, 20 goats
+ flow   P1 drink  P2 hyg+fire  P3 stock  left for crops/industry  note
+ 6000     300       720       600      4380   
+ 4000     300       720       600      2380   
+ 2500     300       720       600       880   
+ 1620     300       720       600         0   
+ 1200     300       720       180         0   stock short; reduce/move herd
+  800     300       500         0         0   hygiene cut; stock water short; gathering decision
+  400     300       100         0         0   hygiene cut; stock water short; gathering decision
+  250     250         0         0         0   drinking short: emergency
+-- stock the flow can carry once people are served in full (P1+P2), L per day:
+flow 1200: 180 L for stock = 30% of the 600 L stock need; equals 30 goats or 4 cattle at full need
+flow 1000: 0 L for stock = 0% of the 600 L stock need; equals 0 goats or 0 cattle at full need  (people alone are short by 20 L)
+flow 800: 0 L for stock = 0% of the 600 L stock need; equals 0 goats or 0 cattle at full need  (people alone are short by 220 L)
+-- people one source can serve (17 L each) with and without stock (600 L)
+flow 1000: people-only 58; with 600 L stock reserved 23
+flow 1620: people-only 95; with 600 L stock reserved 60
+flow 2500: people-only 147; with 600 L stock reserved 111
+flow 6000: people-only 352; with 600 L stock reserved 317
+-- storage to bridge a deficit D L/day for T days needs D*T litres (1 m3 = 1000 L)
+deficit 200 L/d for 14 d:   2800 L = 2.8 m3
+deficit 200 L/d for 30 d:   6000 L = 6.0 m3
+deficit 200 L/d for 60 d:  12000 L = 12.0 m3
+deficit 420 L/d for 14 d:   5880 L = 5.9 m3
+deficit 420 L/d for 30 d:  12600 L = 12.6 m3
+deficit 420 L/d for 60 d:  25200 L = 25.2 m3
+deficit 800 L/d for 14 d:  11200 L = 11.2 m3
+deficit 800 L/d for 30 d:  24000 L = 24.0 m3
+deficit 800 L/d for 60 d:  48000 L = 48.0 m3
+-- stage trigger from a bucket test: flow = V / t (L/min*1440)
+ fill time(s) for 20 L   flow L/min   L/day    if timing 1 s slow    if bucket really 18 L
+     5                 240.0     345600     288000 (-16.7%)     311040 (-10.0%)
+    10                 120.0     172800     157091 (-9.1%)     155520 (-10.0%)
+    20                  60.0      86400      82286 (-4.8%)      77760 (-10.0%)
+    40                  30.0      43200      42146 (-2.4%)      38880 (-10.0%)
+    80                  15.0      21600      21333 (-1.2%)      19440 (-10.0%)
+-- hysteresis rule: drop a stage after 3 consecutive daily readings below the line; rise after 5 consecutive above 10% over the line
+daily false-low chance 0.05: single-reading rule (30 days) 0.785  3-in-a-row rule (30 days) 0.003
+daily false-low chance 0.10: single-reading rule (30 days) 0.958  3-in-a-row rule (30 days) 0.025
+daily false-low chance 0.20: single-reading rule (30 days) 0.999  3-in-a-row rule (30 days) 0.169
+daily false-low chance 0.30: single-reading rule (30 days) 1.000  3-in-a-row rule (30 days) 0.437
+seeded simulation p=0.20,n=30,k=3: 0.168
+
+== S4. Boundaries ==
+plot pegs (m): [(0, 0), (120, 0), (130, 80), (5, 90)] area (shoelace): 10450.0 m2 = 1.045 ha
+disputed strip 2 m x 120 m = 240 m2; equal split 1.0 m each side = 120 m2 each
+disputed strip 3 m x 120 m = 360 m2; equal split 1.5 m each side = 180 m2 each
+disputed strip 5 m x 200 m = 1000 m2; equal split 2.5 m each side = 500 m2 each
+-- 3-4-5 knotted rope right angle: side error 1 cm in the long leg; scale k m per unit; lateral error at 100 m along the line
+legs 3-4-5 m: angle 90.2390 deg (error +0.2390); lateral error at 100 m = 0.417 m
+legs 9-12-15 m: angle 90.0796 deg (error +0.0796); lateral error at 100 m = 0.139 m
+legs 30-40-50 m: angle 90.0239 deg (error +0.0239); lateral error at 100 m = 0.042 m
+-- marker survival: need at least 2 surviving markers (or witnesses) to re-fix a line; each survives with s
+ m markers   s=0.9   s=0.8   s=0.7   s=0.5
+    2      0.810   0.640   0.490   0.250
+    3      0.972   0.896   0.784   0.500
+    4      0.996   0.973   0.916   0.688
+    5      1.000   0.993   0.969   0.812
+    6      1.000   0.998   0.989   0.891
+    8      1.000   1.000   0.999   0.965
+-- walking the bounds: perimeter P km at 3 km/h plus n stops of 3 min
+P=1.0 km, 6 stops: 38 min = 0.6 h
+P=2.5 km, 12 stops: 86 min = 1.4 h
+P=5.0 km, 20 stops: 160 min = 2.7 h
+
+== S5. Debt in work-Days: simple vs compound, repayment capacity, fixed-term labour (Vol08 Ch2 s8.6) ==
+-- principal 60 Days, interest r per season (13 weeks), repay w Days/week. Weeks to clear (compound on balance each week)
+ r/season   w=1    w=2    w=3    w=5   (weeks; 'never' = balance never falls within 10 y)
+    0%        60     30     20     12
+   10%        80     35     22     13
+   25%     never     43     25     14
+   50%     never     97     33     16
+  100%     never  never  never     21
+-- minimum weekly payment that stops the balance growing: P x weekly rate
+r=10%/season: weekly rate 0.74%; 60-Day debt grows unless w > 0.44 Days/week
+r=25%/season: weekly rate 1.73%; 60-Day debt grows unless w > 1.04 Days/week
+r=50%/season: weekly rate 3.17%; 60-Day debt grows unless w > 1.90 Days/week
+r=100%/season: weekly rate 5.48%; 60-Day debt grows unless w > 3.29 Days/week
+-- cap total repayment at c x principal; fixed term T weeks at w Days/week clears at most T*w Days
+principal 60, cap 1.5x = 90 Days; at 3 Days/wk the longest possible term is 30.0 weeks (0.58 y)
+principal 60, cap 1.25x = 75 Days; at 3 Days/wk the longest possible term is 25.0 weeks (0.48 y)
+principal 120, cap 1.5x = 180 Days; at 4 Days/wk the longest possible term is 45.0 weeks (0.87 y)
+-- failed harvest relief: interest paused for a season: debt after one season, r=50%/season, P=60
+  with interest running: 90.0  paused: 60.0
+-- inheritance by children barred: debt D with pay w, balance remaining after n weeks at 0% (the cap case)
+D=60, w=3, n=10: remaining 30 Days
+D=60, w=3, n=20: remaining 0 Days
+D=60, w=3, n=26: remaining 0 Days
+
+== S6. How many newcomers can the settlement take? (Vol08 Ch2 s9.6; links to Ch4A ration arithmetic) ==
+ration 1.00: food 18, beds 8, water 257, latrine seats 12 -> take at most 8 (binding: beds)
+ration 0.80: food 37, beds 8, water 257, latrine seats 12 -> take at most 8 (binding: beds)
+ration 0.70: food 51, beds 8, water 257, latrine seats 12 -> take at most 8 (binding: beds)
+-- same village with 30 free beds (beds no longer binding)
+ration 1.00: food 18, beds 30, water 257, latrine seats 12 -> take at most 12 (binding: latrines)
+ration 0.80: food 37, beds 30, water 257, latrine seats 12 -> take at most 12 (binding: latrines)
+ration 0.70: food 51, beds 30, water 257, latrine seats 12 -> take at most 12 (binding: latrines)
+-- safe admission after allowing a margin m of the computed capacity
+capacity 12: at 75% margin admit 9; at 50% margin 6
+capacity 20: at 75% margin admit 15; at 50% margin 10
+capacity 30: at 75% margin admit 22; at 50% margin 15
+capacity 48: at 75% margin admit 36; at 50% margin 24
+-- a party of size g arrives; capacity K. Number turned away to settle nearby = max(0, g-K)
+g=30, K=12: admit 12, help settle nearby 18
+g=30, K=48: admit 30, help settle nearby 0
+g=12, K=12: admit 12, help settle nearby 0
+-- newcomer work share: newcomers n adding food use but only part of the labour in year 1 (assume 60% of an adult)
+6 adult newcomers: extra food need 6 person-shares, extra labour 3.6 adult-shares; net deficit 2.4 adult-shares (4.0% of 60)
+12 adult newcomers: extra food need 12 person-shares, extra labour 7.2 adult-shares; net deficit 4.8 adult-shares (8.0% of 60)
+24 adult newcomers: extra food need 24 person-shares, extra labour 14.4 adult-shares; net deficit 9.6 adult-shares (16.0% of 60)
+
+== S7. Very small groups (Vol08 Ch2 R9): P(at least m unconflicted adults) when each other adult is conflicted with chance q ==
+n adults N; the two parties excluded; each of the other N-2 independently conflicted with chance q; need m hearers.
+  N    q=0.2          q=0.3          q=0.4          q=0.5     (m=3 | m=5)
+  6   0.82|0.00    0.65|0.00    0.48|0.00    0.31|0.00
+  8   0.98|0.66    0.93|0.42    0.82|0.23    0.66|0.11
+ 10   1.00|0.94    0.99|0.81    0.95|0.59    0.86|0.36
+ 12   1.00|0.99    1.00|0.95    0.99|0.83    0.95|0.62
+ 15   1.00|1.00    1.00|1.00    1.00|0.97    0.99|0.87
+ 20   1.00|1.00    1.00|1.00    1.00|1.00    1.00|0.98
+ 25   1.00|1.00    1.00|1.00    1.00|1.00    1.00|1.00
+ 30   1.00|1.00    1.00|1.00    1.00|1.00    1.00|1.00
+seeded simulation N=12,q=0.4,m=3: 0.988 exact: 0.988
+-- smallest N giving 90% chance of at least 3 free hearers
+q=20%: N=7
+q=30%: N=8
+q=40%: N=9
+q=50%: N=11
+-- when it fails: facilitator by lot from the free adults; whole-group hearing minus parties and close kin; visiting arbitrator if free < 3

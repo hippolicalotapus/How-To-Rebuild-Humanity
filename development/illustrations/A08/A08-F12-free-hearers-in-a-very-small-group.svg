@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 570" width="760" height="570" font-family="Helvetica,Arial,sans-serif" font-size="13" fill="#000">
+<rect width="760" height="570" fill="#fff"/>
+<text x="380.0" y="26" text-anchor="middle" font-size="16" font-weight="bold">Figure A08-F12. Can a very small group find three impartial hearers?</text>
+<text x="380.0" y="46" text-anchor="middle" font-size="12">Chance of at least 3 adults free of conflict, two parties excluded; each other adult conflicted with chance q. Script S7.</text>
+<line x1="90" y1="440.0" x2="720" y2="440.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="444.0" text-anchor="end">0%</text>
+<line x1="90" y1="350.0" x2="720" y2="350.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="354.0" text-anchor="end">25%</text>
+<line x1="90" y1="260.0" x2="720" y2="260.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="264.0" text-anchor="end">50%</text>
+<line x1="90" y1="170.0" x2="720" y2="170.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="174.0" text-anchor="end">75%</text>
+<line x1="90" y1="80.0" x2="720" y2="80.0" stroke="#bbb" stroke-width="0.7"/><text x="82" y="84.0" text-anchor="end">100%</text>
+<line x1="90.0" y1="440" x2="90.0" y2="445" stroke="#000"/><text x="90.0" y="460" text-anchor="middle">5</text>
+<line x1="216.0" y1="440" x2="216.0" y2="445" stroke="#000"/><text x="216.0" y="460" text-anchor="middle">10</text>
+<line x1="342.0" y1="440" x2="342.0" y2="445" stroke="#000"/><text x="342.0" y="460" text-anchor="middle">15</text>
+<line x1="468.0" y1="440" x2="468.0" y2="445" stroke="#000"/><text x="468.0" y="460" text-anchor="middle">20</text>
+<line x1="594.0" y1="440" x2="594.0" y2="445" stroke="#000"/><text x="594.0" y="460" text-anchor="middle">25</text>
+<line x1="720.0" y1="440" x2="720.0" y2="445" stroke="#000"/><text x="720.0" y="460" text-anchor="middle">30</text>
+<polyline points="90.0,255.7 115.2,145.1 140.4,100.9 165.6,86.1 190.8,81.7 216.0,80.4 241.2,80.1 266.4,80.0 291.6,80.0 316.8,80.0 342.0,80.0 367.2,80.0 392.4,80.0 417.6,80.0 442.8,80.0 468.0,80.0 493.2,80.0 518.4,80.0 543.6,80.0 568.8,80.0 594.0,80.0 619.2,80.0 644.4,80.0 669.6,80.0 694.8,80.0 720.0,80.0" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="0"/>
+<polyline points="90.0,316.5 115.2,205.4 140.4,138.7 165.6,105.4 190.8,90.4 216.0,84.1 241.2,81.5 266.4,80.6 291.6,80.2 316.8,80.1 342.0,80.0 367.2,80.0 392.4,80.0 417.6,80.0 442.8,80.0 468.0,80.0 493.2,80.0 518.4,80.0 543.6,80.0 568.8,80.0 594.0,80.0 619.2,80.0 644.4,80.0 669.6,80.0 694.8,80.0 720.0,80.0" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="8,4"/>
+<polyline points="90.0,362.2 115.2,268.9 140.4,194.3 165.6,144.5 190.8,114.7 216.0,97.9 241.2,89.0 266.4,84.4 291.6,82.1 316.8,81.0 342.0,80.5 367.2,80.2 392.4,80.1 417.6,80.0 442.8,80.0 468.0,80.0 493.2,80.0 518.4,80.0 543.6,80.0 568.8,80.0 594.0,80.0 619.2,80.0 644.4,80.0 669.6,80.0 694.8,80.0 720.0,80.0" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="2,3"/>
+<polyline points="90.0,395.0 115.2,327.5 140.4,260.0 165.6,203.8 190.8,161.6 216.0,132.0 241.2,112.3 266.4,99.7 291.6,91.8 316.8,86.9 342.0,84.0 367.2,82.3 392.4,81.3 417.6,80.8 442.8,80.4 468.0,80.2 493.2,80.1 518.4,80.1 543.6,80.0 568.8,80.0 594.0,80.0 619.2,80.0 644.4,80.0 669.6,80.0 694.8,80.0 720.0,80.0" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="10,3,2,3"/>
+<line x1="90" y1="116.0" x2="720" y2="116.0" stroke="#000" stroke-width="1" stroke-dasharray="1,4"/><text x="716" y="111.0" text-anchor="end" font-size="12">90% line</text>
+<line x1="90" y1="80" x2="90" y2="440" stroke="#000" stroke-width="1.5"/><line x1="90" y1="440" x2="720" y2="440" stroke="#000" stroke-width="1.5"/>
+<text x="405.0" y="484" text-anchor="middle">Adults in the group (N)</text>
+<text x="26" y="260.0" text-anchor="middle" transform="rotate(-90 26 260.0)">Chance of 3 or more free hearers</text>
+<line x1="480" y1="330" x2="530" y2="330" stroke="#000" stroke-width="2" stroke-dasharray="0"/><text x="538" y="334">q = 0.2</text>
+<line x1="480" y1="350" x2="530" y2="350" stroke="#000" stroke-width="2" stroke-dasharray="8,4"/><text x="538" y="354">q = 0.3</text>
+<line x1="480" y1="370" x2="530" y2="370" stroke="#000" stroke-width="2" stroke-dasharray="2,3"/><text x="538" y="374">q = 0.4</text>
+<line x1="480" y1="390" x2="530" y2="390" stroke="#000" stroke-width="2" stroke-dasharray="10,3,2,3"/><text x="538" y="394">q = 0.5</text>
+<text x="480" y="318" font-size="12" font-weight="bold">q = chance a given adult is conflicted</text>
+<text x="90" y="520" font-size="12">90% is reached at N = 7, 8, 9 and 11 adults for q = 0.2, 0.3, 0.4 and 0.5.</text>
+<text x="90" y="538" font-size="12">Conflicts cluster in real groups (kin share ties), so treat these as best cases.</text>
+</svg>
