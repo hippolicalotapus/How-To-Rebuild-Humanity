@@ -4,7 +4,7 @@ Rebuilt 2026-12-04T09:52Z by task X17 with `registers/build_master_status.py`. D
 
 How to read it. Planned = chapter rows in `manuscript/<VOL>/PLAN.md`. Written = `chNN-*.md` chapter files present (part files not counted). Part = chapters whose plan status is PART n. DONE = chapters whose plan status is DONE. Volume status is DONE only when PLAN.md carries the line `VOLUME STATUS: DONE`. Last progress = latest commit under `manuscript/<VOL>/` (UTC), not counting commits by the cross tasks X17 to X20. Writer = the task whose `status/W*.md` heading names the volume.
 
-Totals: 16 of 44 volumes planned, 0 DONE. Chapters: 192 planned, 14 written, 2 in parts, 14 DONE.
+Totals: 16 of 44 volumes planned, 0 DONE. Chapters: 192 planned, 15 written, 2 in parts, 15 DONE.
 
 | Vol | Title | Writer | Planned | Written | Part | DONE | Volume status | Last progress |
 |---|---|---|---|---|---|---|---|---|
@@ -45,7 +45,7 @@ Totals: 16 of 44 volumes planned, 0 DONE. Chapters: 192 planned, 14 written, 2 i
 | D01 | Tools | W14 | 12 | 1 | 0 | 1 | IN PROGRESS | 2026-12-04T09:46Z |
 | D02 | Natural resources | W14 | 0 | 0 | 0 | 0 | NO PLAN | - |
 | D03 | Medical and veterinary | W14 | 0 | 0 | 0 | 0 | NO PLAN | - |
-| D04 | Engineering | W15 | 12 | 0 | 0 | 0 | PLANNED | 2026-12-04T06:45Z |
+| D04 | Engineering | W15 | 12 | 1 | 0 | 1 | IN PROGRESS | 2026-12-04T09:50Z |
 | D05 | Agriculture | W15 | 0 | 0 | 0 | 0 | NO PLAN | - |
 | D06 | Industrial manufacturing | W15 | 0 | 0 | 0 | 0 | NO PLAN | - |
 | D07 | Recovery atlas | W16 | 12 | 0 | 0 | 0 | PLANNED | 2026-12-04T06:49Z |
