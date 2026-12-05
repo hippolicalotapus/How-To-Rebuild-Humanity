@@ -1,0 +1,32 @@
+Wave speed c = sqrt(g*d), long-wave approximation
+depth  4000 m  speed  198.1 m/s     713 km/h
+depth  2000 m  speed  140.1 m/s     504 km/h
+depth  1000 m  speed   99.0 m/s     357 km/h
+depth   200 m  speed   44.3 m/s     159 km/h
+depth    50 m  speed   22.1 m/s      80 km/h
+depth    10 m  speed    9.9 m/s      36 km/h
+depth     5 m  speed    7.0 m/s      25 km/h
+
+Travel time over a path, mean depth d, distance D km
+D   100 km  mean depth 2000 m  time      12 min =   0.2 h
+D   500 km  mean depth 3000 m  time      49 min =   0.8 h
+D  1000 km  mean depth 4000 m  time      84 min =   1.4 h
+D  3000 km  mean depth 4000 m  time     252 min =   4.2 h
+
+Green's law amplitude growth, A2/A1=(d1/d2)^0.25 (shoaling only)
+4000->10 m: factor 4.47
+1000->10 m: factor 3.16
+200->5 m: factor 2.51
+
+Walking-time budget to reach 30 m height (Ready.gov 100 ft) or 1.6 km inland (1 mile)
+slow, injured/child group: 1.6 km in  22.2 min; 800 m in  11.1 min
+very slow, carrying someone: 1.6 km in  33.3 min; 800 m in  16.7 min
+normal: 1.6 km in  17.8 min; 800 m in   8.9 min
+Stair climb to 30 m: about 10 floors at 3 m; at 12 s per floor =  2.0 min
+
+Run-up / flood-depth force: drag-free hydrostatic pressure 1 m water =  9.8 kPa; 1 m/s... momentum force per m width F=0.5*rho*Cd*h*v^2, Cd=2
+depth 0.5 m, speed 2 m/s: force   2.0 kN per m width
+depth 1 m, speed 3 m/s: force   9.0 kN per m width
+depth 2 m, speed 5 m/s: force  50.0 kN per m width
+
+Hazard: knee-deep (0.5 m) at 2 m/s knocks adults down in practice [UNVERIFIED]; use as rule: never walk in moving water above knee.

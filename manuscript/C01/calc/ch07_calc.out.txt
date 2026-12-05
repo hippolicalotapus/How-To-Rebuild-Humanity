@@ -1,0 +1,13 @@
+I-131 (half-life 8.0 d [UNVERIFIED]) fraction left:
+    8 d: 0.5000
+   16 d: 0.2500
+   32 d: 0.0625
+   56 d: 0.0078
+   80 d: 0.0010
+Cs-137 (30 y [UNVERIFIED]) after 1,5,10,30 y: [0.977, 0.891, 0.794, 0.5]
+DIL ratios: {'Sr90': 0.25, 'I131': 0.71, 'Cs': 0.75}
+Days of stored water: 10.0
+Litres per 2 mm rain on 60 m2 roof: 120
+Peel volume fraction: 0.187
+Days of food at 2000 kcal each: 150.0
+Kcal/day deficit if cut 25%: 3000.0

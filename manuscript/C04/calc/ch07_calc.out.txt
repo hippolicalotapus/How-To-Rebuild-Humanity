@@ -1,0 +1,30 @@
+1. Watch drift: seconds per day -> days until a given error
+  0.5 s/day: 5.8 ppm; 60 s error after 120 d; 5 min after 600 d
+  1 s/day: 11.6 ppm; 60 s error after 60 d; 5 min after 300 d
+  2 s/day: 23.1 ppm; 60 s error after 30 d; 5 min after 150 d
+  5 s/day: 57.9 ppm; 60 s error after 12 d; 5 min after 60 d
+2. Dose = rate x hours (invented rates, uSv/h)
+  3 uSv/h x 8 h = 0.024 mSv
+  3 uSv/h x 20 h = 0.060 mSv
+  5 uSv/h x 8 h = 0.040 mSv
+  5 uSv/h x 20 h = 0.100 mSv
+  10 uSv/h x 8 h = 0.080 mSv
+  10 uSv/h x 20 h = 0.200 mSv
+  20 uSv/h x 8 h = 0.160 mSv
+  20 uSv/h x 20 h = 0.400 mSv
+3. Hours to reach the FAA-recommended 1 mSv pregnancy limit at invented rates
+  3 uSv/h -> 333 h
+  5 uSv/h -> 200 h
+  10 uSv/h -> 100 h
+  20 uSv/h -> 50 h
+  100 uSv/h -> 10 h
+4. 0.5 mSv in one month = hours at invented rate
+  5 uSv/h -> 100 h
+  10 uSv/h -> 50 h
+  20 uSv/h -> 25 h
+5. Noon sun-shadow clock: sun moves 15 deg/h = 1 deg per 4 min
+  1 deg of bearing error = 4 min
+  2 deg of bearing error = 8 min
+  5 deg of bearing error = 20 min
+6. Sun moves 0.25 deg per minute; a 1 m pole's shadow tip (at low sun, ~1 m shadow) moves about this per minute (mm):
+  4.4 mm per minute (small-angle, shadow length 1 m, sun low and shadow crossing at right angles)

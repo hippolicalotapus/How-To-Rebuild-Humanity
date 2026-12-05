@@ -1,0 +1,24 @@
+weight after drying (kg) and water removed, 1000 kg
+16% -> 14%: 976.7 kg, water 23.3 kg
+16% -> 13.5%: 971.1 kg, water 28.9 kg
+18% -> 14%: 953.5 kg, water 46.5 kg
+18% -> 13.5%: 948.0 kg, water 52.0 kg
+20% -> 14%: 930.2 kg, water 69.8 kg
+20% -> 13.5%: 924.9 kg, water 75.1 kg
+25% -> 14%: 872.1 kg, water 127.9 kg
+25% -> 13.5%: 867.1 kg, water 132.9 kg
+30% -> 14%: 814.0 kg, water 186.0 kg
+30% -> 13.5%: 809.2 kg, water 190.8 kg
+mix: wet lot a kg at ma%, dry lot b kg at mb% -> blend moisture
+blend water %: 14.0
+wet-grain weight for the same dry matter: 1 t at 14% = dry matter 860.0 kg; at 20% weighs 1075.0
+monthly store weigh: loss per month and projected loss over 9 months
+1000->995 kg in 1 month = 0.5% ; 9 months at that rate = 4.5%
+1000->990 kg in 1 month = 1.0% ; 9 months at that rate = 9.0%
+1000->980 kg in 1 month = 2.0% ; 9 months at that rate = 18.0%
+bin volume: kg / bulk density (grain ~750 kg/m3, potato ~650 kg/m3, both UNVERIFIED)
+1000 kg needs 1.33 m3
+1000 kg needs 1.54 m3
+household 4 people, potatoes 0.5 kg/person/day (invented) for 180 days: 360.0 kg -> 0.55 m3
+sprouted/frosted lot: food portion if 30% of 500 kg unusable: 350.0
+rack drying: sheaf 0.25 m dia stook, 10 sheaves; layer depth 5 cm drying floor for 200 kg at 20 kg/m2 -> 10.0 m2

@@ -1,0 +1,81 @@
+== Table 1: doubling time <-> growth rate
+Td= 2 d r=0.3466/d daily growth=41.4% cases after 28 d from 1 (no depletion)=16384
+Td= 3 d r=0.2310/d daily growth=26.0% cases after 28 d from 1 (no depletion)=645
+Td= 4 d r=0.1733/d daily growth=18.9% cases after 28 d from 1 (no depletion)=128
+Td= 5 d r=0.1386/d daily growth=14.9% cases after 28 d from 1 (no depletion)=49
+Td= 7 d r=0.0990/d daily growth=10.4% cases after 28 d from 1 (no depletion)=16
+Td=10 d r=0.0693/d daily growth=7.2% cases after 28 d from 1 (no depletion)=7
+Td=14 d r=0.0495/d daily growth=5.1% cases after 28 d from 1 (no depletion)=4
+== Table 2: R from r, Tlat=3, Tinf=4 [ASSUMED]
+Td= 3 r=0.2310 R_seir=3.26 R_upper=5.04
+Td= 5 r=0.1386 R_seir=2.20 R_upper=2.64
+Td= 7 r=0.0990 R_seir=1.81 R_upper=2.00
+Td=10 r=0.0693 R_seir=1.54 R_upper=1.62
+Td=14 r=0.0495 R_seir=1.38 R_upper=1.41
+Td=21 r=0.0330 R_seir=1.24 R_upper=1.26
+== Same, Tlat=2, Tinf=3 (sensitivity)
+Td= 3 R_seir=2.48
+Td= 5 R_seir=1.81
+Td= 7 R_seir=1.55
+Td=10 R_seir=1.38
+Td=14 R_seir=1.26
+Td=21 R_seir=1.17
+== Same, Tlat=5, Tinf=7 (sensitivity)
+Td= 3 R_seir=5.64
+Td= 5 R_seir=3.34
+Td= 7 R_seir=2.53
+Td=10 R_seir=2.00
+Td=14 R_seir=1.68
+Td=21 R_seir=1.43
+== Table 3
+R=1.2: threshold=16.7% final size=31.4% fizzle=68.6%
+R=1.5: threshold=33.3% final size=58.3% fizzle=41.7%
+R=2: threshold=50.0% final size=79.7% fizzle=20.3%
+R=2.5: threshold=60.0% final size=89.3% fizzle=10.7%
+R=3: threshold=66.7% final size=94.0% fizzle=6.0%
+R=4: threshold=75.0% final size=98.0% fizzle=2.0%
+R=6: threshold=83.3% final size=99.7% fizzle=0.3%
+== Table 4 SEIR
+N=300 R=1.5: attack=58.7% peak I=11.2 (3.7%) peak E+I=19.6 day=67
+N=300 R=2: attack=79.8% peak I=26.4 (8.8%) peak E+I=46.6 day=45
+N=300 R=3: attack=94.1% peak I=50.6 (16.9%) peak E+I=90.7 day=29
+N=300 R=4: attack=98.0% peak I=66.9 (22.3%) peak E+I=121.5 day=23
+N=1000 R=1.5: attack=58.4% peak I=36.4 (3.6%) peak E+I=63.8 day=87
+N=1000 R=2: attack=79.7% peak I=87.4 (8.7%) peak E+I=154.2 day=55
+N=1000 R=3: attack=94.1% peak I=168.3 (16.8%) peak E+I=301.4 day=35
+N=1000 R=4: attack=98.0% peak I=222.7 (22.3%) peak E+I=404.5 day=27
+== Worked tally example (invented numbers)
+new: [1, 0, 1, 2, 1, 2, 3, 2, 4, 3, 5, 6, 5, 8]
+cum: [1, 1, 2, 4, 5, 7, 10, 12, 16, 19, 24, 30, 35, 43]
+week1 new 10 week2 new 33 ratio 3.3
+r from weekly totals = ln(33/10)/7 = 0.1706/d  Td=4.1 d
+R two-stage (3,4) = 2.54; upper = 3.30
+r from cumulative day7->day14 = 0.2084 (cumulative growth is slower to settle)
+== Required reduction
+R=1.5: c>33.3%; at c=40% Reff=0.90; at c=50% Reff=0.75
+R=2: c>50.0%; at c=40% Reff=1.20; at c=50% Reff=1.00
+R=2.5: c>60.0%; at c=40% Reff=1.50; at c=50% Reff=1.25
+R=3: c>66.7%; at c=40% Reff=1.80; at c=50% Reff=1.50
+R=4: c>75.0%; at c=40% Reff=2.40; at c=50% Reff=2.00
+== Care load, N=300 R=2.5 f=0.20 7 d 3 h/day [ASSUMED]
+z=0.893 ill=267.8 bed=53.6 bed-days=375 nurse-h=1125 shifts(8h)=141
+== Peak beds by R, N=300 and 1000, f=0.20 (peak infectious x f)
+N=300 R=1.5: peak I=11.2 beds=2.2 nurse-h/day at peak=6.7
+N=300 R=2: peak I=26.4 beds=5.3 nurse-h/day at peak=15.8
+N=300 R=3: peak I=50.6 beds=10.1 nurse-h/day at peak=30.4
+N=300 R=4: peak I=66.9 beds=13.4 nurse-h/day at peak=40.1
+N=1000 R=1.5: peak I=36.4 beds=7.3 nurse-h/day at peak=21.8
+N=1000 R=2: peak I=87.4 beds=17.5 nurse-h/day at peak=52.4
+N=1000 R=3: peak I=168.3 beds=33.7 nurse-h/day at peak=101.0
+N=1000 R=4: peak I=222.7 beds=44.5 nurse-h/day at peak=133.6
+== Carers lost: 12 carers, each exposed; chance at least k ill if attack rate z (binomial)
+R=1.5: z=0.58 expected carers ill over outbreak=7.0 of 12; P(none ill)=0.0000
+R=2: z=0.80 expected carers ill over outbreak=9.6 of 12; P(none ill)=0.0000
+R=3: z=0.94 expected carers ill over outbreak=11.3 of 12; P(none ill)=0.0000
+== Carers needed: shifts per day = beds*3h/8h per shift, plus 1.5 factor for rest [ASSUMED]
+beds=5 nurse-h/day=15 shifts=1.9 people on rota (x3 for rest, sickness)=5.6
+beds=10 nurse-h/day=30 shifts=3.8 people on rota (x3 for rest, sickness)=11.2
+beds=20 nurse-h/day=60 shifts=7.5 people on rota (x3 for rest, sickness)=22.5
+beds=40 nurse-h/day=120 shifts=15.0 people on rota (x3 for rest, sickness)=45.0
+== Weeks of care: bed-days / (beds available)
+== Check scale: Td=5, 30 d -> 64.0

@@ -1,0 +1,16 @@
+== 1. winter feed for an invented herd (kg hay as fed, then with waste and storage loss)
+winter 180 d: 13786 kg as fed, 18021 kg to cut and store
+winter 210 d: 16084 kg as fed, 21024 kg to cut and store
+winter 240 d: 18381 kg as fed, 24028 kg to cut and store
+winter 270 d: 20679 kg as fed, 27031 kg to cut and store
+== 2. how many animals the hay supports: stored hay 9000 kg to cut; 240 d winter
+cow 500 kg: 4614 kg per head per winter; supports 2.0 head
+ewe 60 kg: 664 kg per head per winter; supports 13.5 head
+== 3. cut the herd in autumn: hay short by x %, animals to sell or slaughter (equal sizes)
+short 10 %: keep 11 of 12 ewes
+short 20 %: keep 10 of 12 ewes
+short 30 %: keep 8 of 12 ewes
+short 40 %: keep 7 of 12 ewes
+short 50 %: keep 6 of 12 ewes
+== 4. meat kept by cold: frozen carcass 100 kg held below 0 C; days to thaw-risk is not computed (no data)
+== 5. ice thickness rule is NOT given here; see B01 ch 8 and A01 ch 8.
