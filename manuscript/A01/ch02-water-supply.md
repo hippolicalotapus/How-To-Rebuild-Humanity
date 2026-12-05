@@ -8,7 +8,7 @@ Use this chapter when the tap has stopped or is about to stop. It covers getting
 
 Making that water **safe** to drink is chapter 3. The two chapters work as a pair: find it and store it here, treat it there. So that nobody is left without the one rule that matters most, it is printed here too:
 
-> **Treat every drop that did not come from a sealed bottle or a tank you know was clean and closed. Bring it to a rolling boil for 1 minute (3 minutes above 1,500 m). Boiling kills germs. It does not remove chemicals, salts, algae poisons or fallout.**
+> **Treat every drop that did not come from a sealed bottle or a tank you know was clean and closed. Bring it to a rolling boil for 1 minute (3 minutes above 1,000 m). Boiling kills germs. It does not remove chemicals, salts, algae poisons or fallout.**
 
 A person lasts about three days without water in mild conditions, and less in heat, with hard work or with illness. Dirty water kills more slowly but just as surely: it causes diarrhoea, and diarrhoea dries out and kills children and the old first. Water therefore has two jobs, in this order: **enough**, close to where you live, and **safe**.
 

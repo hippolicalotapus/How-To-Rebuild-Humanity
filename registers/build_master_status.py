@@ -25,7 +25,7 @@ VOLS = {
  "D07": "Recovery atlas", "D08": "Pocket manual", "D09": "Education and apprenticeship",
  "D10": "Community planning",
 }
-STALL_HOURS = 6
+STALL_HOURS = 3
 
 
 def git_time(*paths):
@@ -38,12 +38,20 @@ def git_time(*paths):
 
 
 def writers():
-    """Map volume -> writer task, read from the heading line of status/W*.md."""
+    """Map volume -> writer task from the heading line of status/W*.md and status/T[1-5].md."""
     m = {}
-    for f in sorted(glob.glob("status/W*.md")):
+    hints = {"T1": "A01-A10", "T2": "B01-B11", "T3": "C01-C07", "T4": "C08-C13 D01 D02", "T5": "D03-D10"}
+    files = sorted(glob.glob("status/W*.md")) + [f"status/T{i}.md" for i in range(1, 6) if os.path.exists(f"status/T{i}.md")]
+    for f in files:
         task = os.path.basename(f)[:-3]
         with open(f) as fh:
             head = fh.readline()
+        if task in hints:
+            head += " " + hints[task]
+        for a, b in re.findall(r"\b([ABCD]\d\d)\s*(?:-|to)\s*([ABCD]?\d\d)\b", head):
+            lo, hi = int(a[1:]), int(b[-2:])
+            for n in range(lo, hi + 1):
+                m[f"{a[0]}{n:02d}"] = task
         for v in re.findall(r"\b([ABCD]\d\d)\b", head):
             m[v] = task
     return m
@@ -118,14 +126,14 @@ def main():
     out = [
         "# Master status: 44 volumes",
         "",
-        f"Rebuilt {now.strftime('%Y-%m-%dT%H:%MZ')} by task X17 with `registers/build_master_status.py`. "
+        f"Rebuilt {now.strftime('%Y-%m-%dT%H:%MZ')} by task T6 with `registers/build_master_status.py`. "
         "Do not edit by hand: the next run overwrites it.",
         "",
         "How to read it. Planned = chapter rows in `manuscript/<VOL>/PLAN.md`. Written = `chNN-*.md` chapter "
         "files present (part files not counted). Part = chapters whose plan status is PART n. DONE = chapters "
         "whose plan status is DONE. Volume status is DONE only when PLAN.md carries the line "
         "`VOLUME STATUS: DONE`. Last progress = latest commit under `manuscript/<VOL>/` (UTC), not counting commits by the cross tasks X17 to X20. "
-        "Writer = the task whose `status/W*.md` heading names the volume.",
+        "Writer = the task whose `status/W*.md` or `status/T1-T5.md` heading names the volume.",
         "",
         f"Totals: {n_plan} of 44 volumes planned, {n_done} DONE. Chapters: {tot[0]} planned, "
         f"{tot[1]} written, {tot[2]} in parts, {tot[3]} DONE.",

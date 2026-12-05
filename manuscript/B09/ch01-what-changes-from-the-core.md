@@ -24,7 +24,7 @@ If you are cold, wet, tired, high up and in trouble now, go to chapter 2 first a
 4. **Thunder means cover now.** The ridge, the summit, the lone tree, open water and metal fences are the worst places (chapter 4). Afternoon storms are the normal summer pattern, so start early and be low by early afternoon.
 5. **A warm dry wind on snow is an alarm, not a relief.** The chinook (foehn) can melt deep snow in hours and loads slopes and streams. Do not cross slopes or fords on the day (chapters 4, 5, 8).
 6. **Cold kills in summer too.** A wet person on a ridge at 2,500 m in a July storm can be hypothermic within hours. Always carry the layer you hope not to need (A01 ch 4, ch 8; chapter 2).
-7. **Boil drinking water longer.** A01 ch 3 gives a rolling boil of 1 minute, and 3 minutes above 1,500 m. Use 3 minutes anywhere above 1,500 m, and whenever you do not know your height. Chapter 3 uses a threshold of 1,980 m; the lower A01 figure is the safer one, and this chapter follows it (section 17, item 4).
+7. **Boil drinking water longer.** A01 ch 3 gives a rolling boil of 1 minute, and 3 minutes above 1,000 m. Use 3 minutes anywhere above 1,000 m, and whenever you do not know your height. Chapter 3 now uses the same 1,000 m threshold (T6 ruling V-T6-01). Earlier wording: the lower A01 figure is the safer one, and this chapter follows it (section 17, item 4).
 8. **Carbon monoxide gets worse in small snug shelters.** Cold nights tempt you to seal a hut, cave or tent and run a stove. Never run a fire or stove in a closed space without a vent and a person awake (A01 ch 6, A05 ch 5; chapter 2).
 9. **Valley bottoms are not safe from the mountain.** Dry gullies, stream beds and low gravel bars flood from rain or melt that fell out of sight upstream. Fans and the foot of a steep slope take the debris of slides. Chapters 5 and 8 deal with this; until you have read them, camp and build on a bench above the highest flood mark you can see.
 10. **Learn from the people who are already here.** Where there are herders, trappers, farmers or hunters who have lived this country for generations, their reading of snow, wind, cloud and river is older and more tested than anything in this book. Ask, watch, and when they and this book differ, prefer them and record the difference.
@@ -208,7 +208,7 @@ This is the main table of the chapter. "Holds" means follow the A volume as writ
 |---|---|---|---|
 | Threat assessment and the first 72 hours (ch 1) | Changes | Add four checks: altitude (is anyone above 2,500 m?), weather (storm, thunder, wind chill), slope (avalanche, rockfall, flood path above you) and the turn-back clock. Cold and storm kill faster here. | B09 ch 2 |
 | Water (ch 2) | Changes | Water is plentiful, but streams rise and fall with the day, flood without warning, and glacial streams are cold, silty and fast. Never camp in a gully or on a gravel bar. Wells and springs are small, steep and shallow. | B09 ch 8 |
-| Safe water and sanitation (ch 3) | Changes | Boil 3 minutes above 1,500 m. Snow is clean-looking, not clean; melt it first. High streams carry animal waste from pastures and from camps above you. Keep latrines 30 m or more from water, downhill and downstream. | B09 ch 3 section 15, B09 ch 8 |
+| Safe water and sanitation (ch 3) | Changes | Boil 3 minutes above 1,000 m. Snow is clean-looking, not clean; melt it first. High streams carry animal waste from pastures and from camps above you. Keep latrines 30 m or more from water, downhill and downstream. | B09 ch 3 section 15, B09 ch 8 |
 | Shelter and clothing (ch 4) | Changes | Wind chill, wet and sudden cold. Add a layer for each 5 to 6 C of expected cooling `[UNVERIFIED]`. A wind shelter or snow shelter replaces an open camp. No camp under a slope that can slide. | B09 ch 2, ch 4 |
 | Fire (ch 5) | Changes | Thin air burns slower; boil and cook take longer (chapter 3). Wood is scarce above the tree line. Fire in dry lee winds spreads quickly. | B09 ch 3, ch 4 |
 | Heating a room and carbon monoxide (ch 6) | Changes (and warns) | Small, tight, cold rooms and snow shelters make CO a main killer. Thin air may burn dirtier (`[UNVERIFIED]`). Keep a vent and a person awake. Never seal a hut. | B09 ch 2, ch 3 |
@@ -307,7 +307,7 @@ This is the main table of the chapter. "Holds" means follow the A volume as writ
 If you remember nothing else from this section, remember these. They are the places where a flat-land instruction, followed as written, can kill in the mountains.
 
 1. **"Shelter in the lowest ground."** In the plains low ground is out of the wind. In the mountains the lowest ground is the gully that floods, the cold-air pool and the foot of the slide path. Camp on a bench above the highest flood mark and clear of slide paths (chapters 5 and 8).
-2. **"Boil 1 minute."** Above 1,500 m boil 3 minutes (A01 ch 3 already says so).
+2. **"Boil 1 minute."** Above 1,000 m boil 3 minutes (A01 ch 3 already says so).
 3. **"Keep working and you will keep warm."** Sweat soaks the clothing and cools you fast when you stop. Slow down, shed layers before you sweat, and put them back on when you stop (A01 ch 4, ch 8).
 4. **"Sleep and the headache will pass."** Not if the headache comes with confusion, unsteady walk, breathlessness at rest or a wet cough. Those mean go down now (chapter 3).
 5. **"Seal the room and light the stove."** In a hut, tent or snow shelter this kills (A01 ch 6; chapter 2).
@@ -377,7 +377,7 @@ Every number and rule below was not checked in this run, or was taken from an ea
 1. **Safety-critical.** The 30-degree slope threshold for avalanche terrain (warning 3, section 7.2). Recalled; chapter 5 must give and verify it.
 2. **Safety-critical.** The turn-back and thunder rules come from chapter 4 and inherit its flags (the 30-minute wait after the last thunder is a secondary-source figure).
 3. **Safety-critical.** The altitude-illness warning signs and the sleeping-altitude figures come from chapter 3, which took them from a CDC page not re-opened in this run.
-4. **Safety-critical, inconsistency.** The boil time: A01 ch 3 says 3 minutes above 1,500 m; chapter 3 says above about 1,980 m. This chapter follows A01 (the lower, safer figure). Chapter 3 and A01 should be made to agree before print.
+4. **Safety-critical, inconsistency.** The boil time: Resolved by T6: every chapter prints 3 minutes above 1,000 m (V-T6-01).
 5. **Safety-critical.** The claim that thin air makes stoves burn dirtier (likely, not quantified).
 6. **Safety-critical.** "Add a layer for each 5 to 6 C of expected cooling" (chapter 3 section 9, an assumption).
 7. The altitude bands (section 5): valley 1,000 to 1,500 m, tree line 2,200 m and snow line 2,800 m for the reference region; all `[UNVERIFIED]`, to be replaced by local observation.
@@ -397,7 +397,7 @@ Every number and rule below was not checked in this run, or was taken from an ea
 | Cooling with height | about 6.5 C per 1,000 m (1,600 m up is about 10.4 C colder) |
 | Height from boiling point | about 300 m per 1 C below 100 C |
 | Slope rise per 1 m of run | 30 deg 0.58; 35 deg 0.70; 40 deg 0.84; 45 deg 1.00 |
-| Drinking water | rolling boil 3 minutes above 1,500 m |
+| Drinking water | rolling boil 3 minutes above 1,000 m |
 | Thunder | cover at first thunder; stay in cover 30 minutes after the last |
 | Altitude illness | headache plus another sign: hold; confusion, stumbling, breathless at rest, wet cough: descend now |
 | Warm dry wind on snow | slide and flood warning; stay off slopes |

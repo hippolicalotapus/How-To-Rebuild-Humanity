@@ -333,7 +333,7 @@ Copy this on paper and cross off each step. The order below is for cold weather.
    4. Run a hose from the drain valve at the bottom into buckets.
    5. Let the last 2 L go: it carries sediment. Treat the water if the first litres are cloudy or it smells wrong.
 5. **Snow and rain:** collect in clean containers. Melt snow slowly with a little water already in the bottom of the pot, or the pot scorches and the water tastes burnt. Loose snow gives about one part water for ten parts snow by volume, so a great deal of snow is needed. Melting costs fuel (section 10.6): use the water in the house first.
-6. **Treat every drop that did not come from a sealed bottle.** Bring it to a rolling boil for **1 minute** (3 minutes above 1,500 m). Boiling kills germs. It does not remove chemicals or fallout. If fuel is short and you have plain unscented household bleach of about 5 % strength: 2 drops per litre of clear water, wait 30 minutes; 4 drops per litre if the water is cloudy or very cold, wait 60 minutes. Strain cloudy water through cloth first. Other strengths, tests and the full method: ch 3.
+6. **Treat every drop that did not come from a sealed bottle.** Bring it to a rolling boil for **1 minute** (3 minutes above 1,000 m). Boiling kills germs. It does not remove chemicals or fallout. If fuel is short and you have plain unscented household bleach of about 5 % strength: 2 drops per litre of clear water, wait 30 minutes; 4 drops per litre if the water is cloudy or very cold, wait 60 minutes. Strain cloudy water through cloth first. Other strengths, tests and the full method: ch 3.
 7. **Do not drink** untreated lake or creek water, floodwater, water with an oily sheen or chemical smell, or water downstream of a known spill. In summer keep away from ponds and dugouts with blue-green scum.
 8. **Do not eat snow** in the cold. It lowers body temperature. Melt it first.
 9. **Drink when thirsty** while there is water. Dark urine, headache, dizziness and a sticky mouth are signs of dehydration.
@@ -1009,7 +1009,7 @@ Plain descriptions for the illustrator. Old figure numbers from the development 
 
 **Checked by the verifier task earlier (see `registers/SOURCE-CACHE.md`, X18, 2026-12-04), and consistent with this chapter:**
 
-- Rolling boil 1 minute; 3 minutes at altitude (CDC page: above 6,500 ft, about 2,000 m). The EPA page gives a lower altitude threshold; chapter 3 holds the ruling.
+- Rolling boil 1 minute; 3 minutes above 1,000 m (EPA 5,000 ft page prints 1,000 m; CDC 6,500 ft). Chapter 3 holds the ruling (V-T6-01).
 - Bleach of 5 to 9 %: 2 drops per litre, doubled for cloudy, coloured or very cold water, wait 30 minutes (CDC, EPA). This chapter keeps the baseline's 60-minute wait for cloudy or cold water, which is the more cautious figure.
 - New clear ice 10 cm on foot (Minnesota DNR); an earlier pass recorded the Canadian Red Cross figures of 15 cm alone, 20 cm group, 25 cm snowmobile. The table in section 10.11 is at or above both.
 - Potassium iodide protects only the thyroid and dosing is by age (FDA).

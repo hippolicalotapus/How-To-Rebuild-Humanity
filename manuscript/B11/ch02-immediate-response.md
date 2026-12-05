@@ -379,7 +379,7 @@ All figures are monochrome line drawings, readable at A5, not dependent on colou
 **Safety-critical, first.**
 
 1. **Bleach dose**: 0.1 mL per litre (0.2 mL cloudy) at 5.25 percent. The sources disagree by a factor of two on what "2 drops" means (B11 ch 3 section 4.4); the range is the chapter's judgment and needs water-treatment review. A dropper is not a measure.
-2. **Boiling altitude threshold**: this chapter says 3 minutes above 1,000 m "to be safe"; B11 ch 3 says 2,000 m; A01 ch 1 says 1,500 m; the source cache records EPA at 1,000 m and CDC at 6,500 ft (about 1,980 m). Needs one value across the library.
+2. **Boiling altitude threshold**: this chapter says 3 minutes above 1,000 m "to be safe"; B11 ch 3 and A01 formerly said 2,000 m and 1,500 m; all now say 1,000 m (T6, V-T6-01). The source cache records EPA at 1,000 m and CDC at 6,500 ft (about 1,980 m). Needs one value across the library.
 3. **CPR depth and rate** (about 5 cm, about twice a second): rate from A01 ch 1; depth not checked in this run. First-aid review needed.
 4. **Tourniquet rules** (width 4 cm, 5 to 8 cm above, no rope): taken from A01 ch 1 and not re-checked; first-aid review needed.
 5. **The room and heat figures**: 80 W per resting adult, 12 and 18 degrees C targets, the 605 W and 1,461 W loads: assumed in B11 ch 4 and not checked. They are not safety margins; do not stake lives on them.

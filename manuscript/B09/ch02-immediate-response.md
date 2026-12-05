@@ -271,7 +271,7 @@ Fire is for warmth, water, signal and morale. Build it small and keep it burning
 
 ### 10.1 Water
 
-1. Treat all water: boil a rolling boil for 3 minutes above 1,500 m (A01 ch 3; chapter 3 section 15). Clear snow-fed streams still carry animal waste.
+1. Treat all water: boil a rolling boil for 3 minutes above 1,000 m (A01 ch 3; chapter 3 section 15). Clear snow-fed streams still carry animal waste.
 2. Melt snow in a pot over a fire; do not eat snow in the cold, because it costs body heat. Add a little water at the bottom of the pot first, so the pot does not scorch.
 3. Dry cold air and thin air make you lose water fast. Drink to a pale urine. Dark urine means drink more.
 4. Do not drink from a stream below a camp, pasture or latrine (A01 ch 3).
@@ -468,7 +468,7 @@ All numbers below are `[UNVERIFIED]` unless noted. Life-critical items first.
 3. **Avalanche.** The 30 to 45 degree release range; the 30 cm new-snow warning; the 15-minute survival window; the in-slide survival steps; the probing and digging method; the claim that most live recoveries are made by companions: all recalled and unverified. Chapter 5 must verify or replace them. Avoidance guidance only.
 4. **Lightning.** The party-spacing figure (10 m), the crouch posture, and the 30 minutes after the last thunder; the statement that a struck person carries no charge; the claim that a stone or timber hut is safer than a tent. Chapter 4 carries the same flags.
 5. **Altitude illness.** The figures and signs are from chapter 3 and its unverified CDC reading; the 300 m descent and the AMS timings are carried from there.
-6. **Boiling time.** A01 ch 3 says 3 minutes above 1,500 m; chapter 3 says above about 1,980 m. This chapter follows A01.
+6. **Boiling time.** All chapters now use 3 minutes above 1,000 m (T6 ruling, see registers/VERIFICATION-LOG.md V-T6-01).
 7. **Snow cave and snow trench** dimensions (60 cm debris hut cover, 30 cm snow cave roof, 1 m trench depth), and the claim that sleeping platforms should be above the entrance.
 8. **Stream crossing:** the knee-deep rule and early-morning advice; the claim that stones from a stream can burst in a fire.
 9. **Water and fuel arithmetic:** the 334 kJ per kg latent heat of melting, the 16 MJ per kg wood heat, the 5 to 10 percent of fire heat reaching the pot, the 3 L a day per person; the arithmetic itself was checked in code.
@@ -491,7 +491,7 @@ All numbers below are `[UNVERIFIED]` unless noted. Life-critical items first.
 | Altitude | Headache plus another sign: stop going up; confusion, stumbling, breathless at rest, wet cough: go down now with escort |
 | Slope | Steeper than about 30 degrees is avalanche terrain; one at a time; not after warm wind or heavy new snow |
 | Buried person | Mark the last-seen point; surface search; probe; dig from below; clear the airway; do not search under a hanging slope |
-| Water | Boil 3 minutes above 1,500 m; melt snow, do not eat it; fuel for melting is large |
+| Water | Boil 3 minutes above 1,000 m; melt snow, do not eat it; fuel for melting is large |
 | Shelter | Above flood mark, out of slide paths, small, 10 cm below, a vent, a wakeful person |
 | Carbon monoxide | No flame in a closed shelter without a vent and a wakeful person |
 | Turn-back | Leave time = storm time - descent time - margin |

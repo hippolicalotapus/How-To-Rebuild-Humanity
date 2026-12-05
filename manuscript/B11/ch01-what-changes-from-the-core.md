@@ -444,6 +444,6 @@ All figures are monochrome line drawings, readable at A5, not dependent on colou
 
 **Inconsistencies found.**
 
-1. The boiling altitude threshold differs: B11 ch 3 says 3 minutes above 2,000 m; A01 ch 1 says above 1,500 m; the source cache records an EPA page at 1,000 m and a CDC page at 6,500 ft (about 1,980 m). Chapter 2 uses the conservative 1,000 m. Needs one value across the library.
+1. The boiling altitude threshold differs: B11 ch 3 and A01 formerly said 2,000 m and 1,500 m; all now say 1,000 m (T6, V-T6-01); the source cache records an EPA page at 1,000 m and a CDC page at 6,500 ft (about 1,980 m). Chapter 2 uses the conservative 1,000 m. Needs one value across the library.
 2. A01 ch 1 gives bleach as drops (2 per litre); B11 ch 3 gives millilitres (0.1 to 0.2 mL per litre) because the sources disagree on drop size (register C-B11-1, C-A10-16). Chapter 2 gives millilitres and a way to calibrate the dropper.
 3. A01 ch 1 prints stove clearances of 90 cm, 30 cm with a shield, and pipe 45 cm and 23 cm; B11 ch 4 prints none because none were verified. Chapter 2 refers to B11 ch 4 and A01 ch 1 for clearances and gives no figure of its own.

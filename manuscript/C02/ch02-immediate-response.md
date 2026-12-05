@@ -373,7 +373,7 @@ C02 ch 1 (what changes from the core), ch 3 (reading the outbreak), ch 4 (detect
 1. Home ORS mix (6 level teaspoons sugar and half a level teaspoon salt per litre): `[UNVERIFIED]` against an authoritative page. The only source read this run (a stored encyclopaedia copy) gave principles, not amounts. Standard teaching; the salt warning is the safe direction. To be checked against WHO or a national health authority page.
 2. Volumes of ORS per stool by age (50 to 100 mL under 2; 100 to 200 mL for 2 to 10) and 3 L a day for an adult: `[UNVERIFIED]`.
 3. Bleach strengths (0.05 %, 0.1 %, 0.5 %) and contact times are taken from A03 ch 1 section 8.3, which is itself sourced to CDC and MSF pages in the cache; the dilution formula agrees with the CDC appendix E (cache). The mL-per-litre figures were recomputed here and are correct for stated bottle strengths.
-4. Boiling: 1 minute below 1,000 m and 3 minutes above is the stricter of two agency rules (CDC 6,500 ft, EPA 5,000 ft). Confirmed from the cache entry for CDC; the EPA figure was taken from D2's reading and is `[UNVERIFIED]` here.
+4. Boiling: 1 minute below 1,000 m and 3 minutes above is the stricter of two agency rules (CDC 6,500 ft, EPA 5,000 ft). Both read and recorded in registers/SOURCE-CACHE.md (V-T6-01); the library rule is 1,000 m.
 5. Quarantine of contacts 14 days and the isolation period: planning defaults, `[UNVERIFIED]`; they are disease-specific and the chapter says to replace them with a clinician's or reference's figure.
 6. Burial depth 1.5 m and distance from water 30 m: `[UNVERIFIED]`.
 7. Danger-sign list, no urine for 8 hours, fever under 3 months, aspirin warning: general teaching, `[UNVERIFIED]` against a medical source.

@@ -69,7 +69,7 @@ Making hypochlorite from salt needs electricity, makes a hazardous gas and needs
 | Standard: municipal supply failing but not yet gone; boil notice | Normal supply; boil or bleach all drinking water | Normal | Follow the local authority; this chapter is the backup |
 | Resource-constrained: supply gone; stores intact; time to organise | 4 L per person per day (Health Canada kit guidance: 2 L drinking plus 2 L for cooking and cleaning) | Bucket-flush with non-drinking water; hand-wash 1 to 2 L | Heaters, roof or basement tanks, then rain; treat all |
 | Emergency: stores falling, large group, no rain yet | 2 L drink only (Health Canada minimum); cook only if water is left | Latrine or pit, no flushing | Add toilet-tank water and pipe-drain water after treatment; ration by log |
-| Last resort: store at zero, no safe source reachable | Whatever can be treated: surface water, snow, rain, after settling and boiling | None from stores | Boil at least 1 minute (3 minutes above 2,000 m); any chemical sheen or odour means stop and move people to a cleaner source if one is reachable |
+| Last resort: store at zero, no safe source reachable | Whatever can be treated: surface water, snow, rain, after settling and boiling | None from stores | Boil at least 1 minute (3 minutes above 1,000 m); any chemical sheen or odour means stop and move people to a cleaner source if one is reachable |
 
 Both ration figures come from Health Canada's emergency page (read in the draft run 2026-12-04, not re-opened). Sick people and nursing mothers need more; A03 ch 4.
 
@@ -259,7 +259,7 @@ Reading it: boiling 240 L a day for 60 people at 4 L is about 60 kg of wood a da
 
 ### 6.2 Resource-constrained variant (no bleach, no tools, no hose)
 
-- No bleach: boil at a rolling boil for at least 1 minute (3 minutes above 2,000 m), using wood from Table 7. CDC also lists chlorine dioxide tablets and iodine, used by label instructions.
+- No bleach: boil at a rolling boil for at least 1 minute (3 minutes above 1,000 m), using wood from Table 7. CDC also lists chlorine dioxide tablets and iodine, used by label instructions.
 - No hose: scoop with a pot or open the drain valve over buckets.
 - No wrench: use a low tap; accept that it drains only the part below it.
 - No containers: fill bathtubs, the toilet tanks themselves, clean bins lined with a clean plastic bag, and every pot. Do not use containers that held chemicals.
@@ -364,7 +364,7 @@ For the example block: about 1.8 L of 5.25% bleach for the first treatment of he
 | Rations | 4 L per person per day standard; 2 L emergency drink only |
 | Bleach (5.25%, unscented) | 0.1 mL per L minimum; 0.2 mL per L cloudy or cold; 30 minutes' wait; 1 L water: 0.2 mL; 10 L: 2 mL; 100 L: 20 mL |
 | Weaker or stronger bleach | Multiply by 5.25 / strength % |
-| No bleach | Boil at a rolling boil 1 min (3 min above 2,000 m) |
+| No bleach | Boil at a rolling boil 1 min (3 min above 1,000 m) |
 | Never drink | Sprinkler, standpipe, boiler, heating loop, pool, fountain, flood water, anything with sheen or odour |
 | Roof catchment | Area (m2) x (rain mm minus 1) x C; C 0.9 metal, 0.8 shingle, 0.7 gravel |
 | Head | 9.81 kPa per metre of height above the tap |

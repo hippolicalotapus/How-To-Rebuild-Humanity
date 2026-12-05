@@ -14,7 +14,7 @@ Chapter 2 is the other half of this one: it covers how much water is needed, whe
 
 Most of the people who die after a disaster that takes away clean water die of diarrhoea, and most of that diarrhoea comes from human waste reaching mouths: through water, hands, food and flies. Treating water blocks one road. Hand-washing and a contained toilet block the others. Doing one without the others does not work.
 
-**The one rule, complete in two sentences:** bring clear water to a rolling boil for 1 minute (3 minutes above 1,500 m, or if you do not know your height and can spare the fuel), then cool it covered in a clean container. Boiling kills germs; it does not remove chemicals, salts, nitrate, algae poisons or fallout.
+**The one rule, complete in two sentences:** bring clear water to a rolling boil for 1 minute (3 minutes above 1,000 m, or if you do not know your height and can spare the fuel), then cool it covered in a clean container. Boiling kills germs; it does not remove chemicals, salts, nitrate, algae poisons or fallout.
 
 ## 1. Do this first: the safe-water card
 
@@ -26,7 +26,7 @@ SAFE WATER CARD                              RULE: never drink it untreated
 1 CLEAR IT   Cloudy? Stand 12-24 h, ladle off the top, pour through clean
              cloth folded 4-8 times.                          (section 6)
 2 KILL THE GERMS - one of:
-  BOIL       Rolling boil 1 minute. 3 minutes above 1,500 m, or when
+  BOIL       Rolling boil 1 minute. 3 minutes above 1,000 m, or when
              unsure of height and fuel allows. Cool covered.  (section 8)
   BLEACH     Plain unscented household bleach, 5 to 9 %:
              CLEAR water          2 drops per litre  = 1 mL per 10 L
@@ -155,7 +155,7 @@ Is the water labelled N or X (chemical, fuel, salt, scum, fallout, unknown)?
    NO  -> Is it cloudy or coloured?
             YES -> Settle 12-24 h, ladle off, strain through cloth (section 6).
           Then: is there fuel?
-            YES -> Rolling boil 1 minute (3 above 1,500 m). Cool covered.
+            YES -> Rolling boil 1 minute (3 above 1,000 m). Cool covered.
             NO  -> Is there bleach of known strength, under a year old?
                      YES -> Dose by the table (section 9), wait, smell.
                      NO  -> Summer, clear water, strong sun? Bottles in the
@@ -248,7 +248,7 @@ Boiling is the method to use whenever there is fuel. It kills every germ of conc
 
 1. Clear the water first if it is cloudy (section 6).
 2. Heat it in a covered pot to a **rolling boil**: large bubbles breaking over the whole surface without stopping. Steam alone, or small bubbles on the bottom of the pot, are not a boil.
-3. **Hold the rolling boil for 1 minute.** Above **1,500 m**, hold it for **3 minutes**. If you do not know your height, or you are above 1,000 m and fuel allows, use 3 minutes. Count aloud if there is no clock: sixty slow counts for a minute.
+3. **Hold the rolling boil for 1 minute.** Above **1,000 m** (EPA threshold), hold it for **3 minutes**. If you do not know your height, use 3 minutes. Count aloud if there is no clock: sixty slow counts for a minute.
 4. Take it off the heat and let it **cool with the lid on**. Do not add ice, snow or untreated water to cool it.
 5. Pour it into a clean covered container (section 12). Label it P with the date.
 6. Boiled water tastes flat. Pour it back and forth between two clean containers a few times, or add a pinch of salt to each litre.
@@ -888,7 +888,7 @@ Firewood set aside for boiling ___ kg (need ___ kg a week)     Clean containers 
 ### 24.6 Pocket card: doses at a glance
 
 ```
-BOIL      rolling boil 1 min; 3 min above 1,500 m or when unsure. Cool covered.
+BOIL      rolling boil 1 min; 3 min above 1,000 m or when unsure. Cool covered.
 BLEACH    plain 5-9 %: 2 drops/L clear (1 mL per 10 L), 30 min.
           4 drops/L cloudy, coloured or very cold (2 mL per 10 L), 60 min.
           Faint chlorine smell = enough. None: dose again + 15 min. Still none: boil.
@@ -942,7 +942,7 @@ Plain descriptions for the illustrator.
 **Printed from the verifier's record (not re-read in this run):**
 
 - Bleach of 5 to 9 %: 2 drops (0.1 mL) per litre of clear water, double for cloudy, coloured or very cold water, 30 minutes, slight chlorine smell, repeat and wait 15 minutes if none; 10 drops per litre for 1 % bleach (V-001; US EPA page updated 2026-02-24, US CDC page reviewed 2024-09-19).
-- Rolling boil 1 minute; 3 minutes above 1,500 m, or when unsure, or above 1,000 m with fuel to spare (V-002, where the EPA and CDC thresholds differ and the verifier ruled for the more cautious).
+- Rolling boil 1 minute; 3 minutes above 1,000 m or when unsure (V-002, where the EPA and CDC thresholds differ and the verifier ruled for the more cautious).
 - 2 % tincture of iodine, 5 or 10 drops per litre, 30 minutes, with the three exclusions; chlorine and iodine do not kill Cryptosporidium; chlorine dioxide does when used as directed (V-003 and the CDC cache line).
 - Container rinse of 1 teaspoon of 5 to 9 % bleach per quart for at least 30 seconds (V-023, and the development file's reading of the CDC storage page on 2026-12-02). Printed here as 5 mL per litre: a US quart is 0.95 L.
 - 0.1 % for washed surfaces for at least 1 minute and 0.5 % for body fluids and commodes (V-010; home is A03 ch 1).
@@ -971,7 +971,7 @@ Plain descriptions for the illustrator.
 
 **Changes made to the source text when folding it in** (the originals are untouched in `central-alberta-library/` and `development/core/`):
 
-- **Altitude threshold for the 3-minute boil** changed from "about 2,000 m" to 1,500 m, as verifier entry V-002 directs. The same one-line box in chapter 1 (section 7, water step 6) and chapter 2 (purpose) was changed in this run to match.
+- **Altitude threshold for the 3-minute boil** changed from "about 2,000 m" to 1,500 m (V-002), then to 1,000 m by T6 (V-T6-01: the EPA page prints 5,000 ft as 1,000 m, but 5,000 ft is 1,524 m; the lowest printed figure is used as the safer rule). The same one-line box in chapter 1 (section 7, water step 6) and chapter 2 (purpose) was changed in this run to match.
 - **Bleach strength scale** (water pass 2 addendum D8): the table that scaled drops by 5 ÷ label strength (1.7 drops for 6 %, 1.2 for 8.25 %) is replaced by the sources' rule that any bleach from 5 to 9 % takes the same 2 drops per litre. Fractions of a drop cannot be measured, and the sources do not ask for them. The formula is kept for strengths outside that range. This also settles correction C-W03-1 ("two-thirds" against "five-eighths") without printing either.
 - **"Double the dose for bleach over a year old"** replaced by the tiered rule of correction C-W03-2; the doubling is kept only as an emergency note marked unverified.
 - **Calcium hypochlorite:** weaker stock made the standard recipe and the baseline's strong stock kept as the alternative (C-W03-3).
@@ -994,7 +994,7 @@ Plain descriptions for the illustrator.
 
 ## Chapter summary
 
-1. Clear the water first, then kill the germs: a rolling boil for 1 minute (3 minutes above 1,500 m) is the method that always works while there is fuel.
+1. Clear the water first, then kill the germs: a rolling boil for 1 minute (3 minutes above 1,000 m) is the method that always works while there is fuel.
 2. With no fuel, plain 5 to 9 % bleach: 2 drops a litre for clear water and 30 minutes, 4 drops and 60 minutes for cloudy or very cold water, and a faint chlorine smell at the end.
 3. Nothing in a household removes chemicals, salt, nitrate, algae poisons or fallout: find other water.
 4. Treated water stays safe only in a clean covered container that is poured from, by people who wash their hands with soap after the toilet and before food.

@@ -28,7 +28,7 @@ This chapter does not treat avalanche, glacier travel or rockfall (chapter 5), m
 5. **Rate of gain in sleeping altitude is the controlling variable.** Climbing high in a day and returning to sleep lower is much less risky than sleeping high. Above 3,000 m do not raise your sleeping altitude by more than 500 m a night (section 7.7).
 6. **Do not use drugs, breathing tricks or sealed vessels as a substitute for descent.** Acetazolamide and dexamethasone appear in medical sources; this chapter gives no dose. Doses are cited to A03 ch 6, and a drug is no reason to stay high. No such drug can be made under this project's rules.
 7. **Do not build or use a weighted-lid or sealed pressure cooker** without a specialist's rating of the vessel and a relief path. A burst vessel scalds and kills. Section 5.4.
-8. **Boiling water at altitude needs a longer boil, not a hotter fire.** For drinking water above about 1,980 m boil a rolling boil for 3 minutes (section 15). The pot cannot be made hotter than the boil.
+8. **Boiling water at altitude needs a longer boil, not a hotter fire.** For drinking water above 1,000 m boil a rolling boil for 3 minutes (section 15). The pot cannot be made hotter than the boil.
 9. **Cold, wet and dry air compound altitude.** A person who is cold, wet and short of water gets sick sooner and recovers slower. Keep dry, eat, drink (A01 ch 4, ch 8; A03 ch 4).
 10. **Carbon monoxide kills in closed shelters, and thin air makes stoves burn dirtier** (likely, not quantified, `[UNVERIFIED]`). Never run a fire or stove in a closed tent, snow shelter or hut without a vent and without someone awake (A01 ch 6; A05 ch 5).
 11. **Pregnant women, small children, people with heart or lung disease** should not sleep high without help. The CDC page advises pregnant travellers to consider not sleeping above about 3,050 m. Child symptom scoring is not covered here; a child who is irritable, will not eat, vomits or is unusually sleepy after going up is treated as ill: go down. `[UNVERIFIED]` for children.
@@ -278,7 +278,7 @@ Re-check the thermometer offset each season at a known altitude. Recalibrate any
 
 ## 15. Water disinfection at altitude (A01 ch 3)
 
-The CDC backcountry water page (read by the draft's author 2026-12-03, not re-opened here) says: bring clear water to a rolling boil for 1 minute; above 6,500 ft (about 1,980 m) boil for 3 minutes. Use that. It is a disinfection time and is separate from the physical fall of the boiling point in Table 3.1: the boil is about 7 C cooler at 2,000 m and 10 C cooler at 3,000 m. This chapter supplies the numbers and the physics behind the A01 ch 3 altitude rule, which the draft recorded as a proposed correction (C-B09-1) not yet approved; the volume plan lists consistency with A01 as an open check (ch 1). No independent kill-time data were read: the 3 minutes rests on the CDC page alone. Cloudy water: strain through clean cloth first. Boiling does not remove salts, chemicals or silt.
+The CDC backcountry water page (read by the draft's author 2026-12-03, not re-opened here) says: bring clear water to a rolling boil for 1 minute; above 6,500 ft (about 1,980 m) boil for 3 minutes. The EPA page (read 2026-12-04, SOURCE-CACHE) gives 5,000 ft and prints it as 1,000 m (5,000 ft is really 1,524 m). The library uses the lowest printed figure, 1,000 m, as the safer rule (V-T6-01). Use that. It is a disinfection time and is separate from the physical fall of the boiling point in Table 3.1: the boil is about 7 C cooler at 2,000 m and 10 C cooler at 3,000 m. This chapter supplies the numbers and the physics behind the A01 ch 3 altitude rule, which the draft recorded as a proposed correction (C-B09-1) not yet approved; the volume plan lists consistency with A01 as an open check (ch 1). No independent kill-time data were read: the 3 minutes rests on the CDC page alone. Cloudy water: strain through clean cloth first. Boiling does not remove salts, chemicals or silt.
 
 ## 16. Seasonal calendar for the Rocky Mountain edge (altitude and weather by month)
 
@@ -301,7 +301,7 @@ Life-critical items first.
 
 1. All medical thresholds (the 500 m a night above 3,000 m, the 2,750 m first-day limit, the extra night per 1,000 m, the 300 m descent for AMS, the pregnant-traveller limit of about 3,050 m, the 2 to 12 h and 12 to 48 h timing) are taken from the CDC Yellow Book altitude page as read by the draft's author on 2026-12-03 and not re-opened in this run.
 2. The Lake Louise 2018 score definition (headache at least 1, total at least 3, 6 hours after arrival) is per the draft, not re-opened.
-3. The 3-minute boil above about 1,980 m is per the CDC page as read by the draft; no independent kill-time data. The A01 ch 3 altitude rule is itself an unapproved proposed correction (C-B09-1).
+3. The 3-minute boil above 1,000 m is the safer of the EPA and CDC thresholds (V-T6-01); no independent kill-time data.
 4. The warning-sign list (HACE and HAPE signs) is from the CDC page per the draft; no specialist review.
 5. Child scoring: not covered; no verified method.
 6. No dose of any drug is given. Doses are cited to A03 ch 6 only.
@@ -332,7 +332,7 @@ Life-critical items first.
 | Boiling point at 1,500 / 2,000 / 3,000 m | 95.0 / 93.3 / 90.0 C |
 | Height from boiling point | about 300 m per 1 C below 100 C |
 | Cooking time factor | 2 ^ ((100 - Tb) / 10): 1.4 at 1,500 m, 2.0 at 3,000 m |
-| Drinking water | rolling boil 1 min; 3 min above 1,980 m |
+| Drinking water | rolling boil 1 min; 3 min above 1,000 m |
 | Cooling | about 6.5 C per 1,000 m (still air) |
 | Sleeping altitude rise | at most 500 m a night above 3,000 m; rest night per 1,000 m |
 | AMS | headache plus total of 3 or more on the form |

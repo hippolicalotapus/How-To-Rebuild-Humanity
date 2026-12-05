@@ -145,7 +145,7 @@ For comparison, the same bank runs a 50 W device for about 41 hours and a 100 W 
 
 **Where it is.** Stored bottles; filled containers; the tank of a hot-water cylinder (drain from its bottom tap; the tank is free of the mains, but let it cool and do not drain a cylinder that is still heating or one with an electric element on) `[UNVERIFIED capacity: commonly large, check yours]`; the cistern (not the bowl) of a toilet that has not been treated with blue or other chemicals; melted ice from freezer jugs; snow melted and boiled; rain; ponds, streams and lakes (treated, A01 ch 3). A well with an electric pump: lower a clean bucket or use a hand pump (A06 Vol 6 ch 4).
 
-**Making it safe.** Water from taps may become unsafe once pressure fails and pipes draw back. Boil any water that is cloudy, from a pond, or from the tap after an outage: a rolling boil for 1 minute, 3 minutes above 2,000 m (6,500 ft) (CDC, recorded in the source cache). Where fuel is short, use bleach: 5 to 9 percent household bleach, 2 drops (0.1 mL) per litre, or 8 drops (0.5 mL) per US gallon, doubled for cloudy or very cold water, then wait at least 30 minutes (CDC, cache). Full method, filters and sunlight methods: A01 ch 3. **Boiling does not remove chemicals or radioactive dust (C01).**
+**Making it safe.** Water from taps may become unsafe once pressure fails and pipes draw back. Boil any water that is cloudy, from a pond, or from the tap after an outage: a rolling boil for 1 minute, 3 minutes above 1,000 m (EPA and CDC thresholds differ; the lower is used; see V-T6-01). Where fuel is short, use bleach: 5 to 9 percent household bleach, 2 drops (0.1 mL) per litre, or 8 drops (0.5 mL) per US gallon, doubled for cloudy or very cold water, then wait at least 30 minutes (CDC, cache). Full method, filters and sunlight methods: A01 ch 3. **Boiling does not remove chemicals or radioactive dust (C01).**
 
 **Rules for the first day.**
 
@@ -362,7 +362,7 @@ Discard perishable food in the refrigerator after 4 hours without power or a col
 |---|---|
 | Drinking water, planning | 3.8 L (1 gal) per person per day, 3 days at least |
 | Water with washing and cooking | 15 L per person per day |
-| Boil | Rolling boil 1 minute (3 minutes above 2,000 m) |
+| Boil | Rolling boil 1 minute (3 minutes above 1,000 m) |
 | Fridge, shut | 4 hours |
 | Full freezer, shut | 48 hours |
 | Half-full freezer, shut | 24 hours |

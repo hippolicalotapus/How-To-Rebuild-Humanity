@@ -394,7 +394,7 @@ Do not substitute vinegar, hydrogen peroxide or kerosene for a disinfectant.
 
 ### 11.1 Water and waste (pointers)
 
-- **Drink only treated water.** Rolling boil for 1 minute; 3 minutes above 1,500 m. If you do not know your height, or you are above 1,000 m and have fuel to spare, boil for 3 minutes. (Checked: US EPA and CDC emergency water guidance, read December 2026 by the verifier, log entry V-002.) Cool it in a clean covered container. Full method and the bleach dose for drinking water: A01 ch 3.
+- **Drink only treated water.** Rolling boil for 1 minute; 3 minutes above 1,000 m. If you do not know your height, or you are above 1,000 m and have fuel to spare, boil for 3 minutes. (Checked: US EPA and CDC emergency water guidance, read December 2026 by the verifier, log entry V-002.) Cool it in a clean covered container. Full method and the bleach dose for drinking water: A01 ch 3.
 - Giardia ("beaver fever") is common in Alberta ponds, streams and lakes. Snowmelt from ground used by animals is not safe either. Snow and ice melted for washing a wound are only as clean as the ground they lay on: boil first.
 - Chlorine works poorly in cold or cloudy water and is weak against *Cryptosporidium*. In winter, boil. Use chlorine only if fuel is short (A01 ch 3).
 - Latrines at least 30 m from any well, stream or lake, with the bottom of the pit at least 1.5 m above the water table, and farther away in fissured rock or limestone (Global WASH Cluster sanitation standards for emergencies, 2021, read Dec 2026). Put them downhill of the water source, and double the distance in sand or gravel: these two are the baseline text's own margins `[UNVERIFIED]`. Dig before the ground freezes (ch 5).
@@ -677,7 +677,7 @@ Plain descriptions for the illustrator (task X19). All 12 figures were drawn on 
 - C-A03-2: the 0.5 % mix is 100 mL of 5 % bleach plus 900 mL of water (section 8.4 and the card).
 - Editor ruling X-002: this chapter gives 5 to 10 minutes of boiling for dishes, household cloths and small items only, and sends instruments and dressings to ch 2.
 - Verification log V-008: boiled items are never called sterile.
-- Verification log V-002: drinking-water boil time printed as 1 minute, 3 minutes above 1,500 m.
+- Verification log V-002: drinking-water boil time printed as 1 minute, 3 minutes above 1,000 m.
 - Terms follow the editor's list: hand-washing, household bleach with its strength stated, latrine.
 
 **Arithmetic**

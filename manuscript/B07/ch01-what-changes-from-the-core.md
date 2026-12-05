@@ -21,7 +21,7 @@ If you are hot, thirsty and have just arrived, go to chapter 2 first and come ba
 2. **The first rain is often a false start.** A storm or two, then two or three dry weeks, kills seed that was planted on the first storm. Never plant all your seed on the first rain. Section 8 gives the test; chapter 7 gives the planting plan.
 3. **Dry grass is fuel, and you are living in it.** From the time the grass turns yellow until the rains return, a fire can arrive faster than a person can walk. Do not sleep, store grain or build in long dry grass. Clear to bare earth round camp from the first day (chapter 2), and read chapter 5 before your first dry season ends.
 4. **Heat stops work and kills.** In the hot months, hard work in the middle of the day costs more water than most parties can carry and can bring on heat stroke within an hour or two. Work at dawn and dusk; rest in shade at midday (chapter 3). The cold-country habit of working hard to keep warm is reversed.
-5. **All surface water here must be treated.** Warm, slow water shared with animals carries disease all year; there is no clean snow and no frost to slow anything down. Boil at a rolling boil for 1 minute (3 minutes above 2,000 m), as in A01 ch 3. Boiling does not remove salt or chemicals.
+5. **All surface water here must be treated.** Warm, slow water shared with animals carries disease all year; there is no clean snow and no frost to slow anything down. Boil at a rolling boil for 1 minute (3 minutes above 1,000 m), as in A01 ch 3. Boiling does not remove salt or chemicals.
 6. **Still water is also something to stay out of.** In much of the tropics, wading or washing in still or slow fresh water can give a parasite through unbroken skin (chapter 6). Large animals, including crocodiles and hippopotamus where they live, use the same water. Draw water with a rope and bucket from the bank; do not wade.
 7. **Fever after the rains begin is an emergency until proved otherwise.** Mosquito-borne fever is the main killer in much of this country, and it kills children fastest. Sleep under a net or in smoke from the first night and read chapter 6 before the first wet season.
 8. **Dry river beds flood without warning.** A sand river can run bank-full from a storm that fell out of sight upstream. Never camp, store goods or leave children or stock in a dry bed in or near the wet season.
@@ -90,7 +90,7 @@ The belt between forest and savanna, with strips of forest along the rivers and 
 
 - **Winter frost for weeks and a growing season set by cold:** B03 (continental and prairie). The grass-fire arithmetic in chapter 5 is the same; the calendar is not.
 - **Rain in the cool season and a dry summer:** B05 (Mediterranean).
-- **High ground where nights are cold and crops ripen slowly:** this volume for the rain calendar and fire, with B09 (mountains) for cold nights, slopes and altitude. Boil water 3 minutes above 2,000 m (A01 ch 3).
+- **High ground where nights are cold and crops ripen slowly:** this volume for the rain calendar and fire, with B09 (mountains) for cold nights, slopes and altitude. Boil water 3 minutes above 1,000 m (A01 ch 3).
 - **Coast and islands:** B10 for the sea, storms and salt; this volume for the dry season.
 - **The rains failed last year and the year before:** C08. A savanna in a run of failed rains behaves like the next drier belt. Chapter 10 of this volume gives the triggers for moving stock and people before the store is empty.
 
@@ -426,7 +426,7 @@ Checked by calculation this run (`manuscript/B07/calc/ch01_calc.py`, output `ch0
 
 Open items for the verifier, safety-critical first:
 
-1. Boiling time: "rolling boil 1 minute, 3 minutes above 2,000 m" is carried from A01 ch 2 and ch 3 as printed there; it must stay in agreement with A01 ch 3.
+1. Boiling time: "rolling boil 1 minute, 3 minutes above 1,000 m" is carried from A01 ch 2 and ch 3 as printed there; it must stay in agreement with A01 ch 3.
 2. Planting-rain rule (section 8.1): 20 mm in two days, wet soil to 15 to 20 cm, no dry spell over 7 days in the next 30, dry day below 1 mm, "never more than half the seed on the first candidate". Written from the author's general knowledge of agro-meteorological onset definitions for one-season grain regions; the exact published thresholds and their regional variants were not looked up. `[UNVERIFIED]`
 3. Grass-curing bands for fire spread (section 7.4): below about half, half to three-quarters, above three-quarters. `[UNVERIFIED]`; chapter 5's test fire governs.
 4. Water need in heat exceeding 7 L a person a day for drinking alone (section 10, A01 row). `[UNVERIFIED]`; chapter 3 carries the working figures.

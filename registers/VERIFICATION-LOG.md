@@ -98,3 +98,8 @@ Ice for horses (no official table found in two runs; Gold's formula gives 2,190 
 - **Wildfire:** plan on up to 12 km/h in grass and 6 km/h in conifer forest (V-041).
 - **Fallout shielding:** source conflict C-C01-1 in `manuscript/C01/ch01` (earth 8 or 14 cm, concrete 6 or 9 cm): Kearny gives 9 cm and 6.1 cm (V-036). Planning on the thicker pair, as C01 ch 4 intends, remains the safe choice; X18 has not yet edited C01.
 - W01: `review/calc/a01_threat_72h_checks.py` still lists several of these as unverified in its header.
+
+### T6 run 2026-12-05
+| ID | Item | Status | Source | Change |
+|---|---|---|---|---|
+| V-T6-01 | Drinking-water boil: altitude above which to boil 3 minutes (A01 ch1-3, A03 ch1, B07, B09, B11, C02, C03) | **Corrected, one value library-wide** | EPA emergency disinfection page (cache, 2026-12-04) says "5,000 feet (1,000 meters)"; 5,000 ft is 1,524 m (`review/calc/t6_boil_altitude.py`). CDC page: 6,500 ft = 1,981 m. | Chapters carried 1,500, 1,980 and 2,000 m. All now read 3 minutes above 1,000 m, the lowest figure any source prints, as the safer rule. Cost is only extra fuel. Remaining mentions of the CDC/EPA figures are in explanatory notes. |
