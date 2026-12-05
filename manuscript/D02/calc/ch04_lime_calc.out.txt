@@ -1,0 +1,9 @@
+molar masses g/mol: CaCO3 100.09, CaO 56.08, CO2 44.01, Ca(OH)2 74.09
+CaO per kg pure CaCO3 0.5603; CO2 0.4397; stone per kg CaO 1.785
+Ca(OH)2 per kg CaO 1.3213; water chemically bound per kg CaO 0.321
+purity 100%: 1000 kg stone -> 560 kg quicklime -> 740 kg slaked lime (dry basis)
+purity 95%: 1000 kg stone -> 532 kg quicklime -> 703 kg slaked lime (dry basis)
+purity 90%: 1000 kg stone -> 504 kg quicklime -> 666 kg slaked lime (dry basis)
+purity 80%: 1000 kg stone -> 448 kg quicklime -> 592 kg slaked lime (dry basis)
+example: 0.15 m3 putty ~ 101 kg Ca(OH)2 solid -> 77 kg quicklime -> 152 kg 90% stone
+wood for 77 kg quicklime at 1.0-3.0 t/t: 77 to 230 kg
