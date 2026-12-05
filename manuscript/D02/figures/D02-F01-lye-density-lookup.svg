@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="sans-serif" font-size="13">
+<title>D02-F01 KOH lye density to grams of KOH per litre (estimates, pure KOH solution, 20 C)</title>
+<rect width="640" height="420" fill="#fff"/>
+<text x="320" y="24" text-anchor="middle" font-size="15">D02-F01  KOH per litre of lye vs density at 20 C (estimates)</text>
+<path d="M70 50V340H600" stroke="#000" fill="none"/>
+<path d="M70 268H600" stroke="#999" stroke-dasharray="3 3"/>
+<path d="M70 195H600" stroke="#999" stroke-dasharray="3 3"/>
+<path d="M70 122H600" stroke="#999" stroke-dasharray="3 3"/>
+<path d="M70 50H600" stroke="#999" stroke-dasharray="3 3"/>
+<text x="64" y="344" text-anchor="end">0</text>
+<text x="64" y="272" text-anchor="end">100</text>
+<text x="64" y="199" text-anchor="end">200</text>
+<text x="64" y="126" text-anchor="end">300</text>
+<text x="64" y="54" text-anchor="end">400</text>
+<path d="M70 340v5" stroke="#000"/><text x="70" y="360" text-anchor="middle">1.00</text>
+<path d="M158 340v5" stroke="#000"/><text x="158" y="360" text-anchor="middle">1.05</text>
+<path d="M247 340v5" stroke="#000"/><text x="247" y="360" text-anchor="middle">1.10</text>
+<path d="M335 340v5" stroke="#000"/><text x="335" y="360" text-anchor="middle">1.15</text>
+<path d="M423 340v5" stroke="#000"/><text x="423" y="360" text-anchor="middle">1.20</text>
+<path d="M512 340v5" stroke="#000"/><text x="512" y="360" text-anchor="middle">1.25</text>
+<path d="M600 340v5" stroke="#000"/><text x="600" y="360" text-anchor="middle">1.30</text>
+<text x="20" y="195" transform="rotate(-90 20 195)" text-anchor="middle">g KOH per litre of lye</text>
+<text x="335" y="382" text-anchor="middle">density, g/mL (weigh 1.000 L of cooled, clear lye)</text>
+<polyline fill="none" stroke="#000" stroke-width="2" points="148,302 229,261 314,216 399,168 487,116 579,60"/>
+<rect x="145" y="299" width="6" height="6" fill="#000"/>
+<rect x="226" y="258" width="6" height="6" fill="#000"/>
+<rect x="311" y="213" width="6" height="6" fill="#000"/>
+<rect x="396" y="165" width="6" height="6" fill="#000"/>
+<rect x="484" y="113" width="6" height="6" fill="#000"/>
+<rect x="576" y="57" width="6" height="6" fill="#000"/>
+<text x="335" y="402" text-anchor="middle" font-size="11">Points (density, g/L): 1.044,52.2 | 1.090,109.0 | 1.138,170.7 | 1.186,237.2 | 1.236,309.0 | 1.288,386.4. Pure KOH only; ash lye over-reads.</text></svg>
