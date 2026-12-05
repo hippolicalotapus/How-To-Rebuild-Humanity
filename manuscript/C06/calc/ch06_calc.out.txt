@@ -1,0 +1,76 @@
+T1 distance covered (km) = speed x hours
+  walk group with children (3)     [1.5, 3, 6, 12, 24, 72]
+  walk adult (5)                   [2.5, 5, 10, 20, 40, 120]
+  bicycle/hand cart (10)           [5.0, 10, 20, 40, 80, 240]
+  vehicle in jam (5)               [2.5, 5, 10, 20, 40, 120]
+T2 hours to cover a distance = km / speed
+    2 km [0.67, 0.4, 0.2, 0.4]
+    5 km [1.67, 1.0, 0.5, 1.0]
+   10 km [3.33, 2.0, 1.0, 2.0]
+   20 km [6.67, 4.0, 2.0, 4.0]
+   50 km [16.67, 10.0, 5.0, 10.0]
+T3 worked example A: zone 20, U 10, Tav 12 h, t0 1.5 h, margin rule Tneed <= 0.75*Tav
+  walk 3: Tneed=11.50 h  margin=4%  passes=False
+  walk 5: Tneed=7.50 h  margin=38%  passes=True
+  cart 10: Tneed=4.50 h  margin=62%  passes=True
+T4 farthest planned radius Rmax = s*(0.75*Tav - t0), km (0 if negative)
+ t0=0.5 h
+   Tav= 2 h  walk3/walk5/cart10 = [3.0, 5.0, 10.0]
+   Tav= 4 h  walk3/walk5/cart10 = [7.5, 12.5, 25.0]
+   Tav= 6 h  walk3/walk5/cart10 = [12.0, 20.0, 40.0]
+   Tav=12 h  walk3/walk5/cart10 = [25.5, 42.5, 85.0]
+   Tav=24 h  walk3/walk5/cart10 = [52.5, 87.5, 175.0]
+ t0=1.0 h
+   Tav= 2 h  walk3/walk5/cart10 = [1.5, 2.5, 5.0]
+   Tav= 4 h  walk3/walk5/cart10 = [6.0, 10.0, 20.0]
+   Tav= 6 h  walk3/walk5/cart10 = [10.5, 17.5, 35.0]
+   Tav=12 h  walk3/walk5/cart10 = [24.0, 40.0, 80.0]
+   Tav=24 h  walk3/walk5/cart10 = [51.0, 85.0, 170.0]
+ t0=1.5 h
+   Tav= 2 h  walk3/walk5/cart10 = [0.0, 0.0, 0.0]
+   Tav= 4 h  walk3/walk5/cart10 = [4.5, 7.5, 15.0]
+   Tav= 6 h  walk3/walk5/cart10 = [9.0, 15.0, 30.0]
+   Tav=12 h  walk3/walk5/cart10 = [22.5, 37.5, 75.0]
+   Tav=24 h  walk3/walk5/cart10 = [49.5, 82.5, 165.0]
+ t0=3.0 h
+   Tav= 2 h  walk3/walk5/cart10 = [0.0, 0.0, 0.0]
+   Tav= 4 h  walk3/walk5/cart10 = [0.0, 0.0, 0.0]
+   Tav= 6 h  walk3/walk5/cart10 = [4.5, 7.5, 15.0]
+   Tav=12 h  walk3/walk5/cart10 = [18.0, 30.0, 60.0]
+   Tav=24 h  walk3/walk5/cart10 = [45.0, 75.0, 150.0]
+T5 latest start (hours after now) so that Tneed fits with margin: t_leave_by = 0.75*Tav - R/s - t0 is slack in t0
+  Tav=12 R=30 s=3: Tneed=11.50 limit=9.00 slack=-2.50 h
+  Tav=12 R=30 s=5: Tneed=7.50 limit=9.00 slack=1.50 h
+  Tav=6 R=12 s=3: Tneed=5.50 limit=4.50 slack=-1.00 h
+  Tav=6 R=12 s=5: Tneed=3.90 limit=4.50 slack=0.60 h
+  Tav=4 R=8 s=3: Tneed=4.17 limit=3.00 slack=-1.17 h
+T6 example B: median warning 7.4 h, zone 8 km, U 5 km, R 13 km, t0 1.5
+  s=3: Tneed=5.83 limit=5.55 passes=False
+  s=5: Tneed=4.10 limit=5.55 passes=True
+  s=10: Tneed=2.80 limit=5.55 passes=True
+T7 example C: 2.0 h warning, zone 10, U 10, R 20, t0 1.0 and 1.5
+  t0=1.0 s=5: Tneed=5.00 limit=1.50 passes=False
+  t0=1.0 s=10: Tneed=3.00 limit=1.50 passes=False
+  t0=1.5 s=5: Tneed=5.50 limit=1.50 passes=False
+  t0=1.5 s=10: Tneed=3.50 limit=1.50 passes=False
+T8 rest: 50 min moving per 60 min -> effective speed factor 0.833
+  moving 3 km/h -> effective 2.50 km/h; 30 km takes 12.0 h (vs 10.0)
+  moving 5 km/h -> effective 4.17 km/h; 30 km takes 7.2 h (vs 6.0)
+T9 example D: split group, zone 20, U 10, Tav 12; fast walkers 5 km/h, slow group on cart 6 km/h loaded (assumed), t0 slow 2.0 h
+  fast walkers: Tneed=7.50 limit=9.00 passes=True
+  slow group on cart: Tneed=7.00 limit=9.00 passes=True
+  slow group walking 3: Tneed=12.00 limit=9.00 passes=False
+T10 progress check: projected total = elapsed + remaining/actual speed
+  after 3.0 h (t0 1.5) covered 6.0 km: actual 4.00 km/h; remaining 24.0 km -> projected total 9.00 h
+  if actual is 2.0 km/h at same point with 5 km covered: remaining 25 km -> 15.5 h total
+T11 shelter-now time: stop moving at predicted time minus 30 min (judgment); 12 h warning -> stop by hour 11.5
+T12 shuttle: cart carries slow group 10 km out at 6 km/h and returns empty at 10 km/h with 0.5 h loading each end
+  one trip out 1.67 h, return 1.00 h, loading 1.0 h -> round trip 3.67 h; second load arrives after 5.33 h (excluding t0)
+T13 delay table (ch04/ch02 count, 2.94 s/km): 5,10,20,40,80,160,320 km -> [15, 29, 59, 118, 235, 470, 941] s
+T14 pack weight at 10 percent of body mass: 60 kg -> 6.0 kg; 20 kg child -> 2.0 kg (assumed 10 percent)
+T15 water for journey+1 day at 3 L/person/day: 12 people, 11.5 h travel+overnight 1 day
+   36 L for one day; 72 L for two days
+T16 progress check example: Tav 12 h, R 30 km, planned 5 km/h, t0 1.5 h. At hour 4.5 covered 9 km
+  actual 3.00 km/h; projected total 11.50 h; limit 9.00 h (0.75 x 12); full time 12.00 h
+  at that speed the group reaches 30 km at hour 11.5: inside 12 h but outside the margin
+T17 rule: projected > 0.75*Tav -> act (split, lighten, nearer goal): True ; projected >= Tav - 0.5 h -> shelter where you are: True

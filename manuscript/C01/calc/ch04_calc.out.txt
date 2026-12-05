@@ -1,0 +1,88 @@
+OTA factor-of-10 thickness cm: {'steel': 9.4, 'concrete': 30.5, 'earth': 45.7, 'water': 66.0, 'wood': 127.0}
+OTA implied HVL cm: {'steel': 2.8, 'concrete': 9.2, 'earth': 13.8, 'water': 19.9, 'wood': 38.2}
+ratio OTA/FM HVL: {'steel': 1.57, 'concrete': 1.64, 'earth': 1.64, 'water': 1.63, 'wood': 1.71}
+
+Thickness (cm) for PF, both sets   [PF 10,100,1000]
+FM steel [6.0, 12.0, 17.9]
+FM brick [16.6, 33.2, 49.8]
+FM concrete [18.6, 37.2, 55.8]
+FM earth [27.9, 55.8, 83.7]
+FM water [40.5, 81.1, 121.6]
+FM wood [74.4, 148.8, 223.2]
+OTA steel [9.4, 18.8, 28.2]
+OTA concrete [30.5, 61.0, 91.4]
+OTA earth [45.7, 91.4, 137.2]
+OTA water [66.0, 132.1, 198.1]
+OTA wood [127.0, 254.0, 381.0]
+
+PF from thickness (cautious OTA set), earth, cm -> PF
+10 1.7  FM set: 2.3
+20 2.7  FM set: 5.2
+30 4.5  FM set: 11.9
+46 10.1  FM set: 44.5
+60 20.5  FM set: 141.3
+70 34.0  FM set: 322.5
+90 93.0  FM set: 1680.0
+100 153.9  FM set: 3834.3
+120 421.4  FM set: 19972.3
+concrete cm -> PF (OTA / FM)
+10 2.1 3.4
+15 3.1 6.4
+20 4.5 11.9
+30 9.6 41.0
+40 20.5 141.3
+
+FM closed shelter: 91 cm earth, TF 0.005 -> PF 200.0
+ slab FM HVL: HVLs 10.83 PF 1825
+ slab OTA HVL: HVLs 6.61 PF 98
+ slab(FM)/FM-closed = 9.1
+ OTA slab vs 200: 0.49
+
+Mixed: 20 cm concrete + 30 cm earth, OTA HVLs 4.36 PF 20.5
+ same, FM HVLs 7.14 PF 141
+
+Earth load kN/m2 (1602 kg/m3, dry) and wet 1900 (assumed):
+0.1 1.57 1.86  kg/m2 160
+0.3 4.71 5.59  kg/m2 481
+0.45 7.07 8.39  kg/m2 721
+0.6 9.43 11.18  kg/m2 961
+0.9 14.14 16.78  kg/m2 1442
+1.2 18.86 22.37  kg/m2 1922
+
+Log roof: line load per log = q * spacing; q for 0.9 m earth = 14.14
+ spacing 0.2 line load kN/m 2.83 = kg per m run 288
+ spacing 0.3 line load kN/m 4.24 = kg per m run 433
+ spacing 0.4 line load kN/m 5.66 = kg per m run 577
+ span 1.0 m, 0.3 m spacing: total on one log kN 4.24
+ span 1.5 m, 0.3 m spacing: total on one log kN 6.36
+ span 2.0 m, 0.3 m spacing: total on one log kN 8.49
+Load per prop, 1 m x 1 m grid, kN, for earth 0.3/0.6/0.9: [4.7, 9.4, 14.1]  tonnes-force [0.48, 0.96, 1.44]
+
+Bags (0.015 m3 assumed): bags per m3 66.7
+ wall thickness 0.3 m: bags per m2 of face 20.0 ; kg earth per m2 481 ; with 20% extra for loose pack, bags 24.0
+ wall thickness 0.45 m: bags per m2 of face 30.0 ; kg earth per m2 721 ; with 20% extra for loose pack, bags 36.0
+ wall thickness 0.6 m: bags per m2 of face 40.0 ; kg earth per m2 961 ; with 20% extra for loose pack, bags 48.0
+ wall thickness 0.9 m: bags per m2 of face 60.0 ; kg earth per m2 1442 ; with 20% extra for loose pack, bags 72.0
+ 3 m x 2 m wall face of 0.45 m: bags 180 kg 4325
+
+200 L drum approx: dia 0.57 m, height 0.88 m, volume L 225 ; thickness 0.57 m water HVLs OTA 2.87 PF 7.3 FM 4.67 25.5
+ floor load of drums side by side, 200 kg on 0.25 m2: kN/m2 7.8  ; one layer of 0.57 m of water as slab 5.6
+ 30 cm of books as wood: HVLs OTA 0.78 FM 1.34
+
+Trench: width 0.9 m, depth 1.2 m, length per person 0.8 m: m3 per person 0.86 ; for 6 people 5.2 m3; mass tonnes 8.3
+Soil to cover: 0.6 m over roof 1.4 m wide x 5.2 m long: 4.37 m3 ( 291 bags)
+
+Room 28.799999999999997 m3, people 6
+ hours to CO2 1% sealed: 2.4  to 3%: 7.2
+ hours to O2 drop 3 points (20.9->17.9) sealed: 6.9
+ fresh air per person to hold CO2 at 0.5 %: m3/h 4.3 = L/s 1.21
+ fresh air per person to hold CO2 at 1.0 %: m3/h 2.1 = L/s 0.58
+ room 6 people at 0.5%: 26.1 m3/h = air changes/h 0.91
+
+Water 4 L/person/day (ch3 planning): 6 people 14 days L 336 ; 30 days 720
+Floor area 1.5 m2/person x 6 = 9.0 m2; room 3x4 = 12 m2
+
+PF=10/0.05= 200.0 rel unc 0.212 +- 42
+PF 12/0.30 = 40.0
+
+Planning ceiling rule: min(slab PF from cautious set, 100) unless measured

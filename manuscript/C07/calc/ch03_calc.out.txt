@@ -1,0 +1,69 @@
+A. Worked day examples
+ A1 three days 9,4,12 C base 5: 11 ; one degree colder: 9
+ A2 Tmax 14 Tmin 2 -> mean 8.0 GDD5 3.0  ; Tmax 9 Tmin -1 -> mean 4.0 GDD5 0
+ A3 ten days all at mean 12: GDD5 70 GDD0 120 difference 50 = N*(5-0) = 50
+ A4 HDD18 for days 12,5,-8,19: 45
+
+B. Daily curve worked example, Edmonton, mid-June (day 166) to mid-July (day 196.5)
+ month mid-days: [15.5, 45.0, 74.5, 105.0, 135.5, 166.0, 196.5, 227.5, 258.0, 288.5, 319.0, 349.5]
+ slope Jun->Jul 0.0689 C/day; day 181 value 15.13 (hand: 14.1+0.0689*15 = 15.13)
+ Apr->May: mid Apr day 105.0, May 135.5: day crossing 5 C = 111.9 (day number from 1 Jan = 0)
+ Sep->Oct crossing 5 C: 281.4
+
+C. Table: cost of each degree, Edmonton (daily step)
+ dT=  0 GDD5=  1213 100.0% HDD18=  5680 + 0.0% season=169 d
+ dT=0.5 GDD5=  1130  93.1% HDD18=  5862 + 3.2% season=165 d
+ dT=  1 GDD5=  1048  86.4% HDD18=  6045 + 6.4% season=160 d
+ dT=  2 GDD5=   892  73.6% HDD18=  6410 +12.9% season=152 d
+ dT=  3 GDD5=   746  61.4% HDD18=  6775 +19.3% season=142 d
+ dT=  4 GDD5=   608  50.1% HDD18=  7140 +25.7% season=134 d
+ dT=  5 GDD5=   479  39.5% HDD18=  7505 +32.1% season=124 d
+ dT=  6 GDD5=   361  29.7% HDD18=  7870 +38.6% season=112 d
+ dT=  7 GDD5=   257  21.1% HDD18=  8235 +45.0% season= 97 d
+ dT=  8 GDD5=   166  13.7% HDD18=  8600 +51.4% season= 83 d
+ loss per whole degree step (GDD5, season days, HDD):
+  0->1: GDD   165  season days   9  HDD + 365
+  1->2: GDD   156  season days   8  HDD + 365
+  2->3: GDD   147  season days  10  HDD + 365
+  3->4: GDD   138  season days   8  HDD + 365
+  4->5: GDD   129  season days  10  HDD + 365
+  5->6: GDD   118  season days  12  HDD + 365
+  6->7: GDD   104  season days  15  HDD + 365
+  7->8: GDD    90  season days  14  HDD + 365
+
+D. Coarse step error (Edmonton, dT=0,1,2): GDD5 with 1-day, 5-day, 10-day, 15-day steps
+ dT 0 [1213, 1213, 1211, 1221]
+ dT 1 [1048, 1049, 1048, 1056]
+ dT 2 [892, 893, 890, 893]
+
+E. One-harmonic check
+ Tm=1.950 A=14.25
+  dT=0 y=-0.214 acos=1.787 L=157 d
+  dT=1 y=-0.284 acos=1.859 L=149 d
+  dT=2 y=-0.354 acos=1.933 L=140 d
+  dT=4 y=-0.495 acos=2.088 L=122 d
+
+F. Invented mild place (monthly means [2.0, 3.0, 6.0, 10.0, 14.0, 17.0, 19.0, 18.5, 15.0, 10.0, 5.0, 2.5] )
+ dT=0 GDD5=2116 (100.0%) HDD18=2877 season=254 d
+ dT=1 GDD5=1870 (88.4%) HDD18=3210 season=239 d
+ dT=2 GDD5=1638 (77.4%) HDD18=3575 season=225 d
+ dT=3 GDD5=1421 (67.1%) HDD18=3940 season=211 d
+ days with daily mean above 18 C at dT=0: 51
+
+G. Ice-point correction example: reads +1.5 in melting ice -> subtract 1.5; reading 11.0 -> true 9.5
+
+H. Trend arithmetic: uncertainty of an n-year mean = s/sqrt(n), s = 1.0 C ASSUMED year-to-year spread of one monthly mean
+ n=1: 1.00 C ; difference of a 3-year recent mean from an n-year earlier mean: 1.15 C
+ n=2: 0.71 C ; difference of a 3-year recent mean from an n-year earlier mean: 0.91 C
+ n=3: 0.58 C ; difference of a 3-year recent mean from an n-year earlier mean: 0.82 C
+ n=5: 0.45 C ; difference of a 3-year recent mean from an n-year earlier mean: 0.73 C
+ n=10: 0.32 C ; difference of a 3-year recent mean from an n-year earlier mean: 0.66 C
+
+I. Worked log example (invented): July means 15.1,15.8,14.9,16.2,15.5 (earlier), recent 14.4,14.1,14.6
+ earlier mean 15.5 lowest 14.9 recent mean 14.37 cooling 1.13
+
+J. Days-lost rule: Edmonton days lost per C from section C, season days 0->1: 9 ; 0->2: 17
+
+K. Frost-date example: normal last frost 12 May (day 132), this year 22 May; normal first autumn frost 15 Sep, this year 4 Sep: days lost 21 -> about 2.2 C at 9.5 d/C
+
+L. Hand-mean check: eight 3-hourly readings 2,1,4,9,12,11,7,4 mean 6.25 ; (morning 1 + afternoon 12)/2 = 6.5
