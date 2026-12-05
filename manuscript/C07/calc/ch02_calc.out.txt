@@ -1,0 +1,10 @@
+food days: 170.0
+seed per sowing: 100 thickened: 125.0 three sowings thick: 375.0 three plain: 300
+cooling 0 fuel multiplier 1.0 stacked m3 20.0
+cooling 1 fuel multiplier 1.064 stacked m3 21.3
+cooling 2 fuel multiplier 1.129 stacked m3 22.6
+cooling 4 fuel multiplier 1.257 stacked m3 25.1
+fuel short if 15 m3 stacked and dT=2: 7.6
+usable days: 53.9
+days of fuel: 50.0
+germination %: 76.0

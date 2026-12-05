@@ -1,0 +1,10 @@
+2 people: 3 days at 4 L = 24 L; 3 days at 7 L = 42 L; 14 days at 7 L = 196 L
+4 people: 3 days at 4 L = 48 L; 3 days at 7 L = 84 L; 14 days at 7 L = 392 L
+6 people: 3 days at 4 L = 72 L; 3 days at 7 L = 126 L; 14 days at 7 L = 588 L
+family of 4, 72 h at 7 L: 84 L = 4.2 pails of 20 L
+180 L heater / (4*7 L/day) = 6.4 days
+generator 1.0 L/h x 2 h x 7 d = 14.0 L (assumed rate)
+800 51.9 h
+1600 26.0 h
+2400 17.3 h
+work hours in 17.3 h window with 6 h sleep: 11.3

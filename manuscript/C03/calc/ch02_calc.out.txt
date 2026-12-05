@@ -1,0 +1,32 @@
+1 US gal = 3.785 L
+water CDC 1 gal/person/day: 2 people  3 days =   22.7 L
+water CDC 1 gal/person/day: 2 people  7 days =   53.0 L
+water CDC 1 gal/person/day: 2 people 14 days =  106.0 L
+water CDC 1 gal/person/day: 4 people  3 days =   45.4 L
+water CDC 1 gal/person/day: 4 people  7 days =  106.0 L
+water CDC 1 gal/person/day: 4 people 14 days =  212.0 L
+water CDC 1 gal/person/day: 6 people  3 days =   68.1 L
+water CDC 1 gal/person/day: 6 people  7 days =  159.0 L
+water CDC 1 gal/person/day: 6 people 14 days =  318.0 L
+water Sphere 15 L/person/day: 4 people  3 days =  180.0 L
+water Sphere 15 L/person/day: 4 people  7 days =  420.0 L
+water Sphere 15 L/person/day: 4 people 14 days =  840.0 L
+20 ft = 6.10 m
+10 m downed line distance = 33 ft
+ice melted 20 W: 5.17 kg/day
+ice melted 40 W: 10.35 kg/day
+ice melted 80 W: 20.69 kg/day
+4 x 12V100Ah bank AC Wh = 2040
+device  50 W on bank: 40.8 h
+device 100 W on bank: 20.4 h
+device 300 W on bank: 6.8 h
+bank less 10 pct reserve, 300 W: 6.1 h
+phone charges per 510 Wh battery at 15 Wh: 34
+idle 1.0 L/h, 10 min/h: 4.0 L/day
+idle 2.0 L/h, 10 min/h: 8.0 L/day
+usable 30 L at 4 L/day: 7.5 days
+usable 30 L at 8 L/day: 3.8 days
+Argonne 0.3 gal/h = 1.14 L/h
+batch: gen output 6.89 kWh, run 6.9 h at 1 kW, fuel 3.87 L/day; 7 d 27 L; 3 d 12 L
+fridge 4 h from 18:00 -> 22:00; full freezer 48 h -> 18:00 day 3; half 24 h -> 18:00 day 2
+freezer full of ice jugs: 10 jugs x 2 L x 0.9 fill = 18 L water
