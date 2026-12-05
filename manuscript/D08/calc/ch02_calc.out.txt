@@ -1,0 +1,112 @@
+== A. Speed of sound c = 331.3*sqrt(T_K/273.15) m/s (ideal-gas dry-air form; 331.3 assumed [UNVERIFIED])
+T=  20 C  c= 343.2 m/s  delay per km= 2.91 s  per 3 km= 8.74 s
+T=  10 C  c= 337.3 m/s  delay per km= 2.96 s  per 3 km= 8.89 s
+T=   0 C  c= 331.3 m/s  delay per km= 3.02 s  per 3 km= 9.06 s
+T= -10 C  c= 325.2 m/s  delay per km= 3.08 s  per 3 km= 9.23 s
+T= -20 C  c= 318.9 m/s  delay per km= 3.14 s  per 3 km= 9.41 s
+T= -30 C  c= 312.6 m/s  delay per km= 3.20 s  per 3 km= 9.60 s
+== B. Spreading loss for a point source in open air: level drop = 20*log10(d2/d1) dB (no absorption, no wind)
+from 10 m to 100 m:  20.0 dB
+from 100 m to 1000 m:  20.0 dB
+from 1000 m to 2000 m:   6.0 dB
+from 1000 m to 3000 m:   9.5 dB
+doubling distance:  6.02 dB
+assumed 100 dB at 1 m ->  60.0 dB at 100 m (spreading only)
+assumed 100 dB at 1 m ->  46.0 dB at 500 m (spreading only)
+assumed 100 dB at 1 m ->  40.0 dB at 1000 m (spreading only)
+assumed 100 dB at 1 m ->  34.0 dB at 2000 m (spreading only)
+assumed 100 dB at 1 m ->  26.0 dB at 5000 m (spreading only)
+== C. Sound alarm code durations (ch02 Table 4.1). short=0.5 s, long=1.5 s, gap=0.5 s between pulses, pause=3 s between repeats
+assemble (1 long)            one burst  1.5 s, burst+pause  4.5 s, bursts in 60 s: 13
+help (3 short)               one burst  2.5 s, burst+pause  5.5 s, bursts in 60 s: 10
+fire (3 long)                one burst  5.5 s, burst+pause  8.5 s, bursts in 60 s: 7
+flood (2 short 1 long)       one burst  3.5 s, burst+pause  6.5 s, bursts in 60 s: 9
+stranger (2 long 1 short)    one burst  4.5 s, burst+pause  7.5 s, bursts in 60 s: 8
+all clear (4 long)           one burst  7.5 s, burst+pause 10.5 s, bursts in 60 s: 5
+== D. Sound relay chain: relay posts hear, recognise, repeat. N posts, spacing s, reaction r
+N=5 posts, spacing 2.0 km, reaction 20 s, c at -10 C=325 m/s -> first burst reaches the end after 131 s = 2.2 min over 10 km
+N=10 posts, spacing 2.0 km, reaction 20 s, c at -10 C=325 m/s -> first burst reaches the end after 262 s = 4.4 min over 20 km
+N=10 posts, spacing 2.0 km, reaction 45 s, c at -10 C=325 m/s -> first burst reaches the end after 512 s = 8.5 min over 20 km
+== E. Beacon chain (one signal, fire or smoke). hop spacing and time
+line 60 km, spacing 12 km -> 5 hops, 6 stations; watcher reaction+lighting 120 s per station -> first signal at far end after 10 min
+line 60 km, spacing 12 km -> 5 hops, 6 stations; watcher reaction+lighting 300 s per station -> first signal at far end after 25 min
+line 120 km, spacing 15 km -> 8 hops, 9 stations; watcher reaction+lighting 120 s per station -> first signal at far end after 16 min
+line 120 km, spacing 15 km -> 8 hops, 9 stations; watcher reaction+lighting 300 s per station -> first signal at far end after 40 min
+line 360 km, spacing 15 km -> 24 hops, 25 stations; watcher reaction+lighting 120 s per station -> first signal at far end after 48 min
+line 360 km, spacing 15 km -> 24 hops, 25 stations; watcher reaction+lighting 300 s per station -> first signal at far end after 120 min
+one-bit chain, 12 stations at 5 min each: 60 min
+two-state signalling (1 fire vs 2 fires) = 1 bit; three meanings 1,2,3 fires -> log2(3) = 1.58 bits but needs a count at every relay
+time to burn: a fire must be seen -- minimum lit time for a watcher scan period W=60 s and two scans: 120 s
+== F. Beacon fuel (ASSUMED figures [UNVERIFIED]): burning rate 20 kg dry wood/h for a large visible signal fire, hours lit per alarm 2, alarms stocked 3, spare factor 1.5
+fuel per station: 180.0 kg dry wood
+stacked volume at 450 kg/m3 solid, 60% stack fill: 0.667 m3
+pile 1.0 m x 1.0 m x h -> height 0.667 m
+= about 4.5 two-hour fires
+firebreak: 30 m radius cleared round the fire -> cleared area 2827 m2 = 0.28 ha
+== G. Night lamp: shutter lamp Morse at 5 WPM. Message units from ch01 rule unit=1.2/WPM; 'ALL WELL' and a short query
+OK                        23 units  5 WPM   5.5 s   8 WPM   3.4 s
+ALL WELL                  73 units  5 WPM  17.5 s   8 WPM  10.9 s
+R                          7 units  5 WPM   1.7 s   8 WPM   1.1 s
+N 07 OK                   77 units  5 WPM  18.5 s   8 WPM  11.5 s
+STN 3 DOWN USE RIDER     157 units  5 WPM  37.7 s   8 WPM  23.6 s
+HOLD                      43 units  5 WPM  10.3 s   8 WPM   6.5 s
+Polybius (ch02 section 5): letter = row flashes, pause, column flashes. flash=0.5 s on, 0.5 s off; inter-group pause 2 s; letter gap 4 s
+ALL WELL Polybius time 77.0 s;  Morse 5 WPM 17.5 s
+HELP Polybius time 47.0 s;  Morse 5 WPM 8.9 s
+average flashes per letter over the 25 squares: 6.0
+== H. Station roster arithmetic
+Person-hours per station per day = persons_on_post * hours_staffed. One person works a duty day of 8 h on watch, 6 of 7 days.
+ 6 stations, 2 on post, daylight 8 h   :    96 person-hours/day ->  14 people; with 20% reserve  17 people
+ 6 stations, 1 on post, daylight 8 h   :    48 person-hours/day ->   7 people; with 20% reserve   9 people
+ 6 stations, 1 awake round the clock   :   144 person-hours/day ->  21 people; with 20% reserve  26 people
+ 6 stations, 2 on post round the clock :   288 person-hours/day ->  42 people; with 20% reserve  51 people
+12 stations, 2 on post, daylight 8 h   :   192 person-hours/day ->  28 people; with 20% reserve  34 people
+12 stations, 1 on post, daylight 8 h   :    96 person-hours/day ->  14 people; with 20% reserve  17 people
+12 stations, 1 awake round the clock   :   288 person-hours/day ->  42 people; with 20% reserve  51 people
+12 stations, 2 on post round the clock :   576 person-hours/day ->  84 people; with 20% reserve 101 people
+30 stations, 2 on post, daylight 8 h   :   480 person-hours/day ->  70 people; with 20% reserve  84 people
+30 stations, 1 on post, daylight 8 h   :   240 person-hours/day ->  35 people; with 20% reserve  42 people
+30 stations, 1 awake round the clock   :   720 person-hours/day -> 105 people; with 20% reserve 126 people
+30 stations, 2 on post round the clock :  1440 person-hours/day -> 210 people; with 20% reserve 252 people
+Cold relief (central Alberta): in hard frost swap the person on post every 1 h; a post staffed by 1 on post + 1 warming needs 2 persons for each post-slot.
+post shift 1 h: 24 changeovers per 24 h per post
+post shift 2 h: 12 changeovers per 24 h per post
+post shift 4 h: 6 changeovers per 24 h per post
+post shift 8 h: 3 changeovers per 24 h per post
+== I. Reliability of a chain with no bypass and with skip-link
+each station up with p=0.99, N= 6: whole line up (no bypass) = 0.941
+each station up with p=0.99, N=12: whole line up (no bypass) = 0.886
+each station up with p=0.99, N=30: whole line up (no bypass) = 0.740
+each station up with p=0.97, N= 6: whole line up (no bypass) = 0.833
+each station up with p=0.97, N=12: whole line up (no bypass) = 0.694
+each station up with p=0.97, N=30: whole line up (no bypass) = 0.401
+each station up with p=0.95, N= 6: whole line up (no bypass) = 0.735
+each station up with p=0.95, N=12: whole line up (no bypass) = 0.540
+each station up with p=0.95, N=30: whole line up (no bypass) = 0.215
+each station up with p=0.90, N= 6: whole line up (no bypass) = 0.531
+each station up with p=0.90, N=12: whole line up (no bypass) = 0.282
+each station up with p=0.90, N=30: whole line up (no bypass) = 0.042
+with a bypass that lets station i talk to i+2 when i+1 is down (needs spacing short enough; ch01 Table 6.2). Line fails only if two adjacent stations are down at once.
+p=0.99: N=12 no bypass 0.886  with skip-one bypass 0.979;  N=30 no bypass 0.740 with bypass 0.977
+p=0.97: N=12 no bypass 0.694  with skip-one bypass 0.933;  N=30 no bypass 0.401 with bypass 0.919
+p=0.95: N=12 no bypass 0.540  with skip-one bypass 0.883;  N=30 no bypass 0.215 with bypass 0.846
+p=0.90: N=12 no bypass 0.282  with skip-one bypass 0.745;  N=30 no bypass 0.042 with bypass 0.631
+Monte Carlo check N=12 p=0.95 bypass: 0.883 (DP: 0.883 )
+== J. Acknowledgement and retry timing on a relay line
+N=12, t_hop=60 s, ack timeout 120 s, per-hop loss 0.00: expected end-to-end first-sign time 12.0 min
+N=12, t_hop=60 s, ack timeout 120 s, per-hop loss 0.05: expected end-to-end first-sign time 13.9 min
+N=12, t_hop=60 s, ack timeout 120 s, per-hop loss 0.10: expected end-to-end first-sign time 16.0 min
+N=12, t_hop=60 s, ack timeout 120 s, per-hop loss 0.20: expected end-to-end first-sign time 21.0 min
+probability that a hop needs at least one retry among 12 hops, q=0.05: 0.46
+probability a 3-attempt limit fails on a hop for q=0.10, 0.20: 0.0010000000000000002 0.008000000000000002
+== K. Queue at a station: arrivals lam messages/hour, service s min each. Utilisation rho=lam*s/60
+lam=2/h service 10 min: utilisation 0.33  mean wait (M/M/1 form, assumed model) 5.0 min
+lam=4/h service 10 min: utilisation 0.67  mean wait (M/M/1 form, assumed model) 20.0 min
+lam=5/h service 10 min: utilisation 0.83  mean wait (M/M/1 form, assumed model) 50.0 min
+lam=6/h service 10 min: utilisation 1.00  QUEUE GROWS WITHOUT LIMIT
+lam=8/h service 5 min: utilisation 0.67  mean wait (M/M/1 form, assumed model) 10.0 min
+a relay line of mirror/lamp at 5 WPM moves about 1 message of 35 characters per ~72 s of sending: capacity per hour per station if only sending: 50 (ignores copying, check, read-back)
+with read-back and copying, assume 6 min per 35-char message (ASSUMED): capacity 10 messages/hour/station
+== L. Test-fire schedule: monthly tests, 12 months, 8 stations -> signals per year; false-alarm risk if no test notice (see warning)
+test messages per year if each station sends 1 per week to each neighbour: 832
+drill rate for alarm code: 4 per year, each station 8 signals -> 32 code presentations/yr per person.

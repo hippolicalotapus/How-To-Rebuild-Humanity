@@ -1,0 +1,55 @@
+== 1. Crosses needed for a target number of F1 seeds
+Pea: 100 F1 seeds wanted, 5 seeds/pod, 50% of crosses set: 40 flowers to cross
+Pea: same at 30% success: 67
+Wheat: 100 F1 seeds, 15 florets crossed per head (assume 1 grain/floret), 30% set: 23 heads
+Squash: 6 F1 plants need ~ 1 fruit, seeds/fruit 200 assumed, success 0.6 -> fruits for 100 F1 seeds: 1 (round up to 3 for safety)
+Tomato: 40 seeds/fruit assumed, success 0.5, want 100 F1 seeds: 5 pollinations
+== 2. Probability at least k crosses succeed (binomial), n crosses at p
+n=10, p=0.5, P(>= 3 successes) = 0.945
+n=20, p=0.5, P(>= 3 successes) = 1.000
+n=20, p=0.3, P(>= 3 successes) = 0.965
+n=30, p=0.3, P(>= 3 successes) = 0.998
+n=40, p=0.3, P(>= 5 successes) = 0.997
+== 3. Selfing contamination: if emasculation misses a fraction m of anthers and species selfs, off-type share among 'F1'
+escape rate 1%: expected selfed (false) plants in 50 F1 seedlings = 0.5
+escape rate 5%: expected selfed (false) plants in 50 F1 seedlings = 2.5
+escape rate 10%: expected selfed (false) plants in 50 F1 seedlings = 5.0
+escape rate 20%: expected selfed (false) plants in 50 F1 seedlings = 10.0
+Chance 50 seedlings from a 5% escape rate contain zero selfs: 0.077
+Seedlings to check so a 5% selfing rate shows >=1 off-type with P=0.95: 59
+== 4. F2 genotypes of a cross of two pure lines differing at n independent genes
+n= 1: F2 plants heterozygous at every gene (like F1)  50.000% ; showing all-dominant look  75.00% ; homozygous exactly like either parent  50.00000% ; genotype classes 3
+n= 2: F2 plants heterozygous at every gene (like F1)  25.000% ; showing all-dominant look  56.25% ; homozygous exactly like either parent  12.50000% ; genotype classes 9
+n= 3: F2 plants heterozygous at every gene (like F1)  12.500% ; showing all-dominant look  42.19% ; homozygous exactly like either parent   3.12500% ; genotype classes 27
+n= 4: F2 plants heterozygous at every gene (like F1)   6.250% ; showing all-dominant look  31.64% ; homozygous exactly like either parent   0.78125% ; genotype classes 81
+n= 5: F2 plants heterozygous at every gene (like F1)   3.125% ; showing all-dominant look  23.73% ; homozygous exactly like either parent   0.19531% ; genotype classes 243
+n= 6: F2 plants heterozygous at every gene (like F1)   1.562% ; showing all-dominant look  17.80% ; homozygous exactly like either parent   0.04883% ; genotype classes 729
+n= 8: F2 plants heterozygous at every gene (like F1)   0.391% ; showing all-dominant look  10.01% ; homozygous exactly like either parent   0.00305% ; genotype classes 6561
+n=10: F2 plants heterozygous at every gene (like F1)   0.098% ; showing all-dominant look   5.63% ; homozygous exactly like either parent   0.00019% ; genotype classes 59049
+== 5. Heterozygosity kept in saved F1 seed (F2) and later (single locus), selfing: 50,25,12.5...
+F2: 50.00% heterozygous per locus
+F3: 25.00% heterozygous per locus
+F4: 12.50% heterozygous per locus
+F5: 6.25% heterozygous per locus
+F6: 3.12% heterozygous per locus
+F7: 1.56% heterozygous per locus
+== 6. Plants needed in F2 to see one plant homozygous recessive at n loci (P=0.95): (1/4)^n
+n=1: f=0.25000, plants 11
+n=2: f=0.06250, plants 47
+n=3: f=0.01562, plants 191
+== 7. Maize: ear and tassel arithmetic, detasseling a seed parent
+Hand-crossed maize ears needed for 2,000 F1 kernels at 300 kernels set/ear: 7
+Plants (seed parent) to bag, if 70% of bagged ears are successfully pollinated: 10
+Kernels per kg at 300 g/1000 kernels (assumed):  3333 -> 1 kg for 2,000 kernels
+Female rows to male rows 4:1 field cross; 100 plants area at 0.3 m x 0.75 m spacing m2: 22.5
+== 8. Bag and tag material counts for a season of 60 crosses
+Tags: 120 (one on parent flower, one record card) ; bags: 70 incl. 10 spare; plus 12 unpollinated-bag controls (20%): 12
+Pollen-source plants: cross 60 flowers, 5 flowers per pollen plant ->  12 pollen donor plants
+== 9. Time: days between emasculation and receptive stigma (assumptions) - none computed; see text
+== 10. Pea: seeds from F1 plants and F2 population
+F1 pea plant selfed gives about 30 seeds (assumed); 10 F1 plants ->  300 F2 seeds; F2 plants for 3 recessive traits at 95%: 191 (ch04); fits easily
+== 11. Apple/pollination cross: not done by seed; see ch06
+== 12. Space for F2 and F3 progress: pea at 5 cm in-row, rows 30 cm; plants per m2: 67 ; 300 F2 plants need m2: 4.5
+Wheat F2 at 5 cm x 20 cm 100/m2: 400 plants need m2: 4.0
+== 13. Yield of a hybrid advantage lost: F1 mid-parent heterosis h% -> F2 retains half of the heterotic gain (classic model, single-locus, additive dominance): F2 gain =  50% of F1 gain
+Example: F1 outyields parents by 20%; F2 expected +10% above parents (simple model) [UNVERIFIED]

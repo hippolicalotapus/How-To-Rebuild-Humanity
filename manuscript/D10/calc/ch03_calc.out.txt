@@ -1,0 +1,78 @@
+Section 1: boiling point of water against altitude (ISA pressure, Antoine inversion)
+ check: Antoine at 101325 Pa -> 100.0 C (should be about 100)
+ h (m)   p (hPa)   Tboil (C)   rule 100-h/300 (C)   diff
+     0    1013.2     100.00        100.00      -0.00
+   300     977.7      99.00         99.00       0.00
+   600     943.2      98.01         98.00       0.01
+   668     935.5      97.79         97.77       0.01
+   750     926.3      97.51         97.50       0.01
+   855     914.7      97.17         97.15       0.02
+   900     909.7      97.02         97.00       0.02
+  1000     898.7      96.68         96.67       0.02
+  1045     893.9      96.54         96.52       0.02
+  1500     845.6      95.02         95.00       0.02
+  2000     795.0      93.36         93.33       0.03
+ weather: p=900 hPa -> boil 96.72 C
+ weather: p=920 hPa -> boil 97.33 C
+ weather: p=940 hPa -> boil 97.92 C
+ slope near 920 hPa: 0.0298 C per hPa; a 20 hPa weather swing = 0.60 C
+ ice point: pressure effect about -0.0075 C per 1000 hPa (UNVERIFIED value) -> negligible at the bench
+
+Section 2: two-point calibration of a home scale
+ boiling point at 750 m = 97.51 C
+ marks at ice 12.0 mm and at boiling 187.0 mm -> 1.7946 mm per C
+ the true 100 C mark would sit 191.5 mm; marking 187 mm as 100 C instead puts the top of the scale 2.49 C wrong
+ mid-scale (x=99.5 mm): true T = 48.76 C; if boiling mark taken as 100 C reads 50.00 C (error +1.24 C)
+
+Section 3: design of a liquid-in-glass thermometer
+ apparent expansion coefficient used 0.00107 /K
+ bulb 2.0 mL, bore 0.5 mm: column moves 10.9 mm per C -> 0..100 C needs a stem of 1090 mm
+ bulb 2.0 mL, bore 1.0 mm: column moves 2.7 mm per C -> 0..100 C needs a stem of 272 mm
+ bulb 5.0 mL, bore 1.0 mm: column moves 6.8 mm per C -> 0..100 C needs a stem of 681 mm
+ bulb 1.0 mL, bore 0.3 mm: column moves 15.1 mm per C -> 0..100 C needs a stem of 1514 mm
+ 2 mL bulb, 200 mm graduated range for 100 C: bore area 1.07 mm2 -> bore diameter 1.17 mm
+ with 2.0 mm/C, a 0.5 mm reading uncertainty = 0.25 C
+ emergent stem: 40 C of column outside bath, stem at 20.0 C, bath 70.0 C: correction +2.00 C (alpha_app 0.001/K) [UNVERIFIED alpha]
+ bulb time constant: thin glass bulb in stirred water about 10-30 s (UNVERIFIED); wait 5 time constants
+  tau 10 s: 5 tau = 50 s -> residual error after 5 tau = 0.67 % of the step
+  tau 30 s: 5 tau = 150 s -> residual error after 5 tau = 0.67 % of the step
+
+Section 4: bimetal strip (steel/brass), deflection of free end
+ L 100.0 mm, total t 1.0 mm, dT 50.0 C: free-end deflection 2.63 mm (0.053 mm per C)
+ L 150.0 mm, total t 0.8 mm, dT 50.0 C: free-end deflection 7.38 mm (0.148 mm per C)
+ L 100.0 mm, total t 1.0 mm, dT 1.0 C: free-end deflection 0.05 mm (0.053 mm per C)
+
+Section 5: constant-volume gas (air) thermometer, p proportional to absolute T
+ bulb at   0 C: absolute pressure   920.0 hPa; gauge change vs ice    +0.0 hPa = 0 mm water [1 hPa=10.197 mm water]
+ bulb at  20 C: absolute pressure   987.4 hPa; gauge change vs ice   +67.4 hPa = 687 mm water [1 hPa=10.197 mm water]
+ bulb at  50 C: absolute pressure  1088.4 hPa; gauge change vs ice  +168.4 hPa = 1717 mm water [1 hPa=10.197 mm water]
+ bulb at 100 C: absolute pressure  1256.8 hPa; gauge change vs ice  +336.8 hPa = 3435 mm water [1 hPa=10.197 mm water]
+ sensitivity: 3.368 hPa per C = 34.3 mm of water per C
+ mercury or water gauge: water gauge 34 mm per 3.37 hPa; use coloured water or oil; no mercury (hazard)
+ dead space: 5 percent of the gas in a tube at 20.0 C makes a bath at 100.0 C read about 96.0 C (simple model, illustrative)
+
+Section 6: calorimetry
+ c_water 4.18 J/g/K, L_fus 334.0 J/g, L_vap 2257.0 J/g (not read from a source)
+ A. metal 250.0 g at 98.0 C into 300.0 g water at 18.0 C (water equivalent of vessel 60.0 g), final 23.6 C -> c = 0.453 J/g/K
+    sensitivity: final temperature error 0.2 C changes c by 0.016 J/g/K (3.6 % of the rise)
+ B. water equivalent of vessel: 200.0 g at 60.0 C into 200.0 g at 16.0 C in the vessel, final 36.8 C -> W = 23.1 g
+ C. ice: 100.0 g at 0 C into 400.0 g water at 40.0 C (W=20.0 g), final 17.0 C -> L_fus = 333 J/g
+ D. condensing 10.0 g steam releases 22570 J, plus cooling to 60 C 1672 J; compare 10 g of 100 C water cooled to 60 C: 1672 J; steam burns carry 13.5 times the cooling heat
+ E. cooling correction: record T every 30 s for 3 min before and 5 min after mixing; extrapolate lines back to the mixing instant
+    illustrative: vessel at 40 C, room 20 C, k=0.002 /s: loss in 60 s = 2.26 C
+ F. 1 kg water from 10 C to boil at 750 m (97.5 C): 366 kJ; boiling off 100 g more takes 226 kJ
+    wood at 15 MJ/kg and 10 percent efficiency heating (UNVERIFIED): 244 g wood to reach boil
+
+Section 7: mid-scale check by equal mixing of ice water and near-boiling water
+ 200 g at 0.0 C + 200 g at 97.5 C, vessel water equivalent 0 g at ice temp -> 48.76 C (ideal mean 48.76)
+ 200 g at 0.0 C + 200 g at 97.5 C, vessel water equivalent 10 g at ice temp -> 47.57 C (ideal mean 48.76)
+
+Section 8: ice-salt mixture
+ NaCl-water eutectic -21.1 C at about 23.3 percent salt by mass (UNVERIFIED recall); practical mixtures reach -15 to -20 C
+
+Section 9: conversions
+ -40 C = -40.0 F = 233.15 K
+ 0 C = 32.0 F = 273.15 K
+ 20 C = 68.0 F = 293.15 K
+ 37 C = 98.6 F = 310.15 K
+ 100 C = 212.0 F = 373.15 K

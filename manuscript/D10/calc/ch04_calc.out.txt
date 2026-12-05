@@ -1,0 +1,133 @@
+Section 1: local gravity (international gravity formula, free-air correction) and pendulum length L = g T^2/(4 pi^2)
+ Edmonton       lat 53.55 h   668 m: g = 9.8118 m/s2 -> L(T=2 s) = 0.9941 m ; L(T=1 s) = 248.5 mm
+ Red Deer       lat 52.27 h   855 m: g = 9.8101 m/s2 -> L(T=2 s) = 0.9940 m ; L(T=1 s) = 248.5 mm
+ Calgary        lat 51.05 h  1045 m: g = 9.8084 m/s2 -> L(T=2 s) = 0.9938 m ; L(T=1 s) = 248.4 mm
+ Sea level 45N  lat 45.00 h     0 m: g = 9.8062 m/s2 -> L(T=2 s) = 0.9936 m ; L(T=1 s) = 248.4 mm
+ Equator        lat  0.00 h     0 m: g = 9.7803 m/s2 -> L(T=2 s) = 0.9910 m ; L(T=1 s) = 247.7 mm
+ amplitude correction T = T0 (1 + th^2/16):
+   2 deg: +0.008 % (exact series next term adds 11 th^4/3072: +0.008 %)
+   5 deg: +0.048 % (exact series next term adds 11 th^4/3072: +0.048 %)
+  10 deg: +0.190 % (exact series next term adds 11 th^4/3072: +0.191 %)
+  15 deg: +0.428 % (exact series next term adds 11 th^4/3072: +0.430 %)
+  20 deg: +0.762 % (exact series next term adds 11 th^4/3072: +0.767 %)
+ bob correction: effective length = l + (2/5) r^2 / l for a solid sphere (pivot to centre l)
+  sphere r=10 mm, l=994.0 mm: effective length 994.040 mm (0.040 mm longer; period +0.0020 %)
+  sphere r=25 mm, l=994.0 mm: effective length 994.252 mm (0.252 mm longer; period +0.0127 %)
+  sphere r=50 mm, l=994.0 mm: effective length 995.006 mm (1.006 mm longer; period +0.0506 %)
+ timing: clock error from a length error (period error is half the length error); 1 min/day needs L within 0.14 %
+  length error 0.100 % (0.99 mm in 994 mm) -> clock error 43 s/day
+  length error 0.050 % (0.50 mm in 994 mm) -> clock error 22 s/day
+  length error 0.035 % (0.35 mm in 994 mm) -> clock error 15 s/day
+  length error 0.010 % (0.10 mm in 994 mm) -> clock error 4 s/day
+ cycles per day for T = 2 s: 43200; swings (one-way) per day: 86400
+ hand timing 100 cycles of T=2 s = 200 s; start/stop error 0.3 s each gives period error:
+  total timing uncertainty 0.2 s -> 0.10 % of period -> length error 0.20 %  (2.0 mm)
+  total timing uncertainty 0.4 s -> 0.20 % of period -> length error 0.40 %  (4.0 mm)
+  total timing uncertainty 0.6 s -> 0.30 % of period -> length error 0.60 %  (6.0 mm)
+ thermal growth of rod 0.994 m (alpha per K UNVERIFIED): period change = half of length change
+  steel                  dT 10 C: dL 0.119 mm, clock error 5.2 s/day
+  steel                  dT 30 C: dL 0.358 mm, clock error 15.6 s/day
+  brass                  dT 10 C: dL 0.189 mm, clock error 8.2 s/day
+  brass                  dT 30 C: dL 0.567 mm, clock error 24.6 s/day
+  dry pine along grain   dT 10 C: dL 0.050 mm, clock error 2.2 s/day
+  dry pine along grain   dT 30 C: dL 0.149 mm, clock error 6.5 s/day
+ gravity check: L=0.994 m, 100 cycles in 200.0 s -> g = 9.8104 m/s2
+ if 100 cycles take 200.4 s: g = 9.7713  (-0.41 %)
+
+Section 2: the metre from a pendulum, the litre and the kilogram chain
+ central Alberta (53 N, 750 m): g = 9.8110 m/s2; seconds pendulum length 0.9941 m
+ if the pendulum length is used AS the unit of length, it is 0.59 % shorter than the 1 m of the old metric rule: 1 old metre = 1.0060 pendulum lengths
+ so a community that builds a ruler 'one pendulum long' has a unit 0.59 percent short of the metre; scale volumes (cube of 1/10 of that unit) accordingly: a litre cube from that unit holds 982.3 mL
+ 1 L = 1000 cm3 = cube of 100 mm side; 1 mL = 1 cm3
+  100 mm cube side uncertainty 0.02 mm -> volume 0.06 % -> 0.60 mL
+  100 mm cube side uncertainty 0.05 mm -> volume 0.15 % -> 1.50 mL
+  100 mm cube side uncertainty 0.1 mm -> volume 0.30 % -> 3.00 mL
+
+Section 3: volume of a flask from the mass of water it holds
+ water at 18.0 C: 998.598 kg/m3; air at 925.0 hPa 1.1025 kg/m3
+ apparent water mass 996.2 g (weights density 8000) -> V(18.0 C) = 998.563 mL
+  at 20 C reference (borosilicate (3x3.3e-6), gamma 9.90e-06/K): 998.583 mL
+  at 20 C reference (soda-lime (3x9e-6), gamma 2.70e-05/K): 998.617 mL
+ mass of 1.000 mL of water in air against 8000 kg/m3 weights, by temperature:
+   5 C: 0.99900 g/mL apparent (0.99997 true density)
+  10 C: 0.99874 g/mL apparent (0.99970 true density)
+  15 C: 0.99814 g/mL apparent (0.99910 true density)
+  18 C: 0.99763 g/mL apparent (0.99860 true density)
+  20 C: 0.99724 g/mL apparent (0.99821 true density)
+  25 C: 0.99608 g/mL apparent (0.99705 true density)
+  30 C: 0.99468 g/mL apparent (0.99565 true density)
+ meniscus reading error 1 mm in the neck:
+  neck 6 mm bore: 0.028 mL per mm of height
+  neck 10 mm bore: 0.079 mL per mm of height
+  neck 14 mm bore: 0.154 mL per mm of height
+  neck 20 mm bore: 0.314 mL per mm of height
+  neck 30 mm bore: 0.707 mL per mm of height
+ burette of 10 mm bore: 1 mm of column = 0.079 mL; reading to 0.5 mm = 0.039 mL
+ tapered cup (frustum) volume: V = pi h (R^2 + R r + r^2)/3
+  R=60.0 r=40.0 h=100.0 mm: 795.9 mL; mark every 79.6 mL not equally spaced -- calibrate by water in 10 portions
+ delivery by repeated 20.0 mL scoops, uncertainty 0.3 mL each: 10 scoops random sum 0.95 mL, systematic sum 3.0 mL
+
+Section 4: length
+ Vernier: 10 divisions spanning 9 mm gives 0.1 mm reading; 20 spanning 19 mm gives 0.05 mm
+ Airy (end standards, 0.2113 L from each end) and Bessel (line standards, 0.2203 L): values [UNVERIFIED recall]
+  rod 500 mm: Airy supports at 105.6 mm from each end (spacing 289); Bessel 110.1 mm
+  rod 1000 mm: Airy supports at 211.3 mm from each end (spacing 577); Bessel 220.3 mm
+  rod 2000 mm: Airy supports at 422.6 mm from each end (spacing 1155); Bessel 440.6 mm
+ self-weight sag of a simply supported bar: d = 5 w L^4/(384 E I)
+  steel  1.0 m x 20 x 5 mm bar, ends supported: sag 2.407 mm
+  steel  1.0 m x 30 x 10 mm bar, ends supported: sag 0.602 mm
+  pine   1.0 m x 20 x 5 mm bar, ends supported: sag 3.066 mm
+  pine   1.0 m x 30 x 10 mm bar, ends supported: sag 0.766 mm
+  brass  1.0 m x 20 x 5 mm bar, ends supported: sag 5.212 mm
+  brass  1.0 m x 30 x 10 mm bar, ends supported: sag 1.303 mm
+ steel tape in catenary: shortening correction C = w^2 L^3 / (24 P^2) (L span m, w weight per m in N, P pull in N)
+  span 30.0 m, w 0.15 N/m, pull 50.0 N: correction 10.1 mm (0.034 %)
+  span 30.0 m, w 0.15 N/m, pull 100.0 N: correction 2.5 mm (0.008 %)
+  span 10.0 m, w 0.15 N/m, pull 50.0 N: correction 0.4 mm (0.004 %)
+ tape stretch: dL = P L /(A E); steel tape 12 mm x 0.2 mm, E 200 GPa
+  pull 50 N on 30 m: stretch 3.1 mm
+  pull 100 N on 30 m: stretch 6.2 mm
+ cosine error (ruler tilted by angle): L_read - L_true = L(1/cos-1):
+  1 deg tilt on 1000 mm: 0.152 mm
+  2 deg tilt on 1000 mm: 0.610 mm
+  3 deg tilt on 1000 mm: 1.372 mm
+  5 deg tilt on 1000 mm: 3.820 mm
+ length change of a 1 m reference rod per degree:
+  steel: 12 um per m per C -> 20 C swing = 0.240 mm per m
+  brass: 19 um per m per C -> 20 C swing = 0.380 mm per m
+  glass: 9 um per m per C -> 20 C swing = 0.180 mm per m
+  pine: 5 um per m per C -> 20 C swing = 0.100 mm per m
+ stacks from a standard-pattern 1.005 / 1.01..1.49 / 0.5..24.5 / 25..100 mm set (the pattern is recalled, UNVERIFIED):
+  37.865 mm -> (1.005, 1.36, 10.5, 25.0)
+  29.215 mm -> (1.005, 1.21, 2.0, 25.0)
+  12.5 mm -> (12.5,)
+  57.335 mm -> (1.005, 1.33, 5.0, 50.0)
+
+Section 5: water clock (constant-head outflow clepsydra)
+ head 100 mm, orifice 1.0 mm, Cd 0.6: 0.660 mL/s = 2.38 L per hour
+ head 100 mm, orifice 2.0 mm, Cd 0.6: 2.640 mL/s = 9.51 L per hour
+ head 50 mm, orifice 1.0 mm, Cd 0.6: 0.467 mL/s = 1.68 L per hour
+ falling head: vessel area Av, orifice a; h(t) = (sqrt(h0) - Cd a sqrt(g/2) t/Av)^2
+ 100 mm diameter cylinder, 2 mm orifice, h0 300 mm: time to empty 1030 s = 17.2 min
+  volume 25 % out at 138 s (13 % of total time)
+  volume 50 % out at 302 s (29 % of total time)
+  volume 75 % out at 515 s (50 % of total time)
+ so marks on a falling-head vessel are NOT evenly spaced in time; make a constant-head overflow or calibrate against the pendulum
+ water viscosity changes about 2 percent per C near 20 C (UNVERIFIED): a 10 C swing shifts a laminar-flow water clock by about 20 percent; use a sharp-edged orifice (turbulent) to cut this
+ solar noon-to-noon day varies from the mean by up to about 30 s over the year (UNVERIFIED); average 10 or more days
+  a clock check against one noon with solar day off by 30 s -> 0.035 % error
+  a clock check against one noon with solar day off by 15 s -> 0.017 % error
+  a clock check against one noon with solar day off by 0 s -> 0.000 % error
+ noon shadow of a 2 m pole at 53 N: Sun elevation at noon on Dec 21 = 13.6 deg, Jun 21 = 60.4 deg, equinox 37.0 deg
+  elevation 13.6 deg: shadow length 8.29 m
+  elevation 37.0 deg: shadow length 2.65 m
+  elevation 60.4 deg: shadow length 1.13 m
+ clock rate: gain/loss per day from two noon checks; fractional rate r = (T_clock - 86400)/86400
+  example: clock shows 86460 s between noons -> r = 6.944e-04, gains 60 s/day
+ free fall time check: t = sqrt(2h/g): 1.0 m drop = 0.452 s; 2.0 m = 0.639 s; 10 m = 1.428 s (no air drag)
+ resting pulse is not a standard: 60-100 per minute (UNVERIFIED), varies 10-20 percent with exertion
+
+Section 6: error budget of a 1 L cube via rod, pendulum
+ rod scaled from pendulum with 0.10 % length uncertainty: side 100 mm -> 0.10 % ; volume 0.30 %; 1 L cube holds 1003.00 mL max
+ rod scaled from pendulum with 0.05 % length uncertainty: side 100 mm -> 0.05 % ; volume 0.15 %; 1 L cube holds 1001.50 mL max
+ rod scaled from pendulum with 0.02 % length uncertainty: side 100 mm -> 0.02 % ; volume 0.06 %; 1 L cube holds 1000.60 mL max

@@ -1,0 +1,67 @@
+== A. Distance-weighted layout (invented flows, 6 departments, 2 x 3 grid of 15 m cells)
+total loads/day: 83
+as listed (S F M / A Fi D): 1920.0 load-metres per day
+poor 'history' layout (Stores/Assembly swapped positions): 2190.0
+best of all 720 layouts: 1440.0 -> {'Stores': (0, 0), 'Forge': (1, 0), 'Machine': (1, 1), 'Assembly': (0, 1), 'Finish': (0, 2), 'Dispatch': (1, 2)}
+worst of all 720: 2670.0
+saving best vs as listed: 25.0 %
+distinct layouts up to mirror symmetry: 180
+walking-time of load-metres per day at 1.0 m/s loaded (person-hours): 0.53
+same for best layout: 0.4
+== B. Handling cycle: carry, barrow, hand cart, tram truck (assumptions A1-A6)
+-- one-way distance 30 m
+  carry sack (25 kg)     cycle     75 s   36.1 trips/h   0.90 t/h   1.11 person-h/t
+  wheelbarrow (80 kg)    cycle    111 s   24.2 trips/h   1.94 t/h   0.52 person-h/t
+  hand cart (250 kg)     cycle    208 s   13.0 trips/h   3.24 t/h   0.31 person-h/t
+  tram truck (400 kg)    cycle    235 s   11.5 trips/h   4.60 t/h   0.22 person-h/t
+-- one-way distance 100 m
+  carry sack (25 kg)     cycle    203 s   13.3 trips/h   0.33 t/h   3.00 person-h/t
+  wheelbarrow (80 kg)    cycle    231 s   11.7 trips/h   0.93 t/h   1.07 person-h/t
+  hand cart (250 kg)     cycle    344 s    7.8 trips/h   1.96 t/h   0.51 person-h/t
+  tram truck (400 kg)    cycle    363 s    7.4 trips/h   2.97 t/h   0.34 person-h/t
+-- one-way distance 300 m
+  carry sack (25 kg)     cycle    568 s    4.8 trips/h   0.12 t/h   8.41 person-h/t
+  wheelbarrow (80 kg)    cycle    574 s    4.7 trips/h   0.38 t/h   2.66 person-h/t
+  hand cart (250 kg)     cycle    733 s    3.7 trips/h   0.92 t/h   1.09 person-h/t
+  tram truck (400 kg)    cycle    730 s    3.7 trips/h   1.48 t/h   0.68 person-h/t
+== C. Push force, barrow / cart / tram (rolling coefficients A5: assumed)
+  barrow on dirt                     mass 100 kg: level push   39.2 N; added by 1 % grade   3.9 N
+  barrow on plank                    mass 100 kg: level push   15.7 N; added by 1 % grade   3.9 N
+  hand cart on packed earth          mass 330 kg: level push  161.9 N; added by 1 % grade  32.4 N
+  iron-tyred truck on wooden rail    mass 550 kg: level push   80.9 N; added by 1 % grade  54.0 N
+  truck on iron-strap rail           mass 550 kg: level push   54.0 N; added by 1 % grade  54.0 N
+  A sustained push by one person is taken as 150 N (A6); breakaway 250 N (A6).
+  loaded truck 550 kg on wooden rail, grade 0.5 %:  107.9 N -> ok
+  loaded truck 550 kg on wooden rail, grade 1.0 %:  134.9 N -> ok
+  loaded truck 550 kg on wooden rail, grade 2.0 %:  188.8 N -> needs 2 people/animal
+  loaded truck 550 kg on wooden rail, grade 4.0 %:  296.8 N -> needs 2 people/animal
+== D. Payback of a tramway (A7: laying 2.0 person-h per metre, invented)
+  L=100 m: barrow 1.07 person-h/t, tram 0.34 person-h/t; laying 200 person-h; payback 272 t
+  L=300 m: barrow 2.66 person-h/t, tram 0.68 person-h/t; laying 600 person-h; payback 303 t
+== E. Jib crane and tackle (SWL 500 kg, FS 5, A8 efficiency)
+  load weight 4905 N
+  1 part tackle eta 0.95: line pull    5163 N = 526.3 kgf; rope travel 3 m for 3 m lift; 150 N sustained -> too hard by hand
+  2 part tackle eta 0.90: line pull    2725 N = 277.8 kgf; rope travel 6 m for 3 m lift; 150 N sustained -> too hard by hand
+  3 part tackle eta 0.87: line pull    1879 N = 191.6 kgf; rope travel 9 m for 3 m lift; 150 N sustained -> too hard by hand
+  4 part tackle eta 0.85: line pull    1443 N = 147.1 kgf; rope travel 12 m for 3 m lift; 150 N sustained -> too hard by hand
+  6 part tackle eta 0.80: line pull    1022 N = 104.2 kgf; rope travel 18 m for 3 m lift; 150 N sustained -> too hard by hand
+  work lifting 500 kg through 3 m (ideal): 14715 J = 196 s of 75 W
+  jib with tie at 30 deg to horizontal, load at tip: tie tension    9810 N, jib compression    8496 N
+  jib with tie at 45 deg to horizontal, load at tip: tie tension    6937 N, jib compression    4905 N
+  rope breaking load needed, 4-part tackle, FS 5 on the line pull: 7213 N
+  block and hook carry the full load W = 4905 N; with FS 5 each must be rated for 24525 N
+== F. Bulk stores and floors (A9 bulk densities; all assumed)
+  wheat/grain                    750 kg/m3; 1 m deep on floor =  7.36 kPa; 2 m deep = 14.71 kPa
+  coal                           850 kg/m3; 1 m deep on floor =  8.34 kPa; 2 m deep = 16.68 kPa
+  charcoal                       220 kg/m3; 1 m deep on floor =  2.16 kPa; 2 m deep =  4.32 kPa
+  sand                          1600 kg/m3; 1 m deep on floor = 15.70 kPa; 2 m deep = 31.39 kPa
+  iron bar stock (stacked)      3500 kg/m3; 1 m deep on floor = 34.34 kPa; 2 m deep = 68.67 kPa
+  split firewood (stacked)       400 kg/m3; 1 m deep on floor =  3.92 kPa; 2 m deep =  7.85 kPa
+  Floor allowance for a timber upper floor (A10): 2.5 kPa domestic, 5 kPa works; check with A06 ch 1
+  1 m of grain 7.36 kPa vs 5 kPa limit -> max depth 0.68 m
+  conical pile, angle of repose 35.0 deg (A11), height 3.0 m: base radius 4.28 m, volume 57.7 m3, mass of coal 49.0 t
+  same pile at 2.0 m: base radius 2.86 m, volume 17.1 m3, mass of coal 14.5 t
+  Store area for 30 days of firewood at 4 stacked m3/day-equivalent: 120 m3 / 2.0 m stack height / 0.6 fill -> 100.0 m2
+  Aisle: barrow 0.7 m wide + 0.3 m each side = 1.3 m minimum one-way; two-way 2.0 m ;  tram truck 0.9 m + 0.5 each side = 1.9
+== G. Turning circle of a hand cart or truck (A12 inside radius 2 m)
+  turntable for tram (A13): a 0.9 m wheelbase truck on a 1.2 m turntable; curve radius >= 10 x wheelbase = 9.0 m

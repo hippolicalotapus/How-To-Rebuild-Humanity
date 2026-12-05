@@ -1,0 +1,76 @@
+== 1. Grafts to make to get N living trees at take rate p (95% confidence of at least N)
+want 10 trees, take 80%: make 16 grafts (expected 12.5)
+want 10 trees, take 60%: make 23 grafts (expected 16.7)
+want 10 trees, take 40%: make 36 grafts (expected 25.0)
+want 20 trees, take 80%: make 29 grafts (expected 25.0)
+want 20 trees, take 60%: make 42 grafts (expected 33.3)
+want 20 trees, take 40%: make 65 grafts (expected 50.0)
+want 50 trees, take 80%: make 69 grafts (expected 62.5)
+want 50 trees, take 60%: make 96 grafts (expected 83.3)
+want 50 trees, take 40%: make 149 grafts (expected 125.0)
+== 2. Scionwood: a graft needs a piece with 3 to 4 buds; one 40 cm shoot with a bud every 3 cm gives pieces
+buds on shoot 13 ; usable pieces of 4 buds after discarding tip 4 buds: 2
+Shoots needed for 30 grafts at 2 usable pieces/shoot: 15
+== 3. Budding (chip or T): one bud per rootstock; bud sticks of 25 cm with 8 usable buds; buds for 40 stocks at 70% take:  66 buds -> 9 sticks
+== 4. Rootstock seedlings: apple seed 2 per fruit? crab apple 8 seeds/fruit assumed; stratification chill 60 to 90 days at 1 to 5 C [UNVERIFIED]
+Seeds sown for 100 usable stock plants at 70% germination x 60% survive to pencil thickness: 239
+Crabapple fruits needed at 8 seeds/fruit and 60% filled seeds: 50
+Nursery bed: 100 stocks in rows 75 cm apart, 20 cm in row: m of row 20.0 ; area m2 15.0
+== 5. Orchard spacing and tree numbers (ASSUMPTION spacings)
+hardy apple standard-ish 5 m x 5 m: 25 m2/plant -> 400 plants per hectare; 20 plants need 500 m2
+compact 3 m x 4 m: 12 m2/plant -> 833 plants per hectare; 20 plants need 240 m2
+plum 4 m x 4 m: 16 m2/plant -> 625 plants per hectare; 20 plants need 320 m2
+bush fruit 1.5 m x 3 m: 4.5 m2/plant -> 2222 plants per hectare; 20 plants need 90.0 m2
+== 6. Cuttings: strike rate and numbers
+want 10 rooted cuttings at strike 80%: stick 16
+want 10 rooted cuttings at strike 50%: stick 28
+want 10 rooted cuttings at strike 30%: stick 49
+want 30 rooted cuttings at strike 80%: stick 43
+want 30 rooted cuttings at strike 50%: stick 74
+want 30 rooted cuttings at strike 30%: stick 127
+want 100 rooted cuttings at strike 80%: stick 135
+want 100 rooted cuttings at strike 50%: stick 224
+want 100 rooted cuttings at strike 30%: stick 381
+Currant/gooseberry hardwood cutting 20 cm; one 1.5 m cane yields 7 cuttings; canes for 60 cuttings: 9
+Willow/poplar/saskatoon cutting length 20 cm, buried 2/3: below ground cm 13.3
+== 7. Layering: stool bed mounded; a bed of 5 mother plants yielding 6 rooted layers each per year: 30
+Raspberry sucker bed: 10 canes spread 2 per m of row; new canes per m ~ 10 assumed; m of row for 100 plants: 10.0
+== 8. Seed potato arithmetic (spacing 30 cm in rows 75 cm apart from library)
+plants per m2 4.44; per 100 m2 444
+cut piece 40 g: seed per 100 m2 = 17.8 kg
+cut piece 60 g: seed per 100 m2 = 26.7 kg
+cut piece 80 g: seed per 100 m2 = 35.6 kg
+Whole seed tuber 60 g mean, 100 m2: 26.7 kg
+Yield 2 kg/m2 on 100 m2: 200.0 kg ; multiplication ratio kg harvested per kg seed (60 g pieces): 7.5
+Fraction of the harvest to set aside as next seed (pieces 60 g, 10% extra for rot): 14.7 percent
+Seed tuber size band 40 to 80 g; per kg of seed number of tubers at 60 g: 16.7
+Cut pieces from 120 g tuber at 2 eyes minimum: pieces 2 of ~60 g
+== 9. Virus build-up and roguing: infected plants fraction f; rogue efficiency e; spread factor s per year
+start 2%, rogue efficiency 0%, annual multiplication 3x of remaining infected share: yearly % infected [6.0, 18.0, 54.0, 100, 100]  (ILLUSTRATION)
+start 2%, rogue efficiency 50%, annual multiplication 3x of remaining infected share: yearly % infected [3.0, 4.5, 6.8, 10.1, 15.2]  (ILLUSTRATION)
+start 2%, rogue efficiency 90%, annual multiplication 3x of remaining infected share: yearly % infected [0.6, 0.2, 0.1, 0.0, 0.0]  (ILLUSTRATION)
+Chance a random sample of 60 plants contains no virus-affected plant if true rate is 5%: 0.046 ; if 2%: 0.298
+Plants to inspect to be 95% sure to see at least one at rate 2%: 149
+== 10. Garlic: cloves per bulb, planting area and multiplication
+cloves per bulb 8 ; plant 10 cm in row, rows 25 cm: per m2 40
+10 m2 = 400 cloves = 50 bulbs planting stock needed; harvest at 360 bulbs (90% survive)  -> keep 50 bulbs (largest) of 360 for replant: 14% of crop
+50 m2 = 2000 cloves = 250 bulbs planting stock needed; harvest at 1800 bulbs (90% survive)  -> keep 250 bulbs (largest) of 1800 for replant: 14% of crop
+Bulbil/topset garlic and Egyptian onion: bulbils per stalk ~ 30 assumed; stalks for 300 bulbils: 10
+Multiplication of garlic by cloves per year: x 8  minus eaten: need 1 in 8 bulbs to replant (12.5% of the crop by number, more by weight since the largest are kept)
+== 11. Living collection risk: tree lost per year probability q; copies c at separate sites
+annual loss 2%, copies 1: P(one copy dead within 10 y) 0.18; P(all copies dead in 10 y, independent) 0.1829
+annual loss 2%, copies 2: P(one copy dead within 10 y) 0.18; P(all copies dead in 10 y, independent) 0.0335
+annual loss 2%, copies 3: P(one copy dead within 10 y) 0.18; P(all copies dead in 10 y, independent) 0.0061
+annual loss 5%, copies 1: P(one copy dead within 10 y) 0.40; P(all copies dead in 10 y, independent) 0.4013
+annual loss 5%, copies 2: P(one copy dead within 10 y) 0.40; P(all copies dead in 10 y, independent) 0.1610
+annual loss 5%, copies 3: P(one copy dead within 10 y) 0.40; P(all copies dead in 10 y, independent) 0.0646
+annual loss 10%, copies 1: P(one copy dead within 10 y) 0.65; P(all copies dead in 10 y, independent) 0.6513
+annual loss 10%, copies 2: P(one copy dead within 10 y) 0.65; P(all copies dead in 10 y, independent) 0.4242
+annual loss 10%, copies 3: P(one copy dead within 10 y) 0.65; P(all copies dead in 10 y, independent) 0.2763
+With replacement of any lost copy each year by grafting from a survivor, P(all copies dead the same year) for c=3, q=5%: 0.000125 per year
+== 12. Seedling apple: chance that a seedling is worth keeping (ASSUMPTION 2%): seedlings to raise for 95% chance of >=1 keeper: 149 ; for 3 keepers: 313
+Years to first fruit from seed (assumption 5 to 8 years): orchard of 150 seedlings area at 3 m x 3 m m2: 1350
+== 13. Scion storage: mass loss. Scion wood 20 g; wrapped in damp paper in bag at 0 to 2 C; check weekly; discard if shoot mass loss exceeds 15% (illustration) 3.0 g
+Cutting window central Alberta: scionwood cut Feb to early Mar while dormant and frozen; graft late Apr to May as buds swell (UNVERIFIED).
+== 14. Wax and knife: tape or wax quantity: 1 graft needs 3 g wax or 15 cm of tape (assumption); 100 grafts need 300 g wax = 0.3 kg; 15.0 m tape
+Beeswax 1 part: tallow 1 part: resin 4 parts by mass for 500 g batch gives masses: 333.3333333333333 83.33333333333333 83.33333333333333 (recipe class illustration [UNVERIFIED])

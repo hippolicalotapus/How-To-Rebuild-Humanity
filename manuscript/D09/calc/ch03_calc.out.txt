@@ -1,0 +1,68 @@
+== A. Source power (A1: rho 1000, eta wheel 0.60 overshot; central Alberta flows invented)
+  summer                         Q 0.060 m3/s H 4.0 m ->   1413 W = 1.89 hp
+  winter (40 % of summer, A2)    Q 0.024 m3/s H 4.0 m ->    565 W = 0.76 hp
+  freeze-up trough (15 %, A2)    Q 0.009 m3/s H 4.0 m ->    212 W = 0.28 hp
+== B. Machine demand and diversity (A3 invented power per machine, running kW)
+  sum of running power of 10 machines: 4.55 kW
+  u=0.3: mean demand 1.36 kW; 95 % of the time at most 5 machines cut together (2.27 kW avg-size); 99 %: 7 (3.18 kW)
+  u=0.5: mean demand 2.27 kW; 95 % of the time at most 8 machines cut together (3.64 kW avg-size); 99 %: 9 (4.09 kW)
+  worst case if all start together: 4.55 kW; with 2x starting factor on the largest: 5.45
+== C. Line-shaft torque, size check and speed (A5 tau allow 20 MPa; keyway & bending margin x1.15)
+  P 1000 W at 120 rpm: omega 12.57 rad/s, torque   79.6 N m, torsion-only d  27.3 mm, with x1.15  31.4 mm
+  P 2000 W at 120 rpm: omega 12.57 rad/s, torque  159.2 N m, torsion-only d  34.3 mm, with x1.15  39.5 mm
+  P 3000 W at 150 rpm: omega 15.71 rad/s, torque  191.0 N m, torsion-only d  36.5 mm, with x1.15  42.0 mm
+  Bending from pulleys and belt pulls usually governs between hangers; D05 ch 4 is the sizing authority.
+== D. Flat-belt capstan and width (A6 mu 0.30 leather on iron, working tension 2.0 MPa-equivalent stress, thickness 5 mm)
+  wrap 120 deg: T1/T2 = 1.87; fraction of T1 that is effective pull 0.47
+  wrap 150 deg: T1/T2 = 2.19; fraction of T1 that is effective pull 0.54
+  wrap 180 deg: T1/T2 = 2.57; fraction of T1 that is effective pull 0.61
+  1500 W, pulley 300 mm at 300 rpm: belt speed  4.71 m/s, effective pull  318.3 N, T1  521.5, T2  203.2, width needed  52.2 mm (x2 working allowance -> 104.3)
+  750 W, pulley 200 mm at 240 rpm: belt speed  2.51 m/s, effective pull  298.4 N, T1  488.9, T2  190.5, width needed  48.9 mm (x2 working allowance ->  97.8)
+  300 W, pulley 150 mm at 240 rpm: belt speed  1.88 m/s, effective pull  159.2 N, T1  260.8, T2  101.6, width needed  26.1 mm (x2 working allowance ->  52.2)
+  small-pulley wrap 140 deg, 1500 W, v 4.7 m/s: [318.5, 613.0, 294.5, 0.1]
+  bearing load from tight belt pull sum T1+T2 = 725 N
+== E. Speed ratios and countershaft (line shaft 120 rpm to machine 600 rpm)
+  single step ratio 5: driven pulley 150 mm needs driver 750 mm; too large -> two steps of 2.24
+  two-step: first pair 500/224 gives 2.23 -> countershaft rpm 267.9 ; second pair 400/180 gives 2.22 -> machine rpm 595.2
+  belt slip allowance (A7 2 %) reduces machine rpm to 571.7
+  open belt length C 3.0 m, D 0.5, d 0.224: 7.144 m; C 3.0 D 0.4 d 0.18: 6.915 m
+  rule: belt speed over 20 m/s needs checked pulleys (A8); line-shaft 120 rpm with 0.5 m pulley: 3.14 m/s
+== F. Efficiency chain (A9 per-element efficiencies)
+  wheel 0.6, 6 bearings at 0.97, 2 belts at 0.96, 1 wooden gear pair 0.9: delivered fraction of water power = 0.415
+  of the wheel's shaft power, fraction reaching tool = 0.691; cutting power at tool for 1.41 kW summer wheel shaft output: 976
+  the baseline's 'add 50 % losses': source = cutting x 1.5 -> delivered fraction 0.667
+== G. Idle running of a line shaft (A10 journal friction coeff 0.05; 10 m shaft 40 mm, 120 rpm)
+  shaft mass 99 kg + pulleys 150 kg -> dead load 2439 N; journal speed 0.251 m/s; idle friction 31 W
+  with three belts pulling (sum of tensions 500 N each) bearing load 3939 N -> friction 50 W
+  idle belts and slack-belt drag, per belt A12 20 W: 3 belts 60 W; total idle draw about 91 W of a 1413 W summer wheel = 6 %
+  one tool using 0.4 kW through the shaft: wheel shaft must supply 510 W -> 79 % useful
+== H. Flywheel for a punching or hammer load (A13)
+  shaft 120 rpm: required I  50.66 kg m2; ring at mean radius 0.5 m mass  202.6 kg; rim speed  6.28 m/s
+  shaft 240 rpm: required I  12.67 kg m2; ring at mean radius 0.5 m mass   50.7 kg; rim speed 12.57 m/s
+  shaft 360 rpm: required I   5.63 kg m2; ring at mean radius 0.5 m mass   22.5 kg; rim speed 18.85 m/s
+  energy supplied per stroke at 30 strokes/min needs average power 200.0 W
+  cast-iron rim speed limit (A14) 25 m/s -> max rpm at r 0.5 m: 477 rpm; keep to half of that:  239
+== I. Stopping time of a line shaft (A15 I = 6 kg m2 at 120 rpm)
+  kinetic energy 474 J; omega 12.57 rad/s
+  friction only (idle 31 W)        torque   2.44 N m -> stop in   30.9 s (constant torque)
+  belt fork off + 20 N m brake     torque  20.00 N m -> stop in    3.8 s (constant torque)
+  band brake 50 N m                torque  50.00 N m -> stop in    1.5 s (constant torque)
+  band brake 100 N m               torque 100.00 N m -> stop in    0.8 s (constant torque)
+  band brake ratio exp(mu theta) = 4.11 (mu 0.3, wrap 270 deg) -> hand pull 100 N on slack end gives tight-end tension 411 N
+  brake drum radius 0.25 m, slack-end hand pull 100 N: torque = 77.8 N m
+== J. Electric option: feeder drop and start current (A16 rho Cu 1.72e-8, 240 V single phase, pf 0.8, motor efficiency 0.75)
+  1500 W motor, 4 mm2 Cu, 60 m run: running current  10.4 A, drop  5.37 V =  2.2 %; at 6x start current    62 A drop  32.2 V = 13.4 %
+  1500 W motor, 6 mm2 Cu, 60 m run: running current  10.4 A, drop  3.58 V =  1.5 %; at 6x start current    62 A drop  21.5 V =  9.0 %
+  1500 W motor, 4 mm2 Cu, 120 m run: running current  10.4 A, drop 10.75 V =  4.5 %; at 6x start current    62 A drop  64.5 V = 26.9 %
+  breaker must pass starting surge but trip on a fault; see D04 ch 2 and ch 8 for protection ladder
+== K. Steam engine fuel (A17 wood 15 MJ/kg, overall thermal-to-shaft 4 %)
+  2 kW shaft for 10 h: 20 kWh = 72 MJ -> fuel 120 kg of air-dry wood per day
+  5 kW shaft for 10 h: 50 kWh = 180 MJ -> fuel 300 kg of air-dry wood per day
+  at 4 % thermal-to-shaft, wood per shaft kWh = 6.0 kg
+== L. Power when the works grows: sum with growth (A18 3 new machines per year)
+  year 0: 10 machines, mean demand at u=0.4 1.82 kW; against winter wheel 0.57 kW: short
+  year 1: 13 machines, mean demand at u=0.4 2.37 kW; against winter wheel 0.57 kW: short
+  year 2: 16 machines, mean demand at u=0.4 2.91 kW; against winter wheel 0.57 kW: short
+  year 3: 19 machines, mean demand at u=0.4 3.46 kW; against winter wheel 0.57 kW: short
+  year 4: 22 machines, mean demand at u=0.4 4.00 kW; against winter wheel 0.57 kW: short
+  year 5: 25 machines, mean demand at u=0.4 4.55 kW; against winter wheel 0.57 kW: short

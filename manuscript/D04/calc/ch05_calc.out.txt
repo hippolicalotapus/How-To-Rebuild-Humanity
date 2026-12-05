@@ -1,0 +1,91 @@
+A. Magnet wire data (bare diameter by the ch 2 AWG formula; enamel adds about 0.02 to 0.06 mm [UNVERIFIED])
+  AWG  d_bare mm  area mm2  ohm/m   A at 2.5 A/mm2
+   14    1.628    2.0809   0.0083    5.20
+   16    1.291    1.3087   0.0132    3.27
+   18    1.024    0.8230   0.0209    2.06
+   20    0.812    0.5176   0.0333    1.29
+   22    0.644    0.3255   0.0530    0.81
+   24    0.511    0.2047   0.0842    0.51
+   26    0.405    0.1288   0.1339    0.32
+   28    0.321    0.0810   0.2129    0.20
+   30    0.255    0.0509   0.3385    0.13
+   34    0.160    0.0201   0.8559    0.05
+   38    0.101    0.0080   2.1640    0.02
+B. Winding a coil: 2000 turns, mean turn 80 mm, wire 0.30 mm (relay/sounder table of the source)
+  d 0.30 mm: length 160 m, R 39 ohm, I at 12 V 308 mA, ampere-turns 615, power 3.69 W
+  d 0.25 mm: length 160 m, R 56 ohm, I at 12 V 214 mA, ampere-turns 427, power 2.56 W
+  d 0.15 mm: length 160 m, R 156 ohm, I at 12 V 77 mA, ampere-turns 154, power 0.92 W
+  d 0.10 mm: length 160 m, R 351 ohm, I at 12 V 34 mA, ampere-turns 68, power 0.41 W
+  rule: pull-in about 40 to 100 ampere-turns [source working estimate]. 2000 turns x 25 mA = 50.0 At
+C. Turns per layer and layers (bobbin 40 mm wide, 12 mm deep, wire 0.30 bare + 0.04 enamel = 0.34 mm)
+  turns per layer 117, layers needed 17.1, build-up 6.1 mm (+ paper between layers 0.05 mm each: 7.0 mm) of 12 mm depth
+  wire mass for 2000 turns of 0.30 mm: 101.3 g
+D. Electromagnet: B = mu0 N I / g_total (air gap dominates), force on armature F = B^2 A / (2 mu0)
+  N 2000 I 0.025 A, total gap 3.0 mm, area 1.0 cm2: B(air) 0.021 T, force 0.02 N = 0.00 kgf
+  N 2000 I 0.025 A, total gap 1.0 mm, area 1.0 cm2: B(air) 0.063 T, force 0.16 N = 0.02 kgf
+  N 600 I 2.0 A, total gap 2.0 mm, area 10.0 cm2: B(air) 0.754 T, force 226.19 N = 23.06 kgf
+  N 600 I 2.0 A, total gap 1.0 mm, area 10.0 cm2: B(air) 1.508 T -> iron saturates; use 1.5 T cap, force 895.25 N = 91.26 kgf
+  note: total gap = both gaps of a U magnet; a nail with a flat armature has one.
+E. Transformer EMF: V_rms = 4.44 f N A_net B_max
+  design: 120 V : 24 V, 100 VA, 60 Hz. B_max 1.2 T, stacking factor 0.9 [both UNVERIFIED]
+  centre leg 3.0 x 3.0 cm: gross 9.0 cm2 net 8.10 cm2; 3.86 turns/V; Np 463, Ns 97; Ip 0.93 A, Is 4.17 A; Cu 334 mm2; window need 9.5 cm2 vs EI window 6.75 cm2 -> DOES NOT FIT
+  centre leg 3.0 x 4.0 cm: gross 12.0 cm2 net 10.80 cm2; 2.90 turns/V; Np 348, Ns 73; Ip 0.93 A, Is 4.17 A; Cu 250 mm2; window need 7.2 cm2 vs EI window 6.75 cm2 -> DOES NOT FIT
+  centre leg 3.2 x 4.0 cm: gross 12.8 cm2 net 11.52 cm2; 2.72 turns/V; Np 326, Ns 68; Ip 0.93 A, Is 4.17 A; Cu 235 mm2; window need 6.7 cm2 vs EI window 7.68 cm2 -> fits
+  centre leg 3.5 x 4.5 cm: gross 15.8 cm2 net 14.18 cm2; 2.21 turns/V; Np 265, Ns 56; Ip 0.93 A, Is 4.17 A; Cu 191 mm2; window need 5.5 cm2 vs EI window 9.19 cm2 -> fits
+  rule of thumb check: gross core area cm2 = about 1.0 to 1.2 x sqrt(VA) [UNVERIFIED]:  10.0 to 12.0
+  selected core 3.2 x 4.0 cm: Np 326, Ns 68
+  wire: primary needs 0.37 mm2 -> AWG 21 (d 0.723 mm, 0.410 mm2); secondary needs 1.67 mm2 -> AWG 14 (d 1.628 mm, 2.081 mm2)
+  resistances (20 C): Rp 1.78 ohm, Rs 0.085 ohm; copper loss at rated: 1.5 W + 1.5 W = 3.0 W
+  copper mass: 346 g
+  secondary-side resistance incl. primary: 0.156 ohm; regulation drop at 4.17 A: 0.65 V = 2.7 % of 24 V
+  EI lamination area 108 cm2 x stack 4.0 cm x 0.9 x 7.65 g/cm3 -> core mass 2.96 kg
+  core loss at 2.0 W/kg [assumed for salvaged steel at 1.2 T, UNVERIFIED]: 5.9 W
+  core loss at 4.0 W/kg [assumed for salvaged steel at 1.2 T, UNVERIFIED]: 11.8 W
+  efficiency with 3 W/kg: 89.4 %; total loss 11.9 W
+  outside surface about 0.042 m2; at 10 W/(m2 K) [crude, UNVERIFIED] rise = 28 K above the room
+F. Measuring an unknown core with a test winding (turns per volt)
+  10 test turns read 3.31 V -> 3.02 turns/V; a 120 V winding has 363 turns; a 12 V winding 36
+  10 test turns read 1.24 V -> 8.06 turns/V; a 120 V winding has 968 turns; a 12 V winding 97
+  5 test turns read 4.1 V -> 1.22 turns/V; a 120 V winding has 146 turns; a 12 V winding 15
+  flux density in that core: B = V/(4.44 f N A_net). Test winding 10 turns read 3.31 V on 120 V, net area 11.5 cm2, 60 Hz:
+  B = 1.08 T (check against the 1.2 T design value; above 1.5 T the core is saturating)
+G. Volts per hertz (a 60 Hz transformer on a slower source)
+  120 V at 60 Hz: B = 1.20 T relative to 1.2 T
+  120 V at 50 Hz: B = 1.44 T relative to 1.2 T
+  120 V at 54 Hz: B = 1.33 T relative to 1.2 T
+  108 V at 54 Hz: B = 1.20 T relative to 1.2 T
+  120 V at 45 Hz: B = 1.60 T relative to 1.2 T
+  120 V at 30 Hz: B = 2.40 T relative to 1.2 T
+  60 V at 30 Hz: B = 1.20 T relative to 1.2 T
+  50 Hz transformer used at 60 Hz: B falls to 1.0 T (safe, a little more iron than needed, 20 % more reactance)
+H. Short circuit current and fusing, 1 kVA 240:24 V, impedance 5 % [UNVERIFIED typical small dry]
+  rated: secondary 41.7 A, primary 4.17 A; fault current secondary 833 A, primary 83 A (supply impedance ignored)
+  primary fuse 1.5 to 2 x rated: 6.2 to 8.3 A (time delay type, inrush); secondary fuse: wire limit
+I. Inrush, magnetising current: no closed formula used; measure with a clamp meter and a lamp limiter (section 13)
+  lamp limiter 100 W at 120 V: lamp hot R 144 ohm; 1 A limit with the transformer shorted: 0.83 A
+J. Inductor with a gapped iron core: L = mu0 N^2 A / (g + l_iron/mu_r)
+  N 500, A 4 cm2, iron path 20 cm, mur 2000, gap 0.0 mm: L = 1257 mH
+  N 500, A 4 cm2, iron path 20 cm, mur 2000, gap 0.2 mm: L = 419 mH
+  N 500, A 4 cm2, iron path 20 cm, mur 2000, gap 1.0 mm: L = 114 mH
+  N 500, A 4 cm2, iron path 20 cm, mur 500, gap 1.0 mm: L = 90 mH
+   at 0.5 A: energy 0.014 J, B 0.29 T 
+   at 1.0 A: energy 0.057 J, B 0.57 T 
+   at 2.0 A: energy 0.228 J, B 1.14 T 
+  air-core (Wheeler, inches, microhenry): L = r^2 N^2 / (9 r + 10 l)  [remembered, not checked in a source]
+   r 0.5 in, l 1.0 in, N 50: L = 43.1 uH
+  long solenoid check: L = mu0 N^2 A / l with r 12.7 mm, l 25.4 mm, N 50: 62.7 uH (formula overestimates for a short coil)
+K. Hot-resistance method: T2 = (R2/R1)(234.5 + T1) - 234.5 [234.5 for copper, UNVERIFIED]
+  R cold 10.0 at 20 C, R hot 11.6: winding at 61 C, rise 41 K
+  R cold 3.2 at 15 C, R hot 3.85: winding at 66 C, rise 51 K
+  R cold 10.0 at 20 C, R hot 12.2: winding at 76 C, rise 56 K
+L. Eddy loss scales with lamination thickness squared
+  1.0 mm -> 0.5 mm: eddy loss x 0.25
+  0.5 mm -> 0.35 mm: eddy loss x 0.49
+  2.0 mm -> 0.5 mm: eddy loss x 0.06
+M. Microwave-oven transformer (MOT) rewind: secondary removal; new low-voltage winding
+  measure turns per volt with a 5-turn test winding while the primary is fed through a lamp limiter (section 12)
+  example: 5 turns read 4.2 V on 120 V primary excitation -> 1.19 turns/V; 12 V needs 14 turns; 24 V 29 turns
+  that is a short winding of thick wire: 14 turns at 40 A needs 16.0 mm2 (about AWG 5) at 2.5 A/mm2; check window
+  stored energy in the oven capacitor: 1 uF at 2000 V: 2.0 J (high-voltage section is not used or opened here)
+N. Autotransformer versus isolation transformer: 240 V to 120 V autotransformer shares a winding; a fault gives no isolation
+  isolation rating for a 120 V bench supply: separate windings, 1:1; current limit by fuse 1.5 x I rated

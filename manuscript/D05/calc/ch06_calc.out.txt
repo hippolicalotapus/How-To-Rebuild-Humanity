@@ -1,0 +1,59 @@
+T1 Speed ratio: n2 = n1 D1/D2 (no slip); with slip 1 to 3 %
+  1200 rpm, 150 mm driver, 450 mm driven: 400 rpm; with 2% slip 392 rpm
+T2 Belt speed v = pi D n/60; limit 20 m/s flat (library v05 c04 4.2); cast pulley rim limit 25 m/s
+  D=150 mm at 1200 rpm: 9.4 m/s  ok; 
+  D=450 mm at 400 rpm: 9.4 m/s  ok; 
+  D=300 mm at 1500 rpm: 23.6 m/s  OVER 20; 
+  D=600 mm at 800 rpm: 25.1 m/s  OVER 20; OVER 25 rim
+  max rpm for 600 mm cast pulley at 25 m/s: 796 rpm
+T3 Open belt length L = 2C + pi/2 (D+d) + (D-d)^2/(4C); crossed: L = 2C + pi/2 (D+d) + (D+d)^2/(4C)
+  C=1500, D=450, d=150: open 3957 mm, crossed 4002 mm; library gave 1.57 version ~3957
+T4 Wrap angle on small pulley: theta = pi - 2 asin((D-d)/(2C))
+  C=1000 mm: theta = 162.7 deg = 2.840 rad
+  C=1500 mm: theta = 168.5 deg = 2.941 rad
+  C=3000 mm: theta = 174.3 deg = 3.042 rad
+T5 Tension ratio T1/T2 = exp(mu theta) (ignoring centrifugal); mu leather on iron 0.3 dry [UNVERIFIED], canvas 0.25
+  mu=0.2: ratio 1.80 (theta 169 deg)
+  mu=0.3: ratio 2.42 (theta 169 deg)
+  mu=0.4: ratio 3.24 (theta 169 deg)
+T6 Power P = (T1 - T2) v; for P=2000 W at v=9.4 m/s:
+  v=9.42 m/s, effective pull 212 N; with mu 0.3 slack 150 N, tight 362 N; shaft side load T1+T2 = 512 N (feeds ch 5 bearing load)
+T7 Flat belt width: b = T1/(sigma_allow t); allowable working tension stress 1.5 to 2.5 MPa for leather [UNVERIFIED], thickness 4 mm
+  allowable 1.5 MPa, thickness 4 mm: width = T1/(sigma t) = 60 mm
+  allowable 2.5 MPa, thickness 4 mm: width = T1/(sigma t) = 36 mm
+T8 Centrifugal tension Tc = m' v^2; leather belt 100 mm x 4 mm, density 1000 kg/m3 [UNVERIFIED]
+  v=9.4 m/s: Tc = 35 N; fraction of 500 N tight-side 7%
+  v=15 m/s: Tc = 90 N; fraction of 500 N tight-side 18%
+  v=20 m/s: Tc = 160 N; fraction of 500 N tight-side 32%
+  v=25 m/s: Tc = 250 N; fraction of 500 N tight-side 50%
+T9 V-belt: effective friction mu' = mu/sin(beta/2), beta=40 deg groove (wedge); mu=0.3
+  groove 34 deg: mu' = 1.03; ratio on wrap 169 deg: 20.5
+  groove 38 deg: mu' = 0.92; ratio on wrap 169 deg: 15.0
+  groove 40 deg: mu' = 0.88; ratio on wrap 169 deg: 13.2
+T10 Static deflection test: a taut string of span L under tension T0 pressed at mid-span by force F deflects y = F L/(4 T0), so T0 = F L/(4 y)
+  span 1.5 m, deflection chosen 16 mm per metre = 24 mm [UNVERIFIED rule]: for T0 = 100 N the hanging weight is F = 6.4 N = 0.65 kg
+T11 Chain: pitch circle D = p/sin(180/N); chain speed v = p N n/60; tension F = P/v
+  p=12.7 mm, N=11, 300 rpm: D=45.1 mm, v=0.70 m/s, pull for 1 kW 1432 N
+  p=12.7 mm, N=17, 300 rpm: D=69.1 mm, v=1.08 m/s, pull for 1 kW 926 N
+  p=12.7 mm, N=40, 100 rpm: D=161.9 mm, v=0.85 m/s, pull for 1 kW 1181 N
+  polygonal speed variation 1 - cos(180/N): ['N=8: 7.6%', 'N=11: 4.1%', 'N=17: 1.7%', 'N=25: 0.8%']
+T12 Chain length in pitches L = 2C/p + (N1+N2)/2 + ((N2-N1)/(2 pi))^2 p/C; N1=17,N2=34,C=40 pitches
+  L = 105.68 pitches -> 106 (use even number to avoid offset link)
+T13 Chain ratio check: 17/34 at 300 rpm -> 150.0 rpm; sag allowance 2% of centre distance:  10.16 mm
+T14 Rope drive: 25 mm cotton rope in grooved sheave, effective friction 0.5 [UNVERIFIED], wrap 180 deg: ratio 4.81 ; working tension at an assumed 1 MPa on the rope section: 491 N [UNVERIFIED]
+T15 Friction clutch: plate T = mu F r_m n_faces; cone T = mu F r_m/sin(alpha)
+  mu=0.3, F=1000 N, r_m=80 mm, 2 faces: T = 48 N m
+  mu=0.15, F=1000 N, r_m=80 mm, 2 faces: T = 24 N m
+  cone 12.5 deg half-angle, mu 0.3, axial F 500 N, r_m 100 mm: T = 69.3 N m (engagement force is axial)
+  kinetic energy of a flywheel of inertia 0.5 kg m^2 from 0 to 300 rpm: E = 247.0 J (the clutch face must absorb at least this much heat on a full engagement)
+T16 Engagement time t = I w / T_clutch: I=0.5, w=31.4, T=40 N m -> 0.39 s
+T17 Coupling misalignment: angular a over flange dia 100 mm, gap measured: a = atan((gmax-gmin)/D)
+  gap spread 0.05 mm over 100 mm: 0.029 deg
+  gap spread 0.1 mm over 100 mm: 0.057 deg
+  gap spread 0.2 mm over 100 mm: 0.115 deg
+  offset e between shafts: rigid coupling forces bending; flexible coupling allowance 0.1 mm per 100 mm dia [UNVERIFIED]
+T18 Straightedge and feeler alignment of two shafts 0.05 mm: bearing load from a 0.05 mm offset with shaft stiffness 2e6 N/m (assumed [UNVERIFIED]): 100.0 N
+T19 Lineshaft cone pulleys: step ratios geometric; 3 steps, 400 rpm to 100 rpm: ratio per step 0.5
+T20 Efficiency chain: belt 0.95 x chain 0.9 x bearings 0.98 x 2 = 0.821 ; 2 kW in ->  1642 W out
+T21 Torque on lineshaft pulley: T = P/w; 2 kW at 300 rpm = 63.7 N m; belt pull at 300 mm pulley r=0.15:  424 N
+T22 Belt joint: laced joint strength taken as 50 to 60 % of the belt [UNVERIFIED]: tight-side 362 N needs belt rated 658 N across the joint; scarf length 10 to 15 x thickness [UNVERIFIED] =  40 to 60 mm for 4 mm leather

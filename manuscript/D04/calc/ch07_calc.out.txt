@@ -1,0 +1,99 @@
+A. Synchronous speed n_s = 120 f / P and slip
+  60 Hz, 2 poles: n_s 3600 rpm; nameplate 3450 rpm -> slip 4.2 %
+  60 Hz, 4 poles: n_s 1800 rpm; nameplate 1725 rpm -> slip 4.2 %
+  60 Hz, 6 poles: n_s 1200 rpm; nameplate 1140 rpm -> slip 5.0 %
+  60 Hz, 8 poles: n_s 900 rpm; nameplate 860 rpm -> slip 4.4 %
+  50 Hz, 4 poles: n_s 1500 rpm; nameplate 1440 rpm -> slip 4.0 %
+  pole count from nameplate speed: 1725 rpm is the 4-pole speed (next synchronous speed above it)
+B. Nameplate: re-derive full-load current
+  three-phase: I = P_out / (sqrt3 V eta pf); single-phase: I = P_out / (V eta pf)
+  2.2 kW 3-phase 230 V: eta 0.85, pf 0.82 -> I 7.92 A; input 2588 W, apparent 3156 VA
+  2.2 kW 3-phase 600 V: eta 0.85, pf 0.82 -> I 3.04 A; input 2588 W, apparent 3156 VA
+  0.75 kW 1-phase 240 V: eta 0.75, pf 0.78 -> I 5.34 A; input 1000 W, apparent 1282 VA
+  1.5 kW 1-phase 240 V: eta 0.78, pf 0.8 -> I 10.02 A; input 1923 W, apparent 2404 VA
+  0.37 kW 1-phase 120 V: eta 0.7, pf 0.65 -> I 6.78 A; input 529 W, apparent 813 VA
+  horsepower: 1 hp = 745.7 W. 1 hp (746 W) at 120 V single-phase, eta 0.70, pf 0.75: 11.8 A
+  torque T = 9.549 P / n: 2.2 kW at 1725 rpm = 12.2 N m; 0.75 kW at 1725: 4.2 N m
+C. Starting current and the supply
+  direct on line: I_start about 5 to 7 x I_FL [UNVERIFIED typical]; source says 3 to 6
+   3 x 7.9 A = 24 A
+   5 x 7.9 A = 40 A
+   6 x 7.9 A = 48 A
+   7 x 7.9 A = 55 A
+  reduced-voltage starters (relative to direct start): current and torque scale as V^2 for torque; line current
+   star-delta (phase voltage 0.577): motor voltage x0.58, torque x0.33, line current x0.33
+   autotransformer tap 65 %: motor voltage x0.65, torque x0.42, line current x0.42
+   autotransformer tap 80 %: motor voltage x0.80, torque x0.64, line current x0.64
+   autotransformer tap 50 %: motor voltage x0.50, torque x0.25, line current x0.25
+  resistance/reactor starter: line current x v, torque x v^2 (current falls less than torque)
+  series resistance per phase to cut a 48 A start (6 x 7.9 A) to 25 A at 230 V line: Z_total 5.31 ohm, motor 2.79 ohm, added about 2.52 ohm per phase (arithmetic sum; true value is a vector sum, so test)
+D. Voltage dip at the start through a line
+  30 m loop of AWG 12: R 0.313 ohm, start 30 A -> drop 9.4 V = 4.1 % of 230 V (resistive only)
+  30 m loop of AWG 12: R 0.313 ohm, start 44 A -> drop 13.8 V = 6.0 % of 230 V (resistive only)
+  100 m loop of AWG 12: R 1.042 ohm, start 30 A -> drop 31.3 V = 13.6 % of 230 V (resistive only)
+  100 m loop of AWG 12: R 1.042 ohm, start 44 A -> drop 45.9 V = 19.9 % of 230 V (resistive only)
+  100 m loop of AWG 10: R 0.655 ohm, start 30 A -> drop 19.7 V = 8.5 % of 230 V (resistive only)
+  100 m loop of AWG 10: R 0.655 ohm, start 44 A -> drop 28.8 V = 12.5 % of 230 V (resistive only)
+  torque falls as V^2: a 15 % dip leaves 72 % of the starting torque
+E. Single-phase supply of a motor and generator size
+  1.5 kW motor 240 V: I_FL 10.0 A, start 60 A (14.4 kVA during start); a 3 kW generator gives 12.5 A rated -> start is 4.8 x its rating
+  rule (not from a source): generator kVA at least 3 x motor kW for direct starting, more for a stiff load [UNVERIFIED]; for a 1.5 kW motor: 4.5 kVA
+F. Overload and short-circuit protection arithmetic (planning figures [UNVERIFIED])
+  2.2 kW 3-phase 230 V: I_FL 7.9 A; overload trip setting 1.0 to 1.15 x = 7.9 to 9.1 A; conductor at 1.25 x = 9.9 A; time-delay fuse 1.75 x = 13.9 A; plain fuse not under 3 x = 23.8 A
+  1.5 kW 1-phase 240 V: I_FL 10.0 A; overload trip setting 1.0 to 1.15 x = 10.0 to 11.5 A; conductor at 1.25 x = 12.5 A; time-delay fuse 1.75 x = 17.5 A; plain fuse not under 3 x = 30.0 A
+  0.37 kW 120 V: I_FL 6.8 A; overload trip setting 1.0 to 1.15 x = 6.8 to 7.8 A; conductor at 1.25 x = 8.5 A; time-delay fuse 1.75 x = 11.9 A; plain fuse not under 3 x = 20.3 A
+  rule: overload device carries the current the motor can carry for hours; the fuse only has to ride out the start and clear a fault
+G. How fast a stalled motor cooks (adiabatic copper, illustrative)
+  stator copper 0.8 kg, locked current 30 A, R 1.2 ohm (all current in the stator): 1080 W -> 3.5 K per second, 100 K in 29 s
+  stator copper 0.8 kg, locked current 30 A, R 3.5 ohm (all current in the stator): 3150 W -> 10.2 K per second, 100 K in 10 s
+  stator copper 0.8 kg, locked current 45 A, R 1.2 ohm (all current in the stator): 2430 W -> 7.9 K per second, 100 K in 13 s
+  so a stalled motor must be tripped in seconds; a thermal trip on the winding or a current trip is mandatory
+H. Speed control
+  d.c. permanent-magnet motor: n = (V - I Ra)/ke; ke from a nameplate: 12 V, 5 A, Ra 0.4 ohm, 1500 rpm
+   ke = 6.67 mV/rpm; no-load speed at 12 V (I 0.5 A): 1770 rpm
+   V 12: speed at 5 A 1500 rpm, at 1 A 1740 rpm
+   V 9: speed at 5 A 1050 rpm, at 1 A 1290 rpm
+   V 6: speed at 5 A 600 rpm, at 1 A 840 rpm
+   V 3: speed at 5 A 150 rpm, at 1 A 390 rpm
+  PWM: average V = duty x supply; at 12 V 50 % duty with the same load 5 A:  600 rpm
+  stall current of that motor at 12 V: 30.0 A (the supply and fuse must be sized for it, or the motor is limited)
+  induction motor v/f: keep V/f constant. 230 V at 60 Hz = 3.83 V/Hz; at 30 Hz use 115 V; 50 Hz: 192 V; 45 Hz: 172 V
+  speed of a 4-pole at 45 Hz: 1350.0 rpm sync; at 30 Hz 900.0 rpm; self-cooling worsens below about half speed [UNVERIFIED]
+  universal motor on a phase-controlled dimmer: speed about proportional to voltage at light load only; rough
+I. Belts and pulleys: n2 = n1 D1/D2; belt speed v = pi D n; belt pull difference F = P/v
+  motor pulley 100 mm, driven 300 mm: driven speed 575 rpm; belt speed 9.0 m/s; for 2.2 kW pull difference 244 N
+  motor pulley 100 mm, driven 150 mm: driven speed 1150 rpm; belt speed 9.0 m/s; for 2.2 kW pull difference 244 N
+  motor pulley 80 mm, driven 400 mm: driven speed 345 rpm; belt speed 7.2 m/s; for 2.2 kW pull difference 304 N
+  torque at the driven shaft rises by the ratio, less 5 % per stage [source, ch 6]: 2.2 kW motor 12.2 N m x 3 x 0.95 = 34.7 N m
+  belt wrap on small pulley matters: the 100 mm pulley with 300 mm centre distance and a 300 mm pulley wraps: 141.1 degrees (flat belt; V-belts want over 120)
+J. Rewinding: coils, slots and turns
+  24 slots, 4 poles, 3 phases: slots per pole per phase 2; pole pitch 6 slots; typical coil span 1-6 (5 slots) for a chorded winding; double layer coils 24; single layer 12
+  Change of voltage on the same core and the same power: turns scale with V, copper area with 1/V.
+   230 V -> 115 V: turns x0.50, wire area x2.00; round-wire diameter x1.41
+   115 V -> 230 V: turns x2.00, wire area x0.50; round-wire diameter x0.71
+   600 V -> 230 V: turns x0.38, wire area x2.61; round-wire diameter x1.62
+  example: 120 turns of 0.8 mm (AWG 20.1): for half the voltage use 60 turns of area 1.01 mm2 (d 1.13 mm) or two 0.8 mm strands in parallel
+  Slot fill: round wire fills about 40 to 50 % of the slot area after insulation [UNVERIFIED]: slot 60 mm2 -> copper area 24.0 to 30.0 mm2
+   40 turns of 0.8 mm in one slot side: copper 20.1 mm2 = 34 % of a 60 mm2 slot (enamel adds, so the real fill is higher)
+   40 turns of 0.9 mm in one slot side: copper 25.4 mm2 = 42 % of a 60 mm2 slot (enamel adds, so the real fill is higher)
+   60 turns of 0.8 mm in one slot side: copper 30.2 mm2 = 50 % of a 60 mm2 slot (enamel adds, so the real fill is higher)
+  winding mass from slot area: coil length per turn 0.4 m, 24 coil sides of 40 turns of 0.8 mm: 865 g wire
+K. Insulation resistance and winding resistance checks
+  rated 120 V: 1 megohm per kV plus 1 megohm rule gives 1.12 megohm minimum [UNVERIFIED]; use a 500 V tester only on motors rated over 100 V
+  rated 230 V: 1 megohm per kV plus 1 megohm rule gives 1.23 megohm minimum [UNVERIFIED]; use a 500 V tester only on motors rated over 100 V
+  rated 600 V: 1 megohm per kV plus 1 megohm rule gives 1.60 megohm minimum [UNVERIFIED]; use a 500 V tester only on motors rated over 100 V
+  balance of phase resistances within 5 %: e.g. 3.20, 3.28, 3.35 ohm -> spread 4.6 %
+  hot-resistance temperature: T2 = (R2/R1)(234.5 + T1) - 234.5; R 3.20 at 20 C, 3.85 hot: 72 C
+  class limit: assume 105 C hot-spot for old paper-and-varnish windings [UNVERIFIED]; measured hot resistance gives the mean, hot spot is 10 to 20 K higher [UNVERIFIED]
+L. Brushes and commutators
+  brush current density about 10 A/cm2 [UNVERIFIED rule for carbon brushes]: 20 A needs 2.0 cm2 contact; 6 x 10 mm brush is 0.6 cm2 -> two to four brushes in parallel or a bigger brush
+  brush wear: spring pressure about 15 to 25 kPa [UNVERIFIED]; brush replaced at 1/3 of original length remaining; 15 mm new -> 5 mm limit
+  commutator undercut: mica 0.5 to 1.0 mm below the bars [UNVERIFIED]
+M. Capacitor-run single-phase use of a three-phase motor (derate; method must be tested)
+  rule of thumb 50 to 70 uF run capacitance per kW at 230 V [UNVERIFIED]: for 2.2 kW: 110 to 154 uF
+  available output about 70 to 80 % of the three-phase rating [UNVERIFIED]: 1.54 to 1.76 kW
+  stored energy 100 uF at 230 V rms (peak 325 V): 5.3 J; with 20 percent over-voltage rating margin the capacitor must be rated at least 390 V peak; bleeder 100 kohm: tau 10 s, 5 tau 50 s
+N. Reversing and tests
+  three-phase: swap any two supply leads; single-phase capacitor-start: swap the start-winding leads (not the supply); universal: swap the field leads
+  no-load current of an induction motor about 30 to 60 % of FL current for small motors [UNVERIFIED]: for 7.4 A FL: 2.2 to 4.4 A
+  lamp limiter, 100 W lamp at 120 V (hot 144 ohm) passes 0.83 A at most to a locked motor; on a 240 V supply use a lamp rated for 240 V: a 100 W lamp then passes at most 0.42 A

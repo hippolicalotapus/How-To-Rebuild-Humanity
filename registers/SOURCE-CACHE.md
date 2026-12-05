@@ -185,3 +185,4 @@ One line per web lookup: date, query or URL, the fact found, task ID. Check this
 | 2026-12-05 | https://osha.gov/Publications/grainstorageFACTSHEET.pdf (fetch summary) | Flowing grain: 2-3 s to react, trapped in 4-5 s, covered after 22 s; lockout, never walk down grain, harness and lifeline, outside observer, gas testing; 29 CFR 1910.272. | T4 |
 | 2026-12-05 | search: WHO severe acute malnutrition refeeding F-75 | Titles only (NCBI NBK154454, WHO eLENA). | T4 |
 | 2026-12-05 | https://ncbi.nlm.nih.gov/books/NBK154454 | Browser-verification screen, nothing read. Do not retry. | T4 |
+| 2026-12-05 | search: water boiling point vs pressure table kPa temperature 90 kPa 92 kPa saturation temperature (Firecrawl, 4 results, excerpts only) | Chegg, Scribd steam tables, Coursehero excerpts; no usable value read. Boiling point vs altitude computed from recalled Antoine constants and standard atmosphere; not source-verified. | T5 |

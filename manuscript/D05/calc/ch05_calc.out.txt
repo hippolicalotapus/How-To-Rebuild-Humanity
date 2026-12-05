@@ -1,0 +1,45 @@
+B1 Projected bearing pressure p = W/(d L)
+  W=400 N, d=30 mm, L=90 mm (L/d=3.0): p = 0.148 MPa
+  W=2000 N, d=40 mm, L=120 mm (L/d=3.0): p = 0.417 MPa
+  W=5000 N, d=50 mm, L=150 mm (L/d=3.0): p = 0.667 MPa
+B2 Length needed for a chosen pressure: L = W/(p d); lineshaft 30 mm, load 400 N, allowable 0.7 MPa (plain iron/babbitt, slow, hand-oiled) [UNVERIFIED]
+  L = 19.0 mm (L/d = 0.63)
+B3 Journal speed v = pi d n/60 and p*v (MPa*m/s)
+  d=30 mm n=300 rpm: v=0.471 m/s, p=0.148 MPa, p*v=0.0698 MPa m/s
+  d=50 mm n=120 rpm: v=0.314 m/s, p=0.667 MPa, p*v=0.2094 MPa m/s
+  d=40 mm n=600 rpm: v=1.257 m/s, p=0.417 MPa, p*v=0.5236 MPa m/s
+B4 Petroff friction (full oil film, light load): mu = 2 pi^2 (eta N / p)(r/c); N in rev/s, p in Pa
+  light oil eta=0.03 Pa s [UNVERIFIED]: mu=0.0100, friction torque 60.0 N mm, loss 1.884 W
+  heavy oil/tallow-thinned eta=0.10: mu=0.0333, friction torque 199.9 N mm, loss 6.279 W
+  cold, oil eta 1.0 at -20C [UNVERIFIED]: mu=0.3331, friction torque 1998.6 N mm, loss 62.788 W
+B5 Clearance rule: diametral clearance ~ 0.001 d for an oiled journal; with d=30 mm: 0.03 mm; ISO H7/f6 on 25 mm gave 0.020 to 0.054 mm (ch 3)
+B6 Oil viscosity versus temperature (rule: viscosity roughly halves for each 10 to 12 C rise) [UNVERIFIED]; starting 0.10 Pa s at 40 C
+    40 C: about 0.10 Pa s (1.0 times the 40 C value)
+    28 C: about 0.21 Pa s (2.1 times the 40 C value)
+    16 C: about 0.45 Pa s (4.5 times the 40 C value)
+     4 C: about 0.97 Pa s (9.7 times the 40 C value)
+    -8 C: about 2.06 Pa s (20.6 times the 40 C value)
+   -20 C: about 4.39 Pa s (43.9 times the 40 C value)
+   -32 C: about 9.34 Pa s (93.4 times the 40 C value)
+B7 Heat in a bearing: P_loss = mu W v; temperature rise = P/(h A), h 10 W/m2K still air [UNVERIFIED]; A = 4 x d L housing area proxy
+  mu=0.01: loss 1.88 W, rise 17.5 K above surroundings
+  mu=0.05: loss 9.42 W, rise 87.3 K above surroundings
+  mu=0.15: loss 28.27 W, rise 261.8 K above surroundings
+B8 Rolling bearing life L10 = (C/P)^3 million revs (ball), exponent 10/3 for roller
+  C=14000 N, P=1500 N, 300 rpm: L10 = 813.0 million rev = 45169 h (~22.6 years at 2000 h/yr)
+  C=14000 N, P=3000 N, 300 rpm: L10 = 101.6 million rev = 5646 h (~2.8 years at 2000 h/yr)
+  C=6000 N, P=1500 N, 1200 rpm: L10 = 64.0 million rev = 889 h (~0.4 years at 2000 h/yr)
+  salvaged bearing of unknown C: treat C as unknown; design by dimension match and test run; see text
+B9 Regreasing amount G = 0.005 D B (grams), D outer diameter mm, B width mm [UNVERIFIED rule]
+  D=62 B=16: 5.0 g
+  D=80 B=21: 8.4 g
+  D=100 B=25: 12.5 g
+B10 Thrust collar: friction torque = mu F r_mean; F=1500 N, r_mean=25 mm, mu 0.1 oiled, 0.3 dry [UNVERIFIED]; at 300 rpm
+  mu=0.1: torque 3.75 N m, power 117.8 W
+  mu=0.3: torque 11.25 N m, power 353.4 W
+B11 Alignment: line of bearings, tilt allowance; shaft sag between bearings (self weight) delta = 5 w L^4/(384 E I), 30 mm steel, 2 m span
+  w=54.4 N/m, sag 1.426 mm; span 3 m 7.220 mm
+B12 Edge loading from misalignment: tilt of 0.1 mm over a 90 mm bearing = 0.064 deg; clearance 0.03 mm radial, so 0.1 mm tilt closes the film at one end
+B13 Drip feed: 5 drops/min of 0.05 mL = 15.0 mL/h
+B14 Babbitt pour: volume of liner 30 mm bore, 3 mm wall, 90 mm long:  28.0 cm3; mass at 7.3 g/cm3 [UNVERIFIED]  204.0 g
+B15 Wear: if diametral clearance grows by 0.05 mm in a year, 0.03 mm becomes 0.08 mm (2.7 times); the 0.05 mm per year is an assumed example, not data
