@@ -1,0 +1,15 @@
+-- ch02 worked example: household of 6, 30 Oct count
+edible kg 615 days at full ration 157
+ration 100%: 157 days
+ration 80%: 196 days
+ration 60%: 261 days
+full ration gap days 113
+ration fraction that just reaches day 270: 0.58
+-- ch08 feed budget (animal-days)
+cow 550 kg 16.2 kg hay/day, 2912 kg per 180-day winter
+sheep 70 kg 2.1 kg hay/day, 371 kg per 180-day winter
+goat 50 kg 1.5 kg hay/day, 265 kg per 180-day winter
+horse 500 kg 14.7 kg hay/day, 2647 kg per 180-day winter
+herd hay/day 83.8 days of feed 143
+short days 37
+after culling 6 sheep: hay/day 71.5 days 168
