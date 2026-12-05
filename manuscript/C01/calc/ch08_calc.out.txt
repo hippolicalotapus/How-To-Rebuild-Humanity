@@ -1,0 +1,30 @@
+== ch03 worked example: R1 = 20.7 R/h = 0.207 Gy/h
+outside hour 5 to 336: 0.4268 Gy
+PF 10 shelter 5 to 336: 0.0427 Gy
+PF 40 shelter 5 to 336: 0.0107 Gy
+outside hour 5 to 48: 0.2730 Gy
+== high example R1 = 4.29 Gy/h (ch03 section on exit time)
+outside 6 to 48 h: 5.100 Gy
+outside 6 to 336 h: 8.289 Gy
+PF 10 6 to 48 h: 0.510 Gy
+PF 100 6 to 48 h: 0.051 Gy
+== CDC bands (read this run) vs the examples above
+0.3 Gy = 30 rad: mild symptoms possible
+0.7 Gy = 70 rad: ARS conditions begin
+1.2 Gy = 120 rad: death possible in some (CDC table)
+2.5 Gy = 250 rad: LD50/60 range low
+5.0 Gy = 500 rad: LD50/60 range high
+10.0 Gy = 1000 rad: GI syndrome
+== watch windows from exposure day 0
+prodromal onset: day 0.04 to day 2
+latent stage 1 to 6 weeks: day 7.00 to day 42
+watch to day 60 (LD50/60 convention): day 0.00 to day 60
+== KI age bands and tablet counts (FDA page read 2026-12-04; tablet strengths are common, [UNVERIFIED] for any product)
+adult/pregnant/nursing: 130 mg = 1.00 of a 130 mg tablet, 2.00 of a 65 mg tablet
+3 to 18 y: 65 mg = 0.50 of a 130 mg tablet, 1.00 of a 65 mg tablet
+1 month to 3 y: 32 mg = 0.25 of a 130 mg tablet, 0.49 of a 65 mg tablet
+birth to 1 month: 16 mg = 0.12 of a 130 mg tablet, 0.25 of a 65 mg tablet
+== ORS-style water need is in A03 ch 4; only percent body weight loss checked here
+10 kg: 5% loss = 0.5 kg; 10% = 1.0 kg
+20 kg: 5% loss = 1.0 kg; 10% = 2.0 kg
+60 kg: 5% loss = 3.0 kg; 10% = 6.0 kg

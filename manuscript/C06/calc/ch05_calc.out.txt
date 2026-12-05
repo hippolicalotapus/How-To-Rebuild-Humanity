@@ -1,0 +1,28 @@
+energy_kt, ignition fluence J/m2, reach km
+10 116040 0.41
+75 162349 0.96
+440 218030 2.01
+5000 326915 5.53
+75000 513393 17.08
+fluence at range, 440 kt
+2 km 219748.4 J/m2 ; ratio to ignition 1.0
+5 km 35159.7 J/m2 ; ratio to ignition 6.2
+10 km 8789.9 J/m2 ; ratio to ignition 24.8
+20 km 2197.5 J/m2 ; ratio to ignition 99.2
+40 km 549.4 J/m2 ; ratio to ignition 396.9
+80 km 137.3 J/m2 ; ratio to ignition 1587.5
+blast delay s at 40 km: 118
+room volume m3 for 4x5x2.5: 50.0
+CADR 0 m3/h extra air changes per h: 0.0
+CADR 100 m3/h extra air changes per h: 2.0
+CADR 200 m3/h extra air changes per h: 4.0
+CADR 400 m3/h extra air changes per h: 8.0
+exit distance 5 m crawl at 0.5 m/s = 10.0 s
+exit distance 10 m crawl at 0.5 m/s = 20.0 s
+exit distance 20 m crawl at 0.5 m/s = 40.0 s
+spread 1 km/h; 3 km in min: 180
+spread 3 km/h; 3 km in min: 60
+spread 5 km/h; 3 km in min: 36
+spread 10 km/h; 3 km in min: 18
+30 ft = 9.1 m; 10 ft = 3.0 m; 3 ft = 0.91 m
+100F = 38 C; 600F = 316 C

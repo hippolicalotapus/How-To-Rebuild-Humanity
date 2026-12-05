@@ -1,0 +1,21 @@
+relative density CO2/SO2/H2S: 1.52 2.21 1.18
+mixture density excess at 0.04 : 2.1 %
+mixture density excess at 0.1 : 5.2 %
+mixture density excess at 0.15 : 7.8 %
+fill time t=C*V/q (h)
+10 0.5 [0.6, 0.8, 2.0]
+30 0.5 [1.8, 2.4, 6.0]
+30 2 [0.45, 0.6, 1.5]
+60 5 [0.36, 0.48, 1.2]
+Qv=q(1/C-1) m3/h; ACH in 30 m3
+0.5 0.01 49.5 1.65
+0.5 0.04 12.0 0.4
+2 0.01 198.0 6.6
+2 0.04 48.0 1.6
+5 0.01 495.0 16.5
+5 0.04 120.0 4.0
+pit: 3x3 m, inflow 1 m3/h, layer depth after t h: [0.11, 0.33, 0.6]
+ppm->mg/m3 (25C) SO2 100: 262  H2S 100: 139
+H2S 0.01% = 100.0 ppm; 0.000001% = 0.01 ppm
+30 m3 room at 0.5 ach = 15.0 m3/h; steady CO2 with q=0.5: 3.23 %
+[H+] ratio pH4 vs pH5.6: 39.8

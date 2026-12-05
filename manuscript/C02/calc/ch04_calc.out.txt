@@ -1,0 +1,13 @@
+cases 10 of 60 attack rate 16.7%
+H12 cases 1 of 3 household attack 33%
+H15 cases 1 of 4 household attack 25%
+H3 cases 4 of 6 household attack 67%
+H7 cases 2 of 4 household attack 50%
+H9 cases 2 of 5 household attack 40%
+households affected 5 of 14
+gaps from first household case: [2, 2, 3, 3, 7] median 3
+case onset day 7 exposure window days -7 to 6
+door check minutes/day 30.0
+detected at 10 cases; at doubling 4 d, cases after 8 more days 40
+detected at 20 cases; at doubling 4 d, cases after 8 more days 80
+true cases if 70% recognised: 14

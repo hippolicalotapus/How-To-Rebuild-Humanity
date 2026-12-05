@@ -1,0 +1,34 @@
+== 1. fuel multiplier m = 1 + 365 dT / HDD0 (every day below base)
+dT 0.5 C: +182 HDD, multiplier 1.032
+dT 1.0 C: +365 HDD, multiplier 1.064
+dT 2.0 C: +730 HDD, multiplier 1.129
+dT 3.0 C: +1095 HDD, multiplier 1.193
+dT 4.0 C: +1460 HDD, multiplier 1.257
+dT 6.0 C: +2190 HDD, multiplier 1.386
+== 2. worked example: household that used 6.0 t air-dry wood in a normal year
+dT 1: need 6.39 t; extra 0.39 t; if 2 t/yr cutting capacity, extra felling days at 0.5 t/day: 0.8
+dT 2: need 6.77 t; extra 0.77 t; if 2 t/yr cutting capacity, extra felling days at 0.5 t/day: 1.5
+dT 3: need 7.16 t; extra 1.16 t; if 2 t/yr cutting capacity, extra felling days at 0.5 t/day: 2.3
+dT 4: need 7.54 t; extra 1.54 t; if 2 t/yr cutting capacity, extra felling days at 0.5 t/day: 3.1
+== 3. mild-place multiplier (first degree adds 333 HDD, base 2877 from C07 ch 3 example)
+dT 1: HDD 3210, multiplier 1.116
+dT 2: HDD 3575, multiplier 1.243
+dT 3: HDD 3940, multiplier 1.369
+== 4. energy from heat-loss rate: E = UA * HDD * 86400 s
+UA 100 W/K: 49.1 GJ/yr, 6.5 t wood/yr (15 MJ/kg, eff 0.5)
+UA 150 W/K: 73.6 GJ/yr, 9.8 t wood/yr (15 MJ/kg, eff 0.5)
+UA 250 W/K: 122.7 GJ/yr, 16.4 t wood/yr (15 MJ/kg, eff 0.5)
+== 5. what shrinking the heated space does (UA proportional to heated envelope; invented)
+whole house: UA 250 W/K, 16.4 t/yr
+2 of 5 rooms: UA 112 W/K, 7.4 t/yr
+1 room: UA 62 W/K, 4.1 t/yr
+== 6. draught-stopping and insulation: halve UA by loss share fixed (invented shares)
+draughts 25% of loss, stop 60% of it: loss falls 15%
+add insulation: walls+roof 50% of loss, cut by 40%: loss falls 20%
+both: loss falls 35%
+== 7. people as heaters: 100 W each; 6 people in one room 24 h = 51.8 MJ = 6.91 kg wood-equivalent
+== 8. cutting calendar: wood must dry; cut this year for burn next winter. Stock needed at autumn for a 7-month winter (210 d) at even rate:
+annual 6.00 t -> per week 115 kg
+annual 6.77 t -> per week 130 kg
+annual 7.50 t -> per week 144 kg
+== 9. stack volume: 1 t air-dry ~ ? m3 solid ; assume 0.55 t/m3 solid, 0.35 stacked-to-solid factor -> stacked m3 per t = 2.8

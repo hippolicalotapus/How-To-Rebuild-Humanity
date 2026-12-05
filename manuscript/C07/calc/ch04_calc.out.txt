@@ -1,0 +1,32 @@
+crop margins (GDD0 available - required), low end / high end
+0 barley 571 318
+0 wheat 302 175
+0 oat 357 102
+0 flax 237 39
+1 barley 352 99
+1 wheat 83 -44
+1 oat 138 -117
+1 flax 18 -180
+2 barley 135 -118
+2 wheat -134 -261
+2 oat -79 -334
+2 flax -199 -397
+largest cooling absorbed (low end, high end)
+barley 2.54 1.51
+wheat 1.43 0.78
+oat 1.67 0.43
+flax 1.09 0.16
+germ 95 sow multiplier 1.05
+germ 90 sow multiplier 1.11
+germ 80 sow multiplier 1.25
+germ 70 sow multiplier 1.43
+germ 60 sow multiplier 1.67
+germ 50 sow multiplier 2.0
+50 seeds, 41 sprouts = 82.0 %
+one sowing kg 235.3
+seed for 1 sowings kg 235.3
+seed for 2 sowings kg 470.6
+seed for 3 sowings kg 705.9
+trial m2 per crop 32
+trial seeds per plot of 4 m2 at 300 seeds/m2: 1200
+split in 3, one lost leaves 470.6 of 705.9

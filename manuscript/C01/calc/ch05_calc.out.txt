@@ -1,0 +1,32 @@
+Dead-time table (non-paralyzable), tau=100 us
+    300 cpm  m=     5.0/s  n=     5.0/s  loss=  0.0%
+   3000 cpm  m=    50.0/s  n=    50.3/s  loss=  0.5%
+  30000 cpm  m=   500.0/s  n=   526.3/s  loss=  5.0%
+ 100000 cpm  m=  1666.7/s  n=  2000.0/s  loss= 16.7%
+ 300000 cpm  m=  5000.0/s  n= 10000.0/s  loss= 50.0%
+max indicated 1/tau = 10000.0 /s = 600000.0 /min
+paralyzable peak 1/(e*tau) = 3679.0 /s = 220728 /min
+Counting statistics
+25 20.0 % (1 sigma)
+100 10.0 % (1 sigma)
+400 5.0 % (1 sigma)
+1600 2.5 % (1 sigma)
+R1 from reading: 2.0 R/h at 6 h
+R1= 17.17
+12 h expect 0.871
+24 h expect 0.379
+48 h expect 0.165
+exponent from two readings 4.0@5h,1.5@12h: 1.12 sigma 0.24
+PF 10/0.05 each +-15%: 200.0 rel unc 21.2 %
+Outside check 2 min, R1=17.17
+6 h 0.06666 R
+24 h 0.01263 R
+48 h 0.0055 R
+168 h 0.00122 R
+Time for a count of 400 at indicated rate m/s: 400/m
+0.5 counts/s -> 800 s
+5 counts/s -> 80 s
+50 counts/s -> 8 s
+1 R in air = 2.58e-4 C/kg x 33.97 J/C = 8.76 mGy
+Pendulum 2 s length: 0.994 m
+Reference-source check: 20% tolerance band around 1.5 mR/h -> 1.2 to 1.8
