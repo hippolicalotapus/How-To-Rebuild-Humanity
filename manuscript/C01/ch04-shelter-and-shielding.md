@@ -65,7 +65,7 @@ The order is the writer's ranking from the principle of section 1 (mass overhead
 
 ### 3.1 The two source sets, side by side
 
-Two sources read on 2026-12-04 give half-value layers that differ by a factor of about **1.6** (correction register item C-C01-1, unresolved):
+Two sources read on 2026-12-04 give half-value layers that differ by a factor of about **1.6** (correction register item C-C01-1). **T6 note, 2026-12-05 (V-T6-04):** Kearny, Nuclear War Survival Skills (1987), ch 1, gives about 9 cm of packed earth and 6.1 cm of concrete per halving, which agrees with the thin Set A (8.4 and 5.6 cm), not the thick Set B. The thick set stays the planning figure because it is the safer one; the primary reports behind Set B were not read, so the conflict is narrowed, not closed:
 
 - **Set A: US Army FM 8-10-7, Appendix B, Table B-1** (the "thin" set, read in full by the earlier draft). Half-value layers: steel 1.8 cm, brick 5.0, concrete 5.6, earth 8.4, water 12.2, wood 22.4. The Health Physics Society answer Q14423 (2022) quotes the same brick, concrete, earth and wood figures. An older text read by the verifier task (Kearny, *Nuclear War Survival Skills*, 1987 edition, first part only; source cache entry) gives packed earth about 9 cm and concrete about 6.1 cm, which agrees with this set.
 - **Set B: US Office of Technology Assessment, *The Effects of Nuclear War*, chapter III** (the "thick" set). It gives the thickness that cuts the dose to a tenth: steel 3.7 in, concrete 12 in, earth 18 in, water 26 in, wood 50 in. Divided by 3.32 this implies half-value layers of steel 2.8, concrete 9.2, earth 13.8, water 19.9 and wood 38.2 cm.
