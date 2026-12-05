@@ -1,0 +1,125 @@
+7**1.2 = 10.33  49**-1.2 = 0.00937
+
+== Table A: rate relative to hour 1, and the seven-ten ladder (rule says 1, .1, .01, .001)
+t=   1 h ( 0.04 d) exact 1.00000 = 1/    1.0   ladder-rule 1.00000
+t=   2 h ( 0.08 d) exact 0.43528 = 1/    2.3   ladder-rule 0.44034
+t=   3 h ( 0.12 d) exact 0.26758 = 1/    3.7   ladder-rule 0.27254
+t=   4 h ( 0.17 d) exact 0.18946 = 1/    5.3   ladder-rule 0.19390
+t=   6 h ( 0.25 d) exact 0.11647 = 1/    8.6   ladder-rule 0.12001
+t=   7 h ( 0.29 d) exact 0.09680 = 1/   10.3   ladder-rule 0.10000
+t=  10 h ( 0.42 d) exact 0.06310 = 1/   15.8   ladder-rule 0.06557
+t=  12 h ( 0.50 d) exact 0.05070 = 1/   19.7   ladder-rule 0.05285
+t=  18 h ( 0.75 d) exact 0.03117 = 1/   32.1   ladder-rule 0.03271
+t=  24 h ( 1.00 d) exact 0.02207 = 1/   45.3   ladder-rule 0.02327
+t=  36 h ( 1.50 d) exact 0.01357 = 1/   73.7   ladder-rule 0.01440
+t=  48 h ( 2.00 d) exact 0.00961 = 1/  104.1   ladder-rule 0.01025
+t=  49 h ( 2.04 d) exact 0.00937 = 1/  106.7   ladder-rule 0.01000
+t=  72 h ( 3.00 d) exact 0.00590 = 1/  169.4   ladder-rule 0.00634
+t=  96 h ( 4.00 d) exact 0.00418 = 1/  239.2   ladder-rule 0.00451
+t= 168 h ( 7.00 d) exact 0.00214 = 1/  468.1   ladder-rule 0.00233
+t= 336 h (14.00 d) exact 0.00093 = 1/ 1075.5   ladder-rule 0.00102
+t= 343 h (14.29 d) exact 0.00091 = 1/ 1102.4   ladder-rule 0.00100
+t= 720 h (30.00 d) exact 0.00037 = 1/ 2684.1   ladder-rule 0.00042
+ladder vs exact, ratio at 7,49,343: [1.033, 1.067, 1.102]
+
+== Table B: outside dose per unit R1 (R1-hours) entering t1, leaving t2
+   1-  48 h: 2.6947
+   6-  48 h: 1.1889
+  12-  48 h: 0.7366
+  24-  48 h: 0.3428
+  24-  72 h: 0.5224
+  24- 168 h: 0.8537
+  48-  72 h: 0.1796
+  48- 168 h: 0.5109
+  48- 336 h: 0.7432
+  72- 168 h: 0.3314
+ 168- 336 h: 0.2323
+ 336- 720 h: 0.2208
+   1- 336 h: 3.4379
+   1- 720 h: 3.6588
+share of 1-336 h outside dose before 6,12,24,48,72,168 h: [0.438, 0.57, 0.684, 0.784, 0.836, 0.932]
+limit 1 h to infinity: 5.0
+
+== Cost of a 10-minute outside trip, in minutes at the 1-hour rate, and relative to same trip at 24 h
+t=   6: 1.165 min-at-R1 ; x5.28 of 24-h trip
+t=  12: 0.507 min-at-R1 ; x2.30 of 24-h trip
+t=  24: 0.221 min-at-R1 ; x1.00 of 24-h trip
+t=  36: 0.136 min-at-R1 ; x0.61 of 24-h trip
+t=  48: 0.096 min-at-R1 ; x0.44 of 24-h trip
+t=  72: 0.059 min-at-R1 ; x0.27 of 24-h trip
+t=  96: 0.042 min-at-R1 ; x0.19 of 24-h trip
+t= 168: 0.021 min-at-R1 ; x0.10 of 24-h trip
+t= 336: 0.009 min-at-R1 ; x0.04 of 24-h trip
+waiting factor to halve a trip cost: t2/t1 = 1.782
+waiting factor for tenfold cheaper: 6.813
+
+== Table C: exit time t = (R1/Rlim)**(1/1.2); ratio = R1/Rlim
+ratio      3: t=    2.5 h =   0.10 d
+ratio     10: t=    6.8 h =   0.28 d
+ratio     30: t=   17.0 h =   0.71 d
+ratio    100: t=   46.4 h =   1.93 d
+ratio    300: t=  115.9 h =   4.83 d
+ratio   1000: t=  316.2 h =  13.18 d
+ratio   3000: t=  790.0 h =  32.91 d
+ratio  10000: t= 2154.4 h =  89.77 d
+
+== Worked example: meter reads 3.0 R/h outside at 5 h after the flash
+R1 = 20.7 R/h = 0.207 Gy/h (1 R ~ 0.01 Gy, ch1 convention)
+ t=   6: expected outside 2.4105 R/h = 24.105 mGy/h
+ t=   8: expected outside 1.7068 R/h = 17.068 mGy/h
+ t=  12: expected outside 1.0492 R/h = 10.492 mGy/h
+ t=  24: expected outside 0.4567 R/h = 4.567 mGy/h
+ t=  48: expected outside 0.1988 R/h = 1.988 mGy/h
+ t=  72: expected outside 0.1222 R/h = 1.222 mGy/h
+ t= 168: expected outside 0.0442 R/h = 0.442 mGy/h
+ t= 336: expected outside 0.0192 R/h = 0.192 mGy/h
+Check readings: second reading at 11 h expected 1.165 R/h
+outside dose (R, then Gy) leaving shelter at 48h after being out from 5h: 27.29 0.273
+ PF   10: shelter dose 5-336 h = 4.267 R = 0.0427 Gy ; 5-48 h 0.0273 Gy
+ PF   40: shelter dose 5-336 h = 1.067 R = 0.0107 Gy ; 5-48 h 0.0068 Gy
+ PF  100: shelter dose 5-336 h = 0.427 R = 0.0043 Gy ; 5-48 h 0.0027 Gy
+ PF  200: shelter dose 5-336 h = 0.213 R = 0.0021 Gy ; 5-48 h 0.0014 Gy
+ outside rate falls to 1.0 R/h at t=12.5 h = 0.52 d
+ outside rate falls to 0.1 R/h at t=85.1 h = 3.55 d
+ outside rate falls to 0.01 R/h at t=579.7 h = 24.16 d
+turn-back 10 R/h reached at t= 1.8 h ; 1 R/h at 12.5 h
+
+Trips (outside, no cover PF=1): 15 min water trip
+  at  30 h: rate 0.3494 R/h ; 15 min = 0.0874 R = 0.874 mGy
+  at  48 h: rate 0.1988 R/h ; 15 min = 0.0497 R = 0.497 mGy
+  at  72 h: rate 0.1222 R/h ; 15 min = 0.0306 R = 0.306 mGy
+  at  96 h: rate 0.0865 R/h ; 15 min = 0.0216 R = 0.216 mGy
+  at 168 h: rate 0.0442 R/h ; 15 min = 0.0111 R = 0.111 mGy
+  cost of 15-min trip at 30 h vs 96 h: 4.04 x
+  total of daily 15-min trips on days 3,4,5,6,7 (t=72,96,120,144,168): 0.0931 R
+  two people sharing 6 trips: each 3; total same: 0.1833 R
+ledger example (hour, hours-out): [(30, 0.25, 0.0874), (54, 0.25, 0.0431), (78, 0.17, 0.0189), (102, 0.17, 0.0137), (126, 0.17, 0.0106), (150, 0.17, 0.0086)] sum 0.1823 R
+
+== Rate of change check: two readings and implied exponent
+ 3.0 R/h at 5 h, 1.2 at 11 h: n = 1.162 ; 1.6 at 11 h: n = 0.797
+ same with each reading +-15%: sigma_n = 0.27
+ readings 24 h apart (24 h, 48 h) factor-2 span: sigma_n = 0.31
+ span factor 10 in time: sigma_n = 0.092
+
+== Sensitivity to exponent (illustration only, not a sourced range): rate at 48 h and 336 h relative to hour 1
+ k=1.0: 48 h 1/48  336 h 1/336  dose 24-336 h 2.639 R1-h
+ k=1.2: 48 h 1/104  336 h 1/1075  dose 24-336 h 1.086 R1-h
+ k=1.4: 48 h 1/226  336 h 1/3443  dose 24-336 h 0.457 R1-h
+
+== Error in the clock: believing t=48 when true t=24, and t=72 when true 48
+ rate ratio true/believed: 2.3 1.63
+ if the clock is off by 6 h at hour 24 (true 18): ratio 1.41 ; at hour 72 (true 66): 1.11
+
+== Dose per work period at a chosen outside rate (arithmetic only)
+ 0.01 R/h: 1 h 0.01 R, 8 h 0.08 R = 0.0008 Gy
+ 0.1 R/h: 1 h 0.1 R, 8 h 0.8 R = 0.0080 Gy
+ 1.0 R/h: 1 h 1.0 R, 8 h 8.0 R = 0.0800 Gy
+
+== units: 10 R/h = 0.1 Gy/h ; 0.01 R/h = 0.0001 Gy/h ; 25 rem = 0.25 Gy; 5 rem = 0.05 Gy; 100 rad = 1.0 Gy
+ room: 0.01 Gy/h for 24 h = 0.24 Gy
+
+== Look outside, 2 minutes, R1 = 17.17 R/h (ch 5 example)
+ hour 6: 0.0667 R
+ hour 24: 0.0126 R
+ hour 48: 0.0055 R
+ hour 168: 0.0012 R

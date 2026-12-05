@@ -1,0 +1,81 @@
+== light time ==
+499.0 s = 8.32 min
+== transit ==
+400 103.9 h 4.33 d
+800 51.9 h 2.16 d
+1200 34.6 h 1.44 d
+1600 26.0 h 1.08 d
+2000 20.8 h 0.87 d
+2400 17.3 h 0.72 d
+2800 14.8 h 0.62 d
+Carrington 17.6 h implies 2361 km/s (mean)
+== warning left after a 24 h-old sighting at 1600 km/s, 2400 km/s ==
+1600 20.0 h left if sighting 6 h after launch
+2400 11.3 h left if sighting 6 h after launch
+== last warning at L1 (1.5e6 km, assumed) ==
+400 62.5 min
+800 31.2 min
+1600 15.6 min
+2400 10.4 min
+== NOAA scale shares of days (11-yr cycle = 4017.75 days) ==
+G5 4 days/cycle = 0.1 % of days; 0.36 days per year
+G4 60 days/cycle = 1.49 % of days; 5.45 days per year
+G3 130 days/cycle = 3.24 % of days; 11.82 days per year
+G2 360 days/cycle = 8.96 % of days; 32.73 days per year
+G1 900 days/cycle = 22.4 % of days; 81.82 days per year
+R5 0 days/cycle = 0.0 % of days; 0.0 days per year
+R4 8 days/cycle = 0.2 % of days; 0.73 days per year
+R3 140 days/cycle = 3.48 % of days; 12.73 days per year
+R2 300 days/cycle = 7.47 % of days; 27.27 days per year
+R1 950 days/cycle = 23.65 % of days; 86.36 days per year
+S events/cycle -> per year: {'S1': 4.55, 'S2': 2.27, 'S3': 0.91, 'S4': 0.27} mean gap S4 yr 3.7
+== sunspot projection ==
+Sun angular size rad 0.0093 deg 0.533
+tube 0.5 m: image 4.7 mm; 1 mm = 299,200 km; Earth (12,742 km) = 0.04 mm; group 100,000 km = 0.3 mm
+tube 1 m: image 9.3 mm; 1 mm = 149,600 km; Earth (12,742 km) = 0.09 mm; group 100,000 km = 0.7 mm
+tube 1.5 m: image 14.0 mm; 1 mm = 99,733 km; Earth (12,742 km) = 0.13 mm; group 100,000 km = 1.0 mm
+tube 2 m: image 18.6 mm; 1 mm = 74,800 km; Earth (12,742 km) = 0.17 mm; group 100,000 km = 1.3 mm
+tube 3 m: image 27.9 mm; 1 mm = 49,867 km; Earth (12,742 km) = 0.26 mm; group 100,000 km = 2.0 mm
+hole 1 mm blur ~1 mm; at 2 m smallest feature ~ 74800 km per mm
+crossing time at 13.2 deg/day (assumed) 180 deg: 13.6 days
+== geomagnetic latitude (centred dipole, pole 80.79N 72.76W, UNVERIFIED value) ==
+Edmonton 60.0
+Red Deer 58.7
+Miami 34.9
+London 53.4
+Reykjavik 68.8
+Sydney -40.2
+Nairobi -4.3
+Tokyo 27.8
+Chicago 50.7
+Oslo 59.7
+grid rows lat, cols lon -180..150 step 30
+lat [-180, -150, -120, -90, -60, -30, 0, 30, 60, 90, 120, 150]
+70 [66, 70, 75, 78, 79, 75, 71, 66, 63, 61, 61, 63]
+60 [56, 61, 65, 69, 69, 66, 61, 57, 53, 51, 51, 53]
+50 [47, 51, 56, 59, 59, 56, 52, 47, 43, 41, 41, 43]
+40 [37, 41, 46, 49, 49, 46, 42, 37, 33, 31, 31, 33]
+30 [27, 32, 36, 39, 39, 37, 32, 28, 24, 21, 21, 23]
+20 [17, 22, 26, 29, 29, 27, 22, 18, 14, 11, 11, 13]
+10 [7, 12, 16, 19, 19, 17, 13, 8, 4, 1, 1, 3]
+0 [-3, 2, 6, 9, 9, 7, 3, -2, -6, -9, -9, -7]
+-10 [-13, -8, -4, -1, -1, -3, -7, -12, -16, -19, -19, -17]
+-20 [-22, -18, -14, -11, -11, -13, -17, -22, -26, -29, -29, -27]
+-30 [-32, -28, -24, -21, -21, -23, -27, -32, -36, -39, -39, -37]
+-40 [-42, -37, -33, -31, -31, -33, -37, -41, -46, -49, -49, -46]
+-50 [-52, -47, -43, -41, -41, -43, -47, -51, -56, -59, -59, -56]
+-60 [-61, -57, -53, -51, -51, -53, -56, -61, -65, -69, -69, -66]
+== compass deflection arctan(dB/BH) ==
+10 [0.6, 1.7, 2.9, 5.7, 11.3, 26.6]
+15 [0.4, 1.1, 1.9, 3.8, 7.6, 18.4]
+20 [0.3, 0.9, 1.4, 2.9, 5.7, 14.0]
+30 [0.2, 0.6, 1.0, 1.9, 3.8, 9.5]
+BH=F cos I: 13.3
+angle needed for dB=0.2 uT at BH 15: 0.76
+== baseline example ==
+median 12.0 MAD 0.0 mean 12.4 sd 1.51
+largest quiet deviation 0.5 threshold 2.0
+sample reading 16.5 -> dev 4.5 ; 14.0 -> dev 2.0
+== aurora fist scale == ~10 deg per fist at arm length (standard, unverified)
+== log pages ==: hourly 24/day x 365 = 8760 entries/yr; 3/day = 1095
+pages at 24 lines/page for 3 readings/day: 46 pages/yr; hourly storm watch of 48 h = 48 lines = 2.0 pages

@@ -1,0 +1,22 @@
+Chelyabinsk injured fraction: 0.00136 (0.136%)
+community    50 -> expected injured at that ratio 0.1
+community   500 -> expected injured at that ratio 0.7
+community  5000 -> expected injured at that ratio 6.8
+NOTE: ratio is for one far airburst; near a burst it is far higher; do not plan on it.
+burns 1 x 20 min x 1 L/min = 20 L
+burns 3 x 20 min x 1 L/min = 60 L
+burns 5 x 20 min x 1 L/min = 100 L
+injured  1 x 3 L x 7 d = 21 L
+injured  5 x 3 L x 7 d = 105 L
+injured 10 x 3 L x 7 d = 210 L
+stretcher team: 4 carriers + 4 relief = 8 people per stretcher for long carry
+checks every hour for 24 h = 24 checks; watches of 2 h = 12 watchkeepers-shifts
+dressing pads: 5 wounds x 7 days x 2 = 70
+5 palm-areas ~ 5% body surface (assumed rule)
+10 palm-areas ~ 10% body surface (assumed rule)
+18 palm-areas ~ 18% body surface (assumed rule)
+trapped 1 h -> treat as crush risk if >= 1 h (assumed) True
+trapped 2 h -> treat as crush risk if >= 1 h (assumed) True
+trapped 4 h -> treat as crush risk if >= 1 h (assumed) True
+trapped 6 h -> treat as crush risk if >= 1 h (assumed) True
+done

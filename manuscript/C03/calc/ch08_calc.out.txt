@@ -1,0 +1,44 @@
+bank deliverable AC Wh = 2040
+CPAP-type 40 W                       51.0 h  (45.9 h with 10% reserve)  = 2.1 days
+CPAP with heated humidifier 80 W     25.5 h  (22.9 h with 10% reserve)  = 1.1 days
+concentrator 300 W                    6.8 h  (6.1 h with 10% reserve)  = 0.3 days
+nebuliser/suction 100 W              20.4 h  (18.4 h with 10% reserve)  = 0.8 days
+300 W x 24 h = 7200 Wh/day; batteries (0.5 x 0.85 x 1200 Wh = 510 Wh each) needed per day: 14.1
+  for 3 days without recharging: 42 batteries
+  for 7 days without recharging: 99 batteries
+cylinder usable 200 L at 1 L/min:   3.3 h
+cylinder usable 200 L at 2 L/min:   1.7 h
+cylinder usable 200 L at 3 L/min:   1.1 h
+cylinder usable 200 L at 5 L/min:   0.7 h
+cylinder usable 400 L at 1 L/min:   6.7 h
+cylinder usable 400 L at 2 L/min:   3.3 h
+cylinder usable 400 L at 3 L/min:   2.2 h
+cylinder usable 400 L at 5 L/min:   1.3 h
+cylinder usable 680 L at 1 L/min:  11.3 h
+cylinder usable 680 L at 2 L/min:   5.7 h
+cylinder usable 680 L at 3 L/min:   3.8 h
+cylinder usable 680 L at 5 L/min:   2.3 h
+deadline to start moving (half used): 1.7 h
+cool box gain  3 W melts 0.78 kg ice/day
+cool box gain  5 W melts 1.29 kg ice/day
+cool box gain 10 W melts 2.59 kg ice/day
+1 L 10->100 C: 377 kJ = 0.105 kWh
+  1 L/day: 0.10 kWh/day; dry wood at ~ 4 kWh/kg useful at 10% efficiency -> 0.26 kg/day
+  2 L/day: 0.21 kWh/day; dry wood at ~ 4 kWh/kg useful at 10% efficiency -> 0.52 kg/day
+  4 L/day: 0.42 kWh/day; dry wood at ~ 4 kWh/kg useful at 10% efficiency -> 1.05 kg/day
+turns per 24 h at 2 h: 12; per 8 h night: 4
+register  6 people, 15 min visit + 10 min travel: 2.5 h per round for one runner
+register 12 people, 15 min visit + 10 min travel: 5.0 h per round for one runner
+register 24 people, 15 min visit + 10 min travel: 10.0 h per round for one runner
+  6 people, 3 h round: 1 runners
+  12 people, 3 h round: 2 runners
+  24 people, 3 h round: 4 runners
+  48 people, 3 h round: 7 runners
+carer shifts: 24 h / 8 h = 3 people per day for one person watched continuously, 2 shifts of 12 h = 2
+generator 0.5 L/h continuous: 12 L/day, 84 L/week
+generator 1.0 L/h continuous: 24 L/day, 168 L/week
+vial/pen 1000 units at 40 units/day: 25.0 days
+vial/pen 1000 units at 20 units/day: 50.0 days
+vial/pen 300 units at 30 units/day: 10.0 days
+20 ft = 6.10 m; 5 ft = 1.52 m
+86 F = 30.0 C, 59 F = 15.0 C, 36 F = 2.2 C, 46 F = 7.8 C

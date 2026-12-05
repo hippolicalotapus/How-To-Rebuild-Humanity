@@ -1,0 +1,58 @@
+== 1. one person, one year
+kg grain-equivalent per person-year, no loss: 214.7
+with 10% loss: 238.6
+== 2. reserve S = N c D / (e (1-L))
+100 people 365 d: 23856 kg
+6 people 365 d: 1431 kg
+24 people 365 d: 5725 kg
+== 3. Table: reserve for 100 people by deficit-years
+0.3     7157 kg    72 kg/person  household of 6:   429 kg
+0.5    11928 kg   119 kg/person  household of 6:   716 kg
+1.0    23856 kg   239 kg/person  household of 6:  1431 kg
+1.6    38170 kg   382 kg/person  household of 6:  2290 kg
+2.0    47712 kg   477 kg/person  household of 6:  2863 kg
+3.1    73954 kg   740 kg/person  household of 6:  4437 kg
+== 4. deficit years from harvest fractions h
+[0.5, 0.4, 0.6, 0.9] -> 1.6 years of need, 38170 kg for 100 people
+[0.3, 0.2, 0.3, 0.5, 0.7, 0.9] -> 3.1 years of need, 73954 kg for 100 people
+== 5. multi-year run with loss taken every year on the opening stock
+  year 1 open  38170 shortfall  10735 loss  3817 close  23618
+  year 2 open  23618 shortfall  12882 loss  2362 close   8374
+  year 3 open   8374 shortfall   8588 loss   837 close  -1052
+loss 10%: opening store that just lasts the run: 42886 kg (single-loss table value 38170, ratio 1.12)
+loss 2%: opening store that just lasts the run: 35821 kg (single-loss table value 38170, ratio 0.94)
+== 6. yearly cost of carrying a reserve R (years of need) = L x R of a year's food
+R 0.3: at 10% 3.0 % of a year's food per year; at 2% 0.6 %
+R 1.0: at 10% 10.0 % of a year's food per year; at 2% 2.0 %
+R 1.6: at 10% 16.0 % of a year's food per year; at 2% 3.2 %
+kg lost per year on a 0.3-year reserve for 100 people at 10%: 716
+fraction left after k years at 10% loss: [0.9, 0.81, 0.729]
+== 7. days of food, ration fraction and the gap (24 people, 2,400 kg, example)
+days at full average ration, no loss: 170
+after 10% loss: 2160 kg, 153 days
+days to trusted harvest 150: fraction affordable 1.02, short 0 kg grain-equivalent
+days to trusted harvest 200: fraction affordable 0.77, short 664 kg grain-equivalent
+days to trusted harvest 300: fraction affordable 0.51, short 2075 kg grain-equivalent
+== 8. pooling three households (kg grain, no loss)
+A 4 people 600 kg -> 255 days
+B 5 people 200 kg -> 68 days
+C 3 people 1000 kg -> 567 days
+pooled: 12 people 1800 kg -> 255 days each
+kg moved from C to B to reach pooled days: B needs 750 kg total, has 200 -> 550
+== 9. need-weighted shares (weights are EXAMPLES for the arithmetic only)
+people 24 adult-equivalents 19.60
+pool 2,160 kg usable, 170 days: 0.648 kg per adult-equivalent per day; equal split per head: 0.529 kg/day
+  infant     0.194 kg/day each, equal split would give 0.529
+  child 1-4  0.324 kg/day each, equal split would give 0.529
+  child 5-12 0.454 kg/day each, equal split would give 0.529
+  teen       0.648 kg/day each, equal split would give 0.529
+  adult      0.648 kg/day each, equal split would give 0.529
+  over 65    0.551 kg/day each, equal split would give 0.529
+  nursing adult 0.745
+== 10. food for a move (example)
+walking days 12, plus rest 3 = 15 days
+grain-equivalent for 24 people at 1.25x ration: 265 kg; with half again for delay: 397 kg
+turn-back test: food left 6 d, ahead 5 d, back 4 d -> go on
+turn-back test: food left 4 d, ahead 6 d, back 3 d -> turn back
+== 11. seed: 100 kg/ha x 1 ha x 3 sowings x 1.25 = 375 kg held outside the count
+== 12. weight-loss check: 60 kg adult losing 6 kg is 10 %
