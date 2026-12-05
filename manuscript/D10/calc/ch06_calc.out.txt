@@ -1,0 +1,126 @@
+Section 1: thin lens 1/f = 1/u + 1/v (distances positive for real object and real image), m = -v/u
+ f   50.0 u    75.0 -> v    150.0 m  -2.000
+ f   50.0 u   100.0 -> v    100.0 m  -1.000
+ f   50.0 u   150.0 -> v     75.0 m  -0.500
+ f   50.0 u   300.0 -> v     60.0 m  -0.200
+ f   50.0 u  1000.0 -> v     52.6 m  -0.053
+ f  100.0 u   150.0 -> v    300.0 m  -2.000
+ f  100.0 u   200.0 -> v    200.0 m  -1.000
+ f  100.0 u   300.0 -> v    150.0 m  -0.500
+ f  100.0 u  1000.0 -> v    111.1 m  -0.111
+ f  250.0 u   300.0 -> v   1500.0 m  -5.000
+ f  250.0 u   375.0 -> v    750.0 m  -2.000
+ f  250.0 u   500.0 -> v    500.0 m  -1.000
+ f  250.0 u  1000.0 -> v    333.3 m  -0.333
+ object at 2f: v = 2f, m = -1 (life size)  [check] 200.0
+Section 2: lensmaker's equation 1/f = (n-1)(1/R1 - 1/R2); biconvex symmetric R, f = R/(2(n-1)); plano-convex f = R/(n-1)
+ n 1.45: symmetric biconvex f/R = 1.111; plano-convex f/R = 2.222
+ n 1.5: symmetric biconvex f/R = 1.000; plano-convex f/R = 2.000
+ n 1.52: symmetric biconvex f/R = 0.962; plano-convex f/R = 1.923
+ n 1.6: symmetric biconvex f/R = 0.833; plano-convex f/R = 1.667
+ f 100.0 mm n 1.52: biconvex R = 104.0 mm; plano-convex R = 52.0 mm
+ f 250.0 mm n 1.52: biconvex R = 260.0 mm; plano-convex R = 130.0 mm
+ f 1000.0 mm n 1.52: biconvex R = 1040.0 mm; plano-convex R = 520.0 mm
+ power in dioptres P = 1000/f(mm): {1000: 1.0, 500: 2.0, 333.3: 3.0, 285.7: 3.5, 250: 4.0, 100: 10.0, 50: 20.0}
+Section 3: magnifier (simple microscope): M = 250/f (image at infinity), 250/f + 1 (image at 250 mm)
+ f  100.0 mm: P  10.0 D; M infinity   2.5x; M near point   3.5x
+ f   50.0 mm: P  20.0 D; M infinity   5.0x; M near point   6.0x
+ f   25.0 mm: P  40.0 D; M infinity  10.0x; M near point  11.0x
+ f   12.5 mm: P  80.0 D; M infinity  20.0x; M near point  21.0x
+ f   10.0 mm: P 100.0 D; M infinity  25.0x; M near point  26.0x
+ f    5.0 mm: P 200.0 D; M infinity  50.0x; M near point  51.0x
+ reading glass +1.0 D: f 1000 mm, 250/f = 0.25x
+ reading glass +2.0 D: f 500 mm, 250/f = 0.50x
+ reading glass +3.5 D: f 286 mm, 250/f = 0.88x
+ reading glass +4.0 D: f 250 mm, 250/f = 1.00x
+Section 4: ball lens f = nD/(4(n-1)) from centre (library pass-3 addendum C12); back focal distance = f - D/2
+ n 1.5 D 3.0 mm: f 2.250 mm (0.750 D); M = 111x; working distance 0.750 mm
+ n 1.5 D 2.0 mm: f 1.500 mm (0.750 D); M = 167x; working distance 0.500 mm
+ n 1.5 D 1.0 mm: f 0.750 mm (0.750 D); M = 333x; working distance 0.250 mm
+ n 1.5 D 0.5 mm: f 0.375 mm (0.750 D); M = 667x; working distance 0.125 mm
+ n 1.52 D 3.0 mm: f 2.192 mm (0.731 D); M = 114x; working distance 0.692 mm
+ n 1.52 D 2.0 mm: f 1.462 mm (0.731 D); M = 171x; working distance 0.462 mm
+ n 1.52 D 1.0 mm: f 0.731 mm (0.731 D); M = 342x; working distance 0.231 mm
+ n 1.52 D 0.5 mm: f 0.365 mm (0.731 D); M = 684x; working distance 0.115 mm
+Section 5: refracting telescope (two positive lenses): M = f_obj/f_eye; length = f_obj + f_eye; exit pupil = D_obj/M; field
+ fo 1000 fe 25 D 50: M 40x, tube 1025 mm, exit pupil 1.25 mm, f-ratio f/20.0, rule-of-thumb ceiling 2x per mm of aperture 100x [UNVERIFIED], Dawes limit 2.32 arcsec, field for 50-deg eyepiece 1.25 deg
+ fo 1000 fe 12.5 D 50: M 80x, tube 1012.5 mm, exit pupil 0.62 mm, f-ratio f/20.0, rule-of-thumb ceiling 2x per mm of aperture 100x [UNVERIFIED], Dawes limit 2.32 arcsec, field for 50-deg eyepiece 0.62 deg
+ fo 600 fe 40 D 50: M 15x, tube 640 mm, exit pupil 3.33 mm, f-ratio f/12.0, rule-of-thumb ceiling 2x per mm of aperture 100x [UNVERIFIED], Dawes limit 2.32 arcsec, field for 50-deg eyepiece 3.33 deg
+ fo 1500 fe 25 D 60: M 60x, tube 1525 mm, exit pupil 1.00 mm, f-ratio f/25.0, rule-of-thumb ceiling 2x per mm of aperture 120x [UNVERIFIED], Dawes limit 1.93 arcsec, field for 50-deg eyepiece 0.83 deg
+ fo 500 fe 10 D 40: M 50x, tube 510 mm, exit pupil 0.80 mm, f-ratio f/12.5, rule-of-thumb ceiling 2x per mm of aperture 80x [UNVERIFIED], Dawes limit 2.90 arcsec, field for 50-deg eyepiece 1.00 deg
+ Galilean (positive objective, negative eyepiece): length = fo - |fe|
+  fo 300 fe -60: M 5.0x tube 240 mm (upright image)
+  fo 200 fe -50: M 4.0x tube 150 mm (upright image)
+ light gathering vs eye with 7 mm pupil: (D/7)^2
+  D 25 mm: 12.8 times the eye; limiting-magnitude gain 2.8 mag [UNVERIFIED rule]
+  D 50 mm: 51.0 times the eye; limiting-magnitude gain 4.3 mag [UNVERIFIED rule]
+  D 60 mm: 73.5 times the eye; limiting-magnitude gain 4.7 mag [UNVERIFIED rule]
+  D 100 mm: 204.1 times the eye; limiting-magnitude gain 5.8 mag [UNVERIFIED rule]
+Section 6: compound microscope: M = (L/f_obj)(250/f_eye) with L tube length between focal points (or 160 mm nominal) ; or M_obj x M_eye
+ f_obj 16.0 mm f_eye 25.0 mm L 160.0: Mobj 10x Meye 10x total 100x
+ f_obj 4.0 mm f_eye 25.0 mm L 160.0: Mobj 40x Meye 10x total 400x
+ f_obj 8.0 mm f_eye 12.5 mm L 160.0: Mobj 20x Meye 20x total 400x
+ f_obj 4.0 mm f_eye 12.5 mm L 160.0: Mobj 40x Meye 20x total 800x
+ resolution d = 0.61 lambda/NA (lambda 0.55 um); useful magnification 500..1000 NA (library P3.6.1)
+  NA 0.1: d 3.35 um; useful 50 to 100x
+  NA 0.25: d 1.34 um; useful 125 to 250x
+  NA 0.65: d 0.52 um; useful 325 to 650x
+  NA 1.25: d 0.27 um; useful 625 to 1250x
+ simple lens aperture: a bead of D 1 mm in air has NA at most about 0.5 (stops); resolution estimate 0.61*0.55/0.5 = 0.67 um
+Section 7: sizes of the field of view and a measurement scale (eyepiece graticule calibrated by a ruled stage scale)
+ field diameter = FN / M_obj : {(18, 4): 4.5, (18, 10): 1.8, (18, 40): 0.45, (18, 100): 0.18} mm
+ graticule calibration: 100 graticule divisions cover 0.74 mm of stage scale -> 1 div = 7.4 um [example data]
+Section 8: solar image and pinhole (SAFE projection only) - Sun diameter angle 0.533 deg [UNVERIFIED 0.53]
+ objective f 100 mm: image of Sun 0.93 mm across; with eyepiece projection magnified
+ objective f 500 mm: image of Sun 4.65 mm across; with eyepiece projection magnified
+ objective f 1000 mm: image of Sun 9.30 mm across; with eyepiece projection magnified
+ objective f 1500 mm: image of Sun 13.95 mm across; with eyepiece projection magnified
+ pinhole camera: image size 9.3 mm per metre of distance; 1 m pinhole-to-screen gives 9.3 mm
+ energy: a 50 mm lens collects (25 mm)^2 pi = 1963 mm2 of sunlight; at 1000 W/m2 [UNVERIFIED] = 1.96 W; focused to a spot it ignites paper
+ focussed power through an optical tube to the eye at 50 mm, f 1000, eyepiece 25: exit pupil 1 mm still carries 1.96 W; the retina burns in under a second [UNVERIFIED]
+Section 9: mirror arithmetic: f = R/2 ; parabola depth (sagitta) s = r^2/(4f) ; sphere s = R - sqrt(R^2-r^2)
+ mirror D 100 f 800: sphere sag 0.7814 mm; parabola sag 0.7812 mm; difference 0.19 um; f/8
+ mirror D 150 f 1200: sphere sag 1.1722 mm; parabola sag 1.1719 mm; difference 0.29 um; f/8
+ mirror D 200 f 1000: sphere sag 2.5016 mm; parabola sag 2.5000 mm; difference 1.56 um; f/5
+ the sphere-to-parabola sag difference above is to be compared with 0.55 um (one wavelength) and 0.14 um (quarter wave): at f/8 a sphere is within about a wavelength
+Section 10: sag for grinding a lens: sag of a surface radius R over aperture radius r : s = R - sqrt(R^2 - r^2)
+ R 100 D 25: sag 0.784 mm  (approx r^2/2R 0.781)
+ R 150 D 50: sag 2.098 mm  (approx r^2/2R 2.083)
+ R 300 D 50: sag 1.043 mm  (approx r^2/2R 1.042)
+ R 500 D 60: sag 0.901 mm  (approx r^2/2R 0.900)
+ lens glass volume removed per face by spherical cap: V = pi s (3 r^2 + s^2)/6
+  R 100 D 25: s 0.784 mm cap volume 193 mm3 = 0.48 g at 2.5 g/cm3
+  R 300 D 50: s 1.043 mm cap volume 1025 mm3 = 2.56 g at 2.5 g/cm3
+Section 11: grinding stages - abrasive sizes and the depth of previous pits (rule: remove 3x the pit depth) [UNVERIFIED sizes]
+  coarse sand/carborundum 80 grit: grain about 180 um, expected pit depth about 90 um; next stage must remove >= 270 um
+  120 grit: grain about 125 um, expected pit depth about 60 um; next stage must remove >= 180 um
+  220 grit: grain about 63 um, expected pit depth about 30 um; next stage must remove >= 90 um
+  400 grit: grain about 23 um, expected pit depth about 12 um; next stage must remove >= 36 um
+  600 grit / fine emery: grain about 15 um, expected pit depth about 7 um; next stage must remove >= 21 um
+  polish rouge/cerium oxide: grain about 1 um, expected pit depth about 0.3 um; next stage must remove >= 1 um
+ time estimate: removal depth/grind rate; at 5 um/min ->  [54.0, 36.0, 18.0, 7.2, 4.2] min per stage [rate UNVERIFIED]
+Section 12: testing: focal length by distant object, by 'two-position' (Bessel) method f = (D^2 - d^2)/(4D)
+  D 1000.0 d 200.0: f = 240.0 mm
+ focal length by sun/far object: image distance v ~ f. Error when object at u: f = u v/(u+v); u=20 m v=100.5: f = 99.998
+ Newton rings: ring radius r_m = sqrt(m lambda R); fringe spacing in sag lambda/2 = 0.275 um; for R 100 mm m=1 r = 0.235 mm
+  1 fringes of departure from a test plate = 0.28 um of sag error
+  2 fringes of departure from a test plate = 0.55 um of sag error
+  3 fringes of departure from a test plate = 0.83 um of sag error
+  5 fringes of departure from a test plate = 1.38 um of sag error
+Section 13: aberrations: chromatic (crown glass V about 60 [UNVERIFIED]) focal spread f/V; spherical aperture rule f-ratio
+  f 1000 V 60: colour focal spread about 16.7 mm
+  f 1000 V 30: colour focal spread about 33.3 mm
+ single-lens objectives are normally run at long f-ratio (f/15 to f/20 or more) to hold colour blur down [UNVERIFIED]; 1000 mm on 50 mm is f/20
+Section 14: spectacle sorting - dioptre from focal length by projection (window image): P = 1000/f(mm)
+  image of window at f 1000 mm -> 1.00 D
+  image of window at f 500 mm -> 2.00 D
+  image of window at f 333 mm -> 3.00 D
+  image of window at f 250 mm -> 4.00 D
+  image of window at f 200 mm -> 5.00 D
+  image of window at f 100 mm -> 10.00 D
+Section 15: the +3.5 D claim: a lens of power P viewed at 250 mm gives M = P/4 (f in m, 0.25 m near point)
+  +3.5 D: f 286 mm, M = 0.88x
+  +10 D: f 100 mm, M = 2.50x
+  +16 D: f 62 mm, M = 4.00x
+  +20 D: f 50 mm, M = 5.00x
+ so a 3-4x magnifier needs +12 to +16 D, f 60 to 80 mm; library pass-3 addendum P3.6.5 (+3.5 D ~ 3-4x) does not match this arithmetic

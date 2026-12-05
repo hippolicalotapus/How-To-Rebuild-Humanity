@@ -1,0 +1,109 @@
+S1 ISO metric 60 deg thread: H=0.866025p; external depth 0.6134p (rounded root 0.6134p ~ 5H/8); d1 = d - 1.0825p; d2 = d - 0.6495p; tap drill ~ d - p
+  M6x1.0: H=0.866, depth 0.613, d2=5.351, d1=4.918, tap drill 5.00, thread engaged 77%, stress area 20.1 mm2 (ch 4 table: M12 84.3)
+  M8x1.25: H=1.083, depth 0.767, d2=7.188, d1=6.647, tap drill 6.75, thread engaged 77%, stress area 36.6 mm2 (ch 4 table: M12 84.3)
+  M10x1.5: H=1.299, depth 0.920, d2=9.026, d1=8.376, tap drill 8.50, thread engaged 77%, stress area 58.0 mm2 (ch 4 table: M12 84.3)
+  M12x1.75: H=1.516, depth 1.073, d2=10.863, d1=10.106, tap drill 10.25, thread engaged 77%, stress area 84.3 mm2 (ch 4 table: M12 84.3)
+  M16x2.0: H=1.732, depth 1.227, d2=14.701, d1=13.835, tap drill 14.00, thread engaged 77%, stress area 156.7 mm2 (ch 4 table: M12 84.3)
+  M20x2.5: H=2.165, depth 1.533, d2=18.376, d1=17.294, tap drill 17.50, thread engaged 77%, stress area 244.8 mm2 (ch 4 table: M12 84.3)
+  M10x1.25: H=1.083, depth 0.767, d2=9.188, d1=8.647, tap drill 8.75, thread engaged 77%, stress area 61.2 mm2 (ch 4 table: M12 84.3)
+S2 Pitch from threads per inch p = 25.4/TPI; Whitworth 55 deg depth 0.6403p, UN 60 deg external depth 0.6134p (UN) / 0.6495p sharp
+  8 TPI: p=3.1750 mm; Whitworth depth 2.033; 60 deg depth 1.948
+  10 TPI: p=2.5400 mm; Whitworth depth 1.626; 60 deg depth 1.558
+  11 TPI: p=2.3091 mm; Whitworth depth 1.479; 60 deg depth 1.416
+  12 TPI: p=2.1167 mm; Whitworth depth 1.355; 60 deg depth 1.298
+  13 TPI: p=1.9538 mm; Whitworth depth 1.251; 60 deg depth 1.198
+  16 TPI: p=1.5875 mm; Whitworth depth 1.016; 60 deg depth 0.974
+  18 TPI: p=1.4111 mm; Whitworth depth 0.904; 60 deg depth 0.866
+  20 TPI: p=1.2700 mm; Whitworth depth 0.813; 60 deg depth 0.779
+  24 TPI: p=1.0583 mm; Whitworth depth 0.678; 60 deg depth 0.649
+S3 Helix wrap for marking a thread on a bar: tan(lambda) = L/(pi d); paper triangle base = pi d, height = L
+  d=10 L=1.5: lambda=2.73 deg, base 31.42 mm, height 1.5
+  d=20 L=2.5: lambda=2.28 deg, base 62.83 mm, height 2.5
+  d=30 L=6.0: lambda=3.64 deg, base 94.25 mm, height 6.0
+  d=12 L=1.27: lambda=1.93 deg, base 37.70 mm, height 1.27
+S4 Change gears: leadscrew L; thread p; gear ratio (driver on spindle / driven on leadscrew) = p/L
+ Leadscrew 3 mm:
+  1.0 mm: pitch 1.0000 mm, ratio 1/3 = 0.333333; one stage: [(20, 60)]; compound a/b x c/d (smallest 2): [(20, 30, 20, 40), (20, 40, 20, 30)]
+  1.25 mm: pitch 1.2500 mm, ratio 5/12 = 0.416667; one stage: [(25, 60)]; compound a/b x c/d (smallest 2): [(20, 30, 25, 40), (20, 40, 25, 30)]
+  1.5 mm: pitch 1.5000 mm, ratio 1/2 = 0.500000; one stage: [(20, 40)]; compound a/b x c/d (smallest 2): [(20, 20, 20, 40), (20, 25, 25, 40)]
+  2.0 mm: pitch 2.0000 mm, ratio 2/3 = 0.666667; one stage: [(20, 30)]; compound a/b x c/d (smallest 2): [(20, 20, 20, 30), (20, 25, 25, 30)]
+  20 TPI: pitch 1.2700 mm, ratio 127/300 = 0.423333; one stage: []; compound a/b x c/d (smallest 2): [(20, 60, 127, 100), (20, 75, 127, 80)]
+  16 TPI: pitch 1.5875 mm, ratio 127/240 = 0.529167; one stage: []; compound a/b x c/d (smallest 2): [(20, 60, 127, 80), (20, 80, 127, 60)]
+  13 TPI: pitch 1.9538 mm, ratio 127/195 = 0.651282; one stage: []; compound a/b x c/d (smallest 2): [(20, 60, 127, 65), (20, 65, 127, 60)]
+  11 TPI: pitch 2.3091 mm, ratio 127/165 = 0.769697; one stage: []; compound a/b x c/d (smallest 2): [(20, 55, 127, 60), (20, 60, 127, 55)]
+  8 TPI: pitch 3.1750 mm, ratio 127/120 = 1.058333; one stage: []; compound a/b x c/d (smallest 2): [(20, 30, 127, 80), (20, 40, 127, 60)]
+ Leadscrew 8 TPI = 3.175 mm:
+  1.0 mm: pitch 1.0000 mm, ratio 40/127 = 0.314961; one stage: [(40, 127)]; compound a/b x c/d (smallest 2): [(20, 20, 40, 127), (20, 25, 50, 127)]
+  1.25 mm: pitch 1.2500 mm, ratio 50/127 = 0.393701; one stage: [(50, 127)]; compound a/b x c/d (smallest 2): [(20, 20, 50, 127), (20, 30, 75, 127)]
+  1.5 mm: pitch 1.5000 mm, ratio 60/127 = 0.472441; one stage: [(60, 127)]; compound a/b x c/d (smallest 2): [(20, 20, 60, 127), (20, 25, 75, 127)]
+  2.0 mm: pitch 2.0000 mm, ratio 80/127 = 0.629921; one stage: [(80, 127)]; compound a/b x c/d (smallest 2): [(20, 20, 80, 127), (20, 25, 100, 127)]
+  20 TPI: pitch 1.2700 mm, ratio 2/5 = 0.400000; one stage: [(20, 50)]; compound a/b x c/d (smallest 2): [(20, 25, 20, 40), (20, 40, 20, 25)]
+  16 TPI: pitch 1.5875 mm, ratio 1/2 = 0.500000; one stage: [(20, 40)]; compound a/b x c/d (smallest 2): [(20, 20, 20, 40), (20, 25, 25, 40)]
+  13 TPI: pitch 1.9538 mm, ratio 8/13 = 0.615385; one stage: [(40, 65)]; compound a/b x c/d (smallest 2): [(20, 20, 40, 65), (20, 25, 50, 65)]
+  11 TPI: pitch 2.3091 mm, ratio 8/11 = 0.727273; one stage: [(40, 55)]; compound a/b x c/d (smallest 2): [(20, 20, 40, 55), (20, 25, 50, 55)]
+  8 TPI: pitch 3.1750 mm, ratio 1 = 1.000000; one stage: [(20, 20)]; compound a/b x c/d (smallest 2): [(20, 20, 20, 20), (20, 20, 25, 25)]
+S5 The 20 TPI to 3 mm case: p/L = 1.27/3 = 127/300
+  127/300 = 0.423333; 127/100 x 20/60 = 0.423333; 127/60 x 20/100 = 0.423333
+  check: leadscrew turns per spindle turn 0.42333333333333334 -> carriage travel per spindle turn 1.27 mm = 20 TPI pitch 1.27
+  127 teeth = 5 x 25.4 exactly: 127/5 = 25.4; so 127 transposes inch to metric
+S6 Error of approximate ratios (cumulative pitch error over 25.4 mm of thread)
+  20/48 for 20 TPI on 3 mm: cut pitch 1.25000 mm, error -1.575 %, over 25.4 mm -0.400 mm, over 100 mm -1.575 mm
+  5/12 of 3 mm = 1.25 for 20 TPI: cut pitch 1.25000 mm, error -1.575 %, over 25.4 mm -0.400 mm, over 100 mm -1.575 mm
+  exact 127/300: cut pitch 1.27000 mm, error +0.000 %, over 25.4 mm +0.000 mm, over 100 mm +0.000 mm
+  1/2 for 1.5 mm: cut pitch 1.50000 mm, error +0.000 %, over 25.4 mm +0.000 mm, over 100 mm +0.000 mm
+  A 20 TPI nut will not run on a screw cut with 1.25 mm pitch: after 20 turns mismatch = 0.40000000000000036 mm
+S7 Thread-dial rule: repeat interval; with ratio p/L = n/q (reduced) the half-nut may close only at every q-th mark [UNVERIFIED rule]
+  1.5 mm on 3 mm: p/L = 1/2
+  1.0 mm: p/L = 1/3
+  1.25 mm: p/L = 5/12
+  20 TPI: p/L = 127/300
+  2.0 mm: p/L = 2/3
+S8 Cutting passes: cumulative depth after pass n of N: D sqrt(n/N) (constant-area rule, [UNVERIFIED]); infeed along compound at 29.5 deg = depth/cos(29.5)
+  M10x1.5: depth 0.920 mm, 8 passes; cumulative: 0.325, 0.460, 0.563, 0.651, 0.727, 0.797, 0.861, 0.920 ; compound infeed final 1.057 mm
+  M20x2.5: depth 1.533 mm, 12 passes; cumulative: 0.443, 0.626, 0.767, 0.885, 0.990, 1.084, 1.171, 1.252, 1.328, 1.400, 1.468, 1.533 ; compound infeed final 1.762 mm
+  M6x1.0: depth 0.613 mm, 8 passes; cumulative: 0.217, 0.307, 0.376, 0.434, 0.485, 0.531, 0.574, 0.613 ; compound infeed final 0.705 mm
+S9 Spindle speed and carriage speed for screw cutting (hand-cut, safe)
+  d=10 mm p=1.5 at 60 rpm: surface speed 1.9 m/min, carriage 90 mm/min = 1.50 mm/s; 30 mm thread takes 20 s
+  d=20 mm p=2.5 at 40 rpm: surface speed 2.5 m/min, carriage 100 mm/min = 1.67 mm/s; 30 mm thread takes 18 s
+  d=30 mm p=6 at 25 rpm: surface speed 2.4 m/min, carriage 150 mm/min = 2.50 mm/s; 30 mm thread takes 12 s
+S10 Three-wire measurement: M = E + W(1 + 1/sin(a/2)) - (p/2) cot(a/2); best wire W = p/(2 cos(a/2)); E = d2 (pitch diameter)
+  M10x1.5: E=9.026, best wire 0.866 mm, M=10.325 mm
+  M20x2.5: E=18.376, best wire 1.443 mm, M=20.541 mm
+  M12x1.75: E=10.863, best wire 1.010 mm, M=12.379 mm
+  1/2-12 BSW: E=11.345, best wire 1.193 mm, M=13.089 mm
+  1/2-13 UNC: E=11.431, best wire 1.128 mm, M=13.123 mm
+  60 deg identity check M = D - 1.5155p + 3W for M10x1.5: 10.325 mm
+S11 Square-thread screw / press / jack: T = F dm/2 (L + pi mu dm)/(pi dm - mu L); eta = F L/(2 pi T); self-locking if tan(lambda) < mu
+  square 30x6 (dm 27): F=10 kN: thread torque 30.1 N m, collar torque (r 15 mm, mu 0.15) 22.5, eta(thread) 0.32, tan(l)=0.071 mu=0.15 -> self-locking; hand force on 400 mm bar 132 N
+  square 30x6 oiled mu 0.10: F=10 kN: thread torque 23.2 N m, collar torque (r 15 mm, mu 0.15) 22.5, eta(thread) 0.41, tan(l)=0.071 mu=0.1 -> self-locking; hand force on 400 mm bar 114 N
+  two-start 30, lead 12: F=10 kN: thread torque 40.2 N m, collar torque (r 15 mm, mu 0.15) 22.5, eta(thread) 0.48, tan(l)=0.141 mu=0.15 -> self-locking; hand force on 400 mm bar 157 N
+  fine 20x2.5 (dm 18.75): F=10 kN: thread torque 18.2 N m, collar torque (r 15 mm, mu 0.15) 22.5, eta(thread) 0.22, tan(l)=0.042 mu=0.15 -> self-locking; hand force on 400 mm bar 102 N
+  Acme/trapezoid 29/30 deg flank: effective mu = mu/cos(14.5) = 0.155
+  Press example: 200 N on a 400 mm bar = 80 N m, 30x6 square, mu 0.15, collar 0.15 x 15 mm:
+    axial force 15.2 kN (ideal no-friction 83.8 kN)
+S12 Nut thread strength: shear stripping tau = F / (0.5 pi d Le)... planning; bearing pressure on flanks pb = F/(pi dm h n), h = p/2, n = Le/p
+  F=20 kN, d=30, p=6, Le=20 mm (0.7 d): flank pressure 23.6 MPa (bronze-on-steel limit ~10-15 MPa? [UNVERIFIED]); shear 21.2 MPa
+  F=20 kN, d=30, p=6, Le=30 mm (1.0 d): flank pressure 15.7 MPa (bronze-on-steel limit ~10-15 MPa? [UNVERIFIED]); shear 14.1 MPa
+  F=20 kN, d=30, p=6, Le=45 mm (1.5 d): flank pressure 10.5 MPa (bronze-on-steel limit ~10-15 MPa? [UNVERIFIED]); shear 9.4 MPa
+S13 Lead screw growth with temperature (ch 3): dL = alpha L dT, alpha steel 11.7e-6/K
+  L=1.0 m, dT=5 K: 58.5 um = 0.059 mm
+  L=1.0 m, dT=10 K: 117.0 um = 0.117 mm
+  L=0.3 m, dT=10 K: 35.1 um = 0.035 mm
+S14 Leadscrew pitch error to effect on a 1.5 mm thread: pitch error e per 25 mm of leadscrew -> same error on the product
+  0.01 mm per 25 mm of leadscrew = 0.04 %; error over 100 mm of thread = 0.04 mm
+  0.05 mm per 25 mm of leadscrew = 0.20 %; error over 100 mm of thread = 0.20 mm
+  0.1 mm per 25 mm of leadscrew = 0.40 %; error over 100 mm of thread = 0.40 mm
+S15 Tap geometry: 3 or 4 flutes, relief; hole for 'thread engagement' at 75 to 80 %; blank diameter = major diameter, chamfer length 3 to 5 pitches [UNVERIFIED]
+  M8: chamfer length 3.8 to 6.2 mm; drill 6.75 mm leaves 77 % thread
+  M10: chamfer length 4.5 to 7.5 mm; drill 8.50 mm leaves 77 % thread
+  M12: chamfer length 5.2 to 8.8 mm; drill 10.25 mm leaves 77 % thread
+S16 Screw micrometer / micrometer screw: least count = pitch / divisions; 0.5 mm / 50 = 10.0 um; 1.27 mm (20 TPI) / 50 = 25.4 um; 1.27/127 = 10 um
+S17 Differential screw: pitches p1 (right) and p2 (left or finer), net advance per turn = p1 - p2
+  p1=1.5 p2=1.25: advance 0.250 mm/turn, mechanical advantage on a 300 mm handle 7540
+  p1=1.27 p2=1.0: advance 0.270 mm/turn, mechanical advantage on a 300 mm handle 6981
+  p1=1.0 p2=0.75: advance 0.250 mm/turn, mechanical advantage on a 300 mm handle 7540
+S18 Vice screw stress: 25 mm square screw, 15 kN, minor dia 20 mm: tension stress 47.7 MPa; with torsion shear at 60 N m, tau = 16T/(pi d^3) = 38.2 MPa
+S19 Worked example: 20 TPI, p=1.27 mm, 60 deg UN external thread
+  depth 0.779 mm; 8-pass cumulative depths: 0.275, 0.390, 0.477, 0.551, 0.616, 0.675, 0.729, 0.779 ; compound final 0.895
+  best wire 0.733 mm; d2 (12 mm) = 11.175; M = 12.275 mm
+  gears: 127/100 x 20/60 = 0.423333; carriage per spindle turn 1.2700 mm

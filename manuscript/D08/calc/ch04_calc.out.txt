@@ -1,0 +1,72 @@
+== A. Wire: area, ohm per km, mass per km
+steel 2.5 mm: area  4.91 mm2,  30.56 ohm/km,   38.5 kg/km
+steel 4.0 mm: area 12.57 mm2,  11.94 ohm/km,   98.6 kg/km
+copper 2.5 mm: area  4.91 mm2,   3.50 ohm/km,   44.0 kg/km
+copper 4.0 mm: area 12.57 mm2,   1.37 ohm/km,  112.6 kg/km
+steel resistivity sensitivity, 4.0 mm: rho 0.13 / 0.15 / 0.20 -> [10.3, 11.9, 15.9] ohm/km
+== B. Line current I = V/(R_line + R_coils + R_earth); one 300 ohm relay, earth 20 ohm (mA)
+2.5 mm steel 12 V: [19, 13, 8, 6] mA at 10,20,40,60 km
+2.5 mm steel 24 V: [38, 26, 16, 11] mA at 10,20,40,60 km
+2.5 mm steel 48 V: [77, 52, 31, 22] mA at 10,20,40,60 km
+4.0 mm steel 12 V: [27, 21, 15, 12] mA at 10,20,40,60 km
+4.0 mm steel 24 V: [55, 43, 30, 23] mA at 10,20,40,60 km
+4.0 mm steel 48 V: [109, 86, 60, 46] mA at 10,20,40,60 km
+== C. Maximum length for 30 mA (3 x a 10 mA pull-in): L = (V/0.030 - coils - earth)/(ohm per km)
+2.5 mm steel 12 V:   2.6 km
+2.5 mm steel 24 V:  15.7 km
+2.5 mm steel 48 V:  41.9 km
+4.0 mm steel 12 V:   6.7 km
+4.0 mm steel 24 V:  40.2 km
+4.0 mm steel 48 V: 107.2 km
+== D. Worked example: 20 km of 4 mm steel, 24 V, two 300 ohm relays, two 10 ohm earths
+line 238.7 ohm, total 858.7 ohm, current 27.9 mA, margin over 10 mA pull-in 2.79x
+same with the library iron value 8 ohm/km: line 160, total 780, current 30.8 mA (library figure; iron not steel)
+== E. Leakage: insulator leakage conductance per pole. Pole count 400, leak resistance per pole R_p in parallel, shunt = R_p/400
+dry, 1 Gohm: all 400 poles in parallel = 2,500,000 ohm to earth
+damp, 10 Mohm: all 400 poles in parallel = 25,000 ohm to earth
+wet, 1 Mohm: all 400 poles in parallel = 2,500 ohm to earth
+rime/wet snow, 0.2 Mohm: all 400 poles in parallel = 500 ohm to earth
+Fraction of line current lost, distributed leakage on a 4 mm 24 V line, two 300 ohm relays, all leakage lumped as a shunt across the far relay (worst case, pessimistic)
+R_p 1000000000: relay current  27.95 mA (no-leak value 27.9 mA)
+R_p  10000000: relay current  27.73 mA (no-leak value 27.9 mA)
+R_p   1000000: relay current  25.92 mA (no-leak value 27.9 mA)
+R_p    200000: relay current  20.10 mA (no-leak value 27.9 mA)
+== F. Thermal contraction of a span: dL = alpha * L * dT
+steel 1 km, 60 C swing: 0.72 m; 50 m span, 60 C swing: 36.0 mm
+copper 1 km, 60 C swing: 1.02 m; 50 m span, 60 C swing: 51.0 mm
+Sag s for span L and wire length slack: wire length = L + 8 s^2/(3 L). For 50 m span, sag 0.5 m (1%): 0.0133 m extra; sag 1.0 m (2%): 0.0533 m extra
+sag needed so that a 60 C contraction (12e-6*50*60=0.036 m) is absorbed: extra length 0.036 m = 8 s^2/150 -> s = 0.822 m; spare sag over that gives margin.
+== G. Pole and hardware counts for a 20 km line
+span 40 m: 501 poles straight-line; +10% corners/hills 551
+span 50 m: 401 poles straight-line; +10% corners/hills 441
+span 60 m: 334 poles straight-line; +10% corners/hills 368
+wire mass for 20 km: 2.5 mm steel 771 kg; 4 mm steel 1973 kg; 4 mm copper 2252 kg
+crew labour: 400 poles at 6-10 poles/crew-day = 40 to 67 crew-days (assumed rates [UNVERIFIED])
+== H. Closed-circuit battery drain at 24 V and 30 mA
+0.72 W, 17.3 Wh/day, 0.72 Ah/day at 24 V; for a 100 Ah 24 V bank with 50% allowed depth: 69 days with no charging
+== I. Relay coil: turns, wire length, resistance (mean turn 8 cm, 2000 turns)
+0.3 mm copper wire: 160 m, 39 ohm, I at 12 V 308 mA
+0.25 mm copper wire: 160 m, 56 ohm, I at 12 V 214 mA
+0.15 mm copper wire: 160 m, 156 ohm, I at 12 V 77 mA
+0.1 mm copper wire: 160 m, 350 ohm, I at 12 V 34 mA
+ampere-turns: 2000 turns x 25 mA = 50.0 At (library pull-in estimate 40-100 At)
+== J. Key click-suppression RC across key contacts: 0.1-1 uF with 10-50 ohm; energy in 0.5 uF at 24 V, and stored coil energy 0.5 L I^2 (L assumed 1 H for a 300 ohm relay [UNVERIFIED])
+cap energy 0.5*C*V^2 at 0.5 uF, 24 V: 144.0 uJ;  coil energy at 30 mA, 1 H: 0.45 mJ
+time constant of release through diode only vs with 50 ohm series: L/R_coil = 0.0033333333333333335 s (3.3 ms); with 50 ohm added, L/(300+50) = 2.86 ms [L=1 H assumed]
+== K. Morse speed on a wire line (units): 5 WPM, 12 WPM, 20 WPM, unit length = 1.2/WPM s
+5 WPM: unit 240 ms, dot 240 ms, dash 720 ms
+12 WPM: unit 100 ms, dot 100 ms, dash 300 ms
+20 WPM: unit 60 ms, dot 60 ms, dash 180 ms
+== L. Earth rod resistance (single vertical rod, Dwight/Sunde form R = rho/(2 pi L) (ln(4L/a) - 1)), rod 2.4 m, 16 mm dia
+rho   30 ohm m:   12.1 ohm
+rho  100 ohm m:   40.4 ohm
+rho  300 ohm m:  121.2 ohm
+rho 1000 ohm m:  403.9 ohm
+compare D04 ch08 table: 30 ohm m 12.1; 100 ohm m 40.4; 1000 ohm m 403.9 ohm (2.4 m rod)
+== M. Lightning distance by thunder count: d = 340 m/s * seconds; and induced voltage on a long wire, order only
+flash-to-bang 3 s: 1.02 km
+flash-to-bang 10 s: 3.40 km
+flash-to-bang 30 s: 10.20 km
+flash-to-bang 60 s: 20.40 km
+Induced surge on a 20 km wire from a strike 500 m away: not computed; treat as lethal and instrument-destroying [no calculation offered].
+== N. Touch limit: line voltage and body: 48 V line, body resistance assumed 1000 ohm wet [UNVERIFIED] -> current 48 mA; 24 V -> 24 mA

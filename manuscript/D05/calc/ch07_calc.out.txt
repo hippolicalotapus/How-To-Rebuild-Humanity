@@ -1,0 +1,102 @@
+G1 Ratio models (MECHANICS-001 item 059; MECHANICS-002 item 060)
+  12-tooth driver, 36-tooth driven: ratio 3:1; output turns per input turn 0.3333; 60 rpm in -> 20 rpm out, opposite hand
+  12 and 24 pegs: ratio 2:1; 60 rpm in -> 30 rpm out
+G2 Module system: m = p/pi; D = mN; da = m(N+2); df = m(N-2.5); h = 2.25 m; a = m(N1+N2)/2; db = D cos(20 deg)
+  m=2 N=20/40: p=6.283 mm, D=40.0/80.0, da=44.0/84.0, df=35.0/75.0, h=4.50, centre 60.0 mm, db1=37.59
+  m=3 N=20/60: p=9.425 mm, D=60.0/180.0, da=66.0/186.0, df=52.5/172.5, h=6.75, centre 120.0 mm, db1=56.38
+  m=1.5 N=17/34: p=4.712 mm, D=25.5/51.0, da=28.5/54.0, df=21.8/47.2, h=3.38, centre 38.2 mm, db1=23.96
+G3 Conversions: module m = 25.4/DP; circular pitch p = pi m
+  6 DP = module 4.233, circ pitch 13.299 mm
+  8 DP = module 3.175, circ pitch 9.975 mm
+  10 DP = module 2.540, circ pitch 7.980 mm
+  12 DP = module 2.117, circ pitch 6.650 mm
+  16 DP = module 1.587, circ pitch 4.987 mm
+  20 DP = module 1.270, circ pitch 3.990 mm
+G4 Minimum teeth without undercut z = 2/sin^2(alpha) (full-depth, no profile shift)
+  alpha=14.5: z_min = 31.9
+  alpha=20: z_min = 17.1
+  alpha=25: z_min = 11.2
+G5 Chordal tooth thickness at pitch circle tc = m N sin(90/N); chordal addendum ac = m[1 + (N/2)(1-cos(90/N))]; blank da = m(N+2)
+  m=2 N=20: tc=3.138 mm, ac=2.062 mm, blank 44.0 mm, cut depth 4.50 mm
+  m=2 N=40: tc=3.141 mm, ac=2.031 mm, blank 84.0 mm, cut depth 4.50 mm
+  m=3 N=17: tc=4.706 mm, ac=3.109 mm, blank 57.0 mm, cut depth 6.75 mm
+  m=3 N=60: tc=4.712 mm, ac=3.031 mm, blank 186.0 mm, cut depth 6.75 mm
+G6 Dividing head, 40:1 worm: handle turns for N divisions = 40/N
+  N=20: 2.0000 turns = 2 turns + 0
+  N=17: 2.3529 turns = 2 turns + 6/17 = 6 holes on the 17-hole circle
+  N=36: 1.1111 turns = 1 turns + 1/9 = 2 holes on the 18-hole circle
+  N=48: 0.8333 turns = 0 turns + 5/6 = 15 holes on the 18-hole circle
+  N=65: 0.6154 turns = 0 turns + 8/13
+  N=30: 1.3333 turns = 1 turns + 1/3
+  N=24: 1.6667 turns = 1 turns + 2/3
+  N=60: 0.6667 turns = 0 turns + 2/3
+  N=100: 0.4000 turns = 0 turns + 2/5
+  Angular indexing: handle turns = angle/9; 5.538 deg (360/65) = 0.6154 turns
+  Chord step with dividers for N divisions on diameter D: c = D sin(180/N)
+    D=40 N=20: c=6.26 mm (arc pitch 6.28)
+    D=200 N=12: c=51.76 mm (arc pitch 52.36)
+    D=458.4 N=16: c=89.43 mm (arc pitch 90.01)
+    D=203.7 N=8: c=77.95 mm (arc pitch 79.99)
+    D=1862 N=65: c=89.96 mm (arc pitch 89.99)
+G7 Gear cutter number for involute set (ranges recalled, [UNVERIFIED]): 1:135-rack 2:55-134 3:35-54 4:26-34 5:21-25 6:17-20 7:14-16 8:12-13
+G8 Lewis tooth strength: sigma = Ft/(Kv b m Y), Y = 0.154 - 0.912/N (20 deg full depth), Kv = 3.05/(3.05+v) (Barth, v m/s)  [UNVERIFIED forms]
+  Form factor Y: N=12:0.078, N=17:0.100, N=20:0.108, N=30:0.124, N=40:0.131, N=60:0.139, N=100:0.145
+  Example m=3, N=20, b=30 mm (10 m), T=50 N m, 100 rpm: D=60 mm, Ft=1667 N, v=0.314 m/s, Kv=0.907
+  sigma = 188.4 MPa
+  Allowable bending stress, planning, [UNVERIFIED]: oak 10, cast iron 35, mild steel 80 MPa (includes a margin)
+  oak: max tangential load 88 N, torque 2.7 N m, power at 100 rpm 28 W
+  cast iron: max tangential load 310 N, torque 9.3 N m, power at 100 rpm 97 W
+  mild steel: max tangential load 708 N, torque 21.2 N m, power at 100 rpm 222 W
+  Face width rule b = 8 to 12 m: m=3 gives 24 to 36 mm
+G9 Wooden train from A05 ch 2 (re-run): pit wheel 65 x 90 mm, wallower 16 x 90, spur 33 x 80, nut 8 x 80, wheel 8.8 rpm
+  PD (mm): [1862.1, 458.4, 840.3, 203.7]
+  ratios 4.0625, 4.1250, total 16.76; stone rpm 147.5
+  hunting: gcd(65,16)=1, gcd(33,8)=1
+  equivalent module of 90 mm pitch: 28.65; of 80 mm: 25.46
+  P=765 W, torque 830 N m, pit wheel tangential force 892 N, pitch speed 0.858 m/s
+  cog cantilever, load 1x: sigma=1.76 MPa (modulus of rupture oak ~105 MPa from A05; margin 60)
+  cog cantilever, load 3x: sigma=5.27 MPa (modulus of rupture oak ~105 MPa from A05; margin 20)
+G10 Involute template coordinates, m=2, N=20, alpha=20: polar angle theta(r) = inv(arccos(rb/r)) measured from the start of the involute at the base circle
+  rp=20.0, rb=18.794, ra=22.0, rf=17.5
+  r (mm) | involute angle (deg) | tooth half-thickness at r (mm)
+   18.79 |   0.000 |  1.754
+   19.00 |   0.062 |  1.752
+   20.00 |   0.854 |  1.569
+   21.00 |   2.066 |  1.204
+   22.00 |   3.544 |  0.695
+  (below base circle the root is a radial line; root radius 17.5 is under base circle 18.79)
+G11 Pitch circle contact ratio for 20/40, m=2, alpha=20 (>1.2 wanted)
+  contact ratio 1.635
+G12 Backlash from centre-distance error: dj = 2 da tan(alpha)
+  centre distance error 0.05 mm: backlash change 0.036 mm
+  centre distance error 0.1 mm: backlash change 0.073 mm
+  centre distance error 0.2 mm: backlash change 0.146 mm
+  centre distance error 0.5 mm: backlash change 0.364 mm
+  rule of thumb 0.04-0.06 m [UNVERIFIED]: m=2: 0.08 to 0.12 mm
+  rule of thumb 0.04-0.06 m [UNVERIFIED]: m=3: 0.12 to 0.18 mm
+  rule of thumb 0.04-0.06 m [UNVERIFIED]: m=5: 0.20 to 0.30 mm
+G13 Bevel gears, shafts at 90 deg: pitch cone angle d1 = atan(N1/N2)
+  20:40: d1=26.57, d2=63.43, m=3: D1=60 mm, D2=120 mm, cone distance 67.1 mm, back-cone angle for the template = d1
+  24:24: d1=45.00, d2=45.00, m=3: D1=72 mm, D2=72 mm, cone distance 50.9 mm, back-cone angle for the template = d1
+  16:48: d1=18.43, d2=71.57, m=3: D1=48 mm, D2=144 mm, cone distance 75.9 mm, back-cone angle for the template = d1
+G14 Worm gears: ratio = N_wheel/starts; tan(lead angle) = L/(pi d_w); eta = (cos a - mu tan l)/(cos a + mu cot l); self-locking if mu > tan(l)
+  m=4, d_w=40, 1 start(s), mu=0.1: lead 12.57 mm, lead angle 5.71 deg, eta 0.48, tan(l)=0.100 -> overhauls; wheel 30 teeth ratio 30.0:1, wheel D=120 mm, centre 80 mm
+  m=4, d_w=40, 1 start(s), mu=0.05: lead 12.57 mm, lead angle 5.71 deg, eta 0.65, tan(l)=0.100 -> overhauls; wheel 30 teeth ratio 30.0:1, wheel D=120 mm, centre 80 mm
+  m=4, d_w=40, 2 start(s), mu=0.1: lead 25.13 mm, lead angle 11.31 deg, eta 0.64, tan(l)=0.200 -> overhauls; wheel 30 teeth ratio 15.0:1, wheel D=120 mm, centre 80 mm
+  m=4, d_w=40, 4 start(s), mu=0.1: lead 50.27 mm, lead angle 21.80 deg, eta 0.76, tan(l)=0.400 -> overhauls; wheel 30 teeth ratio 7.5:1, wheel D=120 mm, centre 80 mm
+G15 Efficiency of train: spur mesh 0.97 each (UNVERIFIED)
+  two spur stages 0.941; four stages 0.885; worm 0.48 x spur 0.97 = 0.466
+G16 Torque and speed through a train: power constant less losses
+  20.0 N m at 300 rpm, step-down 3:1, eta 0.94: output 56.4 N m at 100 rpm
+  20.0 N m at 300 rpm, step-down 6:1, eta 0.94: output 112.8 N m at 50 rpm
+  20.0 N m at 300 rpm, step-down 10:1, eta 0.94: output 188.0 N m at 30 rpm
+G17 Rim speed and guard: v = pi D n/60 for sample gears
+  D=200 mm at 300 rpm: 3.14 m/s
+  D=600 mm at 100 rpm: 3.14 m/s
+  D=60 mm at 1500 rpm: 4.71 m/s
+G18 Wooden gear peg/cog sizes: rule thickness at pitch circle = 0.45 p, face = 1.3 p to 2 p, projection = 0.7 p (A05 sizes, [UNVERIFIED])
+  p=60: thickness 27 mm, projection 42 mm, face 78 to 120 mm, module 19.1
+  p=80: thickness 36 mm, projection 56 mm, face 104 to 160 mm, module 25.5
+  p=90: thickness 40 mm, projection 63 mm, face 117 to 180 mm, module 28.6
+G19 Time to cut a gear on a dividing head with a milling cutter: N=40, m=2 (depth 4.5 mm), 3 passes, feed 30 mm/min [UNVERIFIED], face 20 mm
+  120 min = 2.0 h of cutting

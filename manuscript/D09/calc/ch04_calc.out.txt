@@ -1,0 +1,61 @@
+== A. Batch economics (A1: setup 2 h, run 10 min)
+  N    1: hours per part 2.167
+  N   10: hours per part 0.367
+  N   25: hours per part 0.247
+  N   50: hours per part 0.207
+  N  100: hours per part 0.187
+  N  400: hours per part 0.172
+  saving 1->10: 83 %; 10->100: 49 %
+== B. Jig payback (A2: jig J hours, saves d h per part)
+  jig 8 h, saves 3.0 min/part: break-even    160 parts
+  jig 6 h, saves 2.5 min/part: break-even    144 parts
+  jig 40 h, saves 3.0 min/part: break-even    800 parts
+  jig 20 h, saves 0.5 min/part: break-even   2400 parts
+  with setup of the jig itself each batch (0.25 h), batch of 40, saving 3 min:
+    batch 10: net saving per part  1.50 min
+    batch 25: net saving per part  2.40 min
+    batch 40: net saving per part  2.63 min
+    batch 100: net saving per part  2.85 min
+== C. Pattern shrink allowance and draft (baseline 1.0 % grey iron, 1.5 % bronze/brass, 1.3 % Al, 2 % steel)
+  grey iron  1.0 %: 200 mm part -> pattern 202.00 mm; 1 m shrink rule is 1010.0 mm long
+  bronze     1.5 %: 200 mm part -> pattern 203.00 mm; 1 m shrink rule is 1015.0 mm long
+  aluminium  1.3 %: 200 mm part -> pattern 202.60 mm; 1 m shrink rule is 1013.0 mm long
+  cast steel 2.0 %: 200 mm part -> pattern 204.00 mm; 1 m shrink rule is 1020.0 mm long
+  machining allowance 3 mm each face on a 200 mm part, grey iron, two faces machined:
+   pattern dimension = (200 + 2*3) * 1.01 = 208.06 mm
+  draft 1 deg: 1.75 mm per 100 mm height; 150 mm deep face moves 2.6 mm
+  draft 2 deg: 3.49 mm per 100 mm height; 150 mm deep face moves 5.2 mm
+  draft 3 deg: 5.24 mm per 100 mm height; 150 mm deep face moves 7.9 mm
+  fillet 3-6 mm radius; wall 6 mm minimum
+  two-part pattern weight check (A3: pine 500 kg/m3, grey iron 7000 kg/m3): casting volume 4 L ->
+   pattern mass 2.1 kg; casting mass 28.0 kg; sand-to-metal ratio at 8:1 -> 224 kg sand
+== D. Tolerance stack-up (baseline: worst case n*t, RSS t*sqrt(n))
+  n 4 t +/-0.05: worst case +/-0.200, RSS +/-0.100
+  n 6 t +/-0.05: worst case +/-0.300, RSS +/-0.122
+  n 4 t +/-0.03: worst case +/-0.120, RSS +/-0.060
+  n 3 t +/-0.1: worst case +/-0.300, RSS +/-0.173
+  gap allowed +/-0.15 with n=4, t=0.05: RSS 0.100 fits, worst 0.200 does not
+  tighten the largest contributor: parts (0.08,0.05,0.05,0.03) RSS = 0.111 ; worst = 0.210
+  datum change adds one term: measuring from two different faces doubles stack on that dimension
+== E. Gauges (baseline: gauge tol ~10 % of part tol; wear allowance ~5 %)
+  6 mm drill-bush bore 6.00-6.03: T 0.030; gauge tol +/-0.0015 total band 0.0030; wear allowance 0.0015
+  M10 major dia 9.80-9.97: T 0.170; gauge tol +/-0.0085 total band 0.0170; wear allowance 0.0085
+  shaft 25.000-25.025 (fit): T 0.025; gauge tol +/-0.0012 total band 0.0025; wear allowance 0.0012
+  plug gauge: GO plug made to LOW limit (min hole) + wear allowance inside tolerance -> e.g. hole 25.000-25.025:
+   GO plug new: 25.0012 to 25.0038; wear limit at 25.000; NO-GO plug 25.0225 to 25.0250
+   with this wear allowance GO plug may wear by 0.0013 mm before it passes parts that are too small
+  how often gauge check: wear per 1000 uses A4 0.001 mm -> go-gauge life to use up wear allowance 1250 uses
+== F. Sampling (binomial OC curves; baseline plans A, B, C) and first-article rule
+  plan A 10/0 p=0.01: 90.4% p=0.02: 81.7% p=0.05: 59.9% p=0.10: 34.9% p=0.20: 10.7%
+  plan B 20/1 p=0.01: 98.3% p=0.02: 94.0% p=0.05: 73.6% p=0.10: 39.2% p=0.20:  6.9%
+  plan C 32/2 p=0.01: 99.6% p=0.02: 97.4% p=0.05: 78.6% p=0.10: 36.7% p=0.20:  3.2%
+  two-in-a-row rule: with p=0.05 chance that two consecutive sampled parts both fail = 0.0025
+  with p=0.01, chance in a 100-part run of at least one pair = 0.010
+== G. Repetition tooling budget for a hinge plate family (A5 invented): 4 holes 6 mm
+  jig 7.0 h, saves 3.0 min each; break-even 140 hinges; 3 batches of 50 = 150 hinges -> net 0.5 h gained
+  wear life: bush wear A6 0.002 mm per 100 holes; bush bore tolerance 0.03 mm; bore may open 0.01 mm -> replace after 500 holes
+  hole position error allowed +/-0.15 mm with bush clearance 0.03 mm and drill wander A7 0.04 mm: total 0.11
+== H. 3-2-1 location, clamp force check (A8 friction mu 0.2, cutting force 400 N tangential, safety 3)
+  clamp normal force to hold by friction alone: 6000 N; with two clamps each 3000 N
+  screw clamp (A9 M10, torque 15 N m, k=0.2, d 10 mm): axial force = T/(k d) = 7500 N
+  so stops, not friction, must resist the cutting force; clamp only holds the part onto the locators

@@ -1,0 +1,84 @@
+== 1. Sowing mass and reserve sizing (C10 ch3 worked example: 6.3 ha wheat, 125 kg/ha, 6,011.8 kg crop)
+one sowing = 6.3 x 125.0 = 787.5 kg; with C10 safety factor 1.3 = 1024 kg (17.0% of crop)
+  at 95% germination, sowing mass to hold the same live-seed rate = 829 kg
+  at 85% germination, sowing mass to hold the same live-seed rate = 926 kg
+  at 70% germination, sowing mass to hold the same live-seed rate = 1125 kg
+  reserve of j sowings as share of one harvest (sowing 787.5 kg, crop 6011.8 kg):
+    j=1: 13.1% of one harvest per year held
+    j=2: 26.2% of one harvest per year held
+    j=3: 39.3% of one harvest per year held
+  at m-fold yield, 1/m of a harvest per sowing:  {5: '20.0%', 6: '16.7%', 8: '12.5%', 10: '10.0%'}
+== 2. Run of failed seasons: P(at least one run of j failures in Y years), independent seasons at chance q
+ Y=20 years
+  q=0.03: j=1: 45.62%  j=2: 1.65%  j=3: 0.05%  j=4: 0.00%
+  q=0.10: j=1: 87.84%  j=2: 16.12%  j=3: 1.62%  j=4: 0.15%
+  q=0.20: j=1: 98.85%  j=2: 48.75%  j=3: 11.24%  j=4: 2.19%
+  q=0.21: j=1: 99.10%  j=2: 52.01%  j=3: 12.79%  j=4: 2.63%
+ Y=50 years
+  q=0.03: j=1: 78.19%  j=2: 4.20%  j=3: 0.13%  j=4: 0.00%
+  q=0.10: j=1: 99.48%  j=2: 36.37%  j=3: 4.25%  j=4: 0.42%
+  q=0.20: j=1: 100.00%  j=2: 82.02%  j=3: 27.07%  j=4: 5.90%
+  q=0.21: j=1: 100.00%  j=2: 84.81%  j=3: 30.39%  j=4: 7.05%
+ Overrun of a reserve of j sowings needs a run of j+1 failures (Y=20):
+  q=0.03: j=1: 1.65%  j=2: 0.05%  j=3: 0.00%
+  q=0.1: j=1: 16.12%  j=2: 1.62%  j=3: 0.15%
+  q=0.21: j=1: 52.01%  j=2: 12.79%  j=3: 2.63%
+ MC check q=0.10,j=2,Y=20: 0.161 vs exact 0.161
+== 3. Reserve must survive the wait (wheat, ch01 constant sets A/B, years from 99 to 85 percent)
+  warm house 12%, 20C: 0.6 (B) to 1.3 (A) years to 85%; reserve j=1 needs 2 y, j=2 needs 3 y, j=3 needs 4 y: j=1 NO/NO, j=2 NO/NO, j=3 NO/NO (set B/set A)
+  cool cellar 12%, 5C: 2.9 (B) to 6.5 (A) years to 85%; reserve j=1 needs 2 y, j=2 needs 3 y, j=3 needs 4 y: j=1 yes/yes, j=2 NO/yes, j=3 NO/yes (set B/set A)
+  sealed jar 10%, 5C: 8.5 (B) to 16.6 (A) years to 85%; reserve j=1 needs 2 y, j=2 needs 3 y, j=3 needs 4 y: j=1 yes/yes, j=2 yes/yes, j=3 yes/yes (set B/set A)
+  unheated shed 14%, 0C: 1.8 (B) to 4.5 (A) years to 85%; reserve j=1 needs 2 y, j=2 needs 3 y, j=3 needs 4 y: j=1 NO/yes, j=2 NO/yes, j=3 NO/yes (set B/set A)
+  freezer 12%, -18C: 12.1 (B) to 29.9 (A) years to 85%; reserve j=1 needs 2 y, j=2 needs 3 y, j=3 needs 4 y: j=1 yes/yes, j=2 yes/yes, j=3 yes/yes (set B/set A)
+  regeneration interval rule: regrow before predicted germination reaches 85% under set B; with 20% safety margin:
+   cool cellar 12%, 5C: interval = 2.3 years
+   sealed jar 10%, 5C: interval = 6.8 years
+   freezer 12%, -18C: interval = 9.6 years
+== 4. Regeneration workload: accessions per year = N / interval
+  60 accessions, interval 3 y -> 20.0 regrowths per year
+  60 accessions, interval 5 y -> 12.0 regrowths per year
+  60 accessions, interval 8 y -> 7.5 regrowths per year
+  60 accessions, interval 12 y -> 5.0 regrowths per year
+  150 accessions, interval 3 y -> 50.0 regrowths per year
+  150 accessions, interval 5 y -> 30.0 regrowths per year
+  150 accessions, interval 8 y -> 18.8 regrowths per year
+  150 accessions, interval 12 y -> 12.5 regrowths per year
+  300 accessions, interval 3 y -> 100.0 regrowths per year
+  300 accessions, interval 5 y -> 60.0 regrowths per year
+  300 accessions, interval 8 y -> 37.5 regrowths per year
+  300 accessions, interval 12 y -> 25.0 regrowths per year
+  seeds an accession must hold (ch02 test schedule + sowing for regrowth):
+   test seeds across 8 years: 1100
+   regrowth 30 plants at 85% germination: sow 36 seeds; accession total 1636 incl. 500 reserve (ch02 rule 400 test + 500)
+   regrowth 60 plants at 85% germination: sow 71 seeds; accession total 1671 incl. 500 reserve (ch02 rule 400 test + 500)
+== 5. Losing every copy: P(all k sites lost in Y years), annual loss chance p per site, independent
+  p=0.005 (20 y): k=1: 9.5390%  k=2: 0.9099%  k=3: 0.0868%
+  p=0.020 (20 y): k=1: 33.2392%  k=2: 11.0484%  k=3: 3.6724%
+  p=0.050 (20 y): k=1: 64.1514%  k=2: 41.1540%  k=3: 26.4009%
+  with a common cause (same fire, same keeper error) of chance c per year hitting all sites, p=0.02, k=2:
+   c=0.0: annual loss of all 0.0400%, 20 y 0.80%
+   c=0.002: annual loss of all 0.2399%, 20 y 4.69%
+   c=0.01: annual loss of all 1.0396%, 20 y 18.86%
+== 6. Key holders: n holders, k needed. u = chance a holder is unavailable on the day, d = chance a holder acts against rule
+  n=1, k=1: access when needed 90.000%; k defect together 2.00000%
+  n=2, k=2: access when needed 81.000%; k defect together 0.04000%
+  n=3, k=2: access when needed 97.200%; k defect together 0.11840%
+  n=3, k=3: access when needed 72.900%; k defect together 0.00080%
+  n=5, k=3: access when needed 99.144%; k defect together 0.00776%
+  n=5, k=2: access when needed 99.954%; k defect together 0.38424%
+== 7. Seed is not food: what the reserve would feed (C10 figures: 3,400 kcal/kg, 10% loss, 2,000 kcal/person/day)
+  50 people, one sowing (788 kg wheat): 24.1 days of food
+  50 people, two sowings (1575 kg wheat): 48.2 days of food
+  100 people, one sowing (788 kg wheat): 12.0 days of food
+  100 people, two sowings (1575 kg wheat): 24.1 days of food
+  300 people, one sowing (788 kg wheat): 4.0 days of food
+  300 people, two sowings (1575 kg wheat): 8.0 days of food
+  versus the next harvest the same seed produces at 6-fold: 4725 kg ( 72 days for 100 people )
+== 8. Store room sizing (ASSUMPTION bulk density wheat 770 kg/m3, peas 780, pail 20 L, jar 1 L)
+  wheat: 3150 kg (2 sowings x 2 sites) = 4.09 m3 -> 241 20-L pails at 85% fill
+  pea: 1800 kg (2 sowings x 2 sites) = 2.31 m3 -> 136 20-L pails at 85% fill
+  floor area for 241 pails, 2 high on 2 shelf tiers (4 per footprint cell of 0.33 x 0.33 m): 6.6 m2 of shelf footprint; x2 for aisles = 13.1 m2
+  small-lot jars: 300 accessions x 3 jars (working, reserve, other site) x 0.5 L each = 450.0 L -> 900 jars; 1 jar per 10x10 cm, 4 tiers = 2.25 m2 footprint
+== 9. Drying and desiccant for a bank-scale lot: water to remove, 100 kg wheat 14% -> 10%
+  final 95.6 kg, remove 4.44 kg water
+== 10. Register: audits. 300 accessions, 5 minutes each per inspection =  25.0 hours

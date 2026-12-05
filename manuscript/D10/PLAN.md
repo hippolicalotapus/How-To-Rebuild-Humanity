@@ -35,8 +35,8 @@ Baseline sources are central Alberta (53 N, altitude about 600 to 900 m, about 9
 | 2 | ch02-mass-weighing-and-density.md | Mass, weighing and density | Equal-arm balance, weights from water, air buoyancy, density by weighing, steelyard, weighing log. | D (all). Cite D05, D01, D02. | DONE |
 | 3 | ch03-temperature-and-heat-measurement.md | Temperature and heat measurement | Thermometers, fixed points with altitude correction, calorimetry. | D §17, §18. Cite A07 ch 7. | DONE |
 | 4 | ch04-length-volume-and-time-standards.md | Length, volume and time standards | Reference rods, gauge blocks, volumetric glass and vessels, pendulum and water clocks. | Cite A07 ch 4, D05. | DONE |
-| 5 | ch05-uncertainty-calibration-and-the-laboratory-notebook.md | Uncertainty, calibration and the laboratory notebook | Error budgets, calibration chains, repeat tests, notebook rules and record custody. | A07 ch 1, D (weighing log). | TODO |
-| 6 | ch06-glass-lenses-and-optics.md | Glass, lenses and optics | Lens and mirror arithmetic, lens grinding and polishing, magnifiers, telescopes. | Cite A04, D02. | TODO |
+| 5 | ch05-uncertainty-calibration-and-the-laboratory-notebook.md | Uncertainty, calibration and the laboratory notebook | Error budgets, calibration chains, repeat tests, notebook rules and record custody. | A07 ch 1, D (weighing log). | DONE |
+| 6 | ch06-glass-lenses-and-optics.md | Glass, lenses and optics | Lens and mirror arithmetic, lens grinding and polishing, magnifiers, telescopes. | Cite A04, D02. | DONE |
 | 7 | ch07-microscopy.md | Microscopy | Simple and compound microscopes, lighting, slide preparation, measurement in the field of view, care. | Cite A03 ch 1, A07 ch 9 (germ theory). | TODO |
 | 8 | ch08-bench-chemical-analysis.md | Bench chemical analysis | Indicators, pH, titration, flame tests, density tests, solubility, assay by weighing. | B v04-c06, v07-c03. Cite D02, D01. | TODO |
 | 9 | ch09-spectroscopy-photography-and-recording.md | Spectroscopy, photography and recording | Prism spectra, flame spectra, photographic recording, records of results. | Cite D02, D08. | TODO |

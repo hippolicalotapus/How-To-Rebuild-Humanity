@@ -1,0 +1,116 @@
+A. Energy budget (v05-c03 section 2.3) re-derived
+  lights 96 + radio 10 + phone 20 + fan 60 + pump 100 = 286 Wh/day
+  battery for 300 Wh, 2 days, 50% depth: 1200 Wh = 100 Ah at 12 V; +25% cold: 125 Ah
+  panel June 6 h: 77 W
+  panel December 1.3 h: 355 W
+  light winter budget 100 Wh in December: 118 W
+B. Light: lux, lumens, watts
+  E = I / d^2 (point source, surface facing it)
+  800 lm lamp (isotropic): I 64 cd; at 1.0 m straight below E = 64 lux
+  800 lm lamp (isotropic): I 64 cd; at 1.5 m straight below E = 28 lux
+  800 lm lamp (isotropic): I 64 cd; at 2.0 m straight below E = 16 lux
+  circulation: 50 lux over 12 m2, utilisation 0.4: 1500 lm
+  care space general: 150 lux over 12 m2, utilisation 0.4: 4500 lm
+  reading: 300 lux over 4 m2, utilisation 0.4: 3000 lm
+  fine work: 750 lux over 2 m2, utilisation 0.4: 3750 lm
+  filament 12 lm/W: 300 lm needs 25.0 W
+  filament 12 lm/W: 800 lm needs 66.7 W
+  filament 12 lm/W: 1500 lm needs 125.0 W
+  LED salvaged 80 lm/W: 300 lm needs 3.8 W
+  LED salvaged 80 lm/W: 800 lm needs 10.0 W
+  LED salvaged 80 lm/W: 1500 lm needs 18.8 W
+  hours check: 5 W LED x 4 h = 20 Wh; 40 W filament x 4 h = 160 Wh
+C. LED current limiting resistor
+  Vs 12.0 V, 3 LED x 3.0 V, 20 mA: R 150 ohm, P 60 mW
+  Vs 14.4 V, 3 LED x 3.0 V, 20 mA: R 270 ohm, P 108 mW
+  Vs 14.4 V, 3 LED x 3.2 V, 20 mA: R 240 ohm, P 96 mW
+  Vs 12.0 V, 1 LED x 3.0 V, 20 mA: R 450 ohm, P 180 mW
+  Vs 5.0 V, 1 LED x 3.0 V, 10 mA: R 200 ohm, P 20 mW
+  the same string with the 150 ohm resistor chosen for 12 V, when the supply rises to 14.4 V (charging):
+   Vf 3.0 V each: I = 36 mA (chosen for 20 mA at 12 V)
+   Vf 2.8 V each: I = 40 mA (chosen for 20 mA at 12 V)
+  without any resistor: a 3 V LED on 12 V is a short; the current is set by the supply
+D. Filament lamp
+  60 W 120 V: hot R 240.00 ohm, I 0.50 A; cold R about 24.00 ohm (ratio 10 UNVERIFIED), switch-on peak about 5.0 A
+  100 W 120 V: hot R 144.00 ohm, I 0.83 A; cold R about 14.40 ohm (ratio 10 UNVERIFIED), switch-on peak about 8.3 A
+  55 W 12 V: hot R 2.62 ohm, I 4.58 A; cold R about 0.26 ohm (ratio 10 UNVERIFIED), switch-on peak about 45.8 A
+  25 W 12 V: hot R 5.76 ohm, I 2.08 A; cold R about 0.58 ohm (ratio 10 UNVERIFIED), switch-on peak about 20.8 A
+  voltage derating: life rises steeply when the lamp is run below rated voltage
+  60 W lamp at 90% voltage: power about (0.9)^2 =  48.6 W (resistance held)
+E. Resistance heater element from Nichrome
+  d 0.2 mm: area 0.0314 mm2, 35.01 ohm/m, mass per m 0.26 g (density 8400 UNVERIFIED)
+  d 0.3 mm: area 0.0707 mm2, 15.56 ohm/m, mass per m 0.59 g (density 8400 UNVERIFIED)
+  d 0.5 mm: area 0.1963 mm2, 5.60 ohm/m, mass per m 1.65 g (density 8400 UNVERIFIED)
+  d 0.8 mm: area 0.5027 mm2, 2.19 ohm/m, mass per m 4.22 g (density 8400 UNVERIFIED)
+  1000 W at 120 V: R 14.400 ohm, I 8.3 A; wire 0.5 mm needs 2.57 m; surface 40 cm2 -> loading 24.8 W/cm2
+     wound on a 12 mm former: 65 turns; close-wound length 33 mm; spread to about 82 mm for 2.5x pitch
+  500 W at 120 V: R 28.800 ohm, I 4.2 A; wire 0.4 mm needs 3.29 m; surface 41 cm2 -> loading 12.1 W/cm2
+     wound on a 12 mm former: 84 turns; close-wound length 34 mm; spread to about 84 mm for 2.5x pitch
+  300 W at 12 V: R 0.480 ohm, I 25.0 A; wire 1.0 mm needs 0.34 m; surface 11 cm2 -> loading 27.9 W/cm2
+     wound on a 12 mm former: 8 turns; close-wound length 8 mm; spread to about 21 mm for 2.5x pitch
+  150 W at 12 V: R 0.960 ohm, I 12.5 A; wire 0.8 mm needs 0.44 m; surface 11 cm2 -> loading 13.6 W/cm2
+     wound on a 12 mm former: 11 turns; close-wound length 9 mm; spread to about 22 mm for 2.5x pitch
+  Heating water: Q = m c dT, c = 4186 J/(kg K) (from memory)
+   10 kg, +40 K: 0.47 kWh (465 Wh); at 1000 W, no losses: 0.5 h
+   100 kg, +40 K: 4.65 kWh (4651 Wh); at 1000 W, no losses: 4.7 h
+   100 kg, +40 K: 4.65 kWh (4651 Wh); at 300 W, no losses: 15.5 h
+  against a solar budget of 300 Wh/day: 100 kg heated 40 K needs 4651 Wh, i.e. 15.5 days of the whole budget
+  thermostat band: 70 C set, 5 K hysteresis; bimetal contact rating derates on d.c.
+F. Battery charging station
+  12 V 100 Ah, 50% used: to return 50 Ah need about 59 Ah at 0.85 coulombic efficiency (UNVERIFIED); at 10 A (C/10): 5.9 h; absorbed at 14.4 V: 847 Wh
+  12 V 60 Ah, 80% used: to return 48 Ah need about 56 Ah at 0.85 coulombic efficiency (UNVERIFIED); at 6 A (C/10): 9.4 h; absorbed at 14.4 V: 813 Wh
+  simple charger from a transformer, bridge, series limiter:
+   15.0 V rms: peak 21.2 V, d.c. open circuit 19.8 V (no filter capacitor: mean about 12.1 V)
+   18.0 V rms: peak 25.5 V, d.c. open circuit 24.1 V (no filter capacitor: mean about 14.8 V)
+   18.0 V rms into a 12.6 V battery at 5 A: series R about 0.44 ohm, dissipating 11.0 W (mean-voltage estimate; real current is peaky)
+   18.0 V rms into a 12.6 V battery at 10 A: series R about 0.22 ohm, dissipating 22.0 W (mean-voltage estimate; real current is peaky)
+  the transformer must be rated: VA = Vrms x I x about 1.8 for capacitor-input; for resistor-limited, no capacitor, about 1.2 (UNVERIFIED)
+  transformer 18 V, 5 A d.c.:  108 VA
+  gassing: 1 A for 1 h of overcharge current:
+   H2 0.448 L per A h, O2 0.224 L per A h at 24.0 L/mol
+  a 10 A charge with 5% of the current going to gassing for 4 h:
+   H2 0.90 L
+G. Electrolysis and plating (Faraday): m = M I t / (z F)
+  copper (Cu2+): 1.186 g per A h at 100% efficiency; 0.132 cm3 per A h
+  zinc: 1.220 g per A h at 100% efficiency; 0.171 cm3 per A h
+  nickel: 1.095 g per A h at 100% efficiency; 0.123 cm3 per A h
+  silver: 4.025 g per A h at 100% efficiency; 0.384 cm3 per A h
+  plate 10 um of copper on 100 cm2 (0.01 mm):
+   volume 0.10 cm3, mass 0.90 g
+   at 10 mA/cm2 (1.0 A), efficiency 0.9: 0.84 h
+   at 20 mA/cm2 (2.0 A), efficiency 0.9: 0.42 h
+   at 20 mA/cm2 (2.0 A), efficiency 0.6: 0.63 h
+  gas from water electrolysis:
+   1 A: H2 0.45 L/h, O2 0.22 L/h, total 0.67 L/h
+   5 A: H2 2.24 L/h, O2 1.12 L/h, total 3.36 L/h
+   10 A: H2 4.48 L/h, O2 2.24 L/h, total 6.72 L/h
+   20 A: H2 8.95 L/h, O2 4.48 L/h, total 13.43 L/h
+  hydrogen lower flammable limit about 4 % by volume in air (UNVERIFIED); keep below 1 %
+   10 A in a closed volume of 50 L: after 1 h H2 is 8.95 % of that volume
+   10 A in a closed volume of 500 L: after 1 h H2 is 0.90 % of that volume
+   10 A in a closed volume of 5000 L: after 1 h H2 is 0.09 % of that volume
+   2 A in a closed volume of 50 L: after 1 h H2 is 1.79 % of that volume
+   air changes needed to hold 10 A under 1 % H2 (ventilation flow): 448 L/h
+  chlorine hazard: a chloride electrolyte at the anode can give Cl2, same volume per A h: 0.448 L (mole of Cl2 per 2 F)
+  cell voltage: copper plating bath 0.5 to 3 V; water splitting needs at least 1.23 V (from memory)
+  a 12 V battery across a plating bath needs a series resistor: 2 A at 3 V bath: R = 4.8 ohm, 19.0 W
+H. Welding supply (electrical side only)
+  arc voltage V = 20 + 0.04 I (common stick formula, UNVERIFIED)
+  60 A: arc 22.4 V, 1344 W at the arc; input at 70% efficiency: 1920 W
+     supply 240 V, pf 0.6: input current 13 A
+     supply 120 V, pf 0.6: input current 27 A
+  100 A: arc 24.0 V, 2400 W at the arc; input at 70% efficiency: 3429 W
+     supply 240 V, pf 0.6: input current 24 A
+     supply 120 V, pf 0.6: input current 48 A
+  150 A: arc 26.0 V, 3900 W at the arc; input at 70% efficiency: 5571 W
+     supply 240 V, pf 0.6: input current 39 A
+     supply 120 V, pf 0.6: input current 77 A
+  duty cycle: I_eff = I_use x sqrt(duty); rated 150 A at 20% duty -> equivalent continuous 67 A
+  at 60% duty, same heating allows: 87 A
+  cable drop, copper 25 mm2 (about 4 AWG), welding loop of 2 x 10 m:
+   100 A: R loop 13.8 mohm, drop 1.38 V, loss 138 W
+   150 A: R loop 13.8 mohm, drop 2.07 V, loss 310 W
+  generator for a 150 A arc: input 5571 W; start-up and duty margin 1.25 -> 6964 W (UNVERIFIED)
+  glass shade: arc eye damage is from UV and infrared; shade number to be taken from the glass maker's chart
+  grounding: the work lead is a current-carrying return, not the safety earth
+  arc voltage 20 V or more (formula above) is why a 12 V battery alone does not run a stick arc; a bank of 24 V or more is another matter and is not recommended here

@@ -1,0 +1,88 @@
+== A. Wavelength and dipole length: lambda = 299.8/f ; half-wave dipole ~ 0.95*lambda/2 = 142.2/f (library rule 143/f)
+   1.8 MHz: lambda  166.55 m, half-wave dipole  79.44 m (arms 39.72 m), quarter-wave vertical 39.72 m
+   3.5 MHz: lambda   85.65 m, half-wave dipole  40.86 m (arms 20.43 m), quarter-wave vertical 20.43 m
+   7.0 MHz: lambda   42.83 m, half-wave dipole  20.43 m (arms 10.21 m), quarter-wave vertical 10.21 m
+  14.0 MHz: lambda   21.41 m, half-wave dipole  10.21 m (arms  5.11 m), quarter-wave vertical  5.11 m
+  28.0 MHz: lambda   10.71 m, half-wave dipole   5.11 m (arms  2.55 m), quarter-wave vertical  2.55 m
+  50.0 MHz: lambda    6.00 m, half-wave dipole   2.86 m (arms  1.43 m), quarter-wave vertical  1.43 m
+ 146.0 MHz: lambda    2.05 m, half-wave dipole   0.98 m (arms  0.49 m), quarter-wave vertical  0.49 m
+== B. Tuned circuit f = 159.15/sqrt(L_uH*C_pF) MHz (library handy form)
+L 240 uH, C 365 pF: 0.538 MHz
+L 240 uH, C 20 pF: 2.297 MHz
+L 160 uH, C 365 pF: 0.659 MHz
+L 160 uH, C 120 pF: 1.149 MHz
+L 8 uH, C 100 pF: 5.627 MHz
+L 2.0 uH, C 50 pF: 15.915 MHz
+capacitance needed for 7.0 MHz with L = 4 uH: 129.2 pF
+== C. Radio horizon (4/3 earth): d_km = 4.12*(sqrt(h1)+sqrt(h2)), h in m; optical d=3.57*(...)
+heights   2 m and   2 m: radio  11.7 km, optical  10.1 km
+heights  10 m and   2 m: radio  18.9 km, optical  16.3 km
+heights  10 m and  10 m: radio  26.1 km, optical  22.6 km
+heights  15 m and  15 m: radio  31.9 km, optical  27.7 km
+heights  30 m and  30 m: radio  45.1 km, optical  39.1 km
+heights  30 m and  10 m: radio  35.6 km, optical  30.8 km
+heights  60 m and  60 m: radio  63.8 km, optical  55.3 km
+== D. Free-space path loss FSPL(dB)=32.44+20log10(f_MHz)+20log10(d_km)
+7 MHz, 100 km:   89.3 dB
+7 MHz, 500 km:  103.3 dB
+146 MHz, 10 km:   95.7 dB
+146 MHz, 30 km:  105.3 dB
+146 MHz, 60 km:  111.3 dB
+27 MHz, 10 km:   81.1 dB
+27 MHz, 30 km:   90.6 dB
+note: FSPL is a floor, not a prediction: ground, trees, hills and ionosphere change it by tens of dB.
+== E. Link margin example: 5 W (37 dBm) into a dipole, -120 dBm receiver floor ASSUMED, not measured
+  0.5 W (27.0 dBm), 146 MHz, 30 km: free-space received  -78.3 dBm; margin over -120 dBm assumed floor   41.7 dB
+  0.5 W (27.0 dBm), 7 MHz, 100 km: free-space received  -62.4 dBm; margin over -120 dBm assumed floor   57.6 dB
+  5.0 W (37.0 dBm), 146 MHz, 30 km: free-space received  -68.3 dBm; margin over -120 dBm assumed floor   51.7 dB
+  5.0 W (37.0 dBm), 7 MHz, 100 km: free-space received  -52.4 dBm; margin over -120 dBm assumed floor   67.6 dB
+ 50.0 W (47.0 dBm), 146 MHz, 30 km: free-space received  -58.3 dBm; margin over -120 dBm assumed floor   61.7 dB
+ 50.0 W (47.0 dBm), 7 MHz, 100 km: free-space received  -42.4 dBm; margin over -120 dBm assumed floor   77.6 dB
+a 10x power change is 10 dB; a 2x change is 3 dB: from 5 W to 50 W buys only 10 dB.
+== F. Mast and fall zone: guy radius, guy tension geometry, fall-zone clearance 1.5 x height (library)
+mast  6 m: fall zone radius (1x) 6 m; library clearance to power lines 1.5x = 9 m; guy anchors at 0.7h = 4.2 m from base; guy length at 2/3 height 5.8 m
+mast 10 m: fall zone radius (1x) 10 m; library clearance to power lines 1.5x = 15 m; guy anchors at 0.7h = 7.0 m from base; guy length at 2/3 height 9.7 m
+mast 15 m: fall zone radius (1x) 15 m; library clearance to power lines 1.5x = 22 m; guy anchors at 0.7h = 10.5 m from base; guy length at 2/3 height 14.5 m
+mast 20 m: fall zone radius (1x) 20 m; library clearance to power lines 1.5x = 30 m; guy anchors at 0.7h = 14.0 m from base; guy length at 2/3 height 19.3 m
+Guy tension: horizontal wind load F on a mast, guy at angle theta from horizontal: T = F/cos(theta) per guy taking the load; vertical thrust adds T sin(theta).
+10 m mast, wind load 200 N, one guy taking all: T = 276 N (28 kgf), vertical pull 190 N
+10 m mast, wind load 500 N, one guy taking all: T = 690 N (70 kgf), vertical pull 476 N
+10 m mast, wind load 1000 N, one guy taking all: T = 1381 N (141 kgf), vertical pull 952 N
+wind load F = 0.5*rho*v^2*Cd*A: rho 1.2; v 25 m/s; Cd 1.2 (cylinder-ish, assumed); A = 0.05 m2 of mast+wire per metre x 10 m = 0.5 m2: 225 N [UNVERIFIED]
+== G. Power budget for a field station: RX 1 W, TX key-down 15 W at 12 V; duty cycle on a schedule
+two 15 min schedules a day, 1 h RX each, 10 min TX total:   4.5 Wh/day =  0.38 Ah/day at 12 V
+four schedules, 4 h RX, 30 min TX:  11.5 Wh/day =  0.96 Ah/day at 12 V
+continuous watch 24 h RX, 1 h TX:  39.0 Wh/day =  3.25 Ah/day at 12 V
+Receiver idle load 1 W for 24 h = 24 Wh = 2 Ah at 12 V
+== H. Battery sizing: autonomy days, depth of discharge, cold derating
+11.5 Wh/day, 3 days autonomy, DoD 0.5, capacity factor 1.0 (20 C):   5.8 Ah at 12 V
+11.5 Wh/day, 3 days autonomy, DoD 0.5, capacity factor 0.7 (-20 C (0.7 assumed)):   8.2 Ah at 12 V
+11.5 Wh/day, 5 days autonomy, DoD 0.5, capacity factor 1.0 (20 C):   9.6 Ah at 12 V
+11.5 Wh/day, 5 days autonomy, DoD 0.5, capacity factor 0.7 (-20 C (0.7 assumed)):  13.7 Ah at 12 V
+11.5 Wh/day, 7 days autonomy, DoD 0.5, capacity factor 1.0 (20 C):  13.4 Ah at 12 V
+11.5 Wh/day, 7 days autonomy, DoD 0.5, capacity factor 0.7 (-20 C (0.7 assumed)):  19.2 Ah at 12 V
+== I. Solar panel sizing: panel W = daily Wh /(peak-sun-hours * 0.7 system factor); central Alberta winter insolation assumed 1.0 h, summer 5.5 h [UNVERIFIED]
+Dec: 1.0 peak sun hours: panel for 11.5 Wh/day =  16.4 W
+Mar/Oct: 2.5 peak sun hours: panel for 11.5 Wh/day =   6.6 W
+Jun: 5.5 peak sun hours: panel for 11.5 Wh/day =   3.0 W
+Hand cranking at 20-50 W (library), for the daily budget of 11.5 Wh, minutes of cranking: [34, 20, 14] min at 20,35,50 W
+== J. Duty and TX heat: CW key-down duty about 40-50%: average TX power for a 15 W key-down rig keyed 45% over 10 minutes = 6.8 W; amplifier efficiency 50% assumed -> input 30.0 W
+input DC power for 5 W RF out at 50% efficiency: 10 W; at 12 V that is 0.83 A; at 13.8 V 0.72 A
+== K. Coax and feedline loss: example assumed 0.1 dB per 10 m at HF, 1 dB per 10 m at 146 MHz for thin coax [UNVERIFIED]; 30 m of thin coax at 146 MHz = 3.0 dB, i.e. half the power lost
+== L. SWR and reflected power: SWR 1.5 -> reflection coefficient (SWR-1)/(SWR+1)
+SWR 1.0: reflected power   0.0%, mismatch loss -0.00 dB
+SWR 1.5: reflected power   4.0%, mismatch loss 0.18 dB
+SWR 2.0: reflected power  11.1%, mismatch loss 0.51 dB
+SWR 3.0: reflected power  25.0%, mismatch loss 1.25 dB
+SWR 5.0: reflected power  44.4%, mismatch loss 2.55 dB
+== M. Frequency use: Morse CW occupied bandwidth about 1.5-3 x keying rate? bandwidth ~ 2.4 x WPM Hz (rule of thumb [UNVERIFIED]):
+5 WPM: about 12 Hz; a 500 Hz filter fits ~20.8 stations at 2x spacing
+12 WPM: about 29 Hz; a 500 Hz filter fits ~8.7 stations at 2x spacing
+20 WPM: about 48 Hz; a 500 Hz filter fits ~5.2 stations at 2x spacing
+30 WPM: about 72 Hz; a 500 Hz filter fits ~3.5 stations at 2x spacing
+== N. Schedule table: station hours for 3 nets; time-of-day propagation not computed (no model). Local-night, local-noon assumptions flagged in the chapter.
+== O. Power line clearance: antenna wire swing and fall radius
+mast 10 m: a mast that falls reaches 10 m; stay at least 15 m from any power line (library 1.5 x); a long wire antenna that falls adds its own length
+mast 15 m: a mast that falls reaches 15 m; stay at least 22 m from any power line (library 1.5 x); a long wire antenna that falls adds its own length
+mast 20 m: a mast that falls reaches 20 m; stay at least 30 m from any power line (library 1.5 x); a long wire antenna that falls adds its own length
+== P. Lightning distance: flash-to-bang seconds x 0.34 km: [(5, 1.7), (10, 3.4), (30, 10.2), (60, 20.4)]

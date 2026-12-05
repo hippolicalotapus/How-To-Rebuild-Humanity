@@ -1,0 +1,118 @@
+A. Resistor colour code and E12
+   ('brown', 'black', 'red') = 1000 ohm
+   ('yellow', 'violet', 'orange') = 47000 ohm
+   ('red', 'red', 'brown') = 220 ohm
+   ('green', 'blue', 'yellow') = 560000 ohm
+  E12 steps ratio:  [1.2, 1.25, 1.2, 1.222, 1.227, 1.222, 1.182, 1.205, 1.191, 1.214, 1.206] (ideal 10^(1/12) = 1.212)
+  target 330: nearest E12 330
+  target 1800: nearest E12 1800
+  target 4000: nearest E12 3900
+  target 6200: nearest E12 5600
+  target 100000: nearest E12 100000
+  series/parallel to make 5.0 kohm from E12: 4.7k + 330 ohm series = 5030 ohm; 10k // 10k = 5000.0
+  parallel of 6.8k and 22k: 5194
+  tolerance bands: gold 5 %, silver 10 %, none 20 %
+B. Resistor power
+  12 V across 150 ohm: 0.960 W, 80.0 mA
+  12 V across 1000 ohm: 0.144 W, 12.0 mA
+  14.4 V across 4.8 ohm: 43.200 W, 3000.0 mA
+  120 V across 14400 ohm: 1.000 W, 8.3 mA
+  rule: choose a rating of at least 2 x the computed dissipation (UNVERIFIED planning rule)
+C. Three-digit capacitor codes
+  104 = 100000 pF = 100 nF = 0.1 uF
+  103 = 10000 pF = 10 nF = 0.01 uF
+  473 = 47000 pF = 47 nF = 0.047 uF
+  221 = 220 pF = 0.22 nF = 0.00022 uF
+  102 = 1000 pF = 1 nF = 0.001 uF
+  224 = 220000 pF = 220 nF = 0.22 uF
+D. Capacitors from raw materials: C = e0 er A / d
+  air 100 pF, 1 mm: overlap area 112.9 cm2
+  air 365 pF, 1 mm: overlap area 412.2 cm2
+  waxed paper 1 nF, 0.05 mm, er 2.5: overlap area 22.6 cm2
+  waxed paper 10 nF, 0.05 mm: overlap area 225.9 cm2
+  glass 1 nF, 2 mm, er 6: overlap area 376.5 cm2
+  100 pF air with 6 plates (5 gaps): 22.6 cm2 overlap per gap
+  breakdown: air about 3 kV/mm (from memory); a 1 mm gap flashes over near 3 kV - far above radio use
+  a 1 nF waxed-paper capacitor, foil strips 5 cm wide: length of overlap 4.5 cm
+E. Nichrome resistor wire
+  d 0.2 mm: 35.0 ohm per m; for 100 ohm need 2.86 m; for 1 kohm 28.6 m
+  d 0.3 mm: 15.6 ohm per m; for 100 ohm need 6.43 m; for 1 kohm 64.3 m
+  copper 0.2 mm wire, ohm per m: 0.549
+F. Resistor-capacitor time constants and the capacitor tester
+  R 10000 ohm, C 100 uF: tau 1 s; five tau 5 s
+  R 10000 ohm, C 1000 uF: tau 10 s; five tau 50 s
+  R 100000 ohm, C 100 uF: tau 10 s; five tau 50 s
+  R 1000 ohm, C 4700 uF: tau 4.7 s; five tau 23.5 s
+  capacitor tester: C = t / R; time to reach 63 % of a 9 V source = 5.7 V
+   t = 1.0 s with R = 10 kohm gives C = 100.0 uF
+  energy stored E = C V^2 / 2:
+   1000 uF at 35 V: 0.61 J
+   4700 uF at 25 V: 1.47 J
+   100 uF at 400 V: 8.00 J
+   100 uF at 230 V: 2.65 J
+   1 uF at 2000 V: 2.00 J
+G. Reforming an electrolytic capacitor
+  rated 16 V: start at 25 % = 4 V through 10 kohm; steps [4.0, 8.0, 12.0, 16.0] V
+  rated 25 V: start at 25 % = 6.25 V through 10 kohm; steps [6.2, 12.5, 18.8, 25.0] V
+  rated 63 V: start at 25 % = 15.75 V through 10 kohm; steps [15.8, 31.5, 47.2, 63.0] V
+  rated 350 V: start at 25 % = 87.5 V through 10 kohm; steps [87.5, 175.0, 262.5, 350.0] V
+  leakage = V across resistor / 10 kohm; 0.1 mA means 1.0 V across the resistor
+  a 100 uF cap leaking 1 mA at 25 V is dissipating 25.0 mW
+H. Inductor by the Wheeler formula (inches, uH): L = r^2 n^2 / (9 r + 10 l)
+  r 1.0 in, l 2.0 in, n 50: L 86.2 uH
+  r 0.5 in, l 1.0 in, n 40: L 27.6 uH
+  r 1.0 in, l 1.5 in, n 100: L 416.7 uH
+  resonance f(MHz) = 159.15 / sqrt(L(uH) C(pF))
+   L 86.2 uH, C 100 pF: f = 1.714 MHz
+   L 86.2 uH, C 365 pF: f = 0.897 MHz
+   L 250 uH, C 100 pF: f = 1.007 MHz
+  exact: f = 1/(2 pi sqrt(LC)) for 86.2 uH, 100 pF: 1.714 MHz
+I. Relay coil, contact and kick-back
+  coil 12 V 50 ohm: 240 mA, 2.88 W
+  coil 12 V 200 ohm: 60 mA, 0.72 W
+  coil 12 V 400 ohm: 30 mA, 0.36 W
+  coil 24 V 400 ohm: 60 mA, 1.44 W
+  a coil of L = 0.5 H carrying 60 mA stores 0.9 mJ
+  opening the coil with no diode: voltage is set by the arc; the diode clamps to about 0.7 V above the supply
+  diode in parallel with a relay coil, reverse-biased in normal use: the flyback current equals the coil current at opening: 60 mA for the 12 V 200 ohm coil
+  contacts derating on d.c. inductive loads to half the a.c. resistive rating (UNVERIFIED rule)
+J. Rectifier and smoothing
+  12.0 V rms: peak 17.0 V, bridge d.c. peak 15.6 V, capacitor voltage rating at 1.5 x: 23 V (next standard value up)
+  15.0 V rms: peak 21.2 V, bridge d.c. peak 19.8 V, capacitor voltage rating at 1.5 x: 30 V (next standard value up)
+  18.0 V rms: peak 25.5 V, bridge d.c. peak 24.1 V, capacitor voltage rating at 1.5 x: 36 V (next standard value up)
+  24.0 V rms: peak 33.9 V, bridge d.c. peak 32.5 V, capacitor voltage rating at 1.5 x: 49 V (next standard value up)
+  full-wave ripple, peak to peak: dV = I / (2 f C)
+   I 1.0 A, C 4700 uF, 60 Hz: ripple 1.77 V p-p
+   I 1.0 A, C 10000 uF, 60 Hz: ripple 0.83 V p-p
+   I 2.0 A, C 4700 uF, 60 Hz: ripple 3.55 V p-p
+   I 0.5 A, C 2200 uF, 60 Hz: ripple 1.89 V p-p
+  capacitor needed for 1 V ripple at 1 A, 60 Hz: 8333 uF; at 50 Hz: 10000 uF
+  half-wave: dV = I / (f C); with 1 A, 4700 uF: 3.55 V p-p
+  bridge loss: two diodes in the path, 1.4 V x I:
+   1 A: 1.4 W; diode rating at least 2 x I = 2 A, reverse rating at least 2 x peak (UNVERIFIED rules)
+   3 A: 4.2 W; diode rating at least 2 x I = 6 A, reverse rating at least 2 x peak (UNVERIFIED rules)
+   10 A: 14.0 W; diode rating at least 2 x I = 20 A, reverse rating at least 2 x peak (UNVERIFIED rules)
+  secondary rms current for capacitor-input smoothing about 1.8 x I_dc (UNVERIFIED): for 1 A d.c. 1.8 A; VA for 15 V secondary: 27.0
+  bleeder across the output cap: R = 10 kohm on 4700 uF gives tau = 47.0 s; five tau = 235.0 s; at 20 V it dissipates 40 mW
+  bench supply regulation by a series rheostat (heat in the rheostat = (Vin - Vout) I):
+   19.8 V in, 12.0 V out, 1.0 A: 7.8 W in the rheostat; the output also sags when the load changes
+   19.8 V in, 5.0 V out, 1.0 A: 14.8 W in the rheostat; the output also sags when the load changes
+   19.8 V in, 5.0 V out, 0.2 A: 3.0 W in the rheostat; the output also sags when the load changes
+  copper-oxide rectifier: about 6 V a.c. per element (library figure, flagged [?])
+   6 V a.c.: 1 elements in series; at 100 mA per cm2 (library flag), 1 A needs 10 cm2 per element
+   12 V a.c.: 2 elements in series; at 100 mA per cm2 (library flag), 1 A needs 10 cm2 per element
+   18 V a.c.: 3 elements in series; at 100 mA per cm2 (library flag), 1 A needs 10 cm2 per element
+K. Soldering and desoldering
+  tin-lead 60/40 melts about 183-190 C (UNVERIFIED); iron tip 350-400 C (library); lead-free melts about 217-227 C (UNVERIFIED)
+  heat soak: more than 3 to 5 s on a diode or ceramic capacitor risks damage (library)
+  joint resistance check: 0.01 ohm at 20 A =  4.0 W (ch 2 calc L)
+  iron power: a 25-40 W iron on a 6 mm brass terminal can stall; a larger work needs 60 W+ (UNVERIFIED)
+L. Board and point-to-point wiring
+  track 1.0 mm wide, 35 um copper: 493 mohm per m = 4.9 mohm per cm; at 1 A, 5 cm: drop 24.6 mV, loss 24.6 mW
+  track 2.5 mm wide, 35 um copper: 197 mohm per m = 2.0 mohm per cm; at 1 A, 5 cm: drop 9.9 mV, loss 9.9 mW
+  track 0.5 mm wide, 35 um copper: 985 mohm per m = 9.9 mohm per cm; at 1 A, 5 cm: drop 49.3 mV, loss 49.3 mW
+  hook-up wire 0.5 mm2 (AWG 20) at 1 A, 0.3 m run (go and return 0.6 m): 20.7 mohm, drop 20.7 mV
+  layout spacing for mains-voltage points on a board: not designed here; ch 2
+M. Storage: desiccant and condensation
+  moving a cold unit at -30 C into a 20 C room at 50 % humidity: dew point of that room air about 9 C (from memory, UNVERIFIED); any surface below that wets
+  a spare-parts can holding 2 kg of boards: put one desiccant bag per litre of can volume (UNVERIFIED planning rule)

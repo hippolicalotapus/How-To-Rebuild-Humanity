@@ -1,0 +1,113 @@
+== 1. Removal per hectare = yield x concentration (kg/ha); mid-values of Vol 2 Ch 6 5.9
+  wheat grain 1.5 t/ha: N 33.8  P 5.2  K 6.8
+  wheat grain 2.0 t/ha: N 45.0  P 7.0  K 9.0
+  wheat grain 3.0 t/ha: N 67.5  P 10.5  K 13.5
+  potatoes 15 t/ha: N 52.5  P 8.2  K 67.5
+  hay 3.0 t/ha: N 60.0  P 7.5  K 52.5
+  barley/oats grain (N ASSUMPTION) 2.2 t/ha: N 41.8  P 7.7  K 9.9
+  pea grain (N 36, P 2.8, K 10 ASSUMPTION) 1.5 t/ha: N 54.0  P 4.2  K 15.0
+  wheat N cross-check: protein/5.7 -> kg N/t: {11: 19.3, 13: 22.8, 14: 24.6}
+  pea N cross-check: protein/6.25 at 21-24 percent: 33.6 to 38.4 kg N/t
+  straw at ASSUMPTION 6 N, 1 P, 12 K per t, 2 t/ha leaving: 12 2 24
+== 2. Manure (Manitoba mean: total N 5.29, first-year available 1.90, P 1.02, K 5.22 kg/t)
+  first-year share by table: 35.9% ; by formula (0.25 organic + 0.75 ammonium; ammonium 0.77): 32.3%
+  Vol 2 Ch 6 dose 25 t/ha: total N 132, available 48, P 25.5, K 130
+  P-based rate to replace a 15 t/ha potato crop (P 8.25): 8.1 t/ha -> available N 15.4, K 42
+  N-based rate to supply 60 kg available N: 31.6 t/ha -> P applied 32.2 kg/ha = 3.9 potato crops of P
+  sample spread (2.7 to 8.5 kg N/t): a 25 t dose gives 68 to 211 kg total N
+  barrow arithmetic: 0.15 m3 x 500 kg/m3 (ASSUMPTION) =  75.0 kg; 25 t/ha = 333 barrows/ha; 3.3 per 100 m2
+  one cow's winter manure 4.5 t: N 23.8  P 4.6  K 23.5 kg
+== 3. Compost mixing and dose
+  straw 80 + bedded manure 25: 0.15 kg dry brown per kg dry green, check C:N 27.5
+  straw 80 + kitchen scraps 17: 0.94 kg dry brown per kg dry green, check C:N 27.5
+  straw 80 + poultry droppings 8: 3.71 kg dry brown per kg dry green, check C:N 27.5
+  leaves 60 + grass 20: 0.69 kg dry brown per kg dry green, check C:N 27.5
+  compost at 600 kg/m3 (ASSUMPTION), 1.5 kg P/t, 7.5 kg N/t (Vol 2 Ch 6 mid):
+   0.1 cm: 10 m3/ha, 6 t/ha, N 45, P 9 kg/ha
+   0.2 cm: 20 m3/ha, 12 t/ha, N 90, P 18 kg/ha
+   0.5 cm: 50 m3/ha, 30 t/ha, N 225, P 45 kg/ha
+   2 cm: 200 m3/ha, 120 t/ha, N 900, P 180 kg/ha
+   5 cm: 500 m3/ha, 300 t/ha, N 2250, P 450 kg/ha
+  replace 8 kg P/ha: 5.3 t compost = 8.9 m3 = 0.09 cm; 2 cm is 22x, 5 cm 56x
+  replace 20 kg P/ha: 13.3 t compost = 22.2 m3 = 0.22 cm; 2 cm is 9x, 5 cm 22x
+  per 100 m2 bed: 0.5 cm =  500.0 L = 300.0 kg; 2 cm = 2000.0 L
+== 4. Legume nitrogen
+  peas 1.5 t/ha at 3.4% N: removed 51, fixed 54.0, net +3
+  peas 1.5 t/ha at 3.6% N: removed 54, fixed 54.0, net +0
+  peas 1.5 t/ha at 3.8% N: removed 57, fixed 54.0, net -3
+  peas 2.0 t/ha at 3.4% N: removed 68, fixed 54.0, net -14
+  peas 2.0 t/ha at 3.6% N: removed 72, fixed 54.0, net -18
+  peas 2.0 t/ha at 3.8% N: removed 76, fixed 54.0, net -22
+  peas 2.418 t/ha at 3.4% N: removed 82, fixed 54.0, net -28
+  peas 2.418 t/ha at 3.6% N: removed 87, fixed 54.0, net -33
+  peas 2.418 t/ha at 3.8% N: removed 92, fixed 54.0, net -38
+  break-even seed yield at 3.6% N: 1500 kg/ha
+  ley or green manure plough-down 40/80/120 kg N/ha, ASSUMPTION; fixation falls if soil N above ~34 kg/ha (Saskatchewan note)
+== 5. Rotation balance, Plan B five fields of 1 ha (kg/ha of rotation per year)
+  A. 25 t/ha manure on potatoes, ley ploughed in (forage not accounted): N in 51.7 out 57.8 net -6.0 | P net -0.2 | K net +6.0 (straw returned; ASSUMPTION)
+       no loss term: N net +14.0
+       low ley N: N net -14.0
+       high ley N: N net +2.0
+  B. closed farm, ley cut for hay, 0.9 cow, 4.05 t manure: N in 35.1 out 69.8 net -34.6 | P net -6.0 | K net -26.4 (straw returned; ASSUMPTION)
+       no loss term: N net -14.6
+       low ley N: N net -42.6
+       high ley N: N net -26.6
+  C. no animals, ley ploughed in: N in 31.9 out 57.8 net -25.9 | P net -5.3 | K net -20.1 (straw returned; ASSUMPTION)
+       no loss term: N net -5.9
+       low ley N: N net -33.9
+       high ley N: N net -17.9
+  forage check: cow needs 3.34 t stored hay (A02 livestock chapter as cited in A02 soil draft); ley 3 t/ha on 1 ha -> 0.9 cow; five cows need 5.6 ha of hay
+   ley 2 t/ha carries 0.60 cow
+   ley 3 t/ha carries 0.90 cow
+   ley 4 t/ha carries 1.20 cow
+  N deficit closure for C: 25.9 kg N/ha x 5 ha = 130 kg/yr = 24.5 t manure at 5.29 kg/t
+== 6. How long can the soil cover a deficit?
+  bulk density 1.2, depth 0.15 m, N 0.30%: 5400 kg N/ha
+  bulk density 1.1, depth 0.15 m, N 0.20%: 3300 kg N/ha
+  bulk density 1.3, depth 0.15 m, N 0.40%: 7800 kg N/ha
+  deficit 10/yr: after 50 y 4900 kg left (91%); years to exhaust 540; to halve 270
+  deficit 30/yr: after 50 y 3900 kg left (72%); years to exhaust 180; to halve 90
+  deficit 40/yr: after 50 y 3400 kg left (63%); years to exhaust 135; to halve 68
+  deficit 80/yr: after 50 y 1400 kg left (26%); years to exhaust 68; to halve 34
+  mineralisation at 2%/yr: start 108.0 end after 30/yr x 50 y: 78.0
+  P pool ASSUMPTION 30-60 kg/ha at removal 6.8/yr: 4.4 to 8.8 years
+  P removal per ha-year under C: 5.3 -> years of a 30-60 kg pool: 5.7 11.3
+== 7. Bone phosphorus
+  hydroxyapatite P fraction 0.185
+   skeleton 10%, ash 25% of fresh, P 13%: ash 12.5 kg, P 1.62 kg
+   skeleton 10%, ash 25% of fresh, P 17%: ash 12.5 kg, P 2.12 kg
+   skeleton 10%, ash 35% of fresh, P 13%: ash 17.5 kg, P 2.27 kg
+   skeleton 10%, ash 35% of fresh, P 17%: ash 17.5 kg, P 2.98 kg
+   skeleton 14%, ash 25% of fresh, P 13%: ash 17.5 kg, P 2.27 kg
+   skeleton 14%, ash 25% of fresh, P 17%: ash 17.5 kg, P 2.98 kg
+   skeleton 14%, ash 35% of fresh, P 13%: ash 24.5 kg, P 3.19 kg
+   skeleton 14%, ash 35% of fresh, P 17%: ash 24.5 kg, P 4.17 kg
+  garden dose 25 to 50 g/m2 at 17% P: 4.25 8.5 g P/m2 = 42.5 85.0 kg P/ha per 3 y = 14.2 28.3 /yr
+  field dose 100-200 kg bone meal/ha per 3-5 y at 12% P: 2.4 to 8.0 kg P/ha/yr
+== 8. Liming (Vol 2 Ch 6 5.6: 200-300 g/m2 for pH 5-5.5, top 10-15 cm)
+  200 g/m2 = 2000 kg/ha = 0.20 kg/m2; bed of 100 m2: 20 kg; per 1 ha 2.0 t
+  300 g/m2 = 3000 kg/ha = 0.30 kg/m2; bed of 100 m2: 30 kg; per 1 ha 3.0 t
+  top 15 cm at 1.2 t/m3 = 1800.0 t/ha; 2.5 t lime/ha is 0.139% by mass
+  neutralising value relative to CaCO3 (stoichiometry, mass of oxide or hydroxide per mass of CaCO3 neutralised): {'CaO quicklime': 0.56, 'Ca(OH)2 slaked': 0.74}
+  equal neutralising mass: quicklime needed per 1 kg CaCO3 = 0.56 kg; slaked lime 0.74 kg
+  ASSUMPTION ash neutralising value 25-50% of CaCO3; ash 100-200 g/m2 = 25.0 to 100.0 g CaCO3-equiv/m2
+  limiting by fineness: lime reacts only in top layer mixed in; 2.5 t/ha over 10 cm is 0.208 % of soil mass
+== 9. Salt check arithmetic (mass balance; no source)
+  water 500 mg/L (= g/m3) applied 100 mm: salt added 50 g/m2 = 500 kg/ha
+  water 500 mg/L (= g/m3) applied 300 mm: salt added 150 g/m2 = 1500 kg/ha
+  water 1000 mg/L (= g/m3) applied 100 mm: salt added 100 g/m2 = 1000 kg/ha
+  water 1000 mg/L (= g/m3) applied 300 mm: salt added 300 g/m2 = 3000 kg/ha
+  water 2000 mg/L (= g/m3) applied 100 mm: salt added 200 g/m2 = 2000 kg/ha
+  water 2000 mg/L (= g/m3) applied 300 mm: salt added 600 g/m2 = 6000 kg/ha
+  concentration factor in soil water = applied depth / drainage depth; to keep CF <= 3 drain at least 33% of applied (leaching fraction)
+  manure salt: Manitoba EC 1.7 to 18.7 (units not stated in the extract) -> no conversion attempted
+== 10. Trial strip power: SE of paired difference = CV x sqrt(2/n); detect when difference > 2 SE
+  CV 10%: n=1: 28%  n=2: 20%  n=4: 14%  n=8: 10%
+  CV 15%: n=1: 42%  n=2: 30%  n=4: 21%  n=8: 15%
+  CV 25%: n=1: 71%  n=2: 50%  n=4: 35%  n=8: 25%
+== 11. Phosphorus build-up under N-based manure (25 t/ha = 25.5 kg P) against potato removal 8.25 kg P
+  1 y, manure every year, potatoes every year: surplus 17 kg P/ha; manure every third year, potatoes every year: 0
+  3 y, manure every year, potatoes every year: surplus 52 kg P/ha; manure every third year, potatoes every year: 1
+  5 y, manure every year, potatoes every year: surplus 86 kg P/ha; manure every third year, potatoes every year: 1
+  10 y, manure every year, potatoes every year: surplus 172 kg P/ha; manure every third year, potatoes every year: 2
+== 12. Labour: 53 barrows for 4 t; 333 for 25 t; compost 2 cm over 100 m2 =  2.0 m3 = 40.0 barrows of 50 L

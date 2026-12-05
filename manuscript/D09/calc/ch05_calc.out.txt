@@ -1,0 +1,65 @@
+== A. Failure rate from a machine log (A1 invented log: 14 plain-bearing failures over 52 weeks, 18 bearings, 6 days x 9 h)
+  unit-hours 50544; lambda = 2.770e-04 per h; MTBF = 3610 h = 67 working days
+  90 % interval on count 14: 8.5 to 21.9; MTBF range 2309 to 5967 h
+  zero failures in T unit-hours: 90 % upper bound on lambda = 2.303/T (A2 rule of three analogue)
+    T 1000: lambda <= 2.30e-03, MTBF >= 434 h
+    T 5000: lambda <= 4.61e-04, MTBF >= 2171 h
+    T 20000: lambda <= 1.15e-04, MTBF >= 8684 h
+== B. Spares holdings (Poisson). Demand over the replenishment lead time = lambda * n_in_service * L
+   A3 invented: 18 bearings, lambda per bearing 1/2600 h; lead time to make a new one L; works 54 h/week
+  lead time  1 weeks: mean demand  0.37 -> spares needed for 90%:1 95%:2 99%:2
+  lead time  2 weeks: mean demand  0.75 -> spares needed for 90%:2 95%:2 99%:3
+  lead time  4 weeks: mean demand  1.50 -> spares needed for 90%:3 95%:4 99%:5
+  lead time  8 weeks: mean demand  2.99 -> spares needed for 90%:5 95%:6 99%:8
+  lead time 12 weeks: mean demand  4.49 -> spares needed for 90%:7 95%:8 99%:10
+   other parts (A4 invented lambda per unit-hour): leather belt 1/1800 h x 12; set of cutters 1/150 h x 6; 
+   part, n, lambda, lead weeks -> mean demand, spares at 95 %, 99 %
+   flat belt (12 in service)      1.08    3   4
+   cutter edge (6)                2.16    5   6
+   loose-pulley bush (8)          0.58    2   3
+   belt fastener/lacing (40)      3.09    6   8
+   grindstone (2)                 0.32    1   2
+   fuse/link (30)                 1.08    3   4
+  reorder point = spares at target level; order a batch when stock falls to that count
+  holding cost vs stockout: stockout cost S (lost days), unit cost c; newsvendor-style fractile = S/(S+c)
+    S 10 c 1: service level target 0.91
+    S 3 c 1: service level target 0.75
+    S 1 c 1: service level target 0.50
+    S 30 c 2: service level target 0.94
+== C. Availability and planned stops (A5: MTTR 6 h, MTBF 700 h)
+  availability A = MTBF/(MTBF+MTTR) = 0.9915
+  weekly planned stop 0.5 h on 54 h/week: lost 0.9 % of hours
+  weekly planned stop 1 h on 54 h/week: lost 1.9 % of hours
+  weekly planned stop 2 h on 54 h/week: lost 3.7 % of hours
+  if planned work cuts failure rate by 30 %: new MTBF 1000, availability 0.9940
+    pm 0.5 h: weekly downtime old 0.46 h, new 0.82 h (worse)
+    pm 1 h: weekly downtime old 0.46 h, new 1.32 h (worse)
+    pm 2 h: weekly downtime old 0.46 h, new 2.32 h (worse)
+  a series line of machines each A_i: line availability = product
+    4 machines at 0.99: 0.961; buffer stock turns this into a decoupled line
+    8 machines at 0.99: 0.923; buffer stock turns this into a decoupled line
+    12 machines at 0.99: 0.886; buffer stock turns this into a decoupled line
+== D. Weibull and wear-out (A6 invented beta, eta for a leather belt: beta 3.0 eta 1500 h; for random trip failures beta 1)
+  mean life = eta*Gamma(1+1/beta) = 1339 h
+   t 300: R 0.992; hazard 8.00e-05 per h
+   t 600: R 0.938; hazard 3.20e-04 per h
+   t 900: R 0.806; hazard 7.20e-04 per h
+   t 1200: R 0.599; hazard 1.28e-03 per h
+   t 1500: R 0.368; hazard 2.00e-03 per h
+  replace at age giving R 0.99: 324 h (6.0 weeks)
+  replace at age giving R 0.95: 557 h (10.3 weeks)
+  replace at age giving R 0.9: 708 h (13.1 weeks)
+  age replacement beats run-to-failure when failure costs Cf >> planned cost Cp and beta > 1:
+  Cp 1.0 Cf 8.0: best T 600 h, cost rate 0.00243/h; run to failure rate 0.00597/h
+== E. Inspection interval for a condition check (A7: P-F interval; detectable wear starts P, failure F)
+  P-F 4 weeks: inspect at most every 2.0 weeks (half the P-F) to catch it before failure
+  P-F 8 weeks: inspect at most every 4.0 weeks (half the P-F) to catch it before failure
+  P-F 12 weeks: inspect at most every 6.0 weeks (half the P-F) to catch it before failure
+  chance of catching in k inspections if each detects with prob q = 0.8, k = PF/interval:
+    1 chances: 0.800
+    2 chances: 0.960
+    3 chances: 0.992
+    4 chances: 0.998
+== F. Maintenance labour budget (A8: 30 machines, per-week routine minutes)
+  routine minutes per week 378 = 6.3 h = 11.7 % of one 54 h person-week
+  planned replacement hours per year A9: bearings 42 h, belts 36 h, shaft realign 16 h -> 94 h
