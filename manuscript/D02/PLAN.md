@@ -36,7 +36,7 @@ Status values: TODO, PART n, DONE.
 | No. | File | Title | Scope (one sentence) | Sources to fold in | Status |
 |---|---|---|---|---|---|
 | 1 | ch01-surveying-a-district-and-keeping-a-resource-map.md | Surveying a district and keeping a resource map | A walk-and-record method, map and sample labels, a ledger of what lies where and how far. | A07 ch 12; D01 ch 1 | TODO |
-| 2 | ch02-safety-sites-and-leaving-the-ground-sound.md | Safety at the site: pits, kilns, caustics and leaving the ground sound | Rules for digging, shoring, fire, lime and lye burns, dust, carbon monoxide, and restoring a pit. | A01 ch 6-8 | TODO |
+| 2 | ch02-safety-sites-and-leaving-the-ground-sound.md | Safety at the site: pits, kilns, caustics and leaving the ground sound | Rules for digging, shoring, fire, lime and lye burns, dust, carbon monoxide, and restoring a pit. | A01 ch 6-8 | DONE |
 | 3 | ch03-stone-clay-sand-and-aggregate.md | Stone, clay, sand and aggregate | Recognising and testing each, jar and ribbon tests, working and drying, and quantities per job. | A04 ch 3; A06 | TODO |
 | 4 | ch04-lime-burning-slaking-and-mortar.md | Lime: burning, slaking and mortar | Choosing limestone, a small kiln, the burn, slaking safely, lime putty and mortar, with mass balance. | development/D02 ch 1; A06 | TODO |
 | 5 | ch05-wood-charcoal-and-fibre.md | Wood, charcoal and fibre | Sustainable cutting, seasoning, charcoal burn yields, plant fibres, retting and cordage cited to A04. | D01 ch 6; A04 ch 5 | TODO |
