@@ -1,0 +1,9 @@
+20 L at 0.05% from 5% stock: 200 mL stock, water to 20 L
+20 L at 0.05% from 3.5% stock: 286 mL stock, water to 20 L
+10 L at 2.0% from 5% stock: 4000 mL stock, water to 10 L
+10 L at 2.0% from 3.5% stock: 5714 mL stock, water to 10 L
+10 L at 0.5% from 5% stock: 1000 mL stock, water to 10 L
+5% to 0.05%: 99.00 parts water per part bleach
+5% to 0.5%: 9.00 parts water per part bleach
+5% to 2.0%: 1.50 parts water per part bleach
+3.5% to 2.0%: 0.75 parts water per part bleach

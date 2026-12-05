@@ -293,7 +293,7 @@ Tables, rails, door handles, taps, stools and toilet seats first with soapy wate
 ## 11. The sick person's waste
 
 1. **A separate toilet, pit or bucket for the sick** if you can (A03 ch 5 for the design), on the downhill side, 30 m or more from the water source `[see 7.3]`.
-2. Use a bucket with a lid at the bedside or door; after each use, cover stool with ash or soil, or add 0.5 percent bleach (equal parts or enough to cover, 10 minutes, `[UNVERIFIED]`); never add bleach to urine-contaminated containers in a closed room.
+2. Use a bucket with a lid at the bedside or door; after each use, cover stool with ash or soil, or add enough 2 percent bleach to cover it and leave 15 minutes (MSF cholera guide, App. 15: 2 percent for excreta and vomit; 0.5 percent is the CDC figure for blood and body-fluid surfaces and is the least to use; from 5 percent bleach, 2 percent is 1 part bleach to 1.5 parts water, V-T6-02); never add bleach to urine-contaminated containers in a closed room.
 3. **The person who empties it wears gloves and an apron or old clothes, then washes hands and changes.** They do not cook, serve food or fetch drinking water that day.
 4. Empty into the sick latrine or a deep pit; cover with soil. Rinse the bucket with 0.5 percent bleach (A03 ch 1 section 8) and leave it to dry in the sun, outside the clean area.
 5. **Vomit:** cover with 0.5 percent bleach for 10 minutes, wipe with gloves and a cloth you will burn or boil, then clean with 0.1 percent. Do not splash; do not leave it.
