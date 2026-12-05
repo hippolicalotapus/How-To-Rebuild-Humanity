@@ -1,0 +1,62 @@
+A. sustained draft by animal mass (N) k .10 .12 ; kgf
+190 186 224 kgf 19 23
+300 294 353 kgf 30 36
+400 392 471 kgf 40 48
+500 490 589 kgf 50 60
+600 589 706 kgf 60 72
+700 687 824 kgf 70 84
+800 785 942 kgf 80 96
+1000 981 1177 kgf 100 120
+
+B. evener bars: arm ratio for unequal shares: a = L*FB/(FA+FB) (A02 8.5). Equal groups:
+single vs pair (1:2), L=1.2 m, arm of the single side a (to single's hook): 0.8 ; pair side b 0.4
+pair vs triple (2:3) L=1.5: 0.9 0.6
+pair/pair equal L=1.2:  0.6
+A02 table: FA:FB 1.25 -> a 0.533 1.5 -> 0.48 2.0 -> 0.4
+A05 off-centre pin: bar 100, pin shifted 10 cm -> arms 40/60: share of animal on 40 cm side 60 %
+
+C. line of draft: hame/trace hook height hA, vehicle hitch hP, trace length Lt
+hA 1.4 hP 0.8 Lt 2.2 angle 15.8 deg; horizontal 660 N vertical 187 N (lifts vehicle front, presses shoulder)
+hA 1.4 hP 0.6 Lt 2.2 angle 21.3 deg; horizontal 639 N vertical 249 N (lifts vehicle front, presses shoulder)
+hA 1.4 hP 1.0 Lt 2.2 angle 10.5 deg; horizontal 675 N vertical 125 N (lifts vehicle front, presses shoulder)
+hA 1.35 hP 0.45 Lt 2.2 angle 24.1 deg; horizontal 626 N vertical 281 N (lifts vehicle front, presses shoulder)
+
+D. breeching/hold-back: team of 2 x 500 kg, 2000 kg wagon Crr .05 grades 6 8 10 12: Fb, per animal, share of Fs(490.5)
+6 % 196 N per animal 98 =  0.2 x Fs
+8 % 587 N per animal 293 =  0.6 x Fs
+10 % 976 N per animal 488 =  1.0 x Fs
+12 % 1364 N per animal 682 =  1.39 x Fs
+
+E. pack animal load = fraction of body mass: horse/mule 20-25 % (UNVERIFIED), donkey 20 %, dog 20-35 kg (A05 [VERIFY]), person 20-25 % body wt (A01)
+horse 450 [68, 90, 112] kg at 15 20 25 %
+mule 400 [60, 80, 100] kg at 15 20 25 %
+donkey 200 [30, 40, 50] kg at 15 20 25 %
+draft 700 [105, 140, 175] kg at 15 20 25 %
+A05 pack horse 80-120 kg; person 70 kg 20-25 %: 14 18 kg
+
+F. feed per working day and per t-km (14 kg/d, A08/ch1) at 24 km
+unpaved level 850 kg t-km/day 20.4 kg feed per t-km 0.69 (loaded day only; empty return doubles) 1.37
+unpaved 5% 351 kg t-km/day 8.4 kg feed per t-km 1.67 (loaded day only; empty return doubles) 3.33
+gravel level 2350 t-km/day 56.4 kg feed per t-km 0.25 (loaded day only; empty return doubles) 0.5
+sled iced 2200 kg t-km/day 52.8 kg feed per t-km 0.27 (loaded day only; empty return doubles) 0.53
+
+G. annual feed per horse (A08 17): hay 11 kg x 180 d = 1980 kg ; oats 3 kg x 200 d = 600 kg; land .43 + .8 ha
+oats ha: 600/1390 = 0.43 ; hay 2.0/2.5 = 0.8
+
+H. ox vs horse: ox pace 60-80% of horse (A08): horse 24 km/day -> ox 14.4 - 19.2 km; t-km ratio
+
+I. team spring bottleneck (A08 32): teams needed 28*(0.4+2.5p)/window days
+0.3 32 3.0 1.7
+0.5 46 4.3 2.5
+0.7 60 5.6 3.3
+1.0 81 7.5 4.4
+
+J. working day: 24 km in 7 h incl 2 h rest => 5 h moving, speed 4.8 km/h ; at 4 km/h walk 6 h
+
+K. water: horse 30-50 L/day working (UNVERIFIED); 4 animals x 40 = 160 L/day
+
+L. collar sizing check numbers: none; shoe: trim 6-8 weeks
+
+M. dogs: 20-35 kg per dog x 6 dogs: 120 210 kg; at 25 km/day
+
+N. feed carried: fodder fraction (ch1): horse 14 kg/d, payload 850, 24 km/d, D km one way; limit 30 % ->days 18.2 km each way 219

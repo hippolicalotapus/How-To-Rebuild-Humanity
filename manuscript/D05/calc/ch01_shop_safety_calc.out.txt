@@ -1,0 +1,34 @@
+T1 Rim speed v = pi*D*n/60 (D in m, n in rpm)
+  grinding wheel 200 mm at 2800 rpm: v = 29.3 m/s
+  grindstone 1.0 m at 60 rpm: v = 3.1 m/s
+  cast flywheel 0.6 m at 800 rpm: v = 25.1 m/s
+  flat-belt pulley 0.15 m at 1200 rpm: v = 9.4 m/s
+  cast pulley 0.45 m at 400 rpm: v = 9.4 m/s
+T2 Hoop stress of a thin spinning ring: sigma = rho*v^2 (independent of ring size)
+  cast iron rho=7200: v= 25 m/s -> sigma =   4.50 MPa
+  cast iron rho=7200: v= 40 m/s -> sigma =  11.52 MPa
+  cast iron rho=7200: v= 60 m/s -> sigma =  25.92 MPa
+  cast iron rho=7200: v=100 m/s -> sigma =  72.00 MPa
+  mild steel rho=7850: v= 25 m/s -> sigma =   4.91 MPa
+  mild steel rho=7850: v= 40 m/s -> sigma =  12.56 MPa
+  mild steel rho=7850: v= 60 m/s -> sigma =  28.26 MPa
+  mild steel rho=7850: v=100 m/s -> sigma =  78.50 MPa
+  ratio of stress at 2x speed: 4
+T3 Stored energy of a flywheel rim, E = 0.5*m*v^2 (thin rim)
+  m=50 kg rim at v=25 m/s: E = 15625 J; equal to dropping the same mass from h = E/(m g) = 31.9 m
+T4 Coast-down: constant retarding torque -> t = I*w/T ; I = m r^2 for a thin rim
+  rim 50 kg r=0.3 m at 800 rpm, friction torque 2 N m: I=4.50 kg m2, w=83.8 rad/s, coast time 188 s
+  rim 50 kg r=0.3 m at 800 rpm, friction torque 10 N m: I=4.50 kg m2, w=83.8 rad/s, coast time 38 s
+  rim 50 kg r=0.3 m at 800 rpm, friction torque 50 N m: I=4.50 kg m2, w=83.8 rad/s, coast time 8 s
+T5 Grinding wheel: wheel mass energy at 2800 rpm, 200 mm x 25 mm, bore 32 mm, rho 2500 (assumed)
+  mass 1.91 kg, I 0.00981 kg m2, E = 422 J
+T6 Noise: adding two equal sources raises level 3.0 dB; level falls 6 dB per doubling of distance (free field)
+  10*log10(2) = 3.01 dB ; 20*log10(2) = 6.02 dB
+  10 sources of 90 dB:  100.0 dB
+T7 Lever on a guard / stop: hand force F at arm L1 gives F*L1/L2 at the belt-shifter fork arm
+  250 N at 0.6 m to fork at 0.1 m: 1500 N
+T10 Safe lift for one person [UNVERIFIED planning figure 25 kg], team of n with 0.8 efficiency:
+   team of 2: 40 kg
+   team of 3: 60 kg
+   team of 4: 80 kg
+T11 Belt nip: belt speed v=9.4 m/s; a hand dragged in covers 1 m in 0.11 s

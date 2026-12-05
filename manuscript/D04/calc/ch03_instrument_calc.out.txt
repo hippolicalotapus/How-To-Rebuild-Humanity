@@ -1,0 +1,57 @@
+A. Movement: 1 mA full scale, coil 100 ohm
+  full-scale voltage 100 mV; sensitivity 1000 ohm/V
+B. Shunt Rs = Rm Ifs/(I - Ifs)
+  range  0.01 A: Rs 11.11111 ohm; shunt power at full scale 0.001 W; total R 10.00000 ohm; drop 100.0 mV
+  range   0.1 A: Rs 1.01010 ohm; shunt power at full scale 0.010 W; total R 1.00000 ohm; drop 100.0 mV
+  range   1.0 A: Rs 0.10010 ohm; shunt power at full scale 0.100 W; total R 0.10000 ohm; drop 100.0 mV
+  range  10.0 A: Rs 0.01000 ohm; shunt power at full scale 1.000 W; total R 0.01000 ohm; drop 100.0 mV
+   shunt wire for 0.1001 ohm (1 A range) using AWG 22 and AWG 18:
+     AWG 22: 0.0530 ohm/m -> 1.89 m
+     AWG 18: 0.0209 ohm/m -> 4.78 m
+C. Multiplier Rm_total = V/Ifs, series R = V/Ifs - Rm
+    1 V range: series 900 ohm, total 1000 ohm
+   10 V range: series 9900 ohm, total 10000 ohm
+   50 V range: series 49900 ohm, total 50000 ohm
+  100 V range: series 99900 ohm, total 100000 ohm
+D. Loading error: 10 V range (10 kohm total) across 10 kohm in a 20 kohm divider from 12 V
+  true 6.00 V, read 4.00 V, error -33.3 %
+  with 1 Mohm meter: read 5.970 V, error -0.50 %
+E. Ohmmeter: 1.5 V cell, 1 mA movement; series total 1500 ohm
+  Rx          0: I 1.000 mA = 100 % of full scale
+  Rx        150: I 0.909 mA = 91 % of full scale
+  Rx        750: I 0.667 mA = 67 % of full scale
+  Rx       1500: I 0.500 mA = 50 % of full scale
+  Rx       3000: I 0.333 mA = 33 % of full scale
+  Rx      15000: I 0.091 mA = 9 % of full scale
+  Rx 1000000000: I 0.000 mA = 0 % of full scale
+   cell falls to 1.3 V: zero-set resistor change to keep 1 mA -> 1300.0 ohm total
+F. Divider method: 6.0 V cell, 10 ohm ref, 0.15 V
+  Rx 0.256 ohm; with 1 mV reading error: 0.258 / 0.255
+   spread from +-1 mV: 0.7 %
+G. Slide-wire bridge: reference 10 ohm, 100 cm wire, balance at 40 cm
+  Rx = 10 x 40/60 = 6.67 ohm; +-1 mm gives 6.694 to 6.639
+   balance at centre (50 cm) is most accurate; use reference near Rx
+H. Insulation test: 48 V, galvanometer 1 uA full scale. reading 2.4 uA ->  20 Mohm
+   0.5 uA -> 96 Mohm;  100 uA -> 480 kohm
+   Capacitance charging current of 100 m cable pair 100 pF/m x 100 m = 10 nF at 48 V: charge 0.48000000000000004 uC; tau with 10 Mohm: 0.1 s
+I. Hydrometer float: mass 14 g, bulb 10 cm3, stem area 0.5 cm2; submerged stem h = (m/SG - Vb)/A
+  SG 1.100: stem submerged 5.45 cm
+  SG 1.120: stem submerged 5.00 cm
+  SG 1.155: stem submerged 4.24 cm
+  SG 1.190: stem submerged 3.53 cm
+  SG 1.225: stem submerged 2.86 cm
+  SG 1.265: stem submerged 2.13 cm
+  SG 1.300: stem submerged 1.54 cm
+  scale length 1.100 to 1.300: 3.92 cm; per 0.01 SG about 1.96 mm
+J. Strobe disc: 24 marks, light flickers at 2f
+  60 Hz: flicker 120 /s; disc stands still at 5.000 rev/s = 300.0 rpm
+  50 Hz: flicker 100 /s; disc stands still at 4.167 rev/s = 250.0 rpm
+   speed error: 1 % high -> pattern drifts 1.2 flashes/s -> marks creep 1.2 per second
+K. Seconds pendulum: T=2 pi sqrt(L/g)
+  L for T=2 s: 0.9940 m; L for T=1 s: 0.2485 m; 1 mm length error = 0.050 % in T
+   count 100 swings in 200 s +- 0.5 s: error 0.25 %
+L. Capacitor by RC: 100 uF, 10 kohm: t(63 %) = 1.0 s; time to 5.7 V of 9 V
+M. Error budget: voltage 12.00 V read 3 % full scale on 15 V range; 1.0 % calibration; reading +-0.2 V
+  worst error 0.35 V = 2.9 % of 12 V; on 50 V range: 1.00 V
+N. Lamp bank limiter: 120 V, 100 W lamp:  0.83 A;  two 100 W lamps in series: 0.42 A
+O. Calibration lamp: 12 V, 55 W headlamp cold vs hot R: hot R 2.62 ohm

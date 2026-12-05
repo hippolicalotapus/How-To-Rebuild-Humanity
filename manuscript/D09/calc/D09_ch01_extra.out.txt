@@ -1,0 +1,17 @@
+available 420 takt for 60: 7.0 for 50: 8.4
+bottleneck station S1 throughput per h 6.0 units per 450 min 45
+plan load limit at 90% of C: 9.0
+N trays approx 4.5
+after improving S2 bottleneck S1 10
+efficiency at C=10: 0.925
+b -0.3219 total 8 409.6 total 18 709.8 next 10 300.2
+fit b -0.3219 rate 0.8
+mu 10 W 1.0
+mu 20 W 0.09090909090909091
+20 0 [0.818, 0.668, 0.358, 0.122, 0.039]
+50 1 [0.911, 0.736, 0.279, 0.034, 0.003]
+80 2 [0.953, 0.784, 0.231, 0.011, 0.0]
+grand 10.0072 Rbar 0.046 UCL 10.0337 LCL 9.9807 RUCL 0.0972 sigma 0.0198
+Cp 2.53 Cpk 2.41
+8 above centre 10.00? False
+85% total 12 units at a=60h: 402.1

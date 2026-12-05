@@ -1,0 +1,72 @@
+A. Frequency f = p n / 60, p = pole pairs
+  12 poles at 200 rpm: 20.0 Hz
+  12 poles at 300 rpm: 30.0 Hz
+  4 poles at 1800 rpm: 60.0 Hz
+  4 poles at 1500 rpm: 50.0 Hz
+  2 poles at 3600 rpm: 60.0 Hz
+  8 poles at 450 rpm: 30.0 Hz
+   rpm for 60 Hz: 4 pole 1800.0  6 pole 1200.0 ; for 50 Hz 4 pole 1500.0
+B. Sine EMF E = 4.44 f N phi: coil 88 turns, flux 0.4 mWb per pole, 20 Hz
+  E rms per coil 3.13 V
+C. Volts per rpm test: 3.5 V at 200 rpm
+  0.0175 V/rpm -> rpm for 14 V: 800; for 15.5 V: 886
+D. Turn scaling: 50 turns -> 8 V at 200 rpm; for 14 V at 200 rpm:
+  87.5 turns; for 14 V at 150 rpm: 116.7 turns
+E. Three-phase bridge: Vdc = 2.34 Vphase (star, sine), diode drop 2 x 0.7 V
+  battery  13.0 V (+1.4 diodes +0.3 cable): Vdc 14.7, Vphase rms 6.28, Vline 10.88
+  battery  14.4 V (+1.4 diodes +0.3 cable): Vdc 16.1, Vphase rms 6.88, Vline 11.92
+  battery  28.8 V (+1.4 diodes +0.3 cable): Vdc 30.5, Vphase rms 13.03, Vline 22.58
+  battery  57.6 V (+1.4 diodes +0.3 cable): Vdc 59.3, Vphase rms 25.34, Vline 43.89
+   single-phase bridge Vdc = 1.414 Vrms - 1.4
+   diode loss at 20 A:  28.0 W (bridge, two in path)
+F. Charging current from PM alternator, 0.0175 V/rpm (dc open circuit), battery 13 V, R total 0.25 ohm
+  600 rpm: E 10.5 V, I 0.0 A, power 0 W
+  800 rpm: E 14.0 V, I 4.0 A, power 52 W
+  1000 rpm: E 17.5 V, I 18.0 A, power 234 W
+  1200 rpm: E 21.0 V, I 32.0 A, power 416 W
+  1500 rpm: E 26.3 V, I 53.0 A, power 689 W
+G. Load lost: overspeed voltage, open circuit 14 V at 800 rpm
+  800 rpm: 14 V open circuit
+  1600 rpm: 28 V open circuit
+  2400 rpm: 42 V open circuit
+  3200 rpm: 56 V open circuit
+H. Hydro P = rho g Q H eta
+  H 3 m Q 20 L/s eta 0.5: 294 W  (rule 5 H Q = 300)
+  H 3 m Q 20 L/s eta 0.6: 353 W  (rule 5 H Q = 300)
+  H 10 m Q 5 L/s eta 0.5: 245 W  (rule 5 H Q = 250)
+  H 10 m Q 5 L/s eta 0.6: 294 W  (rule 5 H Q = 250)
+  H 30 m Q 2 L/s eta 0.5: 294 W  (rule 5 H Q = 300)
+  H 30 m Q 2 L/s eta 0.6: 353 W  (rule 5 H Q = 300)
+  H 8 m Q 2.5 L/s eta 0.5: 98 W  (rule 5 H Q = 100.0)
+  H 8 m Q 2.5 L/s eta 0.6: 118 W  (rule 5 H Q = 100.0)
+  H 17 m Q 60 L/s eta 0.5: 5003 W  (rule 5 H Q = 5100)
+  H 17 m Q 60 L/s eta 0.6: 6004 W  (rule 5 H Q = 5100)
+   8 m, 2.5 L/s at 0.5 -> Wh/day 2354
+   10 L bucket in 4 s -> 2.5 L/s
+   static pressure 9.81 kPa per m: 8 m -> 78.48 kPa; 30 m -> 294.3
+   ram bound: 20 L/min x 2 m / 10 m = 4.0 L/min
+I. Wind P = 0.5 rho A v^3 Cp, rho 1.225 [sea level], Cp 0.3
+  D 2 m, v 4 m/s: 37 W
+  D 2 m, v 6 m/s: 125 W
+  D 2 m, v 8 m/s: 296 W
+  D 3 m, v 6 m/s: 281 W
+  D 3 m, v 10 m/s: 1299 W
+J. Shaft power P = T 2 pi n / 60
+  5 N m at 60 rpm 31.4 W; 100 W at 150 rpm torque 6.37 N m; at 800 rpm 1.19 N m
+K. Belt drive ratio: wheel 40 rpm to 800 rpm needs 20:1
+   two stages sqrt: 4.47213595499958 ; efficiency 0.95 each -> 0.9025 ; mechanical power needed for 100 W electrical at eta_gen 0.7: 158.29046299960427
+   belt speed pi d n/60: 0.15 m pulley at 800 rpm 6.283185307179585 m/s; 0.05 m at 800 rpm 2.0943951023931953
+   60 rpm x 50/150 = 20.0 rpm
+L. Dump load R = V^2 / P
+  300 W at 14.4 V: 0.691 ohm, current 20.8 A
+  120 V 1500 W element: R 9.60 ohm; on 12 V 15.0 W; on 24 V 60 W; on 48 V 240 W
+  six 55 W 12 V lamps 330 W; need for 330 W at 14 V: lamp R 2.62 ohm cold higher
+   number of 9.6 ohm elements in parallel on 48 V for 500 W: 2.0833333333333335
+M. Self-excited induction generator: C = I0 / (2 pi f V)
+  I0 3 A, V 230, f 50: C = 41.5 uF; capacitor rating at least 345 V
+  I0 4 A, V 120, f 60: C = 88.4 uF; capacitor rating at least 180 V
+   slip: 4-pole 60 Hz sync 1800 rpm; generating 3 % above: 1854.0
+N. Car alternator: 14 V x 60 A = 840 W; at 1500 rpm alternator, ratio from 150 rpm turbine 10.0
+O. Frequency droop band: 60 Hz +-5 % = 57.0 to 63.0 ; volts per hertz at 120 V: 2.0
+P. Genset charging: 100 Ah half-flat, 10 A charger, 12.5 A into genset? 14.4 V x 10 A / 0.8 = 180 W of genset load
+Q. Winding temperature rise from resistance: R_hot/R_cold = 1.18 -> 46 C rise

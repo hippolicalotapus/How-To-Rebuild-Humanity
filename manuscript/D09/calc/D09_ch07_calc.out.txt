@@ -1,0 +1,22 @@
+== A. Apprentice cost model (from v08-c03 s9.6; re-run)
+year 1: net -0.10 skilled-day-eq/day -> -40 Days; after board 130: -170; cumulative -170
+year 2: net +0.30 skilled-day-eq/day -> +122 Days; after board 130: -8; cumulative -179
+year 3: net +0.70 skilled-day-eq/day -> +284 Days; after board 130: +154; cumulative -25
+year 4: net +0.95 skilled-day-eq/day -> +385 Days; after board 130: +255; cumulative +229
+== B. Time for a trainee to reach 1.25 x master unit time (unit learning curve, invented data)
+rate 0.8: b=-0.3219; unit number 74 reaches 25 h; approx cumulative hours 2734
+rate 0.85: b=-0.2345; unit number 370 reaches 25 h; approx cumulative hours 12072
+rate 0.9: b=-0.1520; unit number 9138 reaches 25 h; approx cumulative hours 269393
+== C. Chance a critical skill is lost: k holders, annual loss prob q each (assumed), independent
+q=0.02 k=1: per year 0.02000; over 10 years 0.1829
+q=0.02 k=2: per year 0.00040; over 10 years 0.0040
+q=0.02 k=3: per year 0.00001; over 10 years 0.0001
+q=0.05 k=1: per year 0.05000; over 10 years 0.4013
+q=0.05 k=2: per year 0.00250; over 10 years 0.0247
+q=0.05 k=3: per year 0.00013; over 10 years 0.0012
+== D. Coverage: 12 critical skills, 20 people; each person holds 2 -> holders per skill avg 3.3333333333333335
+== E. Instructor ratio and lost output (invented): 1 master, n apprentices, teaching share 0.3,0.2,0.1
+1 apprentices, year 1 teaching load 0.3 of master's day (limit 1.0)
+2 apprentices, year 1 teaching load 0.6 of master's day (limit 1.0)
+3 apprentices, year 1 teaching load 0.9 of master's day (limit 1.0)
+== F. Standard-time check: job of 8 steps, per-step demo 2 min, tryout 3 repeats of 15 min -> session length 61 min

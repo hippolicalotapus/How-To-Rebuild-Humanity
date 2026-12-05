@@ -1,0 +1,38 @@
+A. Rest voltage from specific gravity, V_cell = SG + 0.84 [rule of thumb, UNVERIFIED], 6 cells
+  SG 1.265: cell 2.105 V, 12 V battery 12.63 V
+  SG 1.225: cell 2.065 V, 12 V battery 12.39 V
+  SG 1.190: cell 2.030 V, 12 V battery 12.18 V
+  SG 1.155: cell 1.995 V, 12 V battery 11.97 V
+  SG 1.120: cell 1.960 V, 12 V battery 11.76 V
+B. Energy: 12 V 100 Ah
+  nominal 1200 Wh; usable to 50 % 600 Wh
+C. Bank sizing: daily 1500 Wh, 3 days autonomy, 50 % depth, 12 V, cold derate 0.5 at -20 C
+  warm: 750 Ah;  cold (x1/0.5): 1500 Ah
+  at 24 V warm: 375 Ah
+D. Capacity test: 5 A for 14 h to 11.5 V under load, rated 100 Ah
+  70 Ah = 70 % of rating
+E. Charge time: 100 Ah battery, 50 % discharged, 10 A charger, charge efficiency 0.85 [UNVERIFIED]
+  ampere-hours needed 58.8; bulk time 5.9 h; absorption tail extra, source says 5-8 h total
+F. Charge voltage temperature compensation, 12 V battery, 0.025 V/C [source 0.02-0.03]
+    25 C: 14.4 V at 25 C becomes 14.40 V (range 14.40 to 14.40)
+     0 C: 14.4 V at 25 C becomes 15.03 V (range 14.90 to 15.15)
+   -20 C: 14.4 V at 25 C becomes 15.53 V (range 15.30 to 15.75)
+   -30 C: 14.4 V at 25 C becomes 15.78 V (range 15.50 to 16.05)
+G. Hydrogen from gassing: H2 per Ah per cell
+  mol 0.01866; litres 0.457 per Ah per cell; 6-cell battery 2.74 L per Ah (all current gassing, worst case)
+H. Ventilation to hold H2 at 1 % (quarter of 4 % lower limit)
+   2 A worst case: 5.5 L/h hydrogen, air needed 0.55 m3/h
+   5 A worst case: 13.7 L/h hydrogen, air needed 1.37 m3/h
+  10 A worst case: 27.4 L/h hydrogen, air needed 2.74 m3/h
+  20 A worst case: 54.8 L/h hydrogen, air needed 5.48 m3/h
+   10 A, 12 V bank, 4 batteries in a 1 m3 box sealed: time to 4 %: 0.36 h
+I. Internal resistance from sag: 12.60 V open, 12.00 V at 20 A
+  r = 0.030 ohm; short current 420 A (ideal, wire resistance ignored)
+   large bank r = 0.008 ohm:  1575 A
+J. Parallel string unbalance: two batteries, 12.6 V and 12.0 V, each 0.01 ohm, joined
+  equalising current 30 A
+K. Series cell count: 6 cells x 2.1 V = 12.600000000000001 V; charge at 2.4 V/cell = 14.399999999999999
+L. Daniell/Leclanche cells in series for 6 V: Daniell 1.1 V -> 5.454545454545454 cells; Leclanche 1.5 V -> 4.0
+M. Hydrometer temperature correction, 0.004 SG per 11 C [UNVERIFIED]: reading 1.240 at 35 C -> 1.2436 at 25 C
+N. Dump-charge: 100 W panel into 12 V at 14.4 V:  6.9 A
+O. Capacity at cold: 100 Ah rated, 0.5 at -20 C = 50 Ah; heat from a 12 V bank at 10 A in internal resistance 0.03 ohm: 3.0 W

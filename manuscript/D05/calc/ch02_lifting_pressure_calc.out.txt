@@ -1,0 +1,39 @@
+T1 Two-leg sling: leg tension = W/(2 sin(theta)), theta = angle of each leg above horizontal
+  load 500 kg, leg angle 90 deg: tension per leg    2452 N =    250 kgf  (tension per leg / load weight = 0.50)
+  load 500 kg, leg angle 60 deg: tension per leg    2832 N =    289 kgf  (tension per leg / load weight = 0.58)
+  load 500 kg, leg angle 45 deg: tension per leg    3468 N =    354 kgf  (tension per leg / load weight = 0.71)
+  load 500 kg, leg angle 30 deg: tension per leg    4905 N =    500 kgf  (tension per leg / load weight = 1.00)
+  load 500 kg, leg angle 20 deg: tension per leg    7171 N =    731 kgf  (tension per leg / load weight = 1.46)
+  load 500 kg, leg angle 10 deg: tension per leg   14123 N =   1440 kgf  (tension per leg / load weight = 2.88)
+T2 Simply supported beam, central point load: M = W L/4, sigma = M/Z, defl = W L^3/(48 E I)
+  timber beam E=10 GPa [UNVERIFIED]: b=100 h=200 mm, L=3.0 m, load 500 kg: M=3679 N m, sigma=5.52 MPa, deflection 4.1 mm (L/725)
+  timber beam 1000 kg: b=100 h=200 mm, L=3.0 m, load 1000 kg: M=7358 N m, sigma=11.04 MPa, deflection 8.3 mm (L/362)
+  steel bar 50x100: b=50 h=100 mm, L=2.0 m, load 500 kg: M=2452 N m, sigma=29.43 MPa, deflection 1.0 mm (L/2039)
+  Self-weight ignored in all lines above; add it: steel 50x100x2000 m = 78.5 kg
+T3 Euler buckling of a pinned-pinned pole, P_cr = pi^2 E I/L^2, round section I = pi d^4/64
+  timber pole d=150 mm L=4.0 m: P_cr = 153.3 kN = 15626 kgf (E=10 GPa [UNVERIFIED]); allow 1/5 -> 3125 kgf
+  timber pole d=150 mm L=6.0 m: P_cr = 68.1 kN = 6945 kgf (E=10 GPa [UNVERIFIED]); allow 1/5 -> 1389 kgf
+  timber pole d=100 mm L=4.0 m: P_cr = 30.3 kN = 3087 kgf (E=10 GPa [UNVERIFIED]); allow 1/5 -> 617 kgf
+T4 Safety factor: working load limit = breaking load / SF
+  breaking load 20000 N, SF 5: WLL 4000 N = 408 kgf
+  breaking load 20000 N, SF 8: WLL 2500 N = 255 kgf
+  breaking load 9000 N, SF 10: WLL 900 N = 92 kgf
+T5 Screw jack / lever: effort = load * (lead / (2 pi r)) / efficiency ; lead 6 mm, handle 0.5 m, eff 0.25
+  load 2000 kg: effort = 150 N
+T6 Thin-wall pressure vessel: hoop = P D/(2 t); axial = P D/(4 t); required t = P D/(2 S E)
+  P=0.8 MPa D=0.5 m t=3 mm: hoop 66.7 MPa, axial 33.3 MPa; D/t = 167
+  P=0.8 MPa D=0.5 m t=5 mm: hoop 40.0 MPa, axial 20.0 MPa; D/t = 100
+  P=0.8 MPa D=0.5 m t=8 mm: hoop 25.0 MPa, axial 12.5 MPa; D/t = 62
+  required t at S=100 MPa, E=0.7: 2.86 mm ; with 3 mm corrosion allowance 5.86 mm
+  Corroded: effective t = nominal - pit; a 6 mm shell with 3.5 mm pit:
+  hoop at remaining 2.5 mm: 80.0 MPa
+T7 Stored energy, 100 L vessel at 800 kPa gauge (900.0 kPa abs, P0 101.3 kPa)
+  air, isothermal bound: 197.0 kJ ; adiabatic: 104.7 kJ
+  water, compressibility energy 0.5 dP^2 V / K, K=2.2 GPa [UNVERIFIED]: 14.55 J
+  ratio air / water = 7195
+  air energy 104.7 kJ equals dropping 100 kg from 106.7 m
+T8 Hydrostatic test: 1.5 x working; gauge range 1.5-2 x test; water volume to pump for a 200 L vessel at K=2.2 GPa, dP=1.2 MPa:
+  dV = V dP / K = 109 mL (plus elastic swelling of the shell and trapped air)
+T9 Trapped air makes it worse: 1 L of air at 800 kPa gauge stored energy adiabatic: 1047.0 J
+T10 Hydrostatic pressure from water column: 9.81 kPa per metre; 20 m column = 196.2 kPa
+T11 Tank wall (open tank, vertical wall) force on a gate of width b, depth h: F = rho g b h^2/2; b=1, h=2 m -> 19.6 kN

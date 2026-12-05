@@ -1,0 +1,88 @@
+A. draw force N per 1000 kg total
+Rail 0.0065 [64, 260, 554, 1040, 1518]
+Rolled gravel 0.02 [196, 392, 686, 1171, 1649]
+Unpaved road 0.05 [490, 687, 980, 1464, 1940]
+Medium soil 0.08 [785, 981, 1274, 1757, 2231]
+Soft sand 0.3 [2943, 3139, 3429, 3905, 4366]
+
+B. payload kg, 500 kg animal, tare 150, k=0.10 and k=0.12
+k 0.1
+Rail [7542, 2880, 1737, 736, 322]
+Rolled gravel [2350, 1517, 1100, 565, 269]
+Unpaved road [850, 683, 564, 351, 185]
+Medium soil [475, 406, 350, 235, 129]
+Soft sand [17, 11, 6, 0, 0]
+k 0.12
+Rail [9081, 3487, 2115, 913, 416]
+Rolled gravel [2850, 1850, 1350, 708, 352]
+Unpaved road [1050, 850, 707, 451, 252]
+Medium soil [600, 517, 450, 312, 185]
+Soft sand [50, 44, 38, 22, 1]
+
+C. worked: 500 kg horse k=.10 unpaved level, 5%
+Fs 490.5 M level 999.9999999999999 M 5% 500.6246098625196
+
+D. max grade a given total mass can be pulled at (Fs=490.5 N), unpaved .05, by total mass
+600 kg -> 3.34 % (0 if r<Crr)
+800 kg -> 1.25 % (0 if r<Crr)
+1000 kg -> 0 % (0 if r<Crr)
+1200 kg -> 0 cannot move on level
+
+E. hold-back force N for 2000 kg wagon Crr .05, grades
+3 -392
+5 0
+8 587
+10 976
+12 1364
+15 1940
+
+F. stopping distance locked wheel, 4 and 8 km/h, plus 1 s reaction
+4 dry earth [1.21, 1.22, 1.23, 1.24]
+4 wet earth [1.27, 1.29, 1.32, 1.37]
+4 hard snow [1.53, 1.74, 2.38, '-']
+4 ice [2.01, 4.26, '-', '-']
+8 dry earth [2.61, 2.64, 2.68, 2.73]
+8 wet earth [2.85, 2.94, 3.07, 3.24]
+8 hard snow [3.9, 4.74, 7.28, '-']
+8 ice [5.82, 14.82, '-', '-']
+
+G. limit grades where locked wheel can just stop: tan = mu
+dry 65.0 %
+wet 40.0 %
+snow 15.0 %
+ice 7.0 %
+
+H. block brake force: lever ratio 6:1, hand 300 N, block mu 0.3 (wood on iron, assumed), wheel R .5 m
+block force 1800 retarding at rim 540.0
+
+I. wheelbarrow
+hand N 327.00000000000006 after 0.1 m shift 245.25000000000003
+
+J. day: t-km
+unpaved level 850 20.4 t-km at 24 km
+unpaved 5% 351 8.41 t-km at 24 km
+gravel level 2350 56.4 t-km at 24 km
+8 t over 24 km at 20.4 t-km/day: animal-days 9.4
+
+K. mixed route: loaded run of 18 km level (.05) + 2 km at 8% ; limiting pitch sets load
+payload at 8% unpaved 236
+
+L. field test: pull 245 N total 1000 kg Crr 0.025 ; three runs 240 250 245 -> 0.025
+
+M. ramp: 600 kg barrel on 1:4 ramp (25%), Crr .03 rolling on skid? use friction mu .3 sliding: pull N
+3141
+ideal pull with rollers mu .05: 1713
+
+N. grade gauge 2 m rod: lift for 5, 8, 10, 12 %
+5 % lift 10.0 cm (exact) vs 10 cm simple
+8 % lift 15.9 cm (exact) vs 16 cm simple
+10 % lift 19.9 cm (exact) vs 20 cm simple
+12 % lift 23.8 cm (exact) vs 24 cm simple
+
+O. power at 4 km/h with 490.5 N: 545 W
+
+P. worked examples 8.1 and 8.2
+level 785 6% 1723 2 animals Fs 981.0 ratio 1.76
+M at 6% 911 payload 511 Fb 6% 157
+gravel 3000kg 4% Fb 588 two blocks 1080 margin 1.8
+2000kg gravel 10% pull 2343

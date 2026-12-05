@@ -1,0 +1,26 @@
+== A. Dissolving lye: temperature rise (adiabatic upper bound)
+50 g NaOH into 1000 g water: 1.25 mol, 56 kJ, rise <= 13 C (start 10 C -> 23 C)
+100 g NaOH into 1000 g water: 2.50 mol, 111 kJ, rise <= 24 C (start 10 C -> 34 C)
+250 g NaOH into 1000 g water: 6.25 mol, 278 kJ, rise <= 53 C (start 10 C -> 63 C)
+100 g NaOH into 500 g water: 2.50 mol, 111 kJ, rise <= 44 C (start 10 C -> 54 C)
+== B. Strength of solution by mass percent
+5% by mass, 1000 g solution: 50 g NaOH + 950 g water
+10% by mass, 1000 g solution: 100 g NaOH + 900 g water
+20% by mass, 500 g solution: 100 g NaOH + 400 g water
+== C. Neutralising lye waste with vinegar (5% acetic by mass)
+10 g NaOH needs 15 g acetic = 300 g of 5% vinegar (about 0.30 L)
+25 g NaOH needs 38 g acetic = 751 g of 5% vinegar (about 0.75 L)
+100 g NaOH needs 150 g acetic = 3002 g of 5% vinegar (about 3.00 L)
+   (check with indicator; add vinegar slowly, stirring, cool)
+== D. Flammable vapour: ethanol evaporated in a closed room vs lower flammable limit (LFL 3.3% by volume, U)
+room 10.0 m3: LFL reached by 786 mL ethanol fully evaporated; 10% of LFL by 79 mL
+room 22.5 m3: LFL reached by 1770 mL ethanol fully evaporated; 10% of LFL by 177 mL
+room 60.0 m3: LFL reached by 4719 mL ethanol fully evaporated; 10% of LFL by 472 mL
+== E. Eye wash volume: 15 min at flow rates
+0.3 L/min x 15 min = 4.5 L
+0.5 L/min x 15 min = 7.5 L
+1.5 L/min x 15 min = 22.5 L
+== F. Dilution C1V1=C2V2: from 10 mol/L stock-like 40% by mass? use mass form
+   To make 1000 g of 5% from 40% solution: stock 125.0 g + water 875.0 g
+== G. Container fill: leave 20% headspace; 5 L pail safe fill 4.0 L
+== H. Hot water scald-time check not computed (no verified data)

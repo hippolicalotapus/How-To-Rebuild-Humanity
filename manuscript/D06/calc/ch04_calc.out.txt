@@ -1,0 +1,50 @@
+== Selection intensity i (truncation) by fraction kept
+keep 50%: i=0.798
+keep 20%: i=1.400
+keep 10%: i=1.755
+keep 5%: i=2.063
+keep 2%: i=2.421
+keep 1%: i=2.665
+== Response R = i * h2 * sigma_p  (breeder's equation, per generation)
+Days to flower: mean 62, sd 3.0 d, h2 0.4, keep earliest 10% of 500 plants (50): 2.11 days earlier; new mean 59.89
+Same but keep 20%: 1.68 ; h2 0.2 keep 10%: 1.05
+Seed weight: TSW 40 g, sd 3 g, h2 0.6, keep top 20%: 2.52 g gain
+Five generations at keep 10%, h2 0.4, sd stays 3.0 (no depletion): total 10.5 days
+== Selected plants to keep and what that does to Ne
+grow 500, keep 10%: 50 parents; dF/gen ~ 1.00%; i=1.75
+grow 500, keep 20%: 100 parents; dF/gen ~ 0.50%; i=1.40
+grow 200, keep 10%: 20 parents; dF/gen ~ 2.50%; i=1.75
+grow 1000, keep 5%: 50 parents; dF/gen ~ 1.00%; i=2.06
+grow 300, keep 50%: 150 parents; dF/gen ~ 0.33%; i=0.80
+== Trade-off table: keep >=50 parents (outcrossers) -> need to grow at least n for fraction kept
+keep 20% of ? to retain 50 parents: grow 250
+keep 10% of ? to retain 50 parents: grow 500
+keep 5% of ? to retain 50 parents: grow 1000
+== Heritability by parent-offspring regression: slope = h2 for single-parent (selfing: use midparent)
+example slope b = 0.519 (pairs: 8 ) -- only 8 pairs: slope is very uncertain
+SE of slope ~ 0.039
+== Selecting from plots vs single plants: replicate plot mean variance sd/sqrt(r)
+r=1: sd of mean = 3.00
+r=4: sd of mean = 1.50
+r=9: sd of mean = 1.00
+== Mass selection vs hard cull: percent of seed from off-type (rogue) before flowering. 2% off-type, remove 90%: 0.2 %
+== Mendelian ratios: single recessive; F2 3:1; sample needed to see 1 recessive with P=.95: n >= 11
+   F2 of 100 plants expected recessive 25 +/- 8.5
+   two independent recessives, double-recessive 1/16: n >= 47
+== Backcross recurrent parent share: BC_n = 1-0.5^(n+1)
+BC1: 75.0%
+BC2: 87.5%
+BC3: 93.8%
+BC4: 96.9%
+BC5: 98.4%
+== Pure-line: selfing heterozygote, fraction heterozygous after g gens of selfing 0.5^g
+F2: 50.0% heterozygous
+F3: 25.0% heterozygous
+F4: 12.5% heterozygous
+F5: 6.2% heterozygous
+F6: 3.1% heterozygous
+F7: 1.6% heterozygous
+F8: 0.8% heterozygous
+== Number of F2 plants to find one with the best of 3 independent recessive traits (1/64):  191
+== Landrace bulk: mixing 3 lines equal vs inheriting
+== Worked example 5 (invented plot means): diff 2.0 pooled sd 0.5 SE diff 0.36 ratio 5.6

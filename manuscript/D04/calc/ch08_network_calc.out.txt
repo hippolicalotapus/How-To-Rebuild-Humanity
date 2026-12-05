@@ -1,0 +1,68 @@
+A. Load survey: 40 households x 40 W evening, clinic 200 W, school 100 W
+  houses 1600 W, total peak 1900 W = 7.9 A at 240 V
+B. 1 kW over 1 km, 4 mm dia copper (12.57 mm2): loop R, drop
+  area 12.57 mm2, loop 2.74 ohm
+  12 V: I 83.3 A, drop 228.1 V (1901.0 %), loss 19010 W
+  48 V: I 20.8 A, drop 57.0 V (118.8 %), loss 1188 W
+  240 V: I 4.2 A, drop 11.4 V (4.8 %), loss 48 W
+C. Drop table 3 kW at 240 V (12.5 A), drop = I 2 L rho / A
+  L(m)   4mm2        10mm2       16mm2       25mm2
+    500   53.8 V 22.4%    21.5 V  9.0%    13.4 V  5.6%     8.6 V  3.6%
+   1000  107.5 V 44.8%    43.0 V 17.9%    26.9 V 11.2%    17.2 V  7.2%
+   2000  215.0 V 89.6%    86.0 V 35.8%    53.8 V 22.4%    34.4 V 14.3%
+   300 W, 1.25 A, 1 km, 4 mm2: 10.8 V = 4.5 %
+   1000 V line, 3 kW, 3 A, 2 km one way, 4 mm2: 51.6 V; loss 155 W
+   Al/Cu area ratio: 1.64
+D. 40-house line, farthest house 800 m, uniform loads (effective half length), 2.2 kW peak = 9.2 A, 240 V
+  10 mm2: end-loaded drop 25.2 V (10.5 %), uniform-load estimate 12.6 V (5.3 %)
+  16 mm2: end-loaded drop 15.8 V (6.6 %), uniform-load estimate 7.9 V (3.3 %)
+  25 mm2: end-loaded drop 10.1 V (4.2 %), uniform-load estimate 5.0 V (2.1 %)
+E. Single-phase vs three-phase, 10 kW at 240 V line-to-line, pf 1
+  single-phase 2-wire 41.7 A; three-phase 3-wire 24.1 A; loss ratio (3 wires I3^2)/(2 wires I1^2) = 0.50
+F. Sag: parabola s = w L^2 / (8 T); wire 4 mm dia copper
+  weight 0.1126 kg/m = 1.105 N/m
+  span 30 m, T 400 N: sag 0.31 m
+  span 40 m, T 500 N: sag 0.44 m
+  span 40 m, T 1000 N: sag 0.22 m
+  span 60 m, T 1000 N: sag 0.50 m
+   sag-to-tension: T = w L^2/(8 s); s=1.0 m, L=40 m: T = 221 N
+G. Winter contraction, copper alpha 17e-6 /K [UNVERIFIED], span 40 m, installed at +15 C, to -30 C (dT 45)
+  install sag 0.6 m: wire would be taut before -30 C (s^2 = -0.099)
+  install sag 0.8 m: sag at -30 C 0.43 m, tension rises x1.88 (inextensible estimate)
+  install sag 1.0 m: sag at -30 C 0.74 m, tension rises x1.36 (inextensible estimate)
+  install sag 1.2 m: sag at -30 C 0.99 m, tension rises x1.21 (inextensible estimate)
+   hot: +40 C from +15 C (dT 25), s0=1.0: 1.12 m
+H. Pole depth: 1.2 m + 10 % of length [library source]
+  pole 7 m: depth 1.9 m, above ground 5.1 m
+  pole 8 m: depth 2.0 m, above ground 6.0 m
+  pole 9 m: depth 2.1 m, above ground 6.9 m
+  pole 10 m: depth 2.2 m, above ground 7.8 m
+I. Transformer: 10 kVA 2400:240; currents; short-circuit I = I_rated/Z, Z=3 % [UNVERIFIED]
+  secondary 41.7 A; primary 4.17 A; short-circuit secondary 1389 A; primary 139 A
+   primary fuse about 1.5 to 2 x rated: 6.2 - 8.3 A [UNVERIFIED]
+   turns ratio 10:1; a 240 V winding on 24 V gives 24.0 V
+J. Earth rod, Dwight: R = rho/(2 pi L) (ln(8L/d) - 1), rho 100 ohm m
+  soil 100 ohm m, L 2.4 m, d 16 mm: R = 40.4 ohm
+  soil 100 ohm m, L 3.0 m, d 16 mm: R = 33.5 ohm
+  soil 30 ohm m, L 2.4 m, d 16 mm: R = 12.1 ohm
+  soil 1000 ohm m, L 2.4 m, d 16 mm: R = 403.9 ohm
+  two rods 2 m apart: R = (R + R12)/2 = 24.2 ohm  (R12 7.96)
+  two rods 3 m apart: R = (R + R12)/2 = 22.8 ohm  (R12 5.31)
+  two rods 5 m apart: R = (R + R12)/2 = 21.8 ohm  (R12 3.18)
+   frozen soil x10: single rod 404 ohm
+K. Fall-of-potential: I 0.5 A rod to far probe, V 20 V at near probe: R = 40.0 ohm; 62 % of 40 m = 24.8 m
+L. Earth fault with rods only: 240 V, source rod 25 ohm, house rod 25 ohm
+  fault current 4.8 A; frame voltage on house rod 120 V; a 15 A fuse does not open
+   with bonded conductor path R_loop 0.3 ohm:  800.0 A; with 0.3 ohm and 25 ohm rod frame voltage ~ 0 by bond
+   GFCI 5 mA trips; body current through 1 kohm wet: 240.0 mA at 240 V
+M. Lightning [UNVERIFIED typical values]: peak 30 kA; voltage rise on 25 ohm rod: 750.0 kV
+   down conductor inductance 1 uH/m, 10 m, di/dt 15 kA/us ->  150.0 kV
+   separation 1 m wire loop induced; rod protection radius ~ height (source): 10 m mast -> 10 m
+   thunder: 30 s x 340 m/s = 10.2 km
+N. Fuse ladder, 240 V village: house 5 A, branch (10 houses) 15 A, main 30 A; check 2x rule: 3.0 2.0
+   10 houses x 40 W =  400 W = 1.67 A; main load 2.2 kW = 9.2 A
+O. Ice load: 12 mm radial glaze ice (density 900) on 4 mm wire [UNVERIFIED thickness]
+  ice 0.543 kg/m vs wire 0.1126 kg/m: total x5.8
+  tension at same sag for span 40 m, sag 1.0 m: bare 221 N, iced 1286 N
+   hard-drawn copper strength 300 MPa [UNVERIFIED] x 12.57 mm2 = 3771 N; iced tension fraction 34.1 %
+P. Lamp bank test of a dead line: 100 W lamp on 240 V -> 0.42 A through a fault

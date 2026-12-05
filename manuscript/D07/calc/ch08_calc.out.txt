@@ -1,0 +1,69 @@
+A. flat-bottom box hull L x B, depth of immersion d: displacement kg = rho L B d (box approx; real hull has rocker -> use 0.74 waterplane coefficient (A05 gives 4 m2 for 4.5 x 1.2))
+hull 4.5 1.2 0.4 empty 125 kg
+  freeboard 0.15 draft 0.25 displ kg 999 cargo kg 874
+  freeboard 0.2 draft 0.2 displ kg 799 cargo kg 674
+  freeboard 0.25 draft 0.15 displ kg 599 cargo kg 474
+  freeboard 0.3 draft 0.1 displ kg 400 cargo kg 275
+hull 6.0 1.8 0.6 empty 300 kg
+  freeboard 0.15 draft 0.45 displ kg 3596 cargo kg 3296
+  freeboard 0.2 draft 0.4 displ kg 3197 cargo kg 2897
+  freeboard 0.25 draft 0.35 displ kg 2797 cargo kg 2497
+  freeboard 0.3 draft 0.3 displ kg 2398 cargo kg 2098
+hull 10.0 3.0 0.8 empty 1200 kg
+  freeboard 0.15 draft 0.65 displ kg 14430 cargo kg 13230
+  freeboard 0.2 draft 0.6 displ kg 13320 cargo kg 12120
+  freeboard 0.25 draft 0.55 displ kg 12210 cargo kg 11010
+  freeboard 0.3 draft 0.5 displ kg 11100 cargo kg 9900
+per 10 cm draft (TPC-like): 4.5x1.2 box: 400 kg ; A05 says ~0.4 t
+
+B. stability of a box (rectangular barge) GM = B^2/(12 d) - (KG - d/2) ; KG centre of gravity above keel
+B 1.2 draft 0.2 KG 0.25 GM 0.27 m STABLE
+B 1.2 draft 0.2 KG 0.4 GM 0.12 m STABLE
+B 1.2 draft 0.25 KG 0.5 GM -0.039 m UNSTABLE/poor
+B 1.8 draft 0.3 KG 0.45 GM 0.33 m STABLE
+B 1.8 draft 0.3 KG 0.9 GM -0.12 m UNSTABLE/poor
+B 3.0 draft 0.5 KG 0.8 GM 0.5 m STABLE
+
+C. heel from off-centre load: tan(phi)=w*y/(Delta*GM): load w kg at y m off centre, Delta displacement
+w 100 y 0.4 Delta 700 GM 0.22 heel deg 14.6
+w 100 y 0.4 Delta 700 GM 0.07 heel deg 39.2
+w 200 y 0.5 Delta 1500 GM 0.33 heel deg 11.4
+
+D. person standing in a small boat raises KG; GM loss: 80 kg at 1.0 m above keel in a 4.5x1.2 skiff displacing 700 kg (draft .2): 
+KG 0.327 GM before 0.27 after 0.165
+
+E. raft: net buoyancy per m3 of log = (1000-rho_w)  kg: dry spruce 450 ->550; green 900 ->100; birch dry 650 -> 350
+dry spruce net lift kg per m3 550
+green wood net lift kg per m3 100
+dry birch net lift kg per m3 350
+raft of 20 logs 25 cm dia x 6 m dry spruce: vol 5.89 m3 ; mass 2651 ; max displacement full submerge 5890 ; cargo to submerge 50 % of volume: 295
+cargo at 25 % of volume above water (75% submerged): 1767 kg
+
+F. rowing speed and power: drag ~ 0.5 rho Cd A v^2; hull speed limit 1.34*sqrt(L ft) knots -> 2.43*sqrt(L m) km/h
+L 4.5 hull speed km/h 5.2
+L 6 hull speed km/h 6.0
+L 10 hull speed km/h 7.7
+loaded skiff speeds: rower 4 km/h typical (assumed); against current 1 m/s (3.6 km/h) net 0.4 km/h; with current 0.5 m/s: 2.2
+
+G. downstream drift: day distance at 1 m/s current, 8 h:  29 km ; at 0.5: 14
+
+H. towing from bank: tow force = hull drag ~ approx 0.5 rho Cd A v^2 ; scow wetted frontal A=B*d=1.8*.3=.54 m2, Cd .5 (assumed) at 1 m/s relative: 135
+   at 1.5 m/s: 304 N; horse Fs 490 N
+
+I. reaction ferry (A06): F=0.5 rho v^2 A CN, scow 4 m2, CN .6; T=F L/(4 d)
+v 1.0 F kN 1.2 T L=100,d=L/20 6.0 d=L/15 4.5
+v 1.5 F kN 2.7 T L=100,d=L/20 13.5 d=L/15 10.1
+v 2.0 F kN 4.8 T L=100,d=L/20 24.0 d=L/15 18.0
+
+J. stream speed by float 10 m: 1 m/s=10 s; 1.5 m/s 6.7 s
+
+K. waves and freeboard: wave height from wind: none computed
+
+L. capsize: 1-10-1: not computed
+
+M. landing ramp: slope for loading a barrel/handcart: 1:4 25 %; wagon ramp 1 in 6-8 =  16.7 12.5 %
+
+N. buoyant aid: jug of 4 L sealed gives 4 kg lift less jug mass .1 -> ~3.9 kg; flotation needed ~ 7-10 kg for adult head (UNVERIFIED); jugs: 3
+
+O. scow loading test: freeboard marks every 5 cm; load line at 20 cm freeboard for 4.5x1.2 skiff -> cargo, A05: 500-650 kg
+displ at 20 cm freeboard (Cb .74): 799 kg; minus hull 125 = 674 kg

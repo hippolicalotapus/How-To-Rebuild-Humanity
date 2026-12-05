@@ -1,0 +1,110 @@
+A. densities (kg/m3, textbook from memory) -> mass of common loads
+{'water': 1000, 'wheat/grain approx': 770, 'dry spruce': 450, 'dry birch/oak approx': 650, 'green wood approx': 900, 'stone': 2600, 'steel/iron': 7850, 'dry earth': 1600, 'wet clay': 1900, 'ice': 917}
+firewood stacked cord 3.62 m3 stacked, solid fraction .65, dry spruce 450: 1059 kg ; birch 650: 1529
+barrel 200 L water ~ 200 kg + barrel 20 kg
+log 30 cm dia x 4 m, green 900: 254 kg ; dry spruce: 127
+stone block 0.5x0.5x0.5 m: 325 kg
+
+B. fibre rope: break = k D^2 (kN, D mm); k .04 new .02 hand-made/aged (A06 assumed); knots lose ~50% (UNVERIFIED); SWL = break*0.5(knot)/SF, SF=5 (i.e. SWL=10% of break)
+D 10 new break kN 4.0 SWL kN 0.4 = kg 41
+D 10 aged break kN 2.0 SWL kN 0.2 = kg 20
+D 12 new break kN 5.8 SWL kN 0.58 = kg 59
+D 12 aged break kN 2.9 SWL kN 0.29 = kg 29
+D 16 new break kN 10.2 SWL kN 1.02 = kg 104
+D 16 aged break kN 5.1 SWL kN 0.51 = kg 52
+D 20 new break kN 16.0 SWL kN 1.6 = kg 163
+D 20 aged break kN 8.0 SWL kN 0.8 = kg 82
+D 25 new break kN 25.0 SWL kN 2.5 = kg 255
+D 25 aged break kN 12.5 SWL kN 1.25 = kg 127
+D 32 new break kN 41.0 SWL kN 4.1 = kg 418
+D 32 aged break kN 20.5 SWL kN 2.05 = kg 209
+
+C. tackle: n supporting parts, eff per sheave 0.9 (assumed): haul T = W/(n eta_total)  simple: eta_total=0.9^(n_sheaves)
+parts 1 ideal haul N 4905 with friction 4905 line to block load (W+T if hauling line leads from fixed block): 9810
+parts 2 ideal haul N 2452 with friction 3028 line to block load (W+T if hauling line leads from fixed block): 7933
+parts 3 ideal haul N 1635 with friction 2243 line to block load (W+T if hauling line leads from fixed block): 7148
+parts 4 ideal haul N 1226 with friction 1869 line to block load (W+T if hauling line leads from fixed block): 6774
+parts 5 ideal haul N 981 with friction 1661 line to block load (W+T if hauling line leads from fixed block): 6566
+parts 6 ideal haul N 818 with friction 1538 line to block load (W+T if hauling line leads from fixed block): 6443
+
+D. gin pole: load V (incl hoist line), pole leaning forward angle gamma: C=V/cos g ; backstay horizontal H=V tan g ; guy at 45 deg below horizontal: G=H/cos45
+250 kg 10 deg: C 2.49 kN H 0.43 G 0.61
+250 kg 15 deg: C 2.54 kN H 0.66 G 0.93
+250 kg 20 deg: C 2.61 kN H 0.89 G 1.26
+500 kg 10 deg: C 4.98 kN H 0.86 G 1.22
+500 kg 15 deg: C 5.08 kN H 1.31 G 1.86
+500 kg 20 deg: C 5.22 kN H 1.79 G 2.52
+1000 kg 10 deg: C 9.96 kN H 1.73 G 2.45
+1000 kg 15 deg: C 10.16 kN H 2.63 G 3.72
+1000 kg 20 deg: C 10.44 kN H 3.57 G 5.05
+
+E. Euler buckling of a round pole, pinned both ends: Pcr=pi^2 E I/L^2 ; E 8000 MPa; SF 5; D cm, L m
+D 15 L 4 Pcr kN 122.6 allow (SF5) kN 24.5 = t 2.5
+D 15 L 6 Pcr kN 54.5 allow (SF5) kN 10.9 = t 1.11
+D 15 L 8 Pcr kN 30.7 allow (SF5) kN 6.1 = t 0.63
+D 20 L 4 Pcr kN 387.6 allow (SF5) kN 77.5 = t 7.9
+D 20 L 6 Pcr kN 172.3 allow (SF5) kN 34.5 = t 3.51
+D 20 L 8 Pcr kN 96.9 allow (SF5) kN 19.4 = t 1.98
+D 25 L 4 Pcr kN 946.2 allow (SF5) kN 189.2 = t 19.29
+D 25 L 6 Pcr kN 420.5 allow (SF5) kN 84.1 = t 8.57
+D 25 L 8 Pcr kN 236.6 allow (SF5) kN 47.3 = t 4.82
+D 30 L 4 Pcr kN 1962.1 allow (SF5) kN 392.4 = t 40.0
+D 30 L 6 Pcr kN 872.1 allow (SF5) kN 174.4 = t 17.78
+D 30 L 8 Pcr kN 490.5 allow (SF5) kN 98.1 = t 10.0
+
+F. friction lashing: need F_v = m g (a/g/mu - 1) for deceleration a; a=0.8g and 0.5g; mu .3 .5
+a/g 0.8 mu 0.3 F_v / (m g) = 1.67
+a/g 0.8 mu 0.5 F_v / (m g) = 0.6
+a/g 0.5 mu 0.3 F_v / (m g) = 0.67
+a/g 0.5 mu 0.5 F_v / (m g) = 0.0
+blocking instead: load 1000 kg, a=0.8 g -> block force 7848 N, minus friction mu .3: 4905
+
+G. wagon braking deceleration on dry earth locked wheel mu .65: a =  6.38 m/s2 =.65 g; hard snow .15 g; ice .07 g
+
+H. tipping of a load of width b, CG height h: tips when a/g > (b/2)/h ; b=1.2
+h 0.6 a/g 1.0
+h 1.0 a/g 0.6
+h 1.5 a/g 0.4
+h 2.0 a/g 0.3
+
+I. cribbing: 10 cm x 10 cm contact across grain, bearing 1.5 MPa (A06 assumed cross-grain): each contact 15.0 kN ; 15 cm x 15 cm: 33.8 kN; stack with 2 contacts per layer crossing
+
+J. ramp pull 500 kg barrel up 1:4 ramp w/ rollers mu .05 and sliding .3 and lever for lifting end: 
+mu 0.05 1428 N
+mu 0.3 2617 N
+ideal MA = L/h = 4 for 1:4? slope length 4.12 per rise 1
+
+K. rollers: moving 2000 kg on log rollers 10 cm dia, ground and sled; rolling resistance coefficient ~ small; pull assume 0.05 -> N 981
+
+L. windlass: drum radius 0.1, crank 0.5 m, ideal MA 5; efficiency .7; hand 200 N -> pull 700 N =kg 71
+rope layers raise radius: 3 layers of 20mm rope on 0.1 radius: 0.16 m ->MA 3.12
+
+M. lever for lifting: prise bar 2 m with pivot .25 m from load: MA 7.0 ; hand 300 N lifts 214 kg-equivalent (bar & pivot only)
+
+N. person lifts: unit mass limits 25 kg one person routine, 50 kg two; barrels 200 L water 220 kg needs ramp+
+
+O. shear legs: legs L=6 m each, base spread 2 m, apex height ~5.8; compression each leg approx V/(2 cos phi) with phi angle each leg to vertical in the plane normal... plumb case
+spread 1.5 apex height 5.95 each leg C 4.94 kN; sideways thrust at base each 0.62
+spread 2.0 apex height 5.92 each leg C 4.97 kN; sideways thrust at base each 0.83
+spread 3.0 apex height 5.81 each leg C 5.07 kN; sideways thrust at base each 1.27
+
+P. max load W on a tackle of n parts using rope of SWL s per part: W = s*n*eta_total, eta=0.9^n (assumed)
+D 16 new rope SWL kg 104 [(2, 169), (3, 228), (4, 274), (5, 308), (6, 333)]
+D 16 aged rope SWL kg 52 [(2, 85), (3, 114), (4, 137), (5, 154), (6, 166)]
+D 20 new rope SWL kg 163 [(2, 264), (3, 357), (4, 428), (5, 482), (6, 520)]
+D 20 aged rope SWL kg 82 [(2, 132), (3, 178), (4, 214), (5, 241), (6, 260)]
+D 25 new rope SWL kg 255 [(2, 413), (3, 557), (4, 669), (5, 752), (6, 813)]
+D 25 aged rope SWL kg 127 [(2, 206), (3, 279), (4, 334), (5, 376), (6, 406)]
+
+Q. two-leg sling tension T = W/(2 cos a), a from vertical
+0 0.5 x W per leg
+30 0.577 x W per leg
+45 0.707 x W per leg
+60 1.0 x W per leg
+75 1.932 x W per leg
+
+R. worked: 500 kg log lift: gin pole 20 cm x 6 m: C at 15 deg lean 5.08 kN vs allow 34.5 kN; backstay G 1.86 kN -> rope SWL need >=1.86 kN: D25 new 2.5 kN ok; D20 new 1.6 not
+tackle haul: 4 parts W 500 kg: T 1869 N; block load W+T 6774
+
+S. worked: wagon load 1000 kg of sacks, braking on dry earth a=0.65 g; friction mu .3: restraint needed 3434 N; design a=0.8g: 4905
+headboard/stakes force at 0.8 g minus friction: 4905 N

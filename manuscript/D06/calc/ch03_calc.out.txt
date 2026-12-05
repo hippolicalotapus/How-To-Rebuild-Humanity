@@ -1,0 +1,49 @@
+== Allele capture: gametes g >= ln(1-P)/ln(1-q)
+q=0.1 P=0.95: gametes 29, outcrossing plants 15, selfing plants 29
+q=0.05 P=0.95: gametes 59, outcrossing plants 30, selfing plants 59
+q=0.05 P=0.99: gametes 90, outcrossing plants 45, selfing plants 90
+q=0.02 P=0.95: gametes 149, outcrossing plants 75, selfing plants 149
+q=0.01 P=0.95: gametes 299, outcrossing plants 150, selfing plants 299
+check: 1-(0.95)^59 = 0.9515  1-(0.95)^58 = 0.949
+== Ne with unequal sexes: 4NmNf/(Nm+Nf); dF=1/(2Ne); F_t=1-(1-dF)^t
+Nm=25 Nf=25: Ne=50.00 dF=1.00% F10=9.6% F5=4.9%
+Nm=10 Nf=40: Ne=32.00 dF=1.56% F10=14.6% F5=7.6%
+Nm=5 Nf=5: Ne=10.00 dF=5.00% F10=40.1% F5=22.6%
+Nm=1 Nf=49: Ne=3.92 dF=12.76% F10=74.4% F5=49.5%
+Nm=2 Nf=20: Ne=7.27 dF=6.88% F10=50.9% F5=30.0%
+Nm=1 Nf=9: Ne=3.60 dF=13.89% F10=77.6% F5=52.7%
+Nm=3 Nf=12: Ne=9.60 dF=5.21% F10=41.4% F5=23.5%
+== Heterozygosity retained after t generations H_t/H_0=(1-1/2Ne)^t
+Ne=10: 10 gen 0.599, 20 gen 0.358
+Ne=20: 10 gen 0.776, 20 gen 0.603
+Ne=50: 10 gen 0.904, 20 gen 0.818
+Ne=100: 10 gen 0.951, 20 gen 0.905
+== Equal contribution by taking equal seed per plant vs bulk seed: Ne ~ N when equal; with family-size variance Vk: Ne=(4N-2)/(Vk+2)
+N=50 Vk=2: Ne=49.5
+N=50 Vk=4: Ne=33.0
+N=50 Vk=10: Ne=16.5
+N=50 Vk=20: Ne=9.0
+== Off-type accumulation x1=(x0+r(1-x0))(1-e)
+r=0.5% e=0: y1 0.50% y5 2.48% y10 4.89% steady 100.00%
+r=0.5% e=0.5: y1 0.25% y5 0.48% y10 0.50% steady 0.50%
+r=0.5% e=0.9: y1 0.05% y5 0.06% y10 0.06% steady 0.06%
+r=2.0% e=0: y1 2.00% y5 9.61% y10 18.29% steady 100.00%
+r=2.0% e=0.5: y1 1.00% y5 1.91% y10 1.96% steady 1.96%
+r=2.0% e=0.9: y1 0.20% y5 0.22% y10 0.22% steady 0.22%
+== Mechanical mixing m/(M+m)
+1 kg into 50 kg: 1.96%
+1 kg into 200 kg: 0.50%
+0.2 kg into 50 kg: 0.40%
+0.05 kg into 20 kg: 0.25%
+== Pace calibration: 100 m cord, paced 138 paces -> stride 0.725 m; 400 m = 552 paces
+== Hand-pollinated squash: female flowers needed. seeds/fruit 300, plants wanted 60 -> fruit
+fruit needed 60 plants / (300 seeds x 0.85 germ x 0.8 emerg) < 1; so 1 fruit gives 204 plants
+== Seed from N plants: equal sample per plant. Want 5000 seeds total from 60 plants -> 83.3 seeds each
+== Biennial roots: stecklings needed. want 30 flowering plants, overwinter survival 0.7 -> store 43
+   carrot: 60 flowering plants, survival 0.6 -> 100
+== Area for seed crop: 60 plants at 0.3 m x 0.6 m = 10.8 m2
+== Seed yield: 60 plants x 25 g =  1500 g
+== Cross-check selfers via simulation (Wright-Fisher, N=10, 200 reps, 20 gen): heterozygosity
+N=10: sim H20/H0 = 0.364  theory 0.358
+N=25: sim H20/H0 = 0.675  theory 0.668
+N=50: sim H20/H0 = 0.813  theory 0.818

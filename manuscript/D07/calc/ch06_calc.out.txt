@@ -1,0 +1,112 @@
+A. recheck: stress MPa, P=10 kN
+2 23 wheel only 4.19 +dead 10cm 4.51 +dead 20cm 4.72
+3 26 wheel only 4.35 +dead 10cm 4.91 +dead 20cm 5.23
+4 29 wheel only 4.18 +dead 10cm 4.97 +dead 20cm 5.38
+4 30 wheel only 3.77 +dead 10cm 4.52 +dead 20cm 4.89
+5 31 wheel only 4.27 +dead 10cm 5.36 +dead 20cm 5.89
+6 33 wheel only 4.25 +dead 10cm 5.64 +dead 20cm 6.27
+
+B. allowable design wheel load (kN, incl impact), strict, deck 0.20 m (two layers), spacing 0.7
+L\D (24, 28, 30, 32, 34, 36, 40)
+2 [10.9, 18.0, 22.4, 27.4, 33.1, 39.5, 54.7]
+3 [6.2, 10.8, 13.7, 17.0, 20.7, 24.9, 34.9]
+4 [3.5, 6.9, 9.0, 11.4, 14.1, 17.2, 24.6]
+5 [1.6, 4.2, 5.9, 7.7, 9.9, 12.3, 18.0]
+6 [0.2, 2.2, 3.5, 5.0, 6.7, 8.7, 13.3]
+
+C. same, deck 0.10 m
+2 [11.4, 18.5, 22.9, 27.9, 33.6, 40.0, 55.2]
+3 [6.9, 11.5, 14.4, 17.7, 21.5, 25.7, 35.6]
+4 [4.5, 7.9, 10.0, 12.4, 15.1, 18.2, 25.5]
+5 [2.9, 5.5, 7.1, 8.9, 11.1, 13.5, 19.2]
+6 [1.7, 3.7, 5.0, 6.5, 8.2, 10.1, 14.7]
+
+D. posted GROSS wagon limit (t) = design wheel/1.5*2/(2/3)/9.81, deck 0.20 strict
+2 [2.23, 3.67, 4.56, 5.59, 6.75, 8.06, 11.15]
+3 [1.26, 2.2, 2.79, 3.46, 4.23, 5.09, 7.12]
+4 [0.72, 1.4, 1.83, 2.32, 2.88, 3.51, 5.01]
+5 [0.34, 0.86, 1.19, 1.57, 2.01, 2.5, 3.66]
+6 [0.04, 0.46, 0.72, 1.02, 1.37, 1.77, 2.71]
+
+E. shared case (worst stringer takes 0.6 of wheel; ASSUMED) -> allowable wheel = Pallow/0.6 ; gross t, deck 0.20
+2 [3.71, 6.11, 7.61, 9.31, 11.25, 13.43, 18.58]
+3 [2.11, 3.67, 4.65, 5.77, 7.04, 8.48, 11.86]
+4 [1.19, 2.34, 3.05, 3.87, 4.8, 5.85, 8.34]
+5 [0.56, 1.44, 1.99, 2.62, 3.35, 4.17, 6.11]
+6 [0.06, 0.76, 1.2, 1.71, 2.29, 2.94, 4.51]
+
+F. worked: 4 m span, 32 cm, deck 20cm strict
+allow wheel kN 11.39 gross t 2.32 stress at 10kN 4.07
+   wagon 3 t gross: rear axle 2 kN... wheel design 14.71 kN -> stress 5.53 MPa
+
+G. spring posting: halve limit. 4 m 32 cm:  1.16 t
+
+H. deck plank allowable wheel (kN, patch 25 cm wide plank, one plank takes whole wheel), sigma 4.5 MPa: P=4*sig*S/L, S=b t^2/6
+t cm\span m: 0.6 .7 .8 .9 1.0
+8 [8.0, 6.9, 6.0, 5.3, 4.8]
+10 [12.5, 10.7, 9.4, 8.3, 7.5]
+12 [18.0, 15.4, 13.5, 12.0, 10.8]
+14 [24.5, 21.0, 18.4, 16.3, 14.7]
+rule t>=spacing/7 -> spacing max for t: [(8, 0.56), (10, 0.7), (12, 0.84), (14, 0.98)]
+
+I. equivalent level distance of a climb: h/Crr (extra work m g h = m g Crr x d)
+Crr 0.02 10 m rise ~ 500 m ; 30 m rise ~ 1500 m
+Crr 0.05 10 m rise ~ 200 m ; 30 m rise ~ 600 m
+Crr 0.08 10 m rise ~ 125 m ; 30 m rise ~ 375 m
+
+J. offtracking of rear wheel on curve: ~ Lw^2/(2R) ; Lw=3 m wheelbase (fifth wheel wagon) 
+R 8 off 0.56 m
+R 10 off 0.45 m
+R 15 off 0.3 m
+R 20 off 0.23 m
+R 30 off 0.15 m
+
+K. stream speed by float over 10 m: v=10/t
+5 s -> 2.0 m/s
+6.7 s -> 1.49 m/s
+8 s -> 1.25 m/s
+10 s -> 1.0 m/s
+15 s -> 0.67 m/s
+20 s -> 0.5 m/s
+
+L. grade rod lift & road crown: 4 m road half-width 2 m crown 4% = 8.0 cm
+
+M. travel time at 4 km/h and 5 km/h for 24 km: 6.0 4.8
+
+N. min stopping sight distance 8 km/h dry earth 2.6 m, ice 5% 14.8 m: use x2 = 5.2 29.6
+
+O. rise per 3 m board: 5,8,10,12,15 % [15, 24, 30, 36, 45] cm
+
+P. stringer count: 3.5 m deck at 0.7 m spacing: 6
+
+Q. culvert cover slab 12 cm on 0.60 gap, A06 gave 0.44 MPa; recheck t=12cm,L=.6, 23.2 kPa
+stress MPa 0.44
+
+R. effect of rot on 4 m, 32 cm stringer, deck 0.20, strict gross t
+rot rim cm 0 Deff 32 gross t 2.32
+rot rim cm 1 Deff 30 gross t 1.83
+rot rim cm 2 Deff 28 gross t 1.4
+rot rim cm 3 Deff 26 gross t 1.03
+rot rim cm 4 Deff 24 gross t 0.72
+rot rim cm 6 Deff 20 gross t 0.23
+
+S. 2.0 t gross wagon needs strict diameter at spans (deck .20): 
+2 m -> 24 cm
+3 m -> 28 cm
+4 m -> 31 cm
+5 m -> 34 cm
+6 m -> 38 cm
+
+T. 3.0 t gross:
+2 m -> 27 cm
+3 m -> 31 cm
+4 m -> 35 cm
+5 m -> 38 cm
+6 m -> 42 cm
+
+U. 1.0 t gross (light cart):
+2 m -> 20 cm
+3 m -> 23 cm
+4 m -> 26 cm
+5 m -> 29 cm
+6 m -> 32 cm

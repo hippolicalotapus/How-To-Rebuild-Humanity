@@ -1,0 +1,20 @@
+stations for 60 km at 12 km spacing: 6  hops: 5
+SEND WATER PUMP PARTS TO NORTH CAMP 299 units; [71.8, 35.9] s at 5,10 WPM
+PARIS 43 units; [10.3, 5.2] s at 5,10 WPM
+SOS 27 units; [6.5, 3.2] s at 5,10 WPM
+BRIDGE OUT AT 4 7 1 9 3 6 227 units; [54.5, 27.2] s at 5,10 WPM
+471936 97 units; [23.3, 11.6] s at 5,10 WPM
+47193 -> check 6
+20817 -> check X
+5519 -> check X
+swap 4 7 1 9 3 -> 4 1 7 9 3 check 1 (sent 6)
+single error 47183 check 2
+mirror normal az,el for sun az180 el30, target az 90 el 0: [130.9, 20.7]
+angle between sun ray dir and target dir 90.0
+pendulum L for 2.00 s period: 0.994
+pendulum L for 1.00 s period: 0.2485
+1 s unit -> WPM 1.2
+30 19.55
+60 27.65
+two hills 30 and 60: 47.2
+2D parity 5x5: bits 25 total 35

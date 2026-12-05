@@ -1,0 +1,64 @@
+T1 ISO 286 tolerance unit i and IT6/IT7/IT8 (um); D = geometric mean of range; k = 10, 16, 25
+  range mm      D      i     IT6    IT7    IT8
+    1-3       1.732  0.542    5.4    8.7   13.6
+    3-6       4.243  0.733    7.3   11.7   18.3
+    6-10      7.746  0.898    9.0   14.4   22.5
+   10-18     13.416  1.083   10.8   17.3   27.1
+   18-30     23.238  1.307   13.1   20.9   32.7
+   30-50     38.730  1.561   15.6   25.0   39.0
+   50-80     63.246  1.856   18.6   29.7   46.4
+   80-120    97.980  2.173   21.7   34.8   54.3
+  120-180   146.969  2.522   25.2   40.3   63.0
+  180-250   212.132  2.896   29.0   46.3   72.4
+  250-315   280.624  3.227   32.3   51.6   80.7
+  315-400   354.965  3.541   35.4   56.7   88.5
+  400-500   447.214  3.888   38.9   62.2   97.2
+T2 Hole-basis fits at 25 mm (range 18-30):
+  H7/g6: hole 25.000..25.021  shaft 24.993..24.980  (es=-7, ei=-20 um)  clearance min 7 max 41 um
+  H7/f6: hole 25.000..25.021  shaft 24.980..24.967  (es=-20, ei=-33 um)  clearance min 20 max 54 um
+  H7/h6: hole 25.000..25.021  shaft 25.000..24.987  (es=0, ei=-13 um)  clearance min 0 max 34 um
+T3 Thermal growth dL = alpha*L*dT
+  steel      alpha= 11.7e-6/K: 100 mm part, +5 K ->   5.85 um ; 25 mm, +100 K ->    29.2 um
+  cast iron  alpha= 10.5e-6/K: 100 mm part, +5 K ->   5.25 um ; 25 mm, +100 K ->    26.2 um
+  brass      alpha= 19.0e-6/K: 100 mm part, +5 K ->   9.50 um ; 25 mm, +100 K ->    47.5 um
+  aluminium  alpha= 23.0e-6/K: 100 mm part, +5 K ->  11.50 um ; 25 mm, +100 K ->    57.5 um
+  Shrink-fit: bore 25.0 mm steel, interference 25 um, assembly clearance 20 um -> heat bore by 153.8 K (from 20 C to 174 C)
+T4 Least counts
+  screw pitch 0.5 mm, 50 thimble divisions -> 10 um; arc spacing on 13 mm diameter thimble 0.817 mm
+  screw pitch 1.0 mm, 100 thimble divisions -> 10 um; arc spacing on 13 mm diameter thimble 0.408 mm
+  screw pitch 0.5 mm, 25 thimble divisions -> 20 um; arc spacing on 13 mm diameter thimble 1.634 mm
+  vernier main div 1.0 mm, 20 divisions spanning 19 main divisions -> least count 0.050 mm
+  vernier main div 1.0 mm, 50 divisions spanning 49 main divisions -> least count 0.020 mm
+  vernier main div 1.0 mm, 10 divisions spanning 9 main divisions -> least count 0.100 mm
+T5 Misalignment errors
+  cosine: L=100 mm, tilt 0.5 deg -> reads long by 3.8 um
+  cosine: L=100 mm, tilt 1 deg -> reads long by 15.2 um
+  cosine: L=100 mm, tilt 2 deg -> reads long by 60.9 um
+  Abbe: offset 50 mm, angular error 0.01 deg -> 8.7 um
+  Abbe: offset 50 mm, angular error 0.05 deg -> 43.6 um
+  Abbe: offset 10 mm, angular error 0.05 deg -> 8.7 um
+T6 Stack-up of 4 parts each +-0.05 mm: worst case +-0.200; RSS +-0.100
+T7 pitch by counting 20 threads over 10.0 mm (+-0.05): pitch 0.5000 +- 0.0025 mm
+T7 pitch by counting 40 threads over 20.0 mm (+-0.05): pitch 0.5000 +- 0.0013 mm
+T8 leadscrew 3 mm, cut 1.25 mm: ratio driver/driven = 5/12 = 0.41667; 20/48 = 0.41667
+   20 TPI = 1.270 mm; ratio 127/300 = 0.423333; 127/100 x 20/60 = 0.423333; check pitch 1.2700 mm
+T10 steel straightedge 30x40x1000 mm on end supports: sag 37.6 um (E=200 GPa, rho=7850)
+T11 Gauge pin sizes for 25 H7 / g6 (go, no-go)
+  hole go plug 25.000, no-go plug 25.021; shaft go gap 24.993, no-go gap 24.980
+T12 Fits at other sizes, H7/g6 and H7/f6 and H8/f7(k=25 hole, 16 shaft)
+     10 mm H7/g6: hole 10.000..10.014 shaft 9.986..9.995 clearance 5..28 um
+     10 mm H7/f6: hole 10.000..10.014 shaft 9.978..9.987 clearance 13..36 um
+     10 mm H8/f7: hole 10.000..10.022 shaft 9.973..9.987 clearance 13..49 um
+     50 mm H7/g6: hole 50.000..50.025 shaft 49.975..49.991 clearance 9..50 um
+     50 mm H7/f6: hole 50.000..50.025 shaft 49.959..49.975 clearance 25..66 um
+     50 mm H8/f7: hole 50.000..50.039 shaft 49.950..49.975 clearance 25..89 um
+    100 mm H7/g6: hole 100.000..100.035 shaft 99.966..99.988 clearance 12..69 um
+    100 mm H7/f6: hole 100.000..100.035 shaft 99.942..99.964 clearance 36..93 um
+    100 mm H8/f7: hole 100.000..100.054 shaft 99.929..99.964 clearance 36..125 um
+T13 Wear allowance: bearing journal 50 mm, H8/f7, bush wears 0.1 mm clearance gain -> ratio to initial max clearance
+  initial clearance 25..89 um; at +100 um worn max = 189 um
+T14 Taper measurement: 1:20 taper over 100 mm length changes diameter by 5.0 mm; Morse-type taper angle half = 1.432 deg
+T15 Sine bar: height = L sin(theta); 100 mm bar, 5 deg: 8.716 mm; error per 0.01 mm height: 20.6 arc-seconds
+T16 Temperature soak: steel 25 mm bar at 20 C vs 35 C measured with a steel micrometer both at 35 C: no error; mic 20 C, part 35 C: 4.39 um
+T17 Hand-cut vernier: 20 divisions in 19 mm; each vernier division = 0.95 mm; least count 0.050000000000000044
+T18 Lead-screw micrometer: 1 mm pitch, thimble 13 mm dia circumference 40.84 mm; 100 divisions -> spacing 0.408 mm

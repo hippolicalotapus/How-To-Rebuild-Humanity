@@ -1,0 +1,19 @@
+side 100.0 mm, length uncertainty 0.05 mm -> volume uncertainty 0.15 %
+side 100.0 mm, length uncertainty 0.02 mm -> volume uncertainty 0.06 %
+side 50.0 mm, length uncertainty 0.05 mm -> volume uncertainty 0.30 %
+water in 100 mm cube at 20 C: 998.21 g
+a balance with 8000 kg/m3 weights would read 997.16 g for 998.21 g of true water mass
+and the 8000 vs 8400 set difference on 1000 g (object density 998): 0.0071 g
+steelyard marks (kg:mm): {1: 50.0, 2: 100.0, 5: 250.0, 10: 500.0, 20: 1000.0}
+d=1 mm travel for 0.1 g (L150 Mb200 pointer 200): 15.0 mm
+d=2 mm travel for 0.1 g (L150 Mb200 pointer 200): 7.5 mm
+d=3 mm travel for 0.1 g (L150 Mb200 pointer 200): 5.0 mm
+d=5 mm travel for 0.1 g (L150 Mb200 pointer 200): 3.0 mm
+d=10 mm travel for 0.1 g (L150 Mb200 pointer 200): 1.5 mm
+d=1 mm period approx 5.5 s (unloaded)
+d=3 mm period approx 3.2 s (unloaded)
+d=10 mm period approx 1.7 s (unloaded)
+sinker method: buoyant mass on wood 72.0 g -> volume 72.13 cm3, density 555 kg/m3
+bottle SG: (l-e)/(w-e) = 0.800
+SG range with +-0.05 g: 0.7990 to 0.8010
+double weighing true 250.250 arith 250.250 ratio 0.99800

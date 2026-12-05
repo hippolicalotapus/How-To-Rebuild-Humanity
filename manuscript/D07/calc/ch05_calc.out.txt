@@ -1,0 +1,67 @@
+A. sled pull N per 1000 kg total, level and grades (F=m g (mu cos+sin))
+mu 0.02 [196, 392, 686, 1171]
+mu 0.05 [490, 687, 980, 1464]
+mu 0.1 [981, 1177, 1470, 1952]
+mu 0.3 [2943, 3139, 3429, 3905]
+
+B. self-running grade for a sled = 100 mu %:  {0.02: 2.0, 0.05: 5.0, 0.1: 10.0, 0.3: 30.0}
+
+C. payload for one 500 kg animal, k=0.10, sled tare 300 kg: by mu and grade 0,2,5,8
+0.02 [2200, 950, 415, 202]
+0.05 [700, 414, 201, 86]
+0.1 [200, 117, 34, 0]
+0.3 [0, 0, 0, 0]
+
+D. same with 700 kg animal (Fs 686 N), tare 300
+0.02 [3200, 1450, 701, 402]
+0.05 [1100, 700, 401, 240]
+0.1 [400, 283, 167, 90]
+
+E. hold-back for 2500 kg sled+load, mu .05 (packed snow), .02 (iced): grades 3,5,8,10
+0.05 [-490, 0, 733, 1220]
+0.02 [245, 735, 1467, 1952]
+
+F. rough-lock/chain: locked runner mu on snow ~0.15 (S3 value for locked tyre; UNVERIFIED), ice 0.07: holding force of locked runner carrying fraction f of weight
+snow max grade where a fully locked sled can hold at all: 15.0 %
+ice max grade where a fully locked sled can hold at all: 7.000000000000001 %
+ rough-lock on ONE runner bearing half the weight: hold = mu*0.5*W
+snow hold 2500kg: 1839 N
+ice hold 2500kg: 858 N
+
+G. ice: Gold P(kg)=A h^2 ; required h = sqrt(P/A), A=4,5
+person+pack 100 A4 h= 5.0 cm; A5 4.5 ; white ice x2: 10.0
+horse+light sleigh+driver 930 A4 h= 15.2 cm; A5 13.6 ; white ice x2: 30.5
+loaded team + sled 3180 A4 h= 28.2 cm; A5 25.2 ; white ice x2: 56.4
+small car 1200 A4 h= 17.3 cm; A5 15.5 ; white ice x2: 34.6
+3 t truck A4 h= 27.4 cm; A5 24.5 ; white ice x2: 54.8
+6 t truck A4 h= 38.7 cm; A5 34.6 ; white ice x2: 77.5
+gold table A=4: {10: 400, 15: 900, 20: 1600, 25: 2500, 30: 3600, 40: 6400, 50: 10000}
+
+H. collection thresholds vs formula margin on load (A=4): thickness^2*4/load
+person 15cm/100kg 9.0
+group 20cm/ 4x100 4.0
+horse+sleigh 25cm 2.69
+horse+sleigh 30 3.87
+team 40cm 2.01
+
+I. Stefan growth h^2 = 2 k dT t/(rho L); k 2.2, rho 917, L 334e3 (UNVERIFIED from memory) -- bare-ice upper bound; real with snow slower
+mean -5C: day1 7.9 cm days to 15cm 3.6 20 6.4 30 14.5 40 25.8
+mean -10C: day1 11.1 cm days to 15cm 1.8 20 3.2 30 7.3 40 12.9
+mean -15C: day1 13.6 cm days to 15cm 1.2 20 2.1 30 4.8 40 8.6
+mean -20C: day1 15.8 cm days to 15cm 0.9 20 1.6 30 3.6 40 6.4
+
+J. icing water: 2 ruts x width 0.15 m x film 3 mm x 1000 m
+0.9 m3 = 900 L =  90 buckets of 10 L per km; film 5 mm: 150 buckets
+
+K. runner contact pressure: 2500 kg on 2 runners each 2.4 m long x 0.05 m wide (shoe)
+102.2 kPa, vs horse hoof ~?? skip
+
+L. wheel vs sled comparison per 1000 kg: wheel Crr .05 490 N; sled iced 196 ; packed snow .05 490 ; waxed wet snow .1 981
+
+M. pulk: load 1/3-1/2 of 70 kg body (A01); implied pull at mu .05 and .10: [11, 23, 17, 34] N; 2-5 % of body weight 686 N
+
+N. load spacing: 30 m between sleds; sled 4 m long: team+sled ~ 8 m; at 4 km/h passing a point every 30 m => interval 27 s
+
+O. ice measure: holes every 20 m on a 1.2 km lake crossing: 61 holes; 10 min each?
+
+P. daily wind/cold? none computed.
