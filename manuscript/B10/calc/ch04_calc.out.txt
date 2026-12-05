@@ -1,0 +1,61 @@
+1. Ghyben-Herzberg: z = rf/(rs-rf)*h = 40.00000000000014 * h
+   h=0.1 m -> z=4.0 m below sea level; thickness incl. h 4.1 m
+   h=0.2 m -> z=8.0 m below sea level; thickness incl. h 8.2 m
+   h=0.3 m -> z=12.0 m below sea level; thickness incl. h 12.3 m
+   h=0.4 m -> z=16.0 m below sea level; thickness incl. h 16.4 m
+   h=0.5 m -> z=20.0 m below sea level; thickness incl. h 20.5 m
+   h=1.0 m -> z=40.0 m below sea level; thickness incl. h 41.0 m
+   h=2.0 m -> z=80.0 m below sea level; thickness incl. h 82.0 m
+   sea density 1.02: factor 50.0
+   sea density 1.025: factor 40.0
+   sea density 1.03: factor 33.3
+2. Upconing up to 40 s
+   drawdown 0.02 m -> interface rise up to 0.8 m
+   drawdown 0.05 m -> interface rise up to 2.0 m
+   drawdown 0.1 m -> interface rise up to 4.0 m
+   drawdown 0.2 m -> interface rise up to 8.0 m
+   h=0.4: z=16.0 m; 1/4 z=4.0, 1/3 z=5.33; after 0.05 drawdown 14.0 m left; depth of freshwater if a 3 m well bottom (relative to table) etc
+   thin real lens: if real thickness is 1/3 of 40h:  5.3 m
+3. Blending f=(T-Cf)/(Csea-Cf), Csea=35000
+   T 600 [1.71, 1.43, 0.86]
+   T 1000 [2.86, 2.58, 2.02]
+   T 1200 [3.43, 3.15, 2.59]
+   chloride 250/19350 = 1.29 % sea water
+   bucket 20 L at 2.58%: 0.52 L; 10 L at 1.29%: 129 mL
+   salt of sea water 35 g/kg; 35 g in 965 g water -> 3.5 %;  per litre at density 1.025 ~ 35.875 g
+   standard for taste: 1 % sea water = 0.35 g per 100 mL... 10 g sea-salt-ish per L of 'brackish 1%':  0.35000000000000003 g/L
+4. Float rise sea vs fresh at 200 mm draft:  4.88 mm
+5. Still: sun upper limit L/m2/day = kWh*3.6/2.4
+   3 kWh: upper 4.50; 30% 1.35; 40% 1.80; 20% 0.90
+   5 kWh: upper 7.50; 30% 2.25; 40% 3.00; 20% 1.50
+   7 kWh: upper 10.50; 30% 3.15; 40% 4.20; 20% 2.10
+   need 12 L/day; area at 1.5,2.0,3.0 L/m2: [8.0, 6.0, 4.0]
+   need 20 L/day; area at 1.5,2.0,3.0 L/m2: [13.3, 10.0, 6.7]
+   fuel: heat 313.5 kJ + 2257 = 2570 kJ = 2.57 MJ/L
+   wood 14.3 MJ/kg eff 0.5: 0.36 kg/L; 12 L: 4.3 kg; 20 L: 7.2 kg
+   wood 14.3 MJ/kg eff 0.3: 0.60 kg/L; 12 L: 7.2 kg; 20 L: 12.0 kg
+   wood 14.3 MJ/kg eff 0.2: 0.90 kg/L; 12 L: 10.8 kg; 20 L: 18.0 kg
+6. Rain: L = mm*m2*0.8
+   1000 mm, 50 m2: 40000 L/yr, 110 L/day, people at 5 L: 21.9, at 3 L: 36.5
+   600 mm, 50 m2: 24000 L/yr, 66 L/day, people at 5 L: 13.2, at 3 L: 21.9
+   1500 mm, 30 m2: 36000 L/yr, 99 L/day, people at 5 L: 19.7, at 3 L: 32.9
+   300 mm, 50 m2: 12000 L/yr, 33 L/day, people at 5 L: 6.6, at 3 L: 11.0
+   2500 mm, 30 m2: 60000 L/yr, 164 L/day, people at 5 L: 32.9, at 3 L: 54.8
+   10 mm on 20 m2: 160.0 L
+   Storage 90 days, 4 persons x 5 L: 1800 L; cylinder d=1.5 m depth 1.02 m
+   1800 L = 1.8 m3; cylinder d 1.5 m depth 1.02 m; d 2 m depth 0.57 m
+   3600 L = 3.6 m3; cylinder d 1.5 m depth 2.04 m; d 2 m depth 1.15 m
+   5400 L = 5.4 m3; cylinder d 1.5 m depth 3.06 m; d 2 m depth 1.72 m
+   first flush 1 mm on roof 40 m2 = 40 L (1 L per m2 per mm, no runoff factor)
+7. Well: how fast can you draw? ration 5 L x 20 people = 100 L/day;
+   recharge check: lens catchment area A m2, rain R mm, recharge fraction 0.3 [assumed]: islet 200 m x 100 m = 20000 m2, 1000 mm ->  6000.0 m3/yr = 16438 L/day
+   safe draw at 10% of recharge (planning), 1000 mm, 20000 m2: 5479 L/day
+   safe draw at 20% of recharge (planning), 1000 mm, 20000 m2: 10959 L/day
+   safe draw at 30% of recharge (planning), 1000 mm, 20000 m2: 16438 L/day
+8. Dehydration and rationing: days remaining = litres/(people*L)
+   tank 600 L, 10 people, 3 L: 20.0 days; at 2 L: 30.0
+9. Kettle of seep: time to fill a scoop well 1 m across, 0.5 m deep under table: volume L 393
+10. Recharge example with edge strip removed
+   inner area 5600 m2, recharge 10% of 1000 mm: 1534 L/day; one third of it 511 L/day = 102 people at 5 L
+   inner area 5600 m2, recharge 20% of 1000 mm: 3068 L/day; one third of it 1023 L/day = 205 people at 5 L
+   inner area 5600 m2, recharge 30% of 1000 mm: 4603 L/day; one third of it 1534 L/day = 307 people at 5 L

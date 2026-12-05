@@ -1,0 +1,32 @@
+kJ per kg water, snow to output temperature
+  snow -5: to 5C 365; to 40C 512; to 100C 763
+  snow -20: to 5C 397; to 40C 543; to 100C 794
+  snow -30: to 5C 418; to 40C 564; to 100C 815
+  snow -40: to 5C 439; to 40C 585; to 100C 836
+share melting at -20->40: 61 % ; warming ice 8 % ; warming water 31 %
+Litres of snow per litre of water by density (kg/m3)
+  80: 12.5 L snow per L water
+  150: 6.7 L snow per L water
+  250: 4.0 L snow per L water
+  350: 2.9 L snow per L water
+  500: 2.0 L snow per L water
+litres of ice per litre of water at 917 kg/m3: 1.091
+expansion on freezing: + 9.1 % ; fill limit for rigid vessel 91.7 %
+3 L/day = 1.63 MJ -> fat@0.15: 294 g; fat@0.35: 126 g; fat@0.6: 73 g; wood@0.15: 760 g; wood@0.35: 326 g; wood@0.6: 190 g
+5 L/day = 2.72 MJ -> fat@0.15: 489 g; fat@0.35: 210 g; fat@0.6: 122 g; wood@0.15: 1266 g; wood@0.35: 543 g; wood@0.6: 317 g
+8 L/day = 4.35 MJ -> fat@0.15: 783 g; fat@0.35: 336 g; fat@0.6: 196 g; wood@0.15: 2026 g; wood@0.35: 868 g; wood@0.6: 507 g
+6 people x 5 L x 240 d = 7.2 m3 water, 3.91 GJ, fat at .35 302 kg, wood at .35 781 kg
+delivered 150 W melts 1 kg ice from -10C in 39 min
+delivered 300 W melts 1 kg ice from -10C in 20 min
+delivered 600 W melts 1 kg ice from -10C in 10 min
+Ideal ice growth (no snow, no surface resistance), cm, from FDD (C.day)
+  FDD 10: 11 cm
+  FDD 30: 19 cm
+  FDD 100: 35 cm
+  FDD 300: 61 cm
+  FDD 1000: 111 cm
+  FDD 2000: 158 cm
+  FDD 3000: 193 cm
+0.3 m round hole, 5 cm ice skim volume L: 3.5
+block 40x40x30 cm ice litres water: 44.0
+Waste per person per year at 1.5 L/d: 0.55 m3; 20 people: 10.9 m3

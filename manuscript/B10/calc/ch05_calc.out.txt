@@ -1,0 +1,86 @@
+1. Pressure term, 0.00995 m per hPa; reference 1013.25
+   1013 hPa: +0.00 m
+   1000 hPa: +0.13 m
+   990 hPa: +0.23 m
+   980 hPa: +0.33 m
+   970 hPa: +0.43 m
+   960 hPa: +0.53 m
+   940 hPa: +0.73 m
+   920 hPa: +0.93 m
+2. Wind set-up eta = tau*L/(rho g d), tau = rho_air*Cd*U^2, rho_air 1.2, Cd 0.0025 (assumed)
+   wind 30 kn = 15.4 m/s, tau 0.71 Pa: fetch 10 km depth 10 m -> 0.07 m; fetch 30 km depth 15 m -> 0.14 m; fetch 50 km depth 20 m -> 0.18 m; fetch 100 km depth 20 m -> 0.36 m; fetch 50 km depth 5 m -> 0.71 m;
+   wind 40 kn = 20.6 m/s, tau 1.27 Pa: fetch 10 km depth 10 m -> 0.13 m; fetch 30 km depth 15 m -> 0.25 m; fetch 50 km depth 20 m -> 0.32 m; fetch 100 km depth 20 m -> 0.63 m; fetch 50 km depth 5 m -> 1.26 m;
+   wind 50 kn = 25.7 m/s, tau 1.98 Pa: fetch 10 km depth 10 m -> 0.20 m; fetch 30 km depth 15 m -> 0.39 m; fetch 50 km depth 20 m -> 0.49 m; fetch 100 km depth 20 m -> 0.99 m; fetch 50 km depth 5 m -> 1.97 m;
+   wind 60 kn = 30.9 m/s, tau 2.86 Pa: fetch 10 km depth 10 m -> 0.28 m; fetch 30 km depth 15 m -> 0.57 m; fetch 50 km depth 20 m -> 0.71 m; fetch 100 km depth 20 m -> 1.42 m; fetch 50 km depth 5 m -> 2.84 m;
+   wind 70 kn = 36.0 m/s, tau 3.89 Pa: fetch 10 km depth 10 m -> 0.39 m; fetch 30 km depth 15 m -> 0.77 m; fetch 50 km depth 20 m -> 0.97 m; fetch 100 km depth 20 m -> 1.93 m; fetch 50 km depth 5 m -> 3.87 m;
+3. Sum for a worked example (invented): pressure 970 hPa +0.43, wind 50kn over 50 km of 20 m shelf, spring high water
+   wind set-up 0.49 m; pressure 0.43 m; sum 0.92 m
+   waves on top: significant wave height Hs; breaking depth about Hs/0.78 (assumed index); run-up above still water about 1 to 2 Hs on a steep beach (assumed)
+   Hs 2 m: breaks in about 2.6 m of water; run-up 1 to 2 Hs = 2 to 4 m above still level
+   Hs 4 m: breaks in about 5.1 m of water; run-up 1 to 2 Hs = 4 to 8 m above still level
+   Hs 6 m: breaks in about 7.7 m of water; run-up 1 to 2 Hs = 6 to 12 m above still level
+4. Total water level: tide above the datum + surge + wave run-up. Example datum, range 3.6 m, spring HW 3.2 m above own zero (invented)
+   spring high 3.2 + surge 0.92 = 4.12 m; with run-up Hs 3 m x 1.5 = 4.5: 8.62 m above own zero
+   safety margin: storm line mark + 3 m camp (ch 2) ; permanent site higher: debris line + 2 x ? see chapter
+5. Swell outruns storm: deep-water period T s; wavelength 1.56 T^2; phase speed 1.56 T m/s; group speed half
+   T 8 s: wavelength 100 m; group speed 6.2 m/s = 22 km/h; 500 km takes 22.3 h; 1000 km 44.5 h
+   T 10 s: wavelength 156 m; group speed 7.8 m/s = 28 km/h; 500 km takes 17.8 h; 1000 km 35.6 h
+   T 12 s: wavelength 225 m; group speed 9.4 m/s = 34 km/h; 500 km takes 14.8 h; 1000 km 29.7 h
+   T 14 s: wavelength 306 m; group speed 10.9 m/s = 39 km/h; 500 km takes 12.7 h; 1000 km 25.4 h
+   T 16 s: wavelength 399 m; group speed 12.5 m/s = 45 km/h; 500 km takes 11.1 h; 1000 km 22.3 h
+   T 18 s: wavelength 505 m; group speed 14.0 m/s = 51 km/h; 500 km takes 9.9 h; 1000 km 19.8 h
+   storm moving 25 km/h from 500 km: arrives in 20.0 h; swell T 14 s gives lead 7.3 h
+   wave period by count: crests per minute 60/T: T 14 ->  4.3 per min; T 8 -> 7.5
+6. Tsunami: c = sqrt(g d), time = distance / c (lower bound)
+   depth 4000 m: 198.1 m/s = 713 km/h
+   depth 2000 m: 140.1 m/s = 504 km/h
+   depth 500 m: 70.0 m/s = 252 km/h
+   depth 100 m: 31.3 m/s = 113 km/h
+   depth 50 m: 22.1 m/s = 80 km/h
+   depth 10 m: 9.9 m/s = 36 km/h
+   50 km at 700 km/h: 4 min
+   100 km at 700 km/h: 9 min
+   200 km at 700 km/h: 17 min
+   500 km at 700 km/h: 43 min
+   1000 km at 700 km/h: 86 min
+   3000 km at 700 km/h: 257 min
+   wavelength of tsunami ~ speed x period (period 10-60 min assumed), e.g. 200 m/s x 20 min = 240.0 km
+7. Getting out: time to safe ground
+   adult: 1000 m at 3 km/h: 20 min
+   carrying child/injured: 1000 m at 1.5 km/h: 40 min
+   stretcher/ elderly: 1000 m at 0.7 km/h: 86 min
+   rise: 30 m at slope 1:5 -> path 150 m; 1:10 -> 300 m; 1:20 -> 600 m; 1:30 -> 900 m
+   slope 1:5: path 150 m, at 3 km/h 3 min, at 1.5 km/h 6 min
+   slope 1:10: path 300 m, at 3 km/h 6 min, at 1.5 km/h 12 min
+   slope 1:20: path 600 m, at 3 km/h 12 min, at 1.5 km/h 24 min
+   slope 1:30: path 900 m, at 3 km/h 18 min, at 1.5 km/h 36 min
+   flat inland 3 km at 3 km/h: 60 min; at 1.5 km/h: 120
+8. Levelling a safe-height line with eye-height staff (eye 1.55 m): steps for 10 m, 20 m, 30 m
+   3 m = 1.9 eye-heights
+   6 m = 3.9 eye-heights
+   10 m = 6.5 eye-heights
+   20 m = 12.9 eye-heights
+   30 m = 19.4 eye-heights
+   with a hand-level on a 1:5 slope, 30 m needs 150 m of path and about 19 eye-height sightings
+9. Hydrostatic force on a wall per metre width F = 0.5 rho g h^2 (kN/m)
+   depth 0.5 m: 1.3 kN/m ~ 128 kgf per m
+   depth 1 m: 5.0 kN/m ~ 512 kgf per m
+   depth 1.5 m: 11.3 kN/m ~ 1153 kgf per m
+   depth 2 m: 20.1 kN/m ~ 2050 kgf per m
+   depth 3 m: 45.2 kN/m ~ 4612 kgf per m
+   dynamic: water speed v pressure 0.5 rho v^2 N/m2: 
+   1 m/s: 512 Pa
+   2 m/s: 2050 Pa
+   3 m/s: 4612 Pa
+   5 m/s: 12812 Pa
+   buoyancy: 1 m3 of displaced sea water lifts 1025 kg: a closed 200 L drum lifts 205 kg minus its own mass
+10. Watch and muster arithmetic: people p, carry load
+   20 people, 1 stretcher per 40: carriers needed 4; supplies 1 L water + 0.5 kg food each: 20 L, 10.0 kg
+   50 people, 1 stretcher per 40: carriers needed 8; supplies 1 L water + 0.5 kg food each: 50 L, 25.0 kg
+   100 people, 1 stretcher per 40: carriers needed 12; supplies 1 L water + 0.5 kg food each: 100 L, 50.0 kg
+   go-bag mass target 5 kg adult; 3 days at 3 L water is 9 kg: do not carry; water from a place above
+11. Boat on a mooring: scope. Rode length = 5 x depth at HW + height of bow chock; storm scope 7 to 10 (assumed)
+   depth at high water 2 m: normal 5:1 -> 10 m; storm 8:1 -> 16 m
+   depth at high water 4 m: normal 5:1 -> 20 m; storm 8:1 -> 32 m
+   depth at high water 6 m: normal 5:1 -> 30 m; storm 8:1 -> 48 m
+12. Sea level: mean rise 3 mm/yr -> in 30 years 90 mm; tide pole error 0.05 m means 17 years to see 3 mm/yr: 17

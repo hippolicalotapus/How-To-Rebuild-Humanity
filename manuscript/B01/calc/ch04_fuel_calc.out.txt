@@ -1,0 +1,37 @@
+Lamp output, fat 37 MJ/kg
+    20 g/h ->    206 W; per 24 h 0.48 kg
+    50 g/h ->    514 W; per 24 h 1.20 kg
+   100 g/h ->   1028 W; per 24 h 2.40 kg
+   150 g/h ->   1542 W; per 24 h 3.60 kg
+Season heat delivered to house (GJ), UA in W/K, HDD in K.day
+ HDD 6000 ['UA15:7.8', 'UA25:13.0', 'UA40:20.7', 'UA60:31.1']
+ HDD 8000 ['UA15:10.4', 'UA25:17.3', 'UA40:27.6', 'UA60:41.5']
+ HDD 10000 ['UA15:13.0', 'UA25:21.6', 'UA40:34.6', 'UA60:51.8']
+Fuel kg per season, UA 25, HDD 8000, gains 5 people x 90 W x 50% usable over 240 d
+  seal/animal fat    eta 0.3:    1136 kg
+  seal/animal fat    eta 0.5:     682 kg
+  seal/animal fat    eta 0.7:     487 kg
+  air-dry driftwood  eta 0.3:    2940 kg
+  air-dry driftwood  eta 0.5:    1764 kg
+  air-dry driftwood  eta 0.7:    1260 kg
+  air-dry peat       eta 0.3:    3003 kg
+  air-dry peat       eta 0.5:    1802 kg
+  air-dry peat       eta 0.7:    1287 kg
+  dried dung         eta 0.3:    3234 kg
+  dried dung         eta 0.5:    1941 kg
+  dried dung         eta 0.7:    1386 kg
+  coal (salvage)     eta 0.3:    1682 kg
+  coal (salvage)     eta 0.5:    1009 kg
+  coal (salvage)     eta 0.7:     721 kg
+Water MJ per litre (snow -20 to 40C): 0.543
+  3 L/day: water 1.63 MJ + cooking 3.0 = 4.63 MJ/person/day; at eta .35 fat 358 g, wood 0.93 kg
+  5 L/day: water 2.72 MJ + cooking 3.0 = 5.72 MJ/person/day; at eta .35 fat 441 g, wood 1.14 kg
+  8 L/day: water 4.35 MJ + cooking 3.0 = 7.35 MJ/person/day; at eta .35 fat 567 g, wood 1.47 kg
+Light fat per household: 3 lamps*25 g/h*14 h*150 d = 157.5 kg
+4 people awake 100 W: 400 W; sleeping 70 W: 280
+dome r=1.2: floor 4.5 m2, volume 3.6 m3, shell area 9.0 m2
+dome r=1.5: floor 7.1 m2, volume 7.1 m3, shell area 14.1 m2
+dome r=2.0: floor 12.6 m2, volume 16.8 m3, shell area 25.1 m2
+snow k 0.1: shell UA 3.5 W/K ; dT inside-out 25K -> 88 W
+snow k 0.2: shell UA 7.1 W/K ; dT inside-out 25K -> 177 W
+snow k 0.3: shell UA 10.6 W/K ; dT inside-out 25K -> 265 W

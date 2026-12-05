@@ -1,0 +1,97 @@
+== Plan line, design b=12 d=4 z=2.5, 210 days, demand 3.45 m3/d (people 150 x15 + 40 cattle x30)
+people+cattle
+  day   0 week  0 depth 4.00 m volume   2069 m3
+  day  28 week  4 depth 3.61 m volume   1696 m3
+  day  56 week  8 depth 3.21 m volume   1356 m3
+  day  84 week 12 depth 2.79 m volume   1049 m3
+  day 112 week 16 depth 2.34 m volume    775 m3
+  day 140 week 20 depth 1.87 m volume    532 m3
+  day 168 week 24 depth 1.34 m volume    319 m3
+  day 196 week 28 depth 0.72 m volume    137 m3
+  day 210 week 30 depth 0.35 m volume     58 m3
+people only (cattle moved)
+  day   0 week  0 depth 4.00 m volume   2069 m3
+  day  28 week  4 depth 3.65 m volume   1728 m3
+  day  56 week  8 depth 3.29 m volume   1417 m3
+  day  84 week 12 depth 2.92 m volume   1136 m3
+  day 112 week 16 depth 2.53 m volume    884 m3
+  day 140 week 20 depth 2.13 m volume    660 m3
+  day 168 week 24 depth 1.71 m volume    462 m3
+  day 196 week 28 depth 1.25 m volume    291 m3
+  day 210 week 30 depth 1.01 m volume    214 m3
+depth when 0.3 m dead storage reached (people+cattle):
+  day 212
+== people-only, cattle moved at day 0, first day zero
+  day 246
+== weekly plan line (depth cm) design b=12 d=4 full demand:
+[400, 390, 381, 371, 361, 351, 341, 331, 321, 311, 300, 290, 279, 268, 257, 246, 234, 223, 211, 199, 187, 174, 161, 147, 134, 119, 104, 88, 72, 54, 35]
+== Pan-test arithmetic: pan drop 7.5 mm/day, rain 0, Kp 0.7 -> 5.25
+== Seep test: drop 12 mm in 24 h covered -> seepage 12 mm/day; uncovered drop 17.25 mm minus 5.25 evap -> 12.0
+== Pit area/clay: b=12,d=4,z=2.5
+  slant 10.77 m, slopes 948 m2, floor 144 m2, total 1092 m2, clay 15-20 cm 164-218 m3
+== Bund height example: 4 m pit spoil. excavated 2069 m3, bulking 1.25 ->  2586 m3 loose spoil
+== Sand storage: reach L=100 m, width 30 m, sand depth 3 m, drainable porosity 0.2/0.3
+  n=0.2: sand 9000 m3 -> water 1800 m3 when full
+  n=0.3: sand 9000 m3 -> water 2700 m3 when full
+  usable fraction 0.5 -> 900.0 to 1350.0 m3 ; 150 people x 15 L x 210 d = 472.5 m3 people only
+  reaches of 100 m needed (people only, usable 0.5, n=0.2): 0.525
+== Round well: 1.2 m dia, 2 m water standing -> L: 2262
+   1 m dia x 1 m = L 785
+== Roof catch: 60 m2 x 700 mm x 0.8 = 33.6 m3; people-only season store 519.8 m3 -> 15 such roofs/seasons
+== Covered cistern for 6-person household, 7 L drink+4 L other=11 L x 6 x 219 d x 1.1 = 15.9 m3
+   round tank 2.5 m deep dia 2.85 m ; per m depth wall area etc
+== Evaporation cover: covered 1.0 m2 surface x 5.25 mm = 5.25 L/day per m2 of open surface
+   household cistern open vs covered: top area (d 2.5): 6.4 m2 x 5.25 mm = 33 L/day lost if open
+== Pond share: 36 m2 at b=? skip
+== Ration step down, 150 people, 40 cattle:
+  full           3.45 m3/day
+  cattle moved   2.25 m3/day
+  domestic 7.5   1.12 m3/day
+  survival 3     0.45 m3/day
+== Fire Table 1/4
+  w 0.2 r 0.1 I     335 L  1.1 W2   2.2 W3   3.4 W5   5.6
+  w 0.2 r 0.5 I    1674 L  2.4 W2   4.7 W3   7.1 W5  11.8
+  w 0.2 r 1.0 I    3348 L  3.2 W2   6.5 W3   9.7 W5  16.2
+  w 0.2 r 2.0 I    6696 L  4.5 W2   8.9 W3  13.4 W5  22.3
+  w 0.4 r 0.1 I     670 L  1.5 W2   3.1 W3   4.6 W5   7.7
+  w 0.4 r 0.5 I    3348 L  3.2 W2   6.5 W3   9.7 W5  16.2
+  w 0.4 r 1.0 I    6696 L  4.5 W2   8.9 W3  13.4 W5  22.3
+  w 0.4 r 2.0 I   13392 L  6.1 W2  12.3 W3  18.4 W5  30.7
+  w 0.8 r 0.1 I    1339 L  2.1 W2   4.3 W3   6.4 W5  10.6
+  w 0.8 r 0.5 I    6696 L  4.5 W2   8.9 W3  13.4 W5  22.3
+  w 0.8 r 1.0 I   13392 L  6.1 W2  12.3 W3  18.4 W5  30.7
+  w 0.8 r 2.0 I   26784 L  8.4 W2  16.9 W3  25.3 W5  42.2
+== slope [(0, 0.5), (5, 0.71), (10, 1.0), (15, 1.41), (20, 2.0)]
+== arrival (100 m), walker 1.5 m/s
+  r 0.1 t 1000 s walker 1500 m
+  r 0.5 t 200 s walker 300 m
+  r 1.0 t 100 s walker 150 m
+  r 2.0 t 50 s walker 75 m
+  r 4.0 t 25 s walker 38 m
+== arrival time from distances at r=0.5 and 1.0
+  20 m: 40.0 s 20.0 s
+  50 m: 100.0 s 50.0 s
+  100 m: 200.0 s 100.0 s
+  200 m: 400.0 s 200.0 s
+== labour: perimeter of 300x300 = 1200 m
+  width 2 m: area 2400 m2 -> person-hours 160, person-days(8h) 20
+  width 4 m: area 4800 m2 -> person-hours 320, person-days(8h) 40
+  width 10 m: area 12000 m2 -> person-hours 800, person-days(8h) 100
+== small plot: 40 m x 40 m store yard, perimeter 160 m, strip 6 m -> m2 960 ph 64.0
+   house 8x6 m ring 10 m: outer dims 28x26 -> 680 m2 clearing; ph 45.333333333333336
+== back-fire t = width/0.02: 5 m 250.0 s; 10 m 500.0 s
+== test plot 20x20: perimeter 80 m, 3 m line = 240 m2, ph 16.0
+== burn block 50 m x 100 m =  5000 m2 = 0.5 ha; fuel at w=0.2 = 1000.0 kg dry grass; energy ignored
+== fuel mass: 1 ha at 0.4 kg/m2 = 4000.0 kg
+== heat release check I=H c w r w=0.4 r=0.5: 3348.0
+== flame length doubling: 2**0.46 = 1.376
+== Rule with wind: burn-back speed 0.02 m/s -> 72 m/h; 50 m block depth burn time h: 0.6944444444444444
+== ch5 worked example: five squares
+1.94 0.388 0.55
+r largest 0.5714285714285714
+w 0.388 I 3711 L 3.40 W2 6.8 W3 10.2 W5 17.0
+w 0.550 I 5261 L 3.99 W2 8.0 W3 12.0 W5 20.0
+slope 10 deg on r=0.571: 1.142
+I upslope 10514.393999999998 5.486842022656883
+scrape: 8x6 house 12 m ring? labour for 3 m strip 160 m perimeter 32.0
+thatch ring W5 for L=3.2 ->16.2 m: ring round 10x8 house outer 1632.9599999999998
