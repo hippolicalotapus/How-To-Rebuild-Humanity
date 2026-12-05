@@ -406,7 +406,7 @@ Go down the list in order. Fix the first one that is open, then wait 3 to 5 days
 - A01 ch 2, 3, 5, 6, 7, 8, 9; A02 ch 3, 4; A03 ch 1, 4, 5; A04 soap, lye and alcohol chapter; A05 ch 5, ch 12; A06 ch 3, 4; A07 ch 9; A08 ch 1, 4.
 - C02 ch 2 (first-day rules), ch 3 (R, threshold, case log), ch 4 (case definition), ch 6 (breath and ventilation), ch 7 (sick room, door routine), ch 8 (nursing, rehydration), ch 9 (workforce), ch 11 (the dead).
 - **Figure C02-F02:** hand-washing station, bucket with tap-hole (original, dimensions in mm, not to scale; `development/illustrations/C02/C02-F02-handwashing-station-bucket-tap.svg`).
-- **Figure still to draw:** a site plan showing toilets, kitchen, sick room, water source and station positions, with the 30 m distance and drainage arrows.
+- **Figure C02-F03:** site plan (original, schematic, not to scale; `manuscript/C02/figures/ch05-fig03-site-plan-water-toilets.svg`; only the 30 m clearance is a stated dimension, planning figure).
 - **Table list:** 5 (R after barrier), 7.2 (stations), 7.4 (hole flow), 7.6 (soap and water), 10.1 (bleach strengths).
 
 ## 19. Sources

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="150mm" height="100mm" font-family="Helvetica, Arial, sans-serif" font-size="11">
+<title>Figure C02-F03: Site plan, water source, toilets and sick room</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#000"/></marker></defs>
+<rect x="1" y="1" width="598" height="398" fill="#fff" stroke="#000"/>
+<text x="300" y="22" text-anchor="middle" font-size="14" font-weight="bold">Site plan: keep sources upslope and toilets downslope</text>
+<line x1="30" y1="50" x2="30" y2="330" stroke="#000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="38" y="62">UPSLOPE</text><text x="38" y="326">DOWNSLOPE</text>
+<path d="M120 62 q20 -10 40 0 q20 10 40 0" fill="none" stroke="#000" stroke-width="2"/>
+<circle cx="160" cy="95" r="14" fill="#ddd" stroke="#000"/><text x="160" y="99" text-anchor="middle">Well</text>
+<text x="160" y="125" text-anchor="middle">WATER SOURCE (fenced)</text>
+<rect x="270" y="80" width="90" height="40" fill="#fff" stroke="#000"/><text x="315" y="104" text-anchor="middle">Wash station</text>
+<rect x="400" y="80" width="110" height="50" fill="#fff" stroke="#000" stroke-width="2"/><text x="455" y="100" text-anchor="middle">Sick room</text><text x="455" y="115" text-anchor="middle">(own door)</text>
+<rect x="270" y="190" width="90" height="40" fill="#fff" stroke="#000"/><text x="315" y="214" text-anchor="middle">Kitchen</text>
+<rect x="400" y="230" width="110" height="40" fill="#ddd" stroke="#000"/><text x="455" y="254" text-anchor="middle">Carers' toilet</text>
+<rect x="150" y="290" width="110" height="40" fill="#ddd" stroke="#000"/><text x="205" y="314" text-anchor="middle">Household toilet</text>
+<line x1="160" y1="110" x2="160" y2="290" stroke="#000" stroke-dasharray="5 4" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="168" y="205">at least 30 m (planning figure,</text><text x="168" y="219">unverified; see C02 ch 5, 8.5)</text>
+<line x1="340" y1="345" x2="560" y2="345" stroke="#000" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="350" y="362">Drainage runs away from the well and kitchen</text>
+<text x="300" y="388" text-anchor="middle" font-size="10">Figure C02-F03. Schematic, not to scale. Only the 30 m clearance comes from the chapter text.</text>
+</svg>

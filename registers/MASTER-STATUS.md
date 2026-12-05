@@ -1,6 +1,6 @@
 # Master status: 44 volumes
 
-Rebuilt 2026-12-05T21:58Z by task T6 with `registers/build_master_status.py`. Do not edit by hand: the next run overwrites it.
+Rebuilt 2026-12-05T22:03Z by task T6 with `registers/build_master_status.py`. Do not edit by hand: the next run overwrites it.
 
 How to read it. Planned = chapter rows in `manuscript/<VOL>/PLAN.md`. Written = `chNN-*.md` chapter files present (part files not counted). Part = chapters whose plan status is PART n. DONE = chapters whose plan status is DONE. Volume status is DONE only when PLAN.md carries the line `VOLUME STATUS: DONE`. Last progress = latest commit under `manuscript/<VOL>/` (UTC), not counting commits by the cross tasks X17 to X20. Writer = the task whose `status/W*.md` or `status/T1-T5.md` heading names the volume.
 
@@ -30,16 +30,16 @@ Totals: 44 of 44 volumes planned, 0 DONE. Chapters: 497 planned, 209 written, 3 
 | B10 | Coastal and island | T2 | 12 | 5 | 0 | 5 | IN PROGRESS | 2026-12-05T21:29Z |
 | B11 | Urban and industrial | T2 | 12 | 5 | 0 | 5 | IN PROGRESS | 2026-12-05T21:29Z |
 | C01 | Nuclear and fallout | T3 | 12 | 8 | 0 | 8 | IN PROGRESS | 2026-12-05T21:34Z |
-| C02 | Pandemic | T3 | 12 | 7 | 0 | 7 | IN PROGRESS | 2026-12-05T21:34Z |
+| C02 | Pandemic | T3 | 12 | 7 | 0 | 7 | IN PROGRESS | 2026-12-05T22:03Z |
 | C03 | Electromagnetic and grid disruption | T3 | 12 | 5 | 0 | 5 | IN PROGRESS | 2026-12-05T21:34Z |
 | C04 | Solar storms | T3 | 12 | 5 | 0 | 5 | IN PROGRESS | 2026-12-05T21:34Z |
 | C05 | Volcanic | T3 | 12 | 6 | 0 | 6 | IN PROGRESS | 2026-12-05T21:31Z |
 | C06 | Impact | T3 | 12 | 7 | 0 | 7 | IN PROGRESS | 2026-12-05T21:34Z |
 | C07 | Prolonged cooling | T3 | 12 | 8 | 0 | 8 | IN PROGRESS | 2026-12-05T21:34Z |
 | C08 | Warming and desertification | T4 | 12 | 4 | 0 | 4 | IN PROGRESS | 2026-12-05T21:45Z |
-| C09 | Flooding and sea-level rise | T4 | 12 | 5 | 0 | 5 | IN PROGRESS | 2026-12-05T21:45Z |
+| C09 | Flooding and sea-level rise | T4 | 12 | 5 | 0 | 5 | IN PROGRESS | 2026-12-05T22:03Z |
 | C10 | Ecological and agricultural collapse | T4 | 12 | 6 | 0 | 6 | IN PROGRESS | 2026-12-05T21:46Z |
-| C11 | Industrial contamination | T4 | 12 | 8 | 0 | 8 | IN PROGRESS | 2026-12-05T21:42Z |
+| C11 | Industrial contamination | T4 | 12 | 8 | 0 | 8 | IN PROGRESS | 2026-12-05T22:03Z |
 | C12 | Economic and government collapse | T4 | 12 | 6 | 0 | 6 | IN PROGRESS | 2026-12-05T21:46Z |
 | C13 | Compound events | T4 | 12 | 4 | 0 | 4 | IN PROGRESS | 2026-12-05T21:45Z |
 | D01 | Tools | T4 | 12 | 4 | 0 | 4 | IN PROGRESS | 2026-12-05T21:45Z |
