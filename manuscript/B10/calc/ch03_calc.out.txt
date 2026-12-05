@@ -1,0 +1,154 @@
+1. Lunar day and tide period
+   lunar day 24.8412 h = 24 h + 50.47 min; tide period 12.4206 h = 12 h 25 min; half cycle 6.2103 h = 6 h 13 min
+   cross-check by sidereal day and month: 24.8438 h
+   one-high-a-day (diurnal) coast: high waters 24.84 h apart = 24 h 50 min; half cycle 12.42 h
+   spring to spring 14.77 d; same tide drifts 353 min in 7 d = 5.89 h; in 14.77 d 12.42 h
+   a day count of 29.53 d: the tide returns to the same clock time after 29.53 d (one lunation)
+2. Next high waters from one observed (14:10 day 0)
+   k 0: day 0 14:10
+   k 1: day 1 02:35
+   k 2: day 1 15:00
+   k 3: day 2 03:26
+   k 4: day 2 15:51
+   k 5: day 3 04:16
+   k 6: day 3 16:41
+   k 7: day 4 05:07
+   k 8: day 4 17:32
+   half-way low waters (HW + half cycle): 20:23, 08:48, 21:13
+3. Moon: transit time by age (upper transit 12:00 at new moon, +50.47 min per day)
+   age    0: upper transit 12:00, lower 00:25
+   age    1: upper transit 12:50, lower 01:16
+   age    2: upper transit 13:41, lower 02:06
+   age  3.7: upper transit 15:07, lower 03:32
+   age  7.4: upper transit 18:13, lower 06:39
+   age 11.1: upper transit 21:20, lower 09:45
+   age 14.8: upper transit 00:27, lower 12:52
+   age 18.5: upper transit 03:34, lower 15:59
+   age 22.1: upper transit 06:35, lower 19:01
+   age 25.8: upper transit 09:42, lower 22:07
+   Moon age by sight: new 0; first quarter 7.4 ; full 14.8 ; last quarter 22.1
+   reference new moon 2026-12-09 00:51 UTC (single secondary source, unverified); ages:
+   2026-12-05: age 26.0 d
+   2026-12-17: age 8.0 d
+   2026-12-24: age 15.0 d
+   2027-01-08: age 0.4 d
+   next new moons by count: 2027-01-07, 2027-02-06, 2027-03-07, 2027-04-06
+4. High-water interval I and a prediction (worked example)
+   HW 16:30 at age 0 (transit 12:00): I = 4 h 30 min
+   age 7.4: transit 18:13; HW at 22:43 and 11:09 and 10:18
+   age 14.8: transit 00:27; HW at 04:57 and 17:22 and 16:32
+   age 3: transit 14:31; HW at 19:01 and 07:27 and 06:36
+   age 10: transit 20:25; HW at 00:55 and 13:20 and 12:29
+   error budget: I wrong by 1 h => predicted HW wrong by 1 h; moon age wrong by 1 d => wrong by 50 min
+5. Height at any time: cosine model and rule of twelfths, LW 0.5 m HW 4.1 m
+   step 0: 0.00 h after LW  twelfths 0.50  cosine 0.50  diff +0.00
+   step 1: 1.04 h after LW  twelfths 0.80  cosine 0.74  diff +0.06
+   step 2: 2.07 h after LW  twelfths 1.40  cosine 1.40  diff +0.00
+   step 3: 3.11 h after LW  twelfths 2.30  cosine 2.30  diff +0.00
+   step 4: 4.14 h after LW  twelfths 3.20  cosine 3.20  diff +0.00
+   step 5: 5.18 h after LW  twelfths 3.80  cosine 3.86  diff -0.06
+   step 6: 6.21 h after LW  twelfths 4.10  cosine 4.10  diff +0.00
+   fraction of range in the middle two intervals (hours 3 and 4): 0.5
+   fastest rise rate pi R/(2 HALF) = 0.91 m/h at R = 3.6 ; mean rate R/HALF = 0.58
+   range  1.0 m: fastest 0.25 m/h; first interval rises 0.08 m; hours 3+4 rise 0.50 m
+   range  2.0 m: fastest 0.51 m/h; first interval rises 0.17 m; hours 3+4 rise 1.00 m
+   range  3.6 m: fastest 0.91 m/h; first interval rises 0.30 m; hours 3+4 rise 1.80 m
+   range  6.0 m: fastest 1.52 m/h; first interval rises 0.50 m; hours 3+4 rise 3.00 m
+   range 10.0 m: fastest 2.53 m/h; first interval rises 0.83 m; hours 3+4 rise 5.00 m
+6. Time a level is crossed: t = HALF/pi * acos(1 - 2f)
+   level 0.8 m: f 0.083, 1 h 09 min from LW on the rise (2 h 19 min wide window about LW)
+   level 1.2 m: f 0.194, 1 h 48 min from LW on the rise (3 h 37 min wide window about LW)
+   level 1.5 m: f 0.278, 2 h 12 min from LW on the rise (4 h 23 min wide window about LW)
+   level 2.0 m: f 0.417, 2 h 46 min from LW on the rise (5 h 33 min wide window about LW)
+   level 2.3 m: f 0.500, 3 h 06 min from LW on the rise (6 h 13 min wide window about LW)
+   level 2.8 m: f 0.639, 3 h 40 min from LW on the rise (7 h 19 min wide window about LW)
+   level 3.4 m: f 0.806, 4 h 24 min from LW on the rise (8 h 49 min wide window about LW)
+   inverse check: height after 2 h from LW = 1.35 m
+7. Causeway window, sill 1.8 m, LW 06:00 0.5 m, HW 4.1 m, walking 2.5 km/h, 1.5 km each way
+   margin 0.3 m: limit 1.5 m f 0.278 half-window 2 h 12 min; open 03:48 to 08:12 (4 h 23 min); minus 60 min each end 04:48 to 07:12 (2 h 23 min); round trip 1 h 12 min; stay time 1 h 11 min
+   margin 0.5 m: limit 1.3 m f 0.222 half-window 1 h 56 min; open 04:04 to 07:56 (3 h 53 min); minus 60 min each end 05:04 to 06:56 (1 h 53 min); round trip 1 h 12 min; stay time 0 h 41 min
+   margin 0.8 m: limit 1.0 m f 0.139 half-window 1 h 31 min; open 04:29 to 07:31 (3 h 01 min); minus 60 min each end 05:29 to 06:31 (1 h 01 min); round trip 1 h 12 min; stay time none: do not cross
+   sill height sensitivity (margin 0.3 m, 60 min each end, walk 72 min):
+   sill 1.0: limit 0.7 m, open 1 h 53 min, usable 0 h 00 min, stay 0 h 00 min
+   sill 1.4: limit 1.1 m, open 3 h 20 min, usable 1 h 20 min, stay 0 h 08 min
+   sill 1.8: limit 1.5 m, open 4 h 23 min, usable 2 h 23 min, stay 1 h 11 min
+   sill 2.2: limit 1.9 m, open 5 h 19 min, usable 3 h 19 min, stay 2 h 07 min
+   sill 2.6: limit 2.3 m, open 6 h 13 min, usable 4 h 13 min, stay 3 h 01 min
+   sill 3.0: limit 2.7 m, open 7 h 06 min, usable 5 h 06 min, stay 3 h 54 min
+   neaps: range 2.0 m, LW 1.5 m, HW 3.5 m (invented). Same sill 1.8 m, margin 0.3 m, limit 1.5 m: f = 0.0 -> never usable at neaps
+   springs: range 5.0 m, LW 0.0 m, HW 5.0 m. Same limit 1.5 m: f 0.3 half-window 2 h 17 min
+   and with LW 0.5 m but HW 5.5 m: window 3 h 40 min (springs open longer if low water is lower)
+8. Springs, neaps and the two main tide components (model: M2 + S2, amplitude ratio S2/M2 = 0.46, from memory)
+   M2 amplitude 1.0 m: spring range 2.92 m, neap range 1.08 m, ratio 2.70
+   mean range 2.00 m; spring is 1.46 x mean and neap 0.54 x mean
+   beat period of M2 and S2: 1/(1/12 - 1/12.4206) h -> 14.77 d (spring to spring)
+   lag of springs after new/full moon: not computed (local, 1 to 2 d typical, unverified)
+   mean range 2.0 m: springs about 2.9 m, neaps about 1.1 m
+   mean range 3.6 m: springs about 5.3 m, neaps about 1.9 m
+   mean range 6.0 m: springs about 8.8 m, neaps about 3.2 m
+9. Mixed and daily tides: two components K1 (daily) and M2 (twice daily), model heights over 36 h
+   K1/M2 = 0.0: highs per 36 h at hours [12, 25], heights [0.98, 1.0]
+   K1/M2 = 0.5: highs per 36 h at hours [12, 25], heights [0.7, 1.37]
+   K1/M2 = 1.0: highs per 36 h at hours [1, 11, 25], heights [1.61, 0.44, 1.75]
+   K1/M2 = 2.0: highs per 36 h at hours [1, 26], heights [2.36, 2.63]
+   ratio 0: two equal highs a day. Small ratio: two unequal highs. Large ratio: one high a day. (form factor F = (K1+O1)/(M2+S2): not used)
+10. Tidal stream and the stream triangle
+   boat 4.0 km/h across a 1.0 km/h stream: steer 14 deg up-stream of the line; speed made good 3.9 km/h
+   boat 4.0 km/h across a 2.0 km/h stream: steer 30 deg up-stream of the line; speed made good 3.5 km/h
+   boat 4.0 km/h across a 3.0 km/h stream: steer 49 deg up-stream of the line; speed made good 2.6 km/h
+   boat 4.0 km/h against a 4.0 km/h stream cross-wise: cannot hold the line (stream >= boat speed)
+   drift while stopped: stream 2 km/h for 3 h = 6 km; a rowing boat 4 km/h against 4 km/h stream goes nowhere
+   a stream of 2 knots = 3.7 km/h = 1.03 m/s; 1 knot = 0.514 m/s
+   wading: a person is in trouble in water about 1 m deep at about 1 m/s (assumed, unverified); stream 3.6 km/h = 1 m/s
+   a stream turns at slack: if the stream sets with the rising tide for H h before HW, set time from LW +/- H; local; log it
+   standing-wave coasts: stream is strongest at mid tide, slack near HW and LW; progressive coasts: strongest near HW and LW (stated, unverified)
+   channel narrowing: continuity A1 v1 = A2 v2: channel 400 m wide 5 m deep stream 1 km/h into a 100 m wide 5 m deep gap: 4.0 km/h
+   width 400 m to 100 m at equal depth: speed x 4.0
+   width 1000 m to 200 m at equal depth: speed x 5.0
+   width 200 m to 100 m at equal depth: speed x 2.0
+   water volume through a channel in half a tide: bay 2 km2, range 3 m = 6.0 million m3 in 6.2 h = mean flow 268 m3/s; through a 100 m x 5 m gap: 0.54 m/s mean
+11. Weather: inverse barometer and a surge allowance
+   0.995 cm per hPa; 13 hPa fall -> 0.13 m, 23 hPa fall -> 0.23 m, 33 hPa fall -> 0.33 m, 43 hPa fall -> 0.43 m, 53 hPa fall -> 0.53 m, 73 hPa fall -> 0.73 m
+   high pressure 1030 hPa:  -0.17 m below
+   wind set-up and swell: not computed (ch 5)
+12. Bores and river mouths: tide period vs river
+   if a river flows at 1 m/s against a bore: no formula given; bore speed not computed
+   river at a tidal limit: tide arrives later up the river; time lag log required
+13. Mean sea level, long record (ch 10) arithmetic
+   2 mm a year = 0.02 m in 10 y; 0.10 m in 50 y
+   3 mm a year = 0.03 m in 10 y; 0.15 m in 50 y
+   4 mm a year = 0.04 m in 10 y; 0.20 m in 50 y
+   10 mm a year = 0.10 m in 10 y; 0.50 m in 50 y
+   pole reading error 0.05 m: a 3 mm/yr trend needs about 17 years to exceed the reading error of one reading (averages shorten this)
+14. Log forms: example of three days of readings to find period
+   daily lags (min): [50.0, 51.0, 47.0] mean 49.3
+   half-day check: 14:10 and 02:35 are 12 h 25 min apart by the 12 h 25 min rule
+15. Walking speed margins (assumed): 1.5 km each way
+   2.0 km/h: 0 h 45 min each way; round trip 1 h 30 min
+   2.5 km/h: 0 h 36 min each way; round trip 1 h 12 min
+   3.0 km/h: 0 h 30 min each way; round trip 1 h 00 min
+   4.0 km/h: 0 h 22 min each way; round trip 0 h 45 min
+16. High water on full and change (HWFC) rule (library v07-c05 section 6.2): HW = HWFC + 50.47 min x (days since nearest new or full moon)
+    +0.0 d from new or full moon: HW 16:30 and 04:55 and 04:05 (HWFC 16:30, invented)
+    +1.0 d from new or full moon: HW 17:20 and 05:46 and 04:55 (HWFC 16:30, invented)
+    +2.0 d from new or full moon: HW 18:11 and 06:36 and 05:46 (HWFC 16:30, invented)
+    +3.7 d from new or full moon: HW 19:37 and 08:02 and 07:12 (HWFC 16:30, invented)
+    -3.7 d from new or full moon: HW 13:23 and 01:48 and 00:58 (HWFC 16:30, invented)
+    +7.4 d from new or full moon: HW 22:43 and 11:09 and 10:18 (HWFC 16:30, invented)
+    -7.4 d from new or full moon: HW 10:17 and 22:42 and 21:51 (HWFC 16:30, invented)
+   compare with the transit method at age 3.7 (I = 4 h 30): 19:37 ; HWFC method: 19:37
+   after 7.4 d the HWFC method moves HW by 6 h 13 min = about 0.5 of a tide period
+   at 14.8 d from new moon the nearest full moon is at 0 d: reset. Error from using 29.53/2 = 14.77 d vs 14.8 d:  1.5 min
+17. Stream speed from a float over a measured length
+   50 m in 100 s: 0.50 m/s = 1.8 km/h = 1.0 knots
+   50 m in 60 s: 0.83 m/s = 3.0 km/h = 1.6 knots
+   50 m in 30 s: 1.67 m/s = 6.0 km/h = 3.2 knots
+   50 m in 20 s: 2.50 m/s = 9.0 km/h = 4.9 knots
+   50 m in 10 s: 5.00 m/s = 18.0 km/h = 9.7 knots
+   a rowing boat at 4 km/h = 1.11 m/s; stream that matches it: 1.11 m/s, i.e. 50 m in 45 s
+   a person wading is unsteady in about 1 m/s water; 50 m in 50 s
+18. Lag of local low water behind the Moon: example log with three days of high waters at pole
+   observed HW clock times: day 0 14:10, day 1 15:00, day 2 15:51, day 3 16:38
+   mean lag per day 49.3 min vs expected 50.5 min; difference -1.1 min per day; in 14 days that is -16.0 min
+19. Mid-tide and mean-level from a log (ch 1 example) to find the datum offset: HW 4.1, LW 0.7 -> mid 2.4 ; range 3.4
+   if the pole zero is 0.5 m above the lowest level seen, all readings move by 0.5 m; a 0.1 m notch interval reads to +-0.05 m by eye
