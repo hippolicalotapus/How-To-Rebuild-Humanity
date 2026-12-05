@@ -1,0 +1,50 @@
+WATER
+2 persons 3 L/d: 7d 42 14d 84 30d 180
+2 persons 7.5 L/d: 7d 105.0 14d 210.0 30d 450.0
+2 persons 15 L/d: 7d 210 14d 420 30d 900
+2 persons 20 L/d: 7d 280 14d 560 30d 1200
+4 persons 3 L/d: 7d 84 14d 168 30d 360
+4 persons 7.5 L/d: 7d 210.0 14d 420.0 30d 900.0
+4 persons 15 L/d: 7d 420 14d 840 30d 1800
+4 persons 20 L/d: 7d 560 14d 1120 30d 2400
+6 persons 3 L/d: 7d 126 14d 252 30d 540
+6 persons 7.5 L/d: 7d 315.0 14d 630.0 30d 1350.0
+6 persons 15 L/d: 7d 630 14d 1260 30d 2700
+6 persons 20 L/d: 7d 840 14d 1680 30d 3600
+drops bleach 2 drops/L (cached CDC/EPA 6-8.25%):
+1 L: 2 drops ( 0.1 mL at 20 drops/mL assumed )
+10 L: 20 drops ( 1.0 mL at 20 drops/mL assumed )
+20 L: 40 drops ( 2.0 mL at 20 drops/mL assumed )
+50 L: 100 drops ( 5.0 mL at 20 drops/mL assumed )
+200 L: 400 drops ( 20.0 mL at 20 drops/mL assumed )
+Gravity head: kPa per m = 9.81 ; 10 m head = 98.1 kPa; 3 m = 29.4
+Carrying: 15 L/person/day, 4 persons= 60 kg/day; 250 m each way
+ICE
+20 W -> 5.2 kg ice/day
+40 W -> 10.3 kg ice/day
+80 W -> 20.7 kg ice/day
+2 kg jug frozen at -18, melts:  744.0 kJ, hold 40 W for 5.2 h
+10 jugs of 2 kg: 2.2 days at 40 W
+HEAT
+1 kW avg 24 kWh/d 86.0 MJ/d eff 0.5 NCV 13 -> wood 13.3 kg/d
+1 kW avg 24 kWh/d 86.0 MJ/d eff 0.5 NCV 16 -> wood 10.8 kg/d
+1 kW avg 24 kWh/d 86.0 MJ/d eff 0.6 NCV 13 -> wood 11.1 kg/d
+1 kW avg 24 kWh/d 86.0 MJ/d eff 0.6 NCV 16 -> wood 9.0 kg/d
+2 kW avg 48 kWh/d 173.0 MJ/d eff 0.5 NCV 13 -> wood 26.6 kg/d
+2 kW avg 48 kWh/d 173.0 MJ/d eff 0.5 NCV 16 -> wood 21.6 kg/d
+2 kW avg 48 kWh/d 173.0 MJ/d eff 0.6 NCV 13 -> wood 22.2 kg/d
+2 kW avg 48 kWh/d 173.0 MJ/d eff 0.6 NCV 16 -> wood 18.0 kg/d
+3 kW avg 72 kWh/d 259.0 MJ/d eff 0.5 NCV 13 -> wood 39.9 kg/d
+3 kW avg 72 kWh/d 259.0 MJ/d eff 0.5 NCV 16 -> wood 32.4 kg/d
+3 kW avg 72 kWh/d 259.0 MJ/d eff 0.6 NCV 13 -> wood 33.2 kg/d
+3 kW avg 72 kWh/d 259.0 MJ/d eff 0.6 NCV 16 -> wood 27.0 kg/d
+30 days at 3 kW, eff0.5, NCV 13: 1196 kg
+COOK: 4 persons 3 meals; boil 1 L water from 10C to 100C = 377.0 kJ = 0.105 kWh
+boil 20 L/day: 7.54 MJ; wood at eff 0.1 open fire NCV 13: 5.8 kg ; eff 0.3: 1.9 kg
+SANITATION
+30 m rule, pit 1.5 m above water table (cached)
+bucket toilet: 4 persons x 1.5 L/day assumed = 6.0 L/day; 14 days = 84.0 L
+bleach solution 5 tbsp per gal =  1.95 % by volume of bottle strength
+LIGHT
+torch 2 AA: 3 V x 2.5 Ah =  7.5 Wh assumed; LED 0.5 W -> hours 15
+lantern LED 3 W, 4 h/day, 14 d = 168 Wh
