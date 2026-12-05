@@ -11,7 +11,7 @@ Use it when people, clothes, tools, floors or animals may carry a spill, dust, s
 3. **Do not use hot water at first**: it opens pores and can carry chemicals into skin [UNVERIFIED]; use lukewarm. Do not scrub hard.
 4. **Do not pull contaminated clothing over the head or face**; cut it off if it can be cut.
 5. **Do not wash contaminated clothes with other washing** or in the water supply. Bag and keep apart.
-6. **Do not mix cleaning products.** Bleach with ammonia or with acids releases dangerous gas [UNVERIFIED as a list].
+6. **Do not mix cleaning products.** Never mix bleach with any other cleaner or disinfectant; it can release vapours very dangerous to breathe (CDC, read 2026-12-05). Ammonia and acids are the usual culprits. Use regular unscented bleach of 5 to 9 % only.
 7. **A cloth mask does not stop gases or vapours**, and a dust mask stops only coarse particles; no improvised mask is a respirator (C11 ch 4).
 8. **Do not decontaminate in a closed room.** Work outdoors or in a well-ventilated place, with the wind behind the workers.
 9. **Eyes:** flush with clean water at least 15 minutes [UNVERIFIED here] and seek care (A01 ch 8).

@@ -7,7 +7,7 @@ After a collapse, farms, workshops, depots, plants and homes hold drums, jerryca
 
 ## 2. Safety warnings first
 1. **Do not open, taste, sniff, burn, puncture, heat, shake, crush or pour out any unknown container.** Smell a leak only by noticing it from a distance; do not bend over it.
-2. **Do not mix anything with anything else.** Combinations that look harmless can give off toxic gas, heat or fire (for example bleach with an acid or with ammonia) [UNVERIFIED as a list; the rule is the point].
+2. **Do not mix anything with anything else.** Combinations that look harmless can give off toxic gas, heat or fire (for example bleach with an acid or with ammonia) (CDC, read 2026-12-05: never mix bleach or any disinfectant with any other cleaner or disinfectant; the named pairs are examples).
 3. **Do not reuse a container that held chemicals** for water, food, feed or a baby's bath, even after washing. Pesticide and chemical drums, fuel cans and cleaning-product bottles are never food or water vessels.
 4. **Gas cylinders can explode or fly.** Do not move a damaged, hot or leaking cylinder; keep away from fire and heat; do not drop, roll or drag one; keep them upright and secured when moved.
 5. **A leak is more dangerous than a sealed container.** Keep away from wet patches, powders, vapour and dead vegetation around a container.

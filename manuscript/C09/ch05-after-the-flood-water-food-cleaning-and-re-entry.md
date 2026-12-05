@@ -17,7 +17,7 @@ Use it when the water is falling and people want to go back, drink, eat, clean a
 9. **People who should keep out.** People with asthma and other lung conditions, or with weakened immunity, should not enter buildings with visible or smelled mould or indoor water leaks; children should not take part in cleanup [S1].
 10. **Do not drink the water.** Treat all water as unsafe until tested or treated (section 6).
 11. **Do not use food** that touched floodwater unless it is sealed and can be washed and sanitised (section 7).
-12. **Do not mix cleaners.** Bleach with ammonia or acid gives off dangerous gas; use one product at a time, outdoors or with the windows open (C11 ch 7) [UNVERIFIED].
+12. **Do not mix cleaners.** Never mix bleach with any other cleaner or disinfectant: it can release vapours that are very dangerous to breathe (CDC, read 2026-12-05). Ammonia and acids are the usual culprits (the named pair is common knowledge; CDC states the general rule). Use one product at a time, outdoors or with the windows open (C11 ch 7).
 
 ## 3. Prerequisites and cross-references
 - Immediate response: C09 ch 2. Water and structure forces: C09 ch 3. Evacuation and shelter: C09 ch 6. Farm land: C09 ch 8.
