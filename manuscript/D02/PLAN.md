@@ -40,7 +40,7 @@ Status values: TODO, PART n, DONE.
 | 3 | ch03-stone-clay-sand-and-aggregate.md | Stone, clay, sand and aggregate | Recognising and testing each, jar and ribbon tests, working and drying, and quantities per job. | A04 ch 3; A06 | TODO |
 | 4 | ch04-lime-burning-slaking-and-mortar.md | Lime: burning, slaking and mortar | Choosing limestone, a small kiln, the burn, slaking safely, lime putty and mortar, with mass balance. | development/D02 ch 1; A06 | DONE |
 | 5 | ch05-wood-charcoal-and-fibre.md | Wood, charcoal and fibre | Sustainable cutting, seasoning, charcoal burn yields, plant fibres, retting and cordage cited to A04. | D01 ch 6; A04 ch 5 | TODO |
-| 6 | ch06-salt-brine-and-evaporation.md | Salt, brine and evaporation | Finding salt sources, solar and boiled evaporation, fuel budget, purification and use for preservation. | A02 (Vol 2) ch 3 | TODO |
+| 6 | ch06-salt-brine-and-evaporation.md | Salt, brine and evaporation | Finding salt sources, solar and boiled evaporation, fuel budget, purification and use for preservation. | A02 (Vol 2) ch 3 | DONE |
 | 7 | ch07-wood-ash-lye-and-soap.md | Wood ash, lye and soap | Making lye from ash with safe handling, strength testing, soap from fat and lye with stoichiometry and worked examples, curing and uses. | development/D02 ch 1 | DONE |
 | 8 | ch08-fats-oils-waxes-resins-and-tars.md | Fats, oils, waxes, resins and tars | Rendering fat, pressing oil, beeswax, collecting resin, pine tar and pitch, with fire safety and yields. | A04; A02 ch 5 | TODO |
 | 9 | ch09-water-sources-springs-and-clean-supplies-as-a-resource.md | Water as a resource: springs, wells and catchments | Reading the ground for water, spring protection, sustainable yield, cited to A01 ch 2-3 and A06 ch 4. | A06 (Vol 6) ch 4 | TODO |
