@@ -159,3 +159,11 @@ One line per web lookup: date, query or URL, the fact found, task ID. Check this
 | 2026-12-05 | search: Alberta Agriculture growing degree days base 5 C how calculated | Led to Alberta agroclimatic atlas pages; the page fetch failed (robots.txt unreachable), so the base 5 C and the daily formula stay [UNVERIFIED]. | T3 |
 | 2026-12-05 | https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html | Fetch refused (permission not answered); nothing read. | T3 |
 | 2026-12-05 | (no new fetch) T6 arithmetic check of cached EPA and CDC boil-altitude entries | 5,000 ft = 1,524 m, not 1,000 m as printed on the EPA page; 6,500 ft = 1,981 m. Script review/calc/t6_boil_altitude.py. | T6 |
+| 2026-12-05 | https://www.cdc.gov/niosh/heat-stress/recommendations/index.html | Updated 2026-07-16. Drink 1 cup every 15-20 min for moderate work under 2 h, max ~6 cups/h; water below 15 °C; acclimatise 7-14 days (new workers 20% day 1, +20%/day). | T2 |
+| 2026-12-05 | https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming | Antivenom is the effective treatment; no first-aid steps given. | T2 |
+| 2026-12-05 | search: snakebite first aid immobilise limb no tourniquet WHO | Excerpts: no tourniquet, cutting or sucking; immobilise; get to care; pressure immobilisation for neurotoxic bites only. | T2 |
+| 2026-12-05 | https://www.cdc.gov/niosh/cold-stress/about/related-illness.html | Updated 2026-03-03. Hypothermia signs and first aid; immersion hypothermia below 70 °F; trench foot: wet feet lose heat 25x faster, can occur up to 60 °F. | T2 |
+| 2026-12-05 | search: WMS frostbite guidelines rewarming | Rewarm in 37-39 °C water ~30 min; only if refreezing can be prevented (excerpts only). | T2 |
+| 2026-12-05 | search: cold water 1-10-1 principle | 1 min cold shock, ~10 min useful movement, ~1 h to unconsciousness; coldwatersafety.org calls it a misread myth (excerpts). | T2 |
+| 2026-12-05 | search: NOAA tsunami natural warning signs | Strong/long quake, roar, sudden sea rise/fall; go 100 ft (30 m) up or 1 mile (1.6 km) inland; on a beach move after any felt quake. | T2 |
+| 2026-12-05 | search: NOAA rip current what to do | Do not fight it; swim parallel to shore then in at an angle; float and signal. | T2 |
