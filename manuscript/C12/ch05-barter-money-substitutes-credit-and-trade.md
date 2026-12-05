@@ -15,7 +15,7 @@ Use it when cash is refused, worthless or unavailable and households must still 
 7. **No trade in weapons, explosives or illegal drugs** is described in this book.
 
 ## 3. Prerequisites and cross-references
-C12 ch 3 (price change, buying power; sections on exchange logs), C12 ch 4 (store ledgers), C12 ch 7 (disputes), C12 ch 11 (balances, weights, tokens); A07 ch 4 (units and measures; central library until plan fixed); A08 ch 3 (economy and trade). Salt and lime, soap and ash as trade goods: D02 ch 3, ch 4 and ch 7 (lime and lye). Tools and metal as trade goods: D01 ch 5.
+C12 ch 3 (price change, buying power; sections on exchange logs), C12 ch 4 (store ledgers), C12 ch 7 (disputes), C12 ch 11 (balances, weights, tokens); A07 ch 4 (units and measures; central library until plan fixed); A08 ch 3 (economy and trade). Salt, lime, soap and ash as trade goods: D02 ch 6, ch 4 and ch 7 (lime and lye). Tools and metal as trade goods: D01 ch 5.
 
 ## 4. What makes something money
 | Property | Why it matters | Good examples (planning, [UNVERIFIED]) | Poor examples |
@@ -43,7 +43,7 @@ Money has three jobs: a unit of count (how much?), a store (keeps value), a way 
 Method: pick a base good (for example 1 kg wheat) and a base labour day, express other goods in them from local practice and the price log (C12 ch 3 section 10). Log every trade: date, goods, quantity, who. Review each week; rates move with scarcity.
 
 Worked example (rates are [UNVERIFIED] planning figures). Base: 1 labour day (8 hours light work) = 3 kg wheat, based on one adult needing about 0.59 kg wheat per day (C12 ch 4 section 8) plus a margin for dependants, tools and trade. A pair of mended boots costs 1.5 labour days of the cobbler = 4.5 kg wheat. A farmer offers 6 kg wheat for 1 pair of boots: surplus to the cobbler of 6 − 4.5 = 1.5 kg wheat; the farmer pays more than the agreed rate; the cobbler may return 1.5 kg or credit a later repair. Check: 1.5 × 3 = 4.5 ✓ (hand arithmetic).
-Salt: if 1 kg salt = 5 kg wheat [UNVERIFIED] and the group needs 5 g per person per day, 40 people use 0.2 kg per day, about 73 kg per year (0.2 × 365 = 73). At 5 kg wheat per kg salt, that is 365 kg wheat equivalent per year, a major cost that needs a source (D02 ch 3 to be written; salt springs and sea salt).
+Salt: if 1 kg salt = 5 kg wheat [UNVERIFIED] and the group needs 5 g per person per day, 40 people use 0.2 kg per day, about 73 kg per year (0.2 × 365 = 73). At 5 kg wheat per kg salt, that is 365 kg wheat equivalent per year, a major cost that needs a source (see D02 ch 6, salt, brine and evaporation).
 
 Rule of fairness: a rate is fair if both sides would trade either way round at the rate. If one side always refuses, the rate is wrong.
 
