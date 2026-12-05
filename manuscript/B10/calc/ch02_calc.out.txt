@@ -1,0 +1,65 @@
+1. How fast does the water's edge advance across a flat? (cosine tide, range R)
+   maximum rise rate = pi*R/(2*HALF) m/h; edge speed = rise rate / slope
+   range  1.0 m: max rise 0.25 m/h; slope 1:100 -> edge 0.0 km/h; slope 1:300 -> edge 0.1 km/h; slope 1:1000 -> edge 0.3 km/h; slope 1:2000 -> edge 0.5 km/h;
+   range  2.0 m: max rise 0.51 m/h; slope 1:100 -> edge 0.1 km/h; slope 1:300 -> edge 0.2 km/h; slope 1:1000 -> edge 0.5 km/h; slope 1:2000 -> edge 1.0 km/h;
+   range  3.6 m: max rise 0.91 m/h; slope 1:100 -> edge 0.1 km/h; slope 1:300 -> edge 0.3 km/h; slope 1:1000 -> edge 0.9 km/h; slope 1:2000 -> edge 1.8 km/h;
+   range  6.0 m: max rise 1.52 m/h; slope 1:100 -> edge 0.2 km/h; slope 1:300 -> edge 0.5 km/h; slope 1:1000 -> edge 1.5 km/h; slope 1:2000 -> edge 3.0 km/h;
+   range 10.0 m: max rise 2.53 m/h; slope 1:100 -> edge 0.3 km/h; slope 1:300 -> edge 0.8 km/h; slope 1:1000 -> edge 2.5 km/h; slope 1:2000 -> edge 5.1 km/h;
+   range 12.0 m: max rise 3.04 m/h; slope 1:100 -> edge 0.3 km/h; slope 1:300 -> edge 0.9 km/h; slope 1:1000 -> edge 3.0 km/h; slope 1:2000 -> edge 6.1 km/h;
+   walking on soft wet sand 2.5 km/h (assumed), hard sand 4 km/h (assumed)
+   distance covered by the edge in the 2 middle hours (half the range) on a 1:500 flat:
+   range 1.0 m: half the range = 0.50 m of rise = 250 m of flat in about 2 h
+   range 2.0 m: half the range = 1.00 m of rise = 500 m of flat in about 2 h
+   range 3.6 m: half the range = 1.80 m of rise = 900 m of flat in about 2 h
+   range 6.0 m: half the range = 3.00 m of rise = 1500 m of flat in about 2 h
+   time to walk back 1.5 km at 2.5 km/h = 36 min
+2. Time for the first dry hour: when is high water if you land at a known state?
+   half-tide cycle LW->HW = 6.21 h = 6 h 13 min
+   full cycle HW->HW = 12.42 h = 12 h 25 min
+   so two full tides (the 'day' of watching) = 24.8 h; one lunar day = 24.84 h
+3. First camp height: eye-height method (eye 1.55 m, as ch 1 section 7.1)
+   debris line to camp site up the slope: 4 eye-heights + 0.2 m = 6.40 m
+   rule of the chapter: camp at least 3 m above the highest ordinary debris (storm debris if seen), and for tsunami ground see below
+   3 m is how many eye-heights: 1.94
+4. Tsunami speed and times (c = sqrt(g d)), as ch 1
+   depth  4000 m:  198.1 m/s =    713 km/h
+   depth  1000 m:   99.0 m/s =    357 km/h
+   depth   100 m:   31.3 m/s =    113 km/h
+   depth    10 m:    9.9 m/s =     36 km/h
+   source 20 km away in 4000 m of water: 2 min (deep water only; the wave slows in shallows)
+   source 100 km away in 4000 m of water: 8 min (deep water only; the wave slows in shallows)
+   source 500 km away in 4000 m of water: 42 min (deep water only; the wave slows in shallows)
+   walking time to height: 30 m of height up a 1:5 slope = 150 m of path; 1:10 -> 300 m
+   150 m of path at 3.0 km/h = 3 min
+   300 m of path at 3.0 km/h = 6 min
+   1000 m of path at 3.0 km/h = 20 min
+   1600 m of path at 3.0 km/h = 32 min
+   1600 m of path at 2.0 km/h = 48 min
+   100 ft = 30.5 m ; 1 mile = 1.61 km ; 3 km = 1.86 miles
+   30 m of height with children carried at 1.5 km/h over 1 km: 40 min
+5. Water: need and first-week plan (A01 ch 2 table: 2 to 3 L bare minimum, 4 to 6 L hard work or heat)
+   1 people x 3 L/day = 3 L/day; x 5 L/day = 5 L/day; first 7 days at 3 L = 21 L
+   4 people x 3 L/day = 12 L/day; x 5 L/day = 20 L/day; first 7 days at 3 L = 84 L
+   8 people x 3 L/day = 24 L/day; x 5 L/day = 40 L/day; first 7 days at 3 L = 168 L
+   rain from a tarp: litres = mm x m2 x runoff (0.8 assumed)
+   5 mm on 6 m2 tarp: 24 L
+   10 mm on 6 m2 tarp: 48 L
+   10 mm on 12 m2 tarp: 96 L
+   25 mm on 12 m2 tarp: 240 L
+   tarp area needed for 4 people x 3 L = 12 L in a 10 mm shower: 1.5 m2
+   dew (guess, marked unverified in chapter): none computed
+   blending: seawater fraction f = (T - Cf)/(Csea - Cf), Csea 35000 mg/L, Cf 100
+   target 600 mg/L: 1.43 % sea water; in a 10 L bucket 143 mL
+   target 1000 mg/L: 2.58 % sea water; in a 10 L bucket 258 mL
+   target 1200 mg/L: 3.15 % sea water; in a 10 L bucket 315 mL
+   taste: chloride 250 mg/L / 19350 mg/L = 1.29 % sea water
+6. Solar still (D2 7.5): 2 L/m2/day planning; fuel still 0.36 to 0.60 kg wood per L
+   4 people x 3 L = 12 L/day: sun still area at 2 L/m2/day = 6 m2; fuel still wood 4.3 to 7.2 kg/day
+   4 people x 5 L = 20 L/day: sun still area at 2 L/m2/day = 10 m2; fuel still wood 7.2 to 12.0 kg/day
+   one 1 m2 tray still gives ~2 L/day: that is the water of 0.67 person at 3 L
+   heat to boil off 1 L from 25 C: 2570 kJ = 2.57 MJ
+7. Carrying and the boat: hauling a boat up a beach
+   boat 200 kg on sand (mu 0.4 assumed), slope 0 deg: pull 785 N = 80 kgf
+   boat 200 kg on sand (mu 0.4 assumed), slope 5 deg: pull 953 N = 97 kgf
+   boat 400 kg on sand (mu 0.4 assumed), slope 5 deg: pull 1906 N = 194 kgf
+   with 3:1 tackle: ideal pull on the fall = F/3 (friction ignored)
